@@ -1,798 +1,350 @@
 {
  "schema": 1,
  "date": "2026-12-08",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-roman-first-pics",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🔭",
-   "date": "2026-12-07",
-   "kind": "news",
-   "x": {
-    "t": "A new space telescope shows its first pictures",
-    "b": [
-     "[[nasa|NASA]]'s new [[telescope|telescope]] was launched into space in August. On Monday, NASA showed its first seven pictures.",
-     "One picture shows the centre of the [[milky-way|Milky Way]], our galaxy. About 300 million stars are in the picture.",
-     "The telescope is called the Nancy Grace Roman Space Telescope. It is expected to find around 100,000 new planets outside our solar system."
-    ]
-   },
-   "o": {
-    "t": "NASA shows first seven images from its Roman Space Telescope",
-    "b": [
-     "On Monday 7 December, [[nasa|NASA]] released the first seven images from its new Nancy Grace Roman Space Telescope. A [[telescope|telescope]] is an instrument for viewing distant objects, such as objects in outer space. The images were shown at a news conference in San Francisco.",
-     "One image shows the centre of the [[milky-way|Milky Way]], our galaxy, and holds about 300 million stars. The telescope's field of view is the patch of sky it can see at one time. It is at least 100 times that of the Hubble Space Telescope.",
-     "The telescope, known as Roman for short, was launched on 30 August on a SpaceX Falcon Heavy rocket. It is expected to find around 100,000 new planets outside our solar system. Its official science observations are due to begin in January."
-    ]
-   },
-   "think": "If you had a telescope that could see millions of stars in one picture, what would you look for first, and why?",
-   "quiz": {
-    "q": "How many first pictures from the Roman Space Telescope did NASA show on Monday?",
-    "a": [
-     "Two",
-     "Seven",
-     "Twenty",
-     "One hundred"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Space.com, 7 Dec",
-     "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
-    ],
-    [
-     "NPR via WVIA, 7 Dec",
-     "https://www.wvia.org/news/2026-12-07/first-images-from-nasas-roman-space-telescope-capture-the-universe-like-never-before"
-    ],
-    [
-     "Live Science, 7 Dec",
-     "https://livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe"
-    ]
-   ]
-  },
-  {
-   "id": "in-gukesh-game11",
+   "id": "in-storm-maldives",
    "scope": "IN",
-   "cat": "sports",
-   "emoji": "♟️",
+   "cat": "planet",
+   "emoji": "🌀",
    "date": "2026-12-07",
    "kind": "news",
    "x": {
-    "t": "Gukesh wins his first game of the world chess match",
+    "t": "Weather scientists watch a storm far out at sea",
     "b": [
-     "India's [[d-gukesh|D Gukesh]] is the world chess champion. On Monday he won Game 11 of the [[chess-championship|World Chess Championship]] in Geneva, Switzerland.",
-     "It was his first win of the match. He beat [[javokhir-sindarov|Javokhir Sindarov]] of Uzbekistan. Sindarov is still ahead, 6-5 after 11 games.",
-     "The match can have up to 14 games, so up to three are left. Game 12 is this evening."
+     "A storm is forming far out at sea, south-east of Sri Lanka. [[imd|India's weather office]] is watching it.",
+     "It is a patch of wind and rain called a [[depression|deep depression]]. It is expected to grow into a [[cyclone|cyclone]] on Wednesday.",
+     "The storm is moving west, towards the [[maldives|Maldives]]. Fishermen in south India have been told not to go out to sea. In the Maldives, people are getting ready."
     ]
    },
    "o": {
-    "t": "Gukesh wins Game 11 with Black; Sindarov leads 6-5",
+    "t": "Deep depression near Sri Lanka expected to become a cyclone",
     "b": [
-     "India's [[d-gukesh|D Gukesh]], the defending world chess champion, won Game 11 of the [[chess-championship|World Chess Championship]] on Monday 7 December in Geneva, Switzerland. He beat the [[challenger|challenger]], [[javokhir-sindarov|Javokhir Sindarov]] of Uzbekistan. A challenger is a player who tries to take the title from the champion.",
-     "Gukesh played with the black pieces, and it was his first win of the match. Sindarov [[resign|resigned]] after 68 moves. To resign is to stop playing and accept defeat.",
-     "Sindarov still leads 6-5 after 11 games. The match has up to 14 games, so up to three remain, and the first player to reach 7.5 points wins the title. Game 12 is this evening, Tuesday 8 December, and Gukesh has the white pieces."
+     "On 8 December, the [[imd|India Meteorological Department]] (IMD), India's weather office, said a weather system far out at sea, south-east of Sri Lanka, had become a [[depression|deep depression]]. A depression is an area of low air pressure that brings wind and rain.",
+     "Forecasters expect it to become a [[cyclone|cyclonic storm]], a large spinning storm, on 9 December and to be at its strongest later this week. It is moving west-southwest, towards the [[maldives|Maldives]]. IMD has issued no heavy rain warning for India, but fishermen are told not to go to sea off south Tamil Nadu, south Kerala and Lakshadweep until 11 December.",
+     "The Maldives weather service expects rain, strong winds and rough seas from 10 to 14 December. The country's disaster agency has met with emergency teams, and people are asked to follow official forecasts."
     ]
    },
-   "think": "Gukesh was behind in the match but kept trying and won a game. When have you kept going at something even though you were behind?",
+   "think": "Why do you think weather scientists warn fishing families days before a storm arrives?",
    "quiz": {
-    "q": "What is the score after 11 games?",
+    "q": "Which way is the storm moving?",
     "a": [
-     "Gukesh leads 6-5",
-     "Sindarov leads 6-5",
-     "Sindarov leads 7-4",
-     "Gukesh leads 7-4"
+     "West, towards the Maldives",
+     "Straight towards Delhi",
+     "North towards the Himalayas",
+     "It is standing still"
     ],
-    "c": 1
+    "c": 0
    },
    "src": [
     [
-     "PTI via ETV Bharat, 8 Dec",
-     "https://www.etvbharat.com/en/sports/gukesh-beats-sindarov-for-the-first-time-in-world-championship-2026-at-geneva-enn26120800178"
+     "IMD bulletin, 8 Dec",
+     "https://mausam.imd.gov.in/backend/assets/cyclone_pdf/7__National_Bulletin_No_7-08Dec2026_0830IST.pdf"
     ],
     [
-     "ChessBase India, 7 Dec",
-     "https://chessbase.in/news/world-championship-2026-game-11-report"
+     "ETV Bharat, 8 Dec",
+     "https://www.etvbharat.com/en/bharat/india-weather-update-cyclonic-storm-over-indian-ocean-western-disturbance-to-bring-rain-and-snow-delhi-ncr-gets-aqi-relief-enn26120801580"
     ],
     [
-     "ANI via Daily Prabhat, 8 Dec",
-     "https://www.dailyprabhat.com/world-chess-championship-gukesh-strikes-back-with-win-in-game-11/"
+     "The Week, 8 Dec",
+     "https://www.theweek.in/news/india/2026/12/08/imd-weather-alert-another-cyclone-threat-looms-over-andhra-tamil-nadu-depression-over-bay-of-bengal-likely-to-intensify.html"
     ],
     [
-     "Sportstar via KioskNews, 7 Dec",
-     "https://kiosknews.app/article/8f76d0a5d1a7fc46"
+     "The Standard Maldives, 7 Dec",
+     "https://standard.mv/maldives-braces-for-severe-weather-as-imd-forecasts-cyclonic-storm-and-100-km-h-wind-gusts/"
     ],
     [
-     "ChessItUp, 7 Dec",
-     "https://chessitup.com/live/world-championship/game-11"
+     "The Standard Maldives, 7 Dec",
+     "https://standard.mv/ndma-urges-advance-arrangements-to-ensure-food-and-essential-supplies-ahead-of-bad-weather/"
     ],
     [
-     "Ferz, 6 Dec (schedule and earlier games)",
-     "https://www.ferz.co/blog/world-chess-championship-2026"
+     "Maldives Independent, 7 Dec",
+     "https://maldivesindependent.com/environment/no-cyclone-but-a-depression-is-coming-how-to-prepare-7cb8"
     ]
    ],
    "where": {
-    "n": "Geneva, Switzerland",
-    "lat": 46.2,
-    "lon": 6.1
+    "n": "Maldives",
+    "lat": 3.2,
+    "lon": 73.2
    }
   },
   {
-   "id": "g-china-asteroid",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "☄️",
-   "date": "2026-12-05",
-   "kind": "news",
-   "x": {
-    "t": "A Chinese spacecraft collects a sample from an asteroid",
-    "b": [
-     "An [[asteroid|asteroid]] is a rocky object that travels around the Sun. On Saturday, a Chinese spacecraft touched a small one.",
-     "The spacecraft is called [[tianwen-2|Tianwen-2]]. It used brushes and gas to collect a [[sample|sample]], China's space agency said.",
-     "A sample is a small bit to study. The spacecraft is due to start its journey back to Earth in April 2027."
-    ]
-   },
-   "o": {
-    "t": "China's Tianwen-2 spacecraft collects a sample from an asteroid",
-    "b": [
-     "China's [[tianwen-2|Tianwen-2]] spacecraft has collected a [[sample|sample]] from an [[asteroid|asteroid]], a rocky object that orbits the Sun. The [[cnsa|China National Space Administration]], China's space agency, said the spacecraft touched the asteroid, called 2016 HO3 or Kamo'oalewa, on Saturday 5 December.",
-     "The agency said the spacecraft first took up a position 30 metres above the surface. It used autonomous navigation, which means it guided itself, to match the asteroid's rotation. Then it moved down, touched the surface and used brushes and fast-moving gas to collect the sample, before lifting off again.",
-     "Reports say China is the third country to collect an asteroid sample, after Japan and the United States. Tianwen-2 was launched in May 2025 and reached the asteroid in July 2026. It is scheduled to begin its return journey to Earth in April 2027."
-    ]
-   },
-   "think": "If you could collect a sample from anywhere in space, where would you choose, and what would you hope to learn?",
-   "quiz": {
-    "q": "What did the Tianwen-2 spacecraft use to collect its sample?",
-    "a": [
-     "A net and a hook",
-     "A drill and a hammer",
-     "Brushes and gas",
-     "A giant magnet"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Xinhua, 5 Dec",
-     "https://english.news.cn/20261205/b8251b9b5c9f4b3ea0830bd9cb4f60a5/c.html"
-    ],
-    [
-     "EarthSky, 6 Dec",
-     "https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/"
-    ],
-    [
-     "Space.com, 7 Dec",
-     "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video"
-    ],
-    [
-     "CGTN, 5 Dec",
-     "https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html"
-    ],
-    [
-     "China Daily, 7 Dec",
-     "https://www.chinadaily.com.cn/a/202612/07/WS6b15eb27e4b03ebf851a095f.html"
-    ]
-   ]
-  },
-  {
-   "id": "g-velociraptor",
+   "id": "g-natures-10",
    "scope": "global",
    "cat": "science",
-   "emoji": "🦖",
+   "emoji": "🔬",
    "date": "2026-12-07",
    "kind": "news",
    "x": {
-    "t": "A study finds more than one kind of Velociraptor",
+    "t": "Science journal names ten people who shaped science this year",
     "b": [
-     "We know the dinosaur Velociraptor from [[fossil|fossils]], remains from long ago kept in rock.",
-     "For a long time, these fossils shared one name. Now a study says they are more than one [[species|species]], or kind. It names two new Velociraptor species and another new dinosaur.",
-     "The fossils come from the [[gobi-desert|Gobi Desert]] in Mongolia. Scientists compared features of the bones to tell the kinds apart."
+     "Each year, the science journal [[nature-journal|Nature]] picks ten people who shaped science. It shared this year's list on Monday.",
+     "Mohan Bahadur Chand is a [[glacier|glacier]] scientist in Nepal. Kelsey Young is a scientist at [[nasa|NASA]]. She studies the rocks of planets and moons.",
+     "Huang Yanping works in China. She helped search for a tiny [[subatomic-particle|particle]] called a glueball."
     ]
    },
    "o": {
-    "t": "Study finds Velociraptor fossils belong to more than one species",
+    "t": "Nature names ten people who shaped science in 2026",
     "b": [
-     "A new study, reported on Monday 7 December, says that [[fossil|fossils]] long given one name, Velociraptor mongoliensis, belong to more than one [[species|species]], or kind of living thing. A fossil is a trace or the remains of a plant or animal of a past age, preserved in earth or rock.",
-     "The study names two new species, Velociraptor galtuul and Velociraptor djadokhtari, and a separate new dinosaur, Pterolestes fenex. The original name, Velociraptor mongoliensis, still stands for one of the species. The fossils come from the [[gobi-desert|Gobi Desert]], Mongolia.",
-     "Scientists at the American Museum of Natural History and Stony Brook University led the work, which appeared in the science journal PNAS. The team used a statistical method, meaning one built on numbers, to draw the boundaries between species from features of the bones. The work began with a study of alligators living today."
+     "On Monday 7 December, the science journal [[nature-journal|Nature]] released Nature's 10, its yearly list of ten people who shaped science. This year's list includes researchers working in Nepal, China, the United States and Europe.",
+     "Mohan Bahadur Chand is a glaciologist, a scientist who studies [[glacier|glaciers]], at Kathmandu University in Nepal. A glacier is a huge mass of ice that moves very slowly. Kelsey Young is a planetary geologist at [[nasa|NASA]], which means she studies the rocks of planets and moons.",
+     "Huang Yanping, a particle physicist at the Chinese Academy of Sciences, was honoured for her work on the search for the glueball. This is a [[subatomic-particle|subatomic particle]], which means it is smaller than an atom. The list also includes climate scientist Samantha Burgess and Tristan Buckmaster, a mathematician who studies equations that describe how fluids move."
     ]
    },
-   "think": "Scientists changed an old answer by studying the same fossils in a new way. Is there something you once believed that you changed your mind about after looking again?",
+   "think": "If you could spend a year studying ice, rocks on other worlds or tiny particles, which would you choose, and why?",
    "quiz": {
-    "q": "How many new Velociraptor species does the study name?",
+    "q": "What does Mohan Bahadur Chand study?",
     "a": [
-     "One",
-     "Two",
-     "Six",
-     "Ten"
+     "Volcanoes",
+     "Glaciers",
+     "Whales",
+     "Deserts"
     ],
     "c": 1
    },
    "src": [
     [
-     "National Geographic, 7 Dec",
-     "https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species"
+     "Xinhua, 8 Dec",
+     "https://english.news.cn/20261208/e4703df4114a46748c2c4f565b392c14/c.html"
     ],
     [
-     "Stony Brook University News, 7 Dec",
-     "https://news.stonybrook.edu/university/stony-brook-led-study-multiple-species-of-the-fearsome-velociraptor-existed/"
+     "El Espectador, 7 Dec",
+     "https://elespectador.com/ciencia/las-10-personas-que-marcaron-la-ciencia-en-2026-segun-la-revista-nature"
     ],
     [
-     "Merriam-Webster, fossil (definition)",
-     "https://www.merriam-webster.com/dictionary/fossil"
+     "Kathmandu Post, 7 Dec",
+     "https://kathmandupost.com/national/2026/12/07/nepali-glaciologist-mohan-bahadur-chand-named-in-nature-s-10-list"
+    ]
+   ]
+  },
+  {
+   "id": "in-simranpreet-silver",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🥈",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Indian shooter wins silver at a big world final",
+    "b": [
+     "Simranpreet Kaur Brar is a sports shooter from India. On Monday, she won a silver medal in [[rome|Rome]].",
+     "The event was the [[issf|ISSF]] World Cup Final. Simranpreet scored 35 hits in the final. Only a shooter from China did better.",
+     "Another Indian shooter also had good news. [[esha-singh|Esha Singh]] was named the best woman pistol shooter of the year."
+    ]
+   },
+   "o": {
+    "t": "Simranpreet Kaur Brar wins silver at ISSF World Cup Final in Rome",
+    "b": [
+     "India's Simranpreet Kaur Brar won a silver medal in the women's 25m pistol at the [[issf|ISSF]] World Cup Final in [[rome|Rome]] on Monday 7 December. The ISSF is the world organisation for the sport of shooting. In the final, each shooter's score is counted in hits on the target.",
+     "Simranpreet scored 35 hits. Xiao Jiaruixuan of China won gold with 41, and Doreen Vennekamp of Germany took bronze with 32. Another Indian, [[esha-singh|Esha Singh]], finished sixth. Simranpreet had won this same event at the 2025 World Cup Final.",
+     "There was more good news for Indian shooting. Esha Singh was named the ISSF's woman pistol shooter of the year. She also won the women's People's Choice award, and India's Shahu Tushar Mane won the men's People's Choice award."
+    ]
+   },
+   "think": "Shooters need to stay calm and focused. What helps you stay calm and focused when you are doing something hard?",
+   "quiz": {
+    "q": "How many hits did Simranpreet score in the final?",
+    "a": [
+     "32",
+     "35",
+     "41",
+     "50"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "IANS, 8 Dec",
+     "https://ianslive.in/issf-world-cup-final-simranpreet-kaur-brar-wins-silver-in-womens-25m-pistol-on-final-day--20261208000612"
+    ],
+    [
+     "myKhel, 7 Dec",
+     "https://www.mykhel.com/more-sports/issf-world-cup-final-2026-simranpreet-kaur-brar-wins-silver-in-women-s-25m-pistol-461099.html"
+    ],
+    [
+     "The Bridge (PTI), 8 Dec",
+     "https://thebridge.in/shooting/esha-singh-issfs-woman-pistol-shooter-of-the-year-58628"
+    ],
+    [
+     "IndiaSportsHub, 8 Dec",
+     "https://www.indiasportshub.com/articles/esha-singh-wins-double-honours-at-issf-athlete-of-the-year-2026-awards-shahu-tushar-mane-takes-people-s-choice-men"
+    ],
+    [
+     "The Bridge (PTI), 7 Dec",
+     "https://thebridge.in/shooting/issf-world-cup-final-simranpreet-25m-pistol-silver-58623"
+    ],
+    [
+     "ISSF results, 2025 World Cup Final",
+     "https://www.issf-sports.org/competitions/3393/resultstargets/5348494e4457303231303230303430313b3b333339333b5350573b303b463b493b313b303b30"
     ]
    ],
    "where": {
-    "n": "Gobi Desert, Mongolia",
-    "lat": 44.1,
-    "lon": 103.7
+    "n": "Rome, Italy",
+    "lat": 41.9,
+    "lon": 12.5
    }
   },
   {
-   "id": "g-un-water-meet",
+   "id": "g-blue-origin-funding",
    "scope": "global",
-   "cat": "planet",
-   "emoji": "💧",
+   "cat": "business",
+   "emoji": "🚀",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Rocket company Blue Origin raises money from investors",
+    "b": [
+     "[[blue-origin|Blue Origin]] is a company that builds rockets. Jeff Bezos started it in 2000. Until now, he paid for it himself.",
+     "On 7 December, Blue Origin said it had raised more than 10 billion dollars. [[investor|Investors]] give money to a company. In return, they own a small part of it.",
+     "The money will help Blue Origin launch its [[new-glenn|New Glenn]] rocket much more often."
+    ]
+   },
+   "o": {
+    "t": "Blue Origin raises more than $10 billion from outside investors",
+    "b": [
+     "On Monday 7 December, the space company [[blue-origin|Blue Origin]] announced that it had raised more than $10 billion from outside [[investor|investors]] for the first time. Investors give a company money in return for owning a share of it. Jeff Bezos founded Blue Origin in 2000 and had paid for it himself until now.",
+     "The deal values the company at more than $140 billion. A company's [[valuation|valuation]] is what investors think the whole business is worth. This round of fundraising was led by the investment firm Coatue and by Bezos, and Amazon, Nvidia and OpenAI also put in money.",
+     "The money is meant to help Blue Origin launch its [[new-glenn|New Glenn]] rocket much more often. It will also go towards building and launching satellites for two planned networks, called TeraWave and Project Sunrise."
+    ]
+   },
+   "think": "If you started a big project, would you rather pay for all of it yourself or share it with others who help pay? Why?",
+   "quiz": {
+    "q": "Who founded Blue Origin in 2000?",
+    "a": [
+     "Jeff Bezos",
+     "Coatue",
+     "Nvidia",
+     "OpenAI"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Via Satellite, 7 Dec",
+     "https://www.satellitetoday.com/finance/2026/12/07/blue-origin-raises-outside-capital-for-first-time-in-10b-raise/"
+    ],
+    [
+     "Yahoo Finance, 7 Dec",
+     "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html"
+    ],
+    [
+     "The News International, 7 Dec",
+     "https://www.thenews.com.pk/amp/1426755-nvidia-and-openai-join-blue-origins-10-billion-raise-at-140-billion-valuation"
+    ]
+   ]
+  },
+  {
+   "id": "in-rbi-ai-agents",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "🤖",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Bank leader says people must stay in charge of AI helpers",
+    "b": [
+     "Some [[ai|AI]] programs can now do jobs for people, not just answer questions. They are called [[ai-agent|AI agents]].",
+     "A leader at [[rbi|India's central bank]] spoke about these helpers. He said banks must set clear limits on them.",
+     "An AI might look at what you spend. That does not mean it may pay for things. People should be able to watch, limit or switch off what an agent does."
+    ]
+   },
+   "o": {
+    "t": "RBI deputy governor says banks must set clear limits on AI agents",
+    "b": [
+     "In a speech published on Monday 7 December, Swaminathan J, Deputy Governor of the [[rbi|Reserve Bank of India]] (RBI), said banks must set clear limits on what [[ai-agent|AI agents]] can do for customers. The RBI is India's central bank. An AI agent is a computer program that can plan and carry out tasks for a person, not just answer questions.",
+     "He explained that asking an AI to study your spending does not mean it is allowed to make payments or move money. Customers, he said, must be able to monitor, restrict or cancel what an agent is allowed to do. Banks can hand tasks to technology, but they stay responsible for what happens.",
+     "He first gave the speech at a summit in [[singapore|Singapore]] on 20 November. It was not a new rule, but it set out what the RBI expects from banks that use AI agents."
+    ]
+   },
+   "think": "If an AI helper could do jobs for your family, which jobs would you let it do, and which would you keep for people?",
+   "quiz": {
+    "q": "What did the RBI Deputy Governor say customers must be able to do?",
+    "a": [
+     "Monitor, restrict or cancel what an AI agent can do",
+     "Let AI agents make any payment they like",
+     "Stop using banks altogether",
+     "Build their own AI agents"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Business Standard, 7 Dec",
+     "https://www.business-standard.com/finance/news/institutions-must-set-clear-limits-on-ai-agents-rbi-dg-swaminathan-j-126120700881_1.html"
+    ],
+    [
+     "Free Press Journal, 8 Dec",
+     "https://www.freepressjournal.in/business/rbi-deputy-governor-calls-for-stricter-controls-on-agentic-ai-in-banking"
+    ],
+    [
+     "UNI, 8 Dec",
+     "https://www.uniindia.com/business-economy/economy-banks-ai-agents-rbi/269999"
+    ]
+   ]
+  },
+  {
+   "id": "g-heather-knight",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏏",
    "date": "2026-12-08",
    "kind": "news",
    "x": {
-    "t": "A world meeting about clean water for all opens today",
+    "t": "Cricket star Heather Knight retires from the game",
     "b": [
-     "About 2.1 billion people still do not have safely managed drinking water. A big meeting wants to speed up the work to change that.",
-     "It is the [[united-nations|United Nations]] Water Conference. It opens today in [[abu-dhabi|Abu Dhabi]], United Arab Emirates, and runs until 10 December.",
-     "The aim is clean water and [[sanitation|sanitation]] for all by 2030. Sanitation means keeping places clean by taking waste away safely."
+     "Heather Knight used to be the [[captain|captain]] of England's women's cricket team. Now she has stopped playing [[professional|professional]] cricket.",
+     "In 2017, she led England to win the Women's [[world-cup|World Cup]]. She played for England 320 times. No other England woman has played more.",
+     "Her last match was in November, for Sydney Thunder in Australia."
     ]
    },
    "o": {
-    "t": "UN Water Conference opens in Abu Dhabi today",
+    "t": "Former England captain Heather Knight retires from cricket",
     "b": [
-     "The 2026 [[united-nations|United Nations]] Water Conference opens today, 8 December, in [[abu-dhabi|Abu Dhabi]], United Arab Emirates. It runs until 10 December and is co-hosted by the United Arab Emirates and Senegal.",
-     "The aim is to speed up progress towards a target called Sustainable Development Goal 6: clean water and [[sanitation|sanitation]] for all by 2030. Sanitation means keeping places clean and healthy, for example by the safe removal of sewage, which is waste water. An estimated 2.1 billion people still lack safely managed drinking water, and 3.4 billion do not have safely managed sanitation services.",
-     "The meeting will end with a summary. The conference's two presidents, one from each host country, will prepare it. The programme has six dialogues, which are discussion sessions, on themes such as Water for People and Water for Planet."
+     "Former England [[captain|captain]] Heather Knight, 35, has retired from [[professional|professional]] cricket, which means playing as a paid job. She had already left international cricket, which means playing for her country, in July 2026. That was during a women's Test match, the longest form of the game, at [[lords|Lord's]].",
+     "Knight became England captain in 2016 and led the team in 199 matches. In 2017 she captained England to the Women's [[world-cup|World Cup]] title at Lord's. She was the first England cricketer to score an international hundred, which is 100 runs in one turn at batting, in all three formats of the game.",
+     "She played for England 320 times, an England women's record. She scored more than 8,000 international runs and took 84 [[wicket|wickets]], which means getting batters out. Her last professional match was for Sydney Thunder in Australia's Women's Big Bash League on 28 November."
     ]
    },
-   "think": "Think of all the ways you use water in one day. Which one would be hardest to manage without, and why?",
+   "think": "Heather Knight played for England 320 times. What do you think helps a player keep going for so many years?",
    "quiz": {
-    "q": "Where is the United Nations Water Conference being held?",
+    "q": "Which title did Heather Knight lead England to win in 2017?",
     "a": [
-     "Tokyo",
-     "Abu Dhabi",
-     "London",
-     "Cairo"
+     "An Olympic gold medal",
+     "The Women's World Cup",
+     "The Wimbledon trophy",
+     "The Asia Cup"
     ],
     "c": 1
    },
    "src": [
     [
-     "UN Meetings Coverage and Press Releases, 8 Dec",
-     "https://press.un.org/en/blog/envdev2072"
+     "NewsHub, 7 Dec",
+     "https://www.newshub.co.uk/sport/2026/12/07/heather-knight-retires-from-all-cricket-after-wbbl-final-match/"
     ],
     [
-     "Khaleej Times via MENAFN, 3 Dec",
-     "https://menafn.com/1112060041/UN-Water-Conference-2026-What-You-Need-To-Know-About-The-Abu-Dhabi-Event"
+     "ETV Bharat, 8 Dec",
+     "https://www.etvbharat.com/en/sports/former-england-women-cricket-team-captain-heather-knight-retirement-enn26120801635"
     ],
     [
-     "Smart Water Magazine, 1 Dec",
-     "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+     "CricTracker, 8 Dec",
+     "https://www.crictracker.com/cricket-news/former-england-captain-heather-knight-announces-retirement-from-professional-cricket-4643/"
     ],
     [
-     "The National, 3 Dec",
-     "https://www.thenationalnews.com/news/uae/2026/12/03/sheikh-khaled-to-serve-as-president-of-un-water-conference-in-abu-dhabi/"
+     "myKhel, 8 Dec",
+     "https://www.mykhel.com/more-sports/sports-bulletin-december-8-gukesh-bounces-back-pant-eyes-vijay-hazare-return-patel-set-for-aiff-c-461117.html"
     ]
-   ],
-   "where": {
-    "n": "Abu Dhabi, United Arab Emirates",
-    "lat": 24.5,
-    "lon": 54.4
-   }
-  },
-  {
-   "id": "in-india-biennale",
-   "scope": "IN",
-   "cat": "culture",
-   "emoji": "🎨",
-   "date": "2026-12-07",
-   "kind": "news",
-   "x": {
-    "t": "A 108-day show of art spreads across Delhi",
-    "b": [
-     "Delhi is hosting a big show of art and design. It is called the India Biennale 2026 and runs for 108 days.",
-     "Prime Minister [[narendra-modi|Narendra Modi]] inaugurated it on Monday at [[purana-qila|Purana Qila]], New Delhi. That means he launched it with an official ceremony.",
-     "The show is in more than 20 places, such as the [[red-fort|Red Fort]]. One work is a 72-metre scroll showing the Mahabharata."
-    ]
-   },
-   "o": {
-    "t": "India Biennale 2026 inaugurated at Purana Qila in Delhi",
-    "b": [
-     "Prime Minister [[narendra-modi|Narendra Modi]] [[inaugurate|inaugurated]] the India Biennale 2026 at [[purana-qila|Purana Qila]], New Delhi, on Monday 7 December. To inaugurate is to launch something formally with a ceremony. The Biennale is a 108-day showcase of art, design and architecture, which is the designing of buildings.",
-     "It had already begun on 4 December and runs until 21 March 2027, in more than 20 places across Delhi. They include the [[red-fort|Red Fort]], Qutub Minar, Humayun's Tomb, Lodhi Garden and the National Museum.",
-     "The exhibits include the design of Lord Jagannath's chariot and a 72-metre scroll showing the Mahabharata, an epic poem of ancient India. There are copper plates from the Chola era and more than 150 ancient artefacts, or objects, returned to India from abroad."
-    ]
-   },
-   "think": "If your town held a big show of art in its old buildings, which building would you choose, and what would you put inside it?",
-   "quiz": {
-    "q": "For how many days does the India Biennale 2026 run?",
-    "a": [
-     "18 days",
-     "72 days",
-     "150 days",
-     "108 days"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "PTI via Deccan Chronicle, 7 Dec",
-     "https://www.deccanchronicle.com/nation/politics/pm-modi-to-launch-india-biennale-at-red-fort-as-108-day-cultural-showcase-begins-2011674"
-    ],
-    [
-     "Argus English (with IANS inputs), 7 Dec",
-     "https://argusenglish.in/national/pm-modi-inaugurates-india-biennale-26-calls-for-global-recognition-of-indian-art"
-    ],
-    [
-     "DD News, 7 Dec",
-     "https://ddnews.gov.in/en/pm-modi-inaugurates-india-biennale-2026-calls-it-a-reflection-of-indias-growing-global-role-in-art-and-culture/"
-    ],
-    [
-     "News On AIR, 7 Dec",
-     "https://newsonair.gov.in/pm-modi-to-inaugurate-india-biennale-2026-at-purana-qila-in-new-delhi-today/"
-    ],
-    [
-     "Press Information Bureau, 6 Dec",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346191&reg=3&lang=1"
-    ],
-    [
-     "Outlook Traveller, 7 Dec",
-     "https://www.outlooktraveller.com/News/pm-modi-to-inaugurate-india-biennale26-in-delhi-today-dates-venues-theme-and-ticket-prices"
-    ],
-    [
-     "Britannica, Mahabharata (definition)",
-     "https://www.britannica.com/topic/Mahabharata"
-    ]
-   ],
-   "where": {
-    "n": "Purana Qila, New Delhi",
-    "lat": 28.6,
-    "lon": 77.2
-   }
-  },
-  {
-   "id": "g-un-aid-plan",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🤝",
-   "date": "2026-12-07",
-   "kind": "news",
-   "x": {
-    "t": "A big plan to help 148 million people next year",
-    "b": [
-     "The [[united-nations|United Nations]] and its partner groups have a plan for 2027. They want to bring aid to 148 million people in 41 countries.",
-     "Aid means things like food, shelter, water and health care. In 2026, about 95 million people got aid.",
-     "The plan needs 37 billion dollars. So on Monday they made an [[appeal|appeal]]. An appeal means asking for help. The news came from [[geneva|Geneva]], Switzerland."
-    ]
-   },
-   "o": {
-    "t": "UN asks for $37 billion to help 148 million people in 2027",
-    "b": [
-     "On Monday 7 December, the [[united-nations|United Nations]] and its partner aid groups launched an [[appeal|appeal]], which is a public request for help. The announcement came from [[geneva|Geneva]], Switzerland. They are asking for 37 billion dollars to help 148 million people in 41 countries in 2027.",
-     "The plan is called the Global Humanitarian Overview. [[humanitarian|Humanitarian]] work means helping people in great need, with aid such as food, shelter, water and health care. The overview contains 29 response plans, and some of them cover several countries. In 2026, about 95 million people received aid.",
-     "Tom Fletcher, the UN's humanitarian affairs chief, urged [[donor|donors]], meaning those who give money, to back the people and groups who deliver aid. The new plan aims to reach 13 million more people than the plan for 2026 did."
-    ]
-   },
-   "think": "If you were planning help for people far away, what would you want to find out first?",
-   "quiz": {
-    "q": "How many people does the plan aim to help in 2027?",
-    "a": [
-     "41 million",
-     "29 million",
-     "37 million",
-     "148 million"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "Associated Press via WSB Radio, 7 Dec",
-     "https://www.wsbradio.com/news/health/un-appeals-37/4R6LEGXK2M4QNF6SHW72UNXFPQ/"
-    ],
-    [
-     "Anadolu via The Nation, 7 Dec",
-     "https://www.nation.com.pk/07-Dec-2026/un-launches-dollar-37b-global-humanitarian-aid-appeal-2027"
-    ],
-    [
-     "UN News, 7 Dec",
-     "https://news.un.org/en/story/2026/12/1168943"
-    ],
-    [
-     "OCHA via AllAfrica, 7 Dec",
-     "https://allafrica.com/stories/202612070188.html"
-    ]
-   ],
-   "where": {
-    "n": "Geneva, Switzerland",
-    "lat": 46.2,
-    "lon": 6.1
-   }
-  },
-  {
-   "id": "g-oneweb-launch",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🛰️",
-   "date": "2026-12-07",
-   "kind": "news",
-   "x": {
-    "t": "A rocket carries 32 new internet satellites into space",
-    "b": [
-     "A rocket lifted off on Monday from Vandenberg Space Force Base, California. It carried 32 internet [[satellite|satellites]].",
-     "The satellites belong to a European company called [[eutelsat|Eutelsat]]. Its satellites bring the internet from space.",
-     "The rocket came from SpaceX, a rival that also offers internet from space. These are the first of 669 new satellites Eutelsat plans."
-    ]
-   },
-   "o": {
-    "t": "Eutelsat launches 32 OneWeb satellites on a rival's rocket",
-    "b": [
-     "On Monday 7 December, a SpaceX Falcon 9 rocket lifted off from Vandenberg Space Force Base, California, carrying 32 [[satellite|satellites]]. They belong to [[eutelsat|Eutelsat]], a European satellite company. They are for its OneWeb constellation, a group of satellites that provides internet from space.",
-     "OneWeb competes with [[starlink|Starlink]], an internet service run by SpaceX. So Eutelsat's satellites flew on a rocket from its rival, meaning a company it competes against. This was the 21st OneWeb launch.",
-     "The 32 satellites are the first of 669 new ones that Eutelsat plans to deploy, which means to put into place. They are meant to renew the OneWeb constellation, which has more than 600 satellites now. Eutelsat acquired OneWeb, meaning it became the owner, in 2023."
-    ]
-   },
-   "think": "Would you ask a rival for help if they had something you needed? Why or why not?",
-   "quiz": {
-    "q": "How many satellites did the rocket carry on Monday?",
-    "a": [
-     "21",
-     "669",
-     "320",
-     "32"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "Reuters via bdnews24.com, 8 Dec",
-     "https://bdnews24.com/science/n1jgsaxvx8"
-    ],
-    [
-     "The Next Web, 7 Dec",
-     "https://thenextweb.com/news/eutelsat-first-32-oneweb-renewal-satellites-launch"
-    ],
-    [
-     "Spaceflight Now, 7 Dec",
-     "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
-    ]
-   ],
-   "where": {
-    "n": "Vandenberg Space Force Base, California",
-    "lat": 34.7,
-    "lon": -120.6
-   }
-  },
-  {
-   "id": "in-wrestling-sweep",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🤼",
-   "date": "2026-12-06",
-   "kind": "news",
-   "x": {
-    "t": "India's wrestlers win all 30 senior golds in South Africa",
-    "b": [
-     "A big wrestling event ended on Sunday in [[polokwane|Polokwane, South Africa]]. It was the Commonwealth Wrestling Championships. Indian wrestlers won all 30 senior gold medals there.",
-     "Winning every gold is called a [[clean-sweep|clean sweep]]. [[aman-sehrawat|Aman Sehrawat]] and Deepak Punia were among the winners.",
-     "Wrestlers compete in groups by weight. Some groups were very small. In four women's groups, only two wrestlers took part. Both were from India."
-    ]
-   },
-   "o": {
-    "t": "India win all 30 senior golds at Commonwealth wrestling event",
-    "b": [
-     "Indian wrestlers won all 30 senior gold medals at the 2026 [[commonwealth|Commonwealth]] Wrestling Championships in [[polokwane|Polokwane, South Africa]]. The Commonwealth is a group of countries, and most were once ruled by Britain. The event ended on Sunday 6 December. Winning every gold is called a [[clean-sweep|clean sweep]].",
-     "India finished with 59 medals: 30 gold, 27 silver and two bronze. Ten of the golds came in Greco-Roman wrestling and 20 in freestyle, two styles of the sport. [[aman-sehrawat|Aman Sehrawat]], a bronze medallist at the Paris Olympics, won the men's 61kg final 15-4 against a wrestler from Australia. Deepak Punia won the men's 92kg gold.",
-     "Wrestlers compete in [[weight-category|weight categories]], groups for athletes of a similar weight. Some groups at this event were small. Four women's categories had only two wrestlers each, and both were Indian."
-    ]
-   },
-   "think": "India won every gold, but some groups had only two wrestlers. What makes a win feel big to you: the medal, or how hard the contest was?",
-   "quiz": {
-    "q": "How many senior gold medals did India's wrestlers win?",
-    "a": [
-     "10",
-     "27",
-     "30",
-     "59"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "ANI via The Tribune, 7 Dec",
-     "https://www.tribuneindia.com/news/sports/india-dominate-2026-commonwealth-wrestling-championships-sweep-all-30-senior-gold-medals-to-finish-with-59-medals"
-    ],
-    [
-     "Daily Pioneer, 7 Dec",
-     "https://dailypioneer.com/sports/india-clinches-historic-30-gold-sweep-at-commonwealth-wrestling-championships-2026"
-    ],
-    [
-     "Britannica, Commonwealth (definition)",
-     "https://www.britannica.com/summary/Commonwealth-association-of-states"
-    ]
-   ],
-   "where": {
-    "n": "Polokwane, South Africa",
-    "lat": -23.9,
-    "lon": 29.5
-   }
-  },
-  {
-   "id": "g-oldest-incense",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🏺",
-   "date": "2026-12-07",
-   "kind": "news",
-   "x": {
-    "t": "Ash in a stone structure may be the oldest sign of incense",
-    "b": [
-     "People burn [[incense|incense]] to make a sweet smell. Scientists believe they have found the oldest known sign of it.",
-     "They found ash and soot, a black powder from smoke, inside a big stone structure. It is at Jebel Dhaya in northern Saudi Arabia.",
-     "The ash shows that people burned [[resin|resin]], which comes from tree sap. The team dates this to around 4,800 BCE, nearly 7,000 years ago."
-    ]
-   },
-   "o": {
-    "t": "Archaeologists report what may be the oldest known use of incense",
-    "b": [
-     "[[archaeologist|Archaeologists]], scientists who study the past through things people left behind, believe they have found the oldest known use of [[incense|incense]], material burned for its sweet smell. The team includes archaeologists from the Max Planck Institute of Geoanthropology.",
-     "The evidence comes from Jebel Dhaya in northern Saudi Arabia. It was found in a large stone structure of a kind called a [[mustatil|mustatil]]. Inside it is a stone niche, a hollow space. In the niche, the team found five deposits of ash and some soot, the black powder smoke leaves.",
-     "The team says people burned [[resin|resin]], a substance from the gum or sap of some trees, there. It came from trees of the pistachio group and from conifers, trees that grow cones. The burning is dated to around 4,800 BCE, which the team describes as nearly 7,000 years ago. BCE means before the Common Era."
-    ]
-   },
-   "think": "Ash and soot told scientists what people did at Jebel Dhaya long ago. What clues might people of the future find about how you live today?",
-   "quiz": {
-    "q": "What do the scientists say people burned at Jebel Dhaya?",
-    "a": [
-     "Coal from a mine",
-     "Old newspapers",
-     "Tree resin",
-     "Candle wax"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Nautilus, 7 Dec",
-     "https://nautil.us/archeologists-may-have-discovered-the-earliest-evidence-of-incense-burning-1287416"
-    ],
-    [
-     "Max Planck Society release via The National Tribune, 8 Dec",
-     "https://www.nationaltribune.com.au/world-s-oldest-known-incense-burned-nearly-7-000-years-ago"
-    ]
-   ],
-   "where": {
-    "n": "Jebel Dhaya, Saudi Arabia",
-    "lat": 27.5,
-    "lon": 41.0
-   }
-  },
-  {
-   "id": "g-aus-u16-year",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "📱",
-   "date": "2026-12-06",
-   "kind": "news",
-   "x": {
-    "t": "Australia's under-16 social media rule is almost a year old",
-    "b": [
-     "Australia has a law about some [[social-media|social media]] sites. Under-16s must not have accounts there. The law began on 10 December 2025.",
-     "[[meta|Meta]] runs Instagram and Facebook. Meta said it has removed about 1.5 million accounts. It judged they belonged to under-16s.",
-     "A government minister said too many children are still on social media. Others have asked a court to look at the law."
-    ]
-   },
-   "o": {
-    "t": "Almost a year on, Meta reports on Australia's under-16 rule",
-    "b": [
-     "On 6 December, [[meta|Meta]], which runs Instagram and Facebook, said it had removed access to about 1.5 million accounts in Australia it assessed as belonging to under-16s. These are accounts, not people: one person can have several.",
-     "The law took effect on 10 December 2025. It says [[social-media|social media]] platforms must take reasonable steps to stop under-16s holding accounts. Communications Minister Anika Wells welcomed progress but said too many children are still on social media. Meta said age checking is not a one-off job.",
-     "Australia's eSafety Commissioner is a [[regulator|regulator]], a body that checks rules are followed. Its research found about 81% of under-16s surveyed still used at least one restricted platform three months after the law took effect. That was down from nearly 86% before it. Reddit and the Digital Freedom Project challenged the law, and Australia's High Court heard the case in November."
-    ]
-   },
-   "think": "Who do you think should decide when a young person is ready for social media: the law, parents, or the young person? Why?",
-   "quiz": {
-    "q": "About how many accounts did Meta say it had removed in Australia?",
-    "a": [
-     "About 1.5 million",
-     "About 150",
-     "About 16,000",
-     "About 86 million"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "ABC News (Australia), 6 Dec",
-     "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630"
-    ],
-    [
-     "Meta, 6 Dec",
-     "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
-    ],
-    [
-     "The Next Web, 7 Dec",
-     "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts"
-    ],
-    [
-     "The Record, 7 Dec",
-     "https://therecord.media/australia-under-16-social-media-ban-meta"
-    ],
-    [
-     "Anadolu via Yeni Safak, 7 Dec",
-     "https://en.yenisafak.com/technology/meta-removes-over-15m-under-16-accounts-in-australia-since-ban-3726400"
-    ],
-    [
-     "Parenting Patch via Yahoo News, 1 Dec",
-     "https://www.yahoo.com/news/world/articles/one-australia-under-16-social-170642505.html"
-    ]
-   ],
-   "where": {
-    "n": "Australia",
-    "lat": -25.3,
-    "lon": 133.8
-   }
-  },
-  {
-   "id": "g-f1-finale",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏎️",
-   "date": "2026-12-06",
-   "kind": "news",
-   "x": {
-    "t": "Verstappen wins the last Formula 1 race of the year",
-    "b": [
-     "The Formula 1 car racing season ended on Sunday. [[max-verstappen|Max Verstappen]] won the last race, in Abu Dhabi.",
-     "He passed Oscar Piastri on the next-to-last lap. A lap is one trip around the track.",
-     "[[kimi-antonelli|Kimi Antonelli]] came third. He is still this year's champion, because he won the title before this race. He is 20, the youngest champion in Formula 1 history."
-    ]
-   },
-   "o": {
-    "t": "Verstappen wins Abu Dhabi finale; champion Antonelli is third",
-    "b": [
-     "[[max-verstappen|Max Verstappen]] of the Red Bull team won the Abu Dhabi [[grand-prix|Grand Prix]] on Sunday 6 December. A Grand Prix is a race in the Formula 1 car racing season, and this was the last one of 2026. It was held at the [[yas-marina|Yas Marina Circuit, Abu Dhabi]].",
-     "Verstappen passed Oscar Piastri of McLaren on the next-to-last lap, or trip around the track, to take the win. Piastri finished second. [[kimi-antonelli|Kimi Antonelli]], 20, of Mercedes was third and George Russell was fourth.",
-     "Antonelli is still the 2026 world champion, because he had secured the title earlier in the season. He is the youngest world champion in Formula 1 history. The title is decided over the whole season, so the champion and the winner of one race can be different people. Verstappen ended the year second overall."
-    ]
-   },
-   "think": "Would you rather win the last race of the year, or do well all year and be the champion? Why?",
-   "quiz": {
-    "q": "Where did champion Kimi Antonelli finish in the last race of the year?",
-    "a": [
-     "Third",
-     "First",
-     "Second",
-     "Eighth"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Formula1.com, 6 Dec",
-     "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
-    ],
-    [
-     "Sky Sports, 6 Dec",
-     "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
-    ],
-    [
-     "Yahoo Sports, 6 Dec",
-     "https://sports.yahoo.com/f1/live/f1-abu-dhabi-grand-prix-max-verstappen-wins-in-thrilling-finish-to-formula-one-season-143600395.html"
-    ],
-    [
-     "Roundtable Sports via Yahoo Sports, 7 Dec",
-     "https://sports.yahoo.com/f1/articles/f1-drivers-championship-final-2026-203035444.html"
-    ],
-    [
-     "Formula1.com, 6 Dec (key moments)",
-     "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE"
-    ],
-    [
-     "Formula1.com, 3 Nov (youngest champion)",
-     "https://www.formula1.com/en/latest/article/f1s-youngest-world-champions-as-antonelli-smashes-the-record.4otUr4h4wmWd6VmIEaNjzV"
-    ]
-   ],
-   "where": {
-    "n": "Yas Marina Circuit, Abu Dhabi",
-    "lat": 24.5,
-    "lon": 54.6
-   }
+   ]
   }
  ],
  "glossary": {
-  "telescope": [
-   "telescope",
-   "science",
-   "A tool for looking at faraway things, like objects in space.",
-   "An instrument for viewing distant objects, such as objects in outer space, by focusing light with mirrors or lenses."
-  ],
-  "nasa": [
-   "NASA",
-   "science",
-   "The space agency of the United States.",
-   "The National Aeronautics and Space Administration, the space agency of the United States."
-  ],
-  "milky-way": [
-   "Milky Way",
-   "science",
-   "The galaxy we live in. A galaxy is a very large group of stars.",
-   "The galaxy that contains our Sun and its planets. A galaxy is a very large group of stars."
-  ],
-  "asteroid": [
-   "asteroid",
-   "science",
-   "A rocky object in space that travels around the Sun.",
-   "A small, rocky body that orbits the Sun."
-  ],
-  "tianwen-2": [
-   "Tianwen-2",
-   "tech",
-   "A Chinese spacecraft that went to an asteroid.",
-   "A Chinese spacecraft launched in May 2025. It reached the asteroid 2016 HO3 in July 2026."
-  ],
-  "sample": [
-   "sample",
+  "endgame": [
+   "endgame",
    "words",
-   "A small bit of something, taken so people can study it.",
-   "A small part or amount of something, collected so that it can be studied."
-  ],
-  "cnsa": [
-   "CNSA",
-   "science",
-   "China's space agency.",
-   "The China National Space Administration, China's space agency."
-  ],
-  "satellite": [
-   "satellite",
-   "science",
-   "A machine sent into space that travels around Earth.",
-   "A machine that is sent into space and moves around Earth or another planet."
-  ],
-  "eutelsat": [
-   "Eutelsat",
-   "tech",
-   "A European company that has satellites in space.",
-   "A European satellite company. It acquired OneWeb in 2023."
-  ],
-  "starlink": [
-   "Starlink",
-   "tech",
-   "An internet service from the company SpaceX.",
-   "An internet service run by the company SpaceX. OneWeb competes with it."
-  ],
-  "d-gukesh": [
-   "D Gukesh",
-   "people",
-   "A chess player from India. He is the world champion.",
-   "An Indian chess player who is the defending world chess champion. In 2026 he is playing Javokhir Sindarov for the title in Geneva."
-  ],
-  "javokhir-sindarov": [
-   "Javokhir Sindarov",
-   "people",
-   "A chess player from Uzbekistan. He is playing Gukesh for the world title.",
-   "A chess player from Uzbekistan. He is the challenger playing D Gukesh in the World Chess Championship 2026."
-  ],
-  "chess-championship": [
-   "World Chess Championship",
-   "words",
-   "The match that decides who is world chess champion.",
-   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
-  ],
-  "challenger": [
-   "challenger",
-   "words",
-   "A player who tries to win the title from the champion.",
-   "A person who competes against a champion to try to take the title."
+   "The last part of a chess game.",
+   "The last stage of a chess game, when most of the pieces have gone from the board."
   ],
   "resign": [
    "resign",
@@ -800,65 +352,23 @@
    "To stop playing a game and accept that you have lost.",
    "In chess, to give up a game and accept defeat."
   ],
-  "endgame": [
-   "endgame",
+  "challenger": [
+   "challenger",
    "words",
-   "The last part of a chess game.",
-   "The last stage of a chess game, when most of the pieces have gone from the board."
+   "A player who tries to win the title from the champion.",
+   "A person who competes against a champion to try to take the title."
   ],
-  "polokwane": [
-   "Polokwane",
-   "places",
-   "A city in South Africa.",
-   "A city in South Africa. The 2026 Commonwealth Wrestling Championships were held there."
-  ],
-  "clean-sweep": [
-   "clean sweep",
+  "chess-championship": [
+   "World Chess Championship",
    "words",
-   "A win in which one side wins every contest.",
-   "A victory in which one side or team wins every game or contest."
+   "The match that decides who is world chess champion.",
+   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
   ],
-  "commonwealth": [
-   "Commonwealth",
-   "civics",
-   "A group of countries. Most were once ruled by Britain.",
-   "An association of countries, most of which were once part of the British Empire."
-  ],
-  "aman-sehrawat": [
-   "Aman Sehrawat",
-   "people",
-   "A wrestler from India. He won a gold medal in Polokwane.",
-   "An Indian wrestler who is a bronze medallist from the Paris Olympics. He won the men's 61kg gold at the 2026 Commonwealth Wrestling Championships."
-  ],
-  "weight-category": [
-   "weight category",
-   "words",
-   "A group for athletes who weigh about the same.",
-   "A group in sports such as wrestling for athletes of a similar body weight."
-  ],
-  "max-verstappen": [
-   "Max Verstappen",
-   "people",
-   "A Formula 1 racing driver. He drives for the Red Bull team.",
-   "A Formula 1 driver for the Red Bull team. He won the Abu Dhabi Grand Prix, the last race of the 2026 season."
-  ],
-  "kimi-antonelli": [
-   "Kimi Antonelli",
-   "people",
-   "A Formula 1 racing driver. He is the 2026 world champion.",
-   "A Formula 1 driver for Mercedes. He is the 2026 world champion and the youngest world champion in Formula 1 history."
-  ],
-  "grand-prix": [
-   "Grand Prix",
-   "words",
-   "A big car race. It is one race in the Formula 1 season.",
-   "One of the races that make up the Formula 1 season."
-  ],
-  "yas-marina": [
-   "Yas Marina Circuit",
-   "places",
-   "A race track in Abu Dhabi.",
-   "A motor racing circuit in Abu Dhabi. It held the last Formula 1 race of 2026."
+  "telescope": [
+   "telescope",
+   "science",
+   "A tool for looking at faraway things, like objects in space.",
+   "An instrument for viewing distant objects, such as objects in outer space, by focusing light with mirrors or lenses."
   ],
   "fossil": [
    "fossil",
@@ -866,430 +376,294 @@
    "A trace, a print or the remains of a plant or animal from long ago, kept in earth or rock.",
    "A trace, a print or the remains of a plant or animal of a past age, preserved in earth or rock."
   ],
-  "species": [
-   "species",
-   "science",
-   "One kind of living thing.",
-   "A group of living things of the same kind, which scientists give one shared name."
-  ],
-  "gobi-desert": [
-   "Gobi Desert",
-   "places",
-   "A desert. Part of it is in Mongolia. The Velociraptor fossils in the study come from there.",
-   "A desert, part of which is in Mongolia. The fossils in the Velociraptor study come from sites there."
-  ],
-  "incense": [
-   "incense",
-   "words",
-   "Something people burn to make a sweet smell.",
-   "Material that gives off a sweet smell when it is burned."
-  ],
-  "resin": [
-   "resin",
-   "science",
-   "Yellowish or brownish stuff that comes from the sap of some trees.",
-   "A yellowish or brownish substance that comes from the gum or sap of some trees, such as pine."
-  ],
-  "mustatil": [
-   "mustatil",
-   "words",
-   "A kind of big stone structure. One is at Jebel Dhaya in northern Saudi Arabia.",
-   "A kind of large stone structure. The one in this story is at Jebel Dhaya in northern Saudi Arabia."
-  ],
-  "archaeologist": [
-   "archaeologist",
-   "people",
-   "A scientist who studies the past by looking at things people left behind.",
-   "A scientist who studies the past through the things people left behind."
-  ],
-  "narendra-modi": [
-   "Narendra Modi",
-   "people",
-   "The Prime Minister of India.",
-   "The Prime Minister of India."
-  ],
-  "purana-qila": [
-   "Purana Qila",
-   "places",
-   "A place in New Delhi. It is the main place of the India Biennale 2026.",
-   "A place in New Delhi. It is the principal venue of the India Biennale 2026, which was inaugurated there."
-  ],
-  "red-fort": [
-   "Red Fort",
-   "places",
-   "One of the places in Delhi where the India Biennale 2026 is being held.",
-   "One of the more than 20 places in Delhi where the India Biennale 2026 is being held."
-  ],
-  "inaugurate": [
-   "inaugurate",
-   "words",
-   "To launch something with an official ceremony.",
-   "To launch something formally with a ceremony."
-  ],
-  "united-nations": [
-   "United Nations",
+  "imd": [
+   "IMD",
    "civics",
-   "A world group of countries that helps to solve conflicts peacefully.",
-   "An international organisation that helps to solve world conflicts peacefully. UN is short for United Nations."
+   "India's weather office. It watches the weather and warns people about storms.",
+   "The India Meteorological Department, India's weather office. It forecasts the weather and tracks storms."
   ],
-  "abu-dhabi": [
-   "Abu Dhabi",
+  "depression": [
+   "depression",
+   "science",
+   "In weather, a patch of low air pressure that brings wind and rain. It is weaker than a cyclone.",
+   "In weather, an area of low air pressure that brings wind and rain. Over the sea, it can grow into a cyclonic storm."
+  ],
+  "cyclone": [
+   "cyclone",
+   "science",
+   "A big spinning storm that forms over the sea, with strong wind and rain.",
+   "A large storm that forms over the sea, with strong winds turning around a centre."
+  ],
+  "maldives": [
+   "Maldives",
    "places",
-   "The capital city of the United Arab Emirates.",
-   "The capital city of the United Arab Emirates. The 2026 UN Water Conference is being held there."
+   "A country made of many small islands in the Indian Ocean.",
+   "A country in the Indian Ocean made up of many small islands."
   ],
-  "sanitation": [
-   "sanitation",
-   "words",
-   "Keeping places clean and healthy by taking waste away safely.",
-   "Keeping places clean and healthy to prevent disease, for example by the safe removal of sewage (waste water) and rubbish."
-  ],
-  "geneva": [
-   "Geneva",
-   "places",
-   "A city in Switzerland.",
-   "A city in Switzerland. The UN's aid appeal for 2027 was announced from there."
-  ],
-  "appeal": [
-   "appeal",
-   "words",
-   "Asking lots of people for help.",
-   "A serious public request for help, money or support."
-  ],
-  "humanitarian": [
-   "humanitarian",
-   "words",
-   "To do with helping people and caring for their health and happiness.",
-   "Concerned with human welfare, that is, working for the health and happiness of other people."
-  ],
-  "donor": [
-   "donor",
-   "words",
-   "Someone who gives something to help others.",
-   "A person, group or country that gives money or other help."
-  ],
-  "social-media": [
-   "social media",
-   "tech",
-   "Websites and apps where people share messages, pictures and videos.",
-   "Websites and apps that let people share messages, pictures and videos and connect with each other."
-  ],
-  "meta": [
-   "Meta",
-   "tech",
-   "The company that runs Instagram and Facebook.",
-   "The technology company that runs Instagram and Facebook."
-  ],
-  "regulator": [
-   "regulator",
+  "issf": [
+   "ISSF",
    "civics",
-   "An official group that checks that rules are followed.",
-   "An official body that makes sure the rules are followed in one area of activity."
+   "The group that runs the sport of shooting around the world.",
+   "The International Shooting Sport Federation, the world organisation that runs the sport of shooting and its World Cup events."
+  ],
+  "rome": [
+   "Rome",
+   "places",
+   "The capital city of Italy.",
+   "The capital city of Italy."
+  ],
+  "esha-singh": [
+   "Esha Singh",
+   "people",
+   "A pistol shooter from India.",
+   "An Indian pistol shooter, named the ISSF's woman pistol shooter of the year."
+  ],
+  "rbi": [
+   "Reserve Bank of India",
+   "civics",
+   "India's central bank. It looks after the country's money.",
+   "The Reserve Bank of India (RBI), India's central bank, which looks after the country's money and its banking system."
+  ],
+  "ai": [
+   "AI",
+   "tech",
+   "Short for artificial intelligence: computer programs that can learn and make choices.",
+   "Artificial intelligence: computer systems that learn patterns from data to understand language, recognise images or make predictions."
+  ],
+  "ai-agent": [
+   "AI agent",
+   "tech",
+   "An AI program that can do jobs for a person, not just answer questions.",
+   "AI software that can plan and carry out tasks with several steps for a user, not just answer questions."
+  ],
+  "singapore": [
+   "Singapore",
+   "places",
+   "A small island country in South-east Asia.",
+   "An island country and city in South-east Asia."
+  ],
+  "blue-origin": [
+   "Blue Origin",
+   "tech",
+   "A company that builds rockets. Jeff Bezos started it.",
+   "A space company founded by Jeff Bezos in 2000. It builds rockets, including New Glenn."
+  ],
+  "investor": [
+   "investor",
+   "words",
+   "A person or company that gives money to a business and owns a small part of it in return.",
+   "A person or organisation that puts money into a business in return for a share of it."
+  ],
+  "valuation": [
+   "valuation",
+   "words",
+   "How much something is thought to be worth.",
+   "An estimate of how much a whole company is worth, based on what investors are willing to pay for a share of it."
+  ],
+  "new-glenn": [
+   "New Glenn",
+   "tech",
+   "A rocket made by the company Blue Origin.",
+   "A rocket built by the space company Blue Origin to carry satellites and other loads into space."
+  ],
+  "nature-journal": [
+   "Nature",
+   "science",
+   "A science magazine. Scientists share new discoveries in it.",
+   "A science journal, a magazine where researchers publish and report on new scientific work."
+  ],
+  "glacier": [
+   "glacier",
+   "science",
+   "A huge, slow-moving river of ice.",
+   "A large mass of ice, formed from snow over many years, that moves slowly over land."
+  ],
+  "nasa": [
+   "NASA",
+   "science",
+   "The space agency of the United States.",
+   "The National Aeronautics and Space Administration, the space agency of the United States."
+  ],
+  "subatomic-particle": [
+   "subatomic particle",
+   "science",
+   "A tiny bit of matter that is smaller than an atom.",
+   "Any particle smaller than an atom, such as an electron or a proton."
+  ],
+  "captain": [
+   "captain",
+   "words",
+   "The leader of a sports team.",
+   "The player who leads a sports team on the field and makes decisions during a match."
+  ],
+  "professional": [
+   "professional",
+   "words",
+   "Doing something as a paid job.",
+   "Doing an activity, such as a sport, as a paid job rather than as a hobby."
+  ],
+  "world-cup": [
+   "World Cup",
+   "words",
+   "A big contest where teams from many countries play to be the best.",
+   "An international competition in which teams from many countries compete for a world title."
+  ],
+  "lords": [
+   "Lord's",
+   "places",
+   "A famous cricket ground in England.",
+   "A famous cricket ground in England."
+  ],
+  "wicket": [
+   "wicket",
+   "words",
+   "In cricket, getting a batter out.",
+   "In cricket, a wicket is taken when a bowler or fielder gets a batter out."
   ]
  },
  "keys": {
-  "g-roman-first-pics": {
+  "in-simranpreet-silver": {
    "type": "number",
-   "v": "300 million",
-   "l": "stars, about how many are in Roman's picture of the centre of the Milky Way"
+   "v": "35",
+   "l": "hits, Simranpreet's score in the final, enough for silver"
   },
-  "in-gukesh-game11": {
+  "g-blue-origin-funding": {
    "type": "number",
-   "v": "6-5",
-   "l": "the score after 11 games, with Sindarov ahead"
+   "v": "$10 billion",
+   "l": "Blue Origin raised more than this in its first outside funding round"
   },
-  "g-china-asteroid": {
+  "g-natures-10": {
    "type": "number",
-   "v": "30",
-   "l": "metres: how high above the asteroid the spacecraft took up position before moving down to touch it"
+   "v": "10",
+   "l": "people on Nature's yearly list of those who shaped science"
   },
-  "g-velociraptor": {
+  "g-heather-knight": {
    "type": "number",
-   "v": "2",
-   "l": "new Velociraptor species named in the study"
-  },
-  "g-un-water-meet": {
-   "type": "number",
-   "v": "2.1 billion",
-   "l": "people estimated to lack safely managed drinking water"
-  },
-  "in-india-biennale": {
-   "type": "number",
-   "v": "108",
-   "l": "days the India Biennale 2026 runs, from 4 December to 21 March"
-  },
-  "g-un-aid-plan": {
-   "type": "number",
-   "v": "$37 billion",
-   "l": "what the UN and its partners are asking for, to help 148 million people in 2027"
-  },
-  "g-oneweb-launch": {
-   "type": "number",
-   "v": "32",
-   "l": "OneWeb internet satellites launched on Monday, the first of 669 planned"
-  },
-  "in-wrestling-sweep": {
-   "type": "number",
-   "v": "30",
-   "l": "senior gold medals, all won by India"
-  },
-  "g-oldest-incense": {
-   "type": "number",
-   "v": "4,800 BCE",
-   "l": "around when the resin was burned at Jebel Dhaya"
-  },
-  "g-aus-u16-year": {
-   "type": "number",
-   "v": "1.5 million",
-   "l": "about how many accounts Meta said it removed access to in Australia"
-  },
-  "g-f1-finale": {
-   "type": "number",
-   "v": "3rd",
-   "l": "where champion Kimi Antonelli finished in the last race of 2026"
+   "v": "320",
+   "l": "times Heather Knight played for England, an England women's record"
   }
  },
  "xkeys": {
-  "g-roman-first-pics": {
+  "in-storm-maldives": {
    "type": "check",
-   "q": "What does one of the new pictures show?",
+   "q": "Which way is the storm moving?",
    "a": [
-    "The centre of the Milky Way, our galaxy",
-    "The top of a mountain on Earth"
+    "West, towards the Maldives",
+    "Towards the middle of India"
    ],
    "c": 0,
-   "right": "Right! One picture shows the centre of the Milky Way. About 300 million stars are in the picture.",
-   "wrong": "Not quite. One picture shows the centre of the Milky Way. About 300 million stars are in the picture."
+   "right": "Right! The storm is moving west, towards the Maldives.",
+   "wrong": "Not quite. The storm is moving west, towards the Maldives."
   },
-  "in-gukesh-game11": {
+  "in-simranpreet-silver": {
    "type": "check",
-   "q": "Who won Game 11?",
+   "q": "Which medal did Simranpreet win?",
    "a": [
-    "Javokhir Sindarov",
-    "D Gukesh"
-   ],
-   "c": 1,
-   "right": "Right! Gukesh won Game 11. It was his first win of the match.",
-   "wrong": "Not quite. Gukesh won Game 11. Sindarov is still ahead, 6-5."
-  },
-  "g-china-asteroid": {
-   "type": "check",
-   "q": "Where did the spacecraft collect its sample?",
-   "a": [
-    "From the Moon",
-    "From an asteroid"
-   ],
-   "c": 1,
-   "right": "Right! Tianwen-2 touched a small asteroid and collected a sample.",
-   "wrong": "Not quite. Tianwen-2 touched a small asteroid and collected a sample there."
-  },
-  "g-velociraptor": {
-   "type": "check",
-   "q": "What does the study say about the Velociraptor fossils?",
-   "a": [
-    "They are all one species",
-    "They are more than one species"
-   ],
-   "c": 1,
-   "right": "Right! The study says fossils that long shared one name are more than one species.",
-   "wrong": "Not quite. The study says the fossils are more than one species, or kind."
-  },
-  "g-un-water-meet": {
-   "type": "check",
-   "q": "What does sanitation mean?",
-   "a": [
-    "Keeping places clean by taking waste away safely",
-    "A kind of water bottle"
+    "Silver",
+    "Bronze"
    ],
    "c": 0,
-   "right": "Right! Sanitation means keeping places clean by taking waste away safely.",
-   "wrong": "Not quite. Sanitation means keeping places clean by taking waste away safely."
+   "right": "Right! Simranpreet won silver. Only a shooter from China did better.",
+   "wrong": "Not quite. Simranpreet won silver. Only a shooter from China did better."
   },
-  "in-india-biennale": {
+  "in-rbi-ai-agents": {
    "type": "check",
-   "q": "Where is the India Biennale 2026 being held?",
+   "q": "If an AI looks at your spending, may it also pay for things?",
    "a": [
-    "In one small room",
-    "In more than 20 places across Delhi"
-   ],
-   "c": 1,
-   "right": "Right! The show is in more than 20 places across Delhi, such as the Red Fort.",
-   "wrong": "Not quite. The show is in more than 20 places across Delhi, such as the Red Fort."
-  },
-  "g-un-aid-plan": {
-   "type": "check",
-   "q": "What is an appeal?",
-   "a": [
-    "A kind of shelter",
-    "Asking for help"
-   ],
-   "c": 1,
-   "right": "Right! An appeal means asking for help. This one asks for money to pay for aid.",
-   "wrong": "Not quite. An appeal means asking for help."
-  },
-  "g-oneweb-launch": {
-   "type": "check",
-   "q": "Which company do the 32 satellites belong to?",
-   "a": [
-    "SpaceX",
-    "Eutelsat"
-   ],
-   "c": 1,
-   "right": "Right! They belong to Eutelsat. The rocket came from SpaceX.",
-   "wrong": "Not quite. The rocket came from SpaceX, but the satellites belong to Eutelsat."
-  },
-  "in-wrestling-sweep": {
-   "type": "check",
-   "q": "What is a clean sweep?",
-   "a": [
-    "Winning every gold medal",
-    "Winning one gold medal"
+    "No, that is a different permission",
+    "Yes, always"
    ],
    "c": 0,
-   "right": "Right! India won all 30 senior golds. That is a clean sweep.",
-   "wrong": "Not quite. A clean sweep means winning every gold. India won all 30."
+   "right": "Right! Looking at spending is not the same as being allowed to pay. People should stay in charge.",
+   "wrong": "Not quite. Looking at spending is not the same as being allowed to pay. People should stay in charge."
   },
-  "g-oldest-incense": {
+  "g-blue-origin-funding": {
    "type": "check",
-   "q": "What did the scientists find inside the stone structure?",
+   "q": "What do investors get when they give money to a company?",
    "a": [
-    "Ash and soot",
-    "Gold coins"
+    "A small part of the company",
+    "A free rocket ride"
    ],
    "c": 0,
-   "right": "Right! They found ash and soot, which show that people burned tree resin there.",
-   "wrong": "Not quite. They found ash and soot, which show that people burned tree resin there."
+   "right": "Right! Investors give money and own a small part of the company in return.",
+   "wrong": "Not quite. Investors give money and own a small part of the company in return."
   },
-  "g-aus-u16-year": {
+  "g-natures-10": {
    "type": "check",
-   "q": "In Australia, who must not have accounts on some social media sites?",
+   "q": "What does Nature's list show?",
    "a": [
-    "People under 16",
-    "People over 60"
+    "Ten people who shaped science this year",
+    "The ten fastest runners in the world"
    ],
    "c": 0,
-   "right": "Right! The law is about people under 16.",
-   "wrong": "Not quite. The law is about people under 16."
+   "right": "Right! The journal Nature picks ten people who shaped science each year.",
+   "wrong": "Not quite. The journal Nature picks ten people who shaped science each year."
   },
-  "g-f1-finale": {
+  "g-heather-knight": {
    "type": "check",
-   "q": "Did the champion win the last race of the year?",
+   "q": "What did Heather Knight do in 2017?",
    "a": [
-    "No, he came third",
-    "Yes, he came first"
+    "Led England to win the Women's World Cup",
+    "Won a swimming race"
    ],
    "c": 0,
-   "right": "Right! Antonelli came third. He had won the title before this race.",
-   "wrong": "Not quite. Verstappen won the race. Antonelli came third and is still champion."
+   "right": "Right! In 2017, she led England to win the Women's World Cup.",
+   "wrong": "Not quite. In 2017, she led England to win the Women's World Cup."
   }
  },
  "deep": {
-  "g-roman-first-pics": {
-   "ctx": "The Nancy Grace Roman Space Telescope was launched on 30 August 2026 on a SpaceX Falcon Heavy rocket. One of its first seven images, of the Carina Nebula, has 1.3 billion pixels and shows 2.5 million stars. As well as looking for planets outside our solar system, Roman will study dark energy and dark matter.",
-   "ask": "Roman is expected to find around 100,000 new planets. Is it more valuable for astronomers to find a great many new worlds quickly, or to study a few of them in great detail, and what could be gained from each?",
+  "in-storm-maldives": {
+   "ctx": "On the morning of 8 December, IMD placed the system about 730 km south-east of Kanniyakumari in Tamil Nadu, moving west-southwest. The Maldives National Disaster Management Authority has held a coordination meeting with emergency and response agencies, and people in low-lying areas are being advised to get sandbags ready.",
+   "ask": "Should fishing families always stay on shore when a storm is forecast, even if it may turn away, or should they decide for themselves? What are the costs and benefits of each choice?",
    "jobs": [
-    "Astronomer",
-    "Optical engineer",
-    "Data scientist"
+    "Meteorologist",
+    "Disaster management officer",
+    "Satellite data analyst"
    ]
   },
-  "in-gukesh-game11": {
-   "ctx": "The match is up to 14 games at the Fondation Martin Bodmer in Cologny, Geneva, and the first player to reach 7.5 points wins. Sindarov won Games 5 and 6, and Game 11 was Gukesh's first win, decided in a rook endgame. If the score is 7-7 after 14 games, tie-breaks are due on 12 December.",
-   "ask": "In a long match, does the player who is behind have an advantage because they have less to lose, or does the leader have the advantage because they can play safely?",
+  "in-simranpreet-silver": {
+   "ctx": "In qualification for the 25m pistol final in Rome, Esha Singh placed fourth and Simranpreet sixth, and both went through to the final. In the final, both had 20 hits at one stage, so they had three shoot-offs, which are tie-break rounds. Esha finished sixth, and Simranpreet went on to take silver.",
+   "ask": "Should big awards like 'shooter of the year' be chosen by experts, by a public vote, or by both? What does each way of choosing do well?",
    "jobs": [
-    "Chess coach",
-    "Chess arbiter (the referee of a chess game)",
+    "Sports coach",
+    "Sports psychologist",
     "Sports journalist"
    ]
   },
-  "g-china-asteroid": {
-   "ctx": "China's space agency says 2016 HO3 is the smallest celestial body ever sampled. Some scientists think the asteroid could be a fragment of the Moon, and the samples may help test that idea. A return capsule is due to carry the samples to Earth, and the main probe will then fly on to a comet called 311P.",
-   "ask": "Reports say three countries have now collected samples from asteroids. Should such samples be shared quickly with scientists everywhere, or is it fair for the country that built the mission to study them first?",
+  "in-rbi-ai-agents": {
+   "ctx": "An AI agent is software that can plan and carry out tasks with several steps for a user. The Deputy Governor drew a line between letting an AI analyse spending and letting it make payments or transfers. The RBI has not announced a new rule: the speech set out what it expects of banks.",
+   "ask": "Should AI agents be allowed to make small payments for people on their own, or should a person always approve each one? What are the benefits and drawbacks of each?",
    "jobs": [
-    "Planetary scientist",
-    "Spacecraft engineer",
-    "Robotics engineer"
+    "Banking regulator",
+    "AI engineer",
+    "Cybersecurity analyst"
    ]
   },
-  "g-velociraptor": {
-   "ctx": "The study was published in the journal Proceedings of the National Academy of Sciences (PNAS) and led by scientists at the American Museum of Natural History and Stony Brook University, with James Napoli as lead author. The team used a statistical method that draws species boundaries from traits of the bones. The work began with data from alligators living today. The original species, Velociraptor mongoliensis, still stands alongside the newly named ones.",
-   "ask": "When only bones survive, should a statistical test or the trained judgement of experts have the final say on where one species ends and another begins?",
+  "g-blue-origin-funding": {
+   "ctx": "Blue Origin calls this a Series A round, its first round of money from outside investors. Other investors include Goldman Sachs Asset and Wealth Management and JPMorganChase's Strategic Investment Group. In May, an explosion damaged the company's launch pad.",
+   "ask": "Is it better for a company doing big projects like rockets to be paid for by one rich owner or by many investors? What could each way change about how the company is run?",
    "jobs": [
-    "Palaeontologist",
-    "Museum curator",
-    "Statistician"
+    "Aerospace engineer",
+    "Investment analyst",
+    "Satellite engineer"
    ]
   },
-  "g-un-water-meet": {
-   "ctx": "The previous UN Water Conference was held in New York in 2023. Khaleej Times reports that this one is not expected to produce a binding agreement: its outcome is a summary of proceedings prepared by the conference's two presidents, one from the United Arab Emirates and one from Senegal. Its six interactive dialogues include Water for Cooperation, Water for Prosperity, Water for People and Water for Planet.",
-   "ask": "Can a meeting that ends with a summary, not a binding agreement, still move countries to act on a shared problem like water, or are binding agreements needed?",
+  "g-natures-10": {
+   "ctx": "Nature's 10 is a list the journal Nature publishes each year of people who shaped science. Besides the scientists in this story, the 2026 list includes Marie-Roseline Bélizaire of the World Health Organization, who helped with a health response in central Africa, and neuroscientist Mohammed Khallaf. It also includes Brian Wolpin, a cancer doctor honoured for work on a medicine.",
+   "ask": "Science is usually done by many people working together. Does a list that honours a few people inspire others to take up science, or does it risk overlooking the many team members behind each discovery?",
    "jobs": [
-    "Water engineer",
-    "Hydrologist",
-    "Diplomat"
+    "Glaciologist",
+    "Planetary geologist",
+    "Particle physicist"
    ]
   },
-  "in-india-biennale": {
-   "ctx": "The India Biennale 2026 began on 4 December 2026 and runs for 108 days, until 21 March 2027, in more than 20 places across Delhi, with Purana Qila as the principal venue. The venues include the Red Fort, Qutub Minar, Humayun's Tomb, Safdarjung Tomb, Lodhi Garden, the National Gallery of Modern Art and the National Museum. The exhibits include more than 150 ancient artefacts returned to India from abroad.",
-   "ask": "Is showing new art inside very old monuments a good way to bring more people to them, or could it take attention away from the monuments themselves?",
+  "g-heather-knight": {
+   "ctx": "Knight was England captain for nine years, starting in 2016. In Australia's Women's Big Bash League she played for the Hobart Hurricanes and the Sydney Thunder. At her last match on 28 November she was given a guard of honour, when players line up and clap a player onto or off the field.",
+   "ask": "Knight left international cricket months before she stopped playing for her club team. Should top players step away from the national team while still playing well, to make room for younger players, or keep playing as long as they can help the team win?",
    "jobs": [
-    "Curator",
-    "Architect",
-    "Art conservator"
-   ]
-  },
-  "g-un-aid-plan": {
-   "ctx": "The appeal was launched by the UN Office for the Coordination of Humanitarian Affairs, known as OCHA. Tom Fletcher, the UN's humanitarian affairs chief and Emergency Relief Coordinator, said the last two years had been dominated by funding cuts, insecurity, restrictions on humanitarian access and rising costs. The UN said 31 million people with severe needs did not receive aid in 2026 because of underfunding and lack of access.",
-   "ask": "When less money arrives than was asked for, how should aid groups decide who is helped first: the people in greatest need, the places that are easiest to reach, or some other way?",
-   "jobs": [
-    "Aid worker",
-    "Logistics coordinator",
-    "Public health nurse"
-   ]
-  },
-  "g-oneweb-launch": {
-   "ctx": "Eutelsat acquired OneWeb in 2023, and Monday's flight was the 21st OneWeb launch. OneWeb competes with SpaceX's Starlink internet service, yet these satellites flew on a SpaceX Falcon 9 rocket. The 32 satellites are the first of 669 that Eutelsat plans to deploy.",
-   "ask": "Eutelsat used its competitor's rocket to launch its satellites. Is it risky for a company to depend on a rival for something it needs, or is it simply sensible to use a service that is available?",
-   "jobs": [
-    "Satellite engineer",
-    "Network engineer",
-    "Business strategist"
-   ]
-  },
-  "in-wrestling-sweep": {
-   "ctx": "India finished the senior event with 59 medals: 30 gold, 27 silver and two bronze. Ten golds came in Greco-Roman wrestling and 20 in freestyle. Four women's weight categories had only two wrestlers each, both Indian.",
-   "ask": "When a team wins every gold but some categories had very few entrants, should the result be celebrated just as much, or should that context change how we see it?",
-   "jobs": [
-    "Wrestling coach",
-    "Sports physiotherapist",
-    "Sports journalist"
-   ]
-  },
-  "g-oldest-incense": {
-   "ctx": "The team includes archaeologists from the Max Planck Institute of Geoanthropology. In a stone niche inside the Jebel Dhaya mustatil they found five deposits of ash, plus soot, from resin of the pistachio group (the genus Pistacia) and of conifers; no frankincense or myrrh was found. The burning is dated to around 4,800 BCE.",
-   "ask": "How much weight should a label like \"oldest known\" carry when older evidence may simply not have been found yet, and is the label still useful?",
-   "jobs": [
-    "Archaeologist",
-    "Chemist",
-    "Heritage site manager"
-   ]
-  },
-  "g-aus-u16-year": {
-   "ctx": "The law puts the duty on the platforms, which must take reasonable steps to stop under-16s holding accounts. It covers 10 platforms, including Instagram, Facebook, TikTok, Snapchat, X and YouTube. Australia's eSafety Commissioner has been investigating Meta, Snapchat, TikTok and YouTube since March over whether they are complying, and its research, released in July, is part of a study of more than 4,000 children and families.",
-   "ask": "Should a law set a minimum age for social media accounts, or should each family decide, and what evidence would help you make up your mind?",
-   "jobs": [
-    "Online safety researcher",
-    "Software engineer",
-    "Lawyer"
-   ]
-  },
-  "g-f1-finale": {
-   "ctx": "Antonelli had secured the 2026 drivers' title before the final race, and he is the youngest world champion in Formula 1 history. In Abu Dhabi, McLaren's Lando Norris was given a five-second penalty for gaining an advantage by cutting a corner and was classified fifth. After that, Red Bull finished third in the teams' standings, one point ahead of McLaren.",
-   "ask": "Is a title decided over a whole season the fairest way to find the best driver, or should the final race count for more so the ending stays exciting?",
-   "jobs": [
-    "Race engineer",
-    "Motorsport mechanic",
-    "Sports commentator"
+    "Cricket coach",
+    "Sports commentator",
+    "Sports physiotherapist"
    ]
   }
  },
@@ -1889,6 +1263,10 @@
   {
    "k": "fossil",
    "o": "Fossil comes from the Latin word fossilis, which means dug up. It comes from fodere, which means to dig."
+  },
+  {
+   "k": "cyclone",
+   "o": "Henry Piddington, a British expert on weather, first used the word cyclone for storms in the 1840s. He took it from Greek words to do with circles and wheels, because the winds of a cyclone turn around a centre."
   }
  ]
 }

@@ -16,8 +16,8 @@
    "x": {
     "t": "Weather scientists watch a storm far out at sea",
     "b": [
-     "A storm is forming far out at sea, south-east of Sri Lanka. [[imd|India's weather office]] is watching it closely.",
-     "Right now it is a [[depression|deep depression]]. It is expected to grow into a [[cyclone|cyclone]] on Wednesday.",
+     "A storm is forming far out at sea, south-east of Sri Lanka. [[imd|India's weather office]] is watching it.",
+     "It is a patch of wind and rain called a [[depression|deep depression]]. It is expected to grow into a [[cyclone|cyclone]] on Wednesday.",
      "The storm is moving away from India, towards the [[maldives|Maldives]]. Fishermen in south India have been told not to go out to sea. In the Maldives, people are getting ready."
     ]
    },
@@ -80,7 +80,7 @@
    "date": "2026-12-07",
    "kind": "news",
    "x": {
-    "t": "Meet ten people who shaped science this year",
+    "t": "Science journal names ten people who shaped science this year",
     "b": [
      "Each year, the science journal [[nature-journal|Nature]] picks ten people who shaped science. It shared this year's list on Monday.",
      "Mohan Bahadur Chand is a [[glacier|glacier]] scientist in Nepal. Kelsey Young is a scientist at [[nasa|NASA]]. She studies the rocks of planets and moons.",
@@ -140,8 +140,8 @@
     "t": "Simranpreet Kaur Brar wins silver at ISSF World Cup Final in Rome",
     "b": [
      "India's Simranpreet Kaur Brar won a silver medal in the women's 25m pistol at the [[issf|ISSF]] World Cup Final in [[rome|Rome]] on Monday 7 December. The ISSF is the world organisation for the sport of shooting. In the final, each shooter's score is counted in hits on the target.",
-     "Simranpreet scored 35 hits. Xiao Jiaruixuan of China won gold with 41, and Doreen Vennekamp of Germany took bronze with 32. Another Indian, Esha Singh, finished sixth. Simranpreet had won this same event at the 2025 World Cup Final.",
-     "There was more good news for Indian shooting. [[esha-singh|Esha Singh]] was named the ISSF's woman pistol shooter of the year. She also won the women's People's Choice award, chosen by a public vote, and India's Shahu Tushar Mane won the men's People's Choice award."
+     "Simranpreet scored 35 hits. Xiao Jiaruixuan of China won gold with 41, and Doreen Vennekamp of Germany took bronze with 32. Another Indian, [[esha-singh|Esha Singh]], finished sixth. Simranpreet had won this same event at the 2025 World Cup Final.",
+     "There was more good news for Indian shooting. Esha Singh was named the ISSF's woman pistol shooter of the year. She also won the women's People's Choice award, and India's Shahu Tushar Mane won the men's People's Choice award."
     ]
    },
    "think": "Shooters need to stay calm and focused. What helps you stay calm and focused when you are doing something hard?",
@@ -171,6 +171,14 @@
     [
      "IndiaSportsHub, 8 Dec",
      "https://www.indiasportshub.com/articles/esha-singh-wins-double-honours-at-issf-athlete-of-the-year-2026-awards-shahu-tushar-mane-takes-people-s-choice-men"
+    ],
+    [
+     "The Bridge (PTI), 7 Dec",
+     "https://thebridge.in/shooting/issf-world-cup-final-simranpreet-25m-pistol-silver-58623"
+    ],
+    [
+     "ISSF results, 2025 World Cup Final",
+     "https://www.issf-sports.org/competitions/3393/resultstargets/5348494e4457303231303230303430313b3b333339333b5350573b303b463b493b313b303b30"
     ]
    ],
    "where": {
@@ -178,56 +186,6 @@
     "lat": 41.9,
     "lon": 12.5
    }
-  },
-  {
-   "id": "g-neanderthal-workshop",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🪨",
-   "date": "2026-12-07",
-   "kind": "news",
-   "x": {
-    "t": "Neanderthals made stone tools here again and again",
-    "b": [
-     "[[neanderthal|Neanderthals]] were early humans who lived long ago. They made tools by chipping a hard stone called [[flint|flint]].",
-     "[[archaeologist|Archaeologists]] in northern France found a place where they did this. About 100,000 chipped stones were found there.",
-     "Neanderthals came back to this spot many times, over a very long time. Some tools were made somewhere else and carried here."
-    ]
-   },
-   "o": {
-    "t": "Neanderthal tool workshops found in northern France",
-    "b": [
-     "[[archaeologist|Archaeologists]] have found a site in northern France where [[neanderthal|Neanderthals]], an early kind of human, made stone tools again and again. At the site, called Ruyaulcourt, they made tools by flintknapping. This means chipping pieces off a hard stone called [[flint|flint]] to shape it.",
-     "The dig was done by [[inrap|Inrap]], France's national institute for preventive archaeology, which studies sites before building work begins. The team found about 100,000 worked flints and 246 clusters, which are spots where tools were made. The finds lie in nine layers of earth. Neanderthals used the site at different times between about 250,000 and 80,000 years ago.",
-     "A few bifaces, which are stone tools shaped on both sides, were probably made somewhere else and brought to the site. Archaeologists think so because the waste chips from making them were not found there."
-    ]
-   },
-   "think": "If you found a pile of stone chips in the ground, what clues could tell you how people made tools long ago?",
-   "quiz": {
-    "q": "About how many worked flints were found at the site?",
-    "a": [
-     "About 100",
-     "About 1,000",
-     "About 100,000",
-     "About 10 million"
-    ],
-    "c": 2
-   },
-   "where": {
-    "n": "Ruyaulcourt, France",
-    "lat": 50.1,
-    "lon": 3.0
-   },
-   "src": [
-    [
-     "Vice, 6 Dec",
-     "https://www.vice.com/en/article/archaeologists-just-discovered-what-was-essentially-a-neanderthal-home-depot-from-250000-years-ago/"
-    ],
-    [
-     "Archaeology Magazine, 7 Dec",
-     "https://archaeology.org/news/2026/12/07/neanderthal-flintknapping-site-investigated-in-france/"
-    ]
-   ]
   },
   {
    "id": "g-blue-origin-funding",
@@ -248,7 +206,7 @@
     "t": "Blue Origin raises more than $10 billion from outside investors",
     "b": [
      "On Monday 7 December, the space company [[blue-origin|Blue Origin]] announced that it had raised more than $10 billion from outside [[investor|investors]] for the first time. Investors give a company money in return for owning a share of it. Jeff Bezos founded Blue Origin in 2000 and had paid for it himself until now.",
-     "The deal values the company at more than $140 billion. A company's [[valuation|valuation]] is what investors think the whole business is worth. The round was led by the investment firm Coatue and by Bezos, and Amazon, Nvidia and OpenAI also put in money.",
+     "The deal values the company at more than $140 billion. A company's [[valuation|valuation]] is what investors think the whole business is worth. This round of fundraising was led by the investment firm Coatue and by Bezos, and Amazon, Nvidia and OpenAI also put in money.",
      "The money is meant to help Blue Origin launch its [[new-glenn|New Glenn]] rocket much more often. It will also go towards building and launching satellites for two planned networks, called TeraWave and Project Sunrise."
     ]
    },
@@ -325,12 +283,7 @@
      "UNI, 8 Dec",
      "https://www.uniindia.com/business-economy/economy-banks-ai-agents-rbi/269999"
     ]
-   ],
-   "where": {
-    "n": "Singapore",
-    "lat": 1.4,
-    "lon": 103.8
-   }
+   ]
   },
   {
    "id": "g-heather-knight",
@@ -350,9 +303,9 @@
    "o": {
     "t": "Former England captain Heather Knight retires from cricket",
     "b": [
-     "Former England [[captain|captain]] Heather Knight, 35, has retired from [[professional|professional]] cricket, which means playing as a paid job. She shared the news on social media. She had already left international cricket in July 2026, during a women's Test match, the longest form of the game, at [[lords|Lord's]].",
-     "Knight became England captain in 2016, taking over from Charlotte Edwards, and led the team in 199 matches. In 2017 she captained England to the Women's [[world-cup|World Cup]] title at Lord's. She was the first England cricketer to score an international hundred, which is 100 runs in one innings, in all three formats of the game.",
-     "She played for England 320 times, an England women's record. She scored more than 8,000 international runs and took 84 [[wicket|wickets]], which means getting batters out. Her last professional match was for Sydney Thunder against Sydney Sixers in Australia's Women's Big Bash League on 28 November."
+     "Former England [[captain|captain]] Heather Knight, 35, has retired from [[professional|professional]] cricket, which means playing as a paid job. She had already left international cricket, which means playing for her country, in July 2026. That was during a women's Test match, the longest form of the game, at [[lords|Lord's]].",
+     "Knight became England captain in 2016 and led the team in 199 matches. In 2017 she captained England to the Women's [[world-cup|World Cup]] title at Lord's. She was the first England cricketer to score an international hundred, which is 100 runs in one turn at batting, in all three formats of the game.",
+     "She played for England 320 times, an England women's record. She scored more than 8,000 international runs and took 84 [[wicket|wickets]], which means getting batters out. Her last professional match was for Sydney Thunder in Australia's Women's Big Bash League on 28 November."
     ]
    },
    "think": "Heather Knight played for England 320 times. What do you think helps a player keep going for so many years?",
@@ -445,7 +398,7 @@
    "Maldives",
    "places",
    "A country made of many small islands in the Indian Ocean.",
-   "A country in the Indian Ocean made up of many small islands. Its capital is Malé."
+   "A country in the Indian Ocean made up of many small islands."
   ],
   "issf": [
    "ISSF",
@@ -481,7 +434,7 @@
    "AI agent",
    "tech",
    "An AI program that can do jobs for a person, not just answer questions.",
-   "AI software that can plan and carry out tasks with several steps for a user, for example across apps or websites."
+   "AI software that can plan and carry out tasks with several steps for a user, not just answer questions."
   ],
   "singapore": [
    "Singapore",
@@ -537,30 +490,6 @@
    "A tiny bit of matter that is smaller than an atom.",
    "Any particle smaller than an atom, such as an electron or a proton."
   ],
-  "neanderthal": [
-   "Neanderthals",
-   "science",
-   "Early humans who lived a very long time ago.",
-   "An early kind of human that lived long ago and has since died out."
-  ],
-  "flint": [
-   "flint",
-   "science",
-   "A very hard stone. It breaks into pieces with sharp edges.",
-   "A hard stone that breaks into pieces with sharp edges, used by early humans to make tools."
-  ],
-  "archaeologist": [
-   "archaeologist",
-   "people",
-   "A scientist who studies the past by looking at things people left behind.",
-   "A scientist who studies the past through the things people left behind."
-  ],
-  "inrap": [
-   "Inrap",
-   "civics",
-   "A French group of experts who dig to learn about the past before new building work.",
-   "France's National Institute of Preventive Archaeological Research. Preventive archaeology means studying a site before building work begins."
-  ],
   "captain": [
    "captain",
    "words",
@@ -582,8 +511,8 @@
   "lords": [
    "Lord's",
    "places",
-   "A famous cricket ground in London, England.",
-   "A famous cricket ground in London, England."
+   "A famous cricket ground in England.",
+   "A famous cricket ground in England."
   ],
   "wicket": [
    "wicket",
@@ -607,11 +536,6 @@
    "type": "number",
    "v": "10",
    "l": "people on Nature's yearly list of those who shaped science"
-  },
-  "g-neanderthal-workshop": {
-   "type": "number",
-   "v": "100,000",
-   "l": "worked flints, about how many were found at the site"
   },
   "g-heather-knight": {
    "type": "number",
@@ -675,17 +599,6 @@
    "right": "Right! The journal Nature picks ten people who shaped science each year.",
    "wrong": "Not quite. The journal Nature picks ten people who shaped science each year."
   },
-  "g-neanderthal-workshop": {
-   "type": "check",
-   "q": "What did Neanderthals make at this place?",
-   "a": [
-    "Stone tools",
-    "Clay pots"
-   ],
-   "c": 0,
-   "right": "Right! Neanderthals made stone tools here by chipping flint.",
-   "wrong": "Not quite. Neanderthals made stone tools here by chipping flint."
-  },
   "g-heather-knight": {
    "type": "check",
    "q": "What did Heather Knight do in 2017?",
@@ -700,7 +613,7 @@
  },
  "deep": {
   "in-storm-maldives": {
-   "ctx": "On the morning of 8 December, IMD placed the system about 730 km south-east of Kanniyakumari in Tamil Nadu, moving west-southwest. Maldivian reports say it is expected to cross the Maldives between 10 and 12 December. The Maldives National Disaster Management Authority has held a coordination meeting with emergency and response agencies, and people are getting sandbags ready.",
+   "ctx": "On the morning of 8 December, IMD placed the system about 730 km south-east of Kanniyakumari in Tamil Nadu, moving west-southwest. Maldivian reports say it is expected to cross the Maldives between 10 and 12 December. The Maldives National Disaster Management Authority has held a coordination meeting with emergency and response agencies, and people in low-lying areas are being advised to get sandbags ready.",
    "ask": "Should fishing families always stay on shore when a storm is forecast, even if it may turn away, or should they decide for themselves? What are the costs and benefits of each choice?",
    "jobs": [
     "Meteorologist",
@@ -709,7 +622,7 @@
    ]
   },
   "in-simranpreet-silver": {
-   "ctx": "In qualification for the 25m pistol final in Rome, Esha Singh placed fourth and Simranpreet sixth, and both went through to the final. Later, in the final, Esha finished sixth after a shoot-off, a tie-break round, with Simranpreet when both had 20 hits. Simranpreet went on to take silver.",
+   "ctx": "In qualification for the 25m pistol final in Rome, Esha Singh placed fourth and Simranpreet sixth, and both went through to the final. In the final, both had 20 hits at one stage, so they had three shoot-offs, which are tie-break rounds. Esha finished sixth, and Simranpreet went on to take silver.",
    "ask": "Should big awards like 'shooter of the year' be chosen by experts, by a public vote, or by both? What does each way of choosing do well?",
    "jobs": [
     "Sports coach",
@@ -718,7 +631,7 @@
    ]
   },
   "in-rbi-ai-agents": {
-   "ctx": "An AI agent can plan and carry out tasks with several steps for a user, across apps or the web. The Deputy Governor drew a line between letting an AI analyse spending and letting it make payments or transfers. The RBI has not announced a new rule: the speech set out what it expects of banks.",
+   "ctx": "An AI agent is software that can plan and carry out tasks with several steps for a user. The Deputy Governor drew a line between letting an AI analyse spending and letting it make payments or transfers. The RBI has not announced a new rule: the speech set out what it expects of banks.",
    "ask": "Should AI agents be allowed to make small payments for people on their own, or should a person always approve each one? What are the benefits and drawbacks of each?",
    "jobs": [
     "Banking regulator",
@@ -742,15 +655,6 @@
     "Glaciologist",
     "Planetary geologist",
     "Particle physicist"
-   ]
-  },
-  "g-neanderthal-workshop": {
-   "ctx": "Neanderthals used the Ruyaulcourt site in northern France at different times between about 250,000 and 80,000 years ago, and the finds are spread across nine layers of earth. The excavation was carried out by Inrap, France's National Institute of Preventive Archaeological Research. Because the waste chips from a few two-sided tools, called bifaces, were not found there, archaeologists think those tools were made elsewhere and brought in.",
-   "ask": "Stone tools can show where and how Neanderthals worked. How much can tools like these really tell us about how Neanderthals thought and planned, and what else would scientists need to know to be sure?",
-   "jobs": [
-    "Archaeologist",
-    "Geologist",
-    "Museum curator"
    ]
   },
   "g-heather-knight": {

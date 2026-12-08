@@ -18,14 +18,14 @@
     "b": [
      "A storm is forming far out at sea, south-east of Sri Lanka. [[imd|India's weather office]] is watching it.",
      "It is a patch of wind and rain called a [[depression|deep depression]]. It is expected to grow into a [[cyclone|cyclone]] on Wednesday.",
-     "The storm is moving away from India, towards the [[maldives|Maldives]]. Fishermen in south India have been told not to go out to sea. In the Maldives, people are getting ready."
+     "The storm is moving west, towards the [[maldives|Maldives]]. Fishermen in south India have been told not to go out to sea. In the Maldives, people are getting ready."
     ]
    },
    "o": {
     "t": "Deep depression near Sri Lanka expected to become a cyclone",
     "b": [
      "On 8 December, the [[imd|India Meteorological Department]] (IMD), India's weather office, said a weather system far out at sea, south-east of Sri Lanka, had become a [[depression|deep depression]]. A depression is an area of low air pressure that brings wind and rain.",
-     "Forecasters expect it to become a [[cyclone|cyclonic storm]], a large spinning storm, on 9 December and to be at its strongest later this week. It is moving west-southwest, away from India and towards the [[maldives|Maldives]]. IMD has issued no heavy rain warning for India, but fishermen are told not to go to sea off south Tamil Nadu, south Kerala and Lakshadweep until 11 December.",
+     "Forecasters expect it to become a [[cyclone|cyclonic storm]], a large spinning storm, on 9 December and to be at its strongest later this week. It is moving west-southwest, towards the [[maldives|Maldives]]. IMD has issued no heavy rain warning for India, but fishermen are told not to go to sea off south Tamil Nadu, south Kerala and Lakshadweep until 11 December.",
      "The Maldives weather service expects rain, strong winds and rough seas from 10 to 14 December. The country's disaster agency has met with emergency teams, and people are asked to follow official forecasts."
     ]
    },
@@ -33,7 +33,7 @@
    "quiz": {
     "q": "Which way is the storm moving?",
     "a": [
-     "Away from India, towards the Maldives",
+     "West, towards the Maldives",
      "Straight towards Delhi",
      "North towards the Himalayas",
      "It is standing still"
@@ -548,12 +548,12 @@
    "type": "check",
    "q": "Which way is the storm moving?",
    "a": [
-    "Away from India, towards the Maldives",
+    "West, towards the Maldives",
     "Towards the middle of India"
    ],
    "c": 0,
-   "right": "Right! The storm is moving away from India, towards the Maldives.",
-   "wrong": "Not quite. The storm is moving away from India, towards the Maldives."
+   "right": "Right! The storm is moving west, towards the Maldives.",
+   "wrong": "Not quite. The storm is moving west, towards the Maldives."
   },
   "in-simranpreet-silver": {
    "type": "check",
@@ -613,7 +613,7 @@
  },
  "deep": {
   "in-storm-maldives": {
-   "ctx": "On the morning of 8 December, IMD placed the system about 730 km south-east of Kanniyakumari in Tamil Nadu, moving west-southwest. Maldivian reports say it is expected to cross the Maldives between 10 and 12 December. The Maldives National Disaster Management Authority has held a coordination meeting with emergency and response agencies, and people in low-lying areas are being advised to get sandbags ready.",
+   "ctx": "On the morning of 8 December, IMD placed the system about 730 km south-east of Kanniyakumari in Tamil Nadu, moving west-southwest. The Maldives National Disaster Management Authority has held a coordination meeting with emergency and response agencies, and people in low-lying areas are being advised to get sandbags ready.",
    "ask": "Should fishing families always stay on shore when a storm is forecast, even if it may turn away, or should they decide for themselves? What are the costs and benefits of each choice?",
    "jobs": [
     "Meteorologist",
@@ -640,7 +640,7 @@
    ]
   },
   "g-blue-origin-funding": {
-   "ctx": "Blue Origin calls this a Series A round, its first round of money from outside investors. Other investors include Goldman Sachs Asset and Wealth Management and JPMorganChase's Strategic Investment Group. In May, an explosion during a test damaged the company's launch pad in Florida.",
+   "ctx": "Blue Origin calls this a Series A round, its first round of money from outside investors. Other investors include Goldman Sachs Asset and Wealth Management and JPMorganChase's Strategic Investment Group. In May, an explosion damaged the company's launch pad.",
    "ask": "Is it better for a company doing big projects like rockets to be paid for by one rich owner or by many investors? What could each way change about how the company is run?",
    "jobs": [
     "Aerospace engineer",

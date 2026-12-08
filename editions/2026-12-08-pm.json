@@ -1,0 +1,1368 @@
+{
+ "schema": 1,
+ "date": "2026-12-08",
+ "edition": "pm",
+ "countries": [
+  "IN"
+ ],
+ "stories": [
+  {
+   "id": "in-storm-maldives",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌀",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Weather scientists watch a storm far out at sea",
+    "b": [
+     "A storm is forming far out at sea, south-east of Sri Lanka. [[imd|India's weather office]] is watching it closely.",
+     "Right now it is a [[depression|deep depression]]. It is expected to grow into a [[cyclone|cyclone]] on Wednesday.",
+     "The storm is moving away from India, towards the [[maldives|Maldives]]. Fishermen in south India have been told not to go out to sea. In the Maldives, people are getting ready."
+    ]
+   },
+   "o": {
+    "t": "Deep depression near Sri Lanka expected to become a cyclone",
+    "b": [
+     "On 8 December, the [[imd|India Meteorological Department]] (IMD), India's weather office, said a weather system far out at sea, south-east of Sri Lanka, had become a [[depression|deep depression]]. A depression is an area of low air pressure that brings wind and rain.",
+     "Forecasters expect it to become a [[cyclone|cyclonic storm]], a large spinning storm, on 9 December and to be at its strongest later this week. It is moving west-southwest, away from India and towards the [[maldives|Maldives]]. IMD has issued no heavy rain warning for India, but fishermen are told not to go to sea off south Tamil Nadu, south Kerala and Lakshadweep until 11 December.",
+     "The Maldives weather service expects rain, strong winds and rough seas from 10 to 14 December. The country's disaster agency has met with emergency teams, and people are asked to follow official forecasts."
+    ]
+   },
+   "think": "Why do you think weather scientists warn fishing families days before a storm arrives?",
+   "quiz": {
+    "q": "Which way is the storm moving?",
+    "a": [
+     "Away from India, towards the Maldives",
+     "Straight towards Delhi",
+     "North towards the Himalayas",
+     "It is standing still"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "IMD bulletin, 8 Dec",
+     "https://mausam.imd.gov.in/backend/assets/cyclone_pdf/7__National_Bulletin_No_7-08Dec2026_0830IST.pdf"
+    ],
+    [
+     "ETV Bharat, 8 Dec",
+     "https://www.etvbharat.com/en/bharat/india-weather-update-cyclonic-storm-over-indian-ocean-western-disturbance-to-bring-rain-and-snow-delhi-ncr-gets-aqi-relief-enn26120801580"
+    ],
+    [
+     "The Week, 8 Dec",
+     "https://www.theweek.in/news/india/2026/12/08/imd-weather-alert-another-cyclone-threat-looms-over-andhra-tamil-nadu-depression-over-bay-of-bengal-likely-to-intensify.html"
+    ],
+    [
+     "The Standard Maldives, 7 Dec",
+     "https://standard.mv/maldives-braces-for-severe-weather-as-imd-forecasts-cyclonic-storm-and-100-km-h-wind-gusts/"
+    ],
+    [
+     "The Standard Maldives, 7 Dec",
+     "https://standard.mv/ndma-urges-advance-arrangements-to-ensure-food-and-essential-supplies-ahead-of-bad-weather/"
+    ],
+    [
+     "Maldives Independent, 7 Dec",
+     "https://maldivesindependent.com/environment/no-cyclone-but-a-depression-is-coming-how-to-prepare-7cb8"
+    ]
+   ],
+   "where": {
+    "n": "Maldives",
+    "lat": 3.2,
+    "lon": 73.2
+   }
+  },
+  {
+   "id": "g-natures-10",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🔬",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Meet ten people who shaped science this year",
+    "b": [
+     "Each year, the science journal [[nature-journal|Nature]] picks ten people who shaped science. It shared this year's list on Monday.",
+     "Mohan Bahadur Chand is a [[glacier|glacier]] scientist in Nepal. Kelsey Young is a scientist at [[nasa|NASA]]. She studies the rocks of planets and moons.",
+     "Huang Yanping works in China. She helped search for a tiny [[subatomic-particle|particle]] called a glueball."
+    ]
+   },
+   "o": {
+    "t": "Nature names ten people who shaped science in 2026",
+    "b": [
+     "On Monday 7 December, the science journal [[nature-journal|Nature]] released Nature's 10, its yearly list of ten people who shaped science. This year's list includes researchers working in Nepal, China, the United States and Europe.",
+     "Mohan Bahadur Chand is a glaciologist, a scientist who studies [[glacier|glaciers]], at Kathmandu University in Nepal. A glacier is a huge mass of ice that moves very slowly. Kelsey Young is a planetary geologist at [[nasa|NASA]], which means she studies the rocks of planets and moons.",
+     "Huang Yanping, a particle physicist at the Chinese Academy of Sciences, was honoured for her work on the search for the glueball. This is a [[subatomic-particle|subatomic particle]], which means it is smaller than an atom. The list also includes climate scientist Samantha Burgess and Tristan Buckmaster, a mathematician who studies equations that describe how fluids move."
+    ]
+   },
+   "think": "If you could spend a year studying ice, rocks on other worlds or tiny particles, which would you choose, and why?",
+   "quiz": {
+    "q": "What does Mohan Bahadur Chand study?",
+    "a": [
+     "Volcanoes",
+     "Glaciers",
+     "Whales",
+     "Deserts"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Xinhua, 8 Dec",
+     "https://english.news.cn/20261208/e4703df4114a46748c2c4f565b392c14/c.html"
+    ],
+    [
+     "El Espectador, 7 Dec",
+     "https://elespectador.com/ciencia/las-10-personas-que-marcaron-la-ciencia-en-2026-segun-la-revista-nature"
+    ],
+    [
+     "Kathmandu Post, 7 Dec",
+     "https://kathmandupost.com/national/2026/12/07/nepali-glaciologist-mohan-bahadur-chand-named-in-nature-s-10-list"
+    ]
+   ]
+  },
+  {
+   "id": "in-simranpreet-silver",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🥈",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Indian shooter wins silver at a big world final",
+    "b": [
+     "Simranpreet Kaur Brar is a sports shooter from India. On Monday, she won a silver medal in [[rome|Rome]].",
+     "The event was the [[issf|ISSF]] World Cup Final. Simranpreet hit the target 35 times in the final. Only a shooter from China did better.",
+     "Another Indian shooter also had good news. [[esha-singh|Esha Singh]] was named the best woman pistol shooter of the year."
+    ]
+   },
+   "o": {
+    "t": "Simranpreet Kaur Brar wins silver at ISSF World Cup Final in Rome",
+    "b": [
+     "India's Simranpreet Kaur Brar won a silver medal in the women's 25m pistol at the [[issf|ISSF]] World Cup Final in [[rome|Rome]] on Monday 7 December. The ISSF is the world organisation for the sport of shooting. In the final, each shooter's score is counted in hits on the target.",
+     "Simranpreet scored 35 hits. Xiao Jiaruixuan of China won gold with 41, and Doreen Vennekamp of Germany took bronze with 32. Another Indian, Esha Singh, finished sixth. Simranpreet had won this same event at the 2025 World Cup Final.",
+     "There was more good news for Indian shooting. [[esha-singh|Esha Singh]] was named the ISSF's woman pistol shooter of the year. She also won the women's People's Choice award, chosen by a public vote, and India's Shahu Tushar Mane won the men's People's Choice award."
+    ]
+   },
+   "think": "Shooters need to stay calm and focused. What helps you stay calm and focused when you are doing something hard?",
+   "quiz": {
+    "q": "How many hits did Simranpreet score in the final?",
+    "a": [
+     "32",
+     "35",
+     "41",
+     "50"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "IANS, 8 Dec",
+     "https://ianslive.in/issf-world-cup-final-simranpreet-kaur-brar-wins-silver-in-womens-25m-pistol-on-final-day--20261208000612"
+    ],
+    [
+     "myKhel, 7 Dec",
+     "https://www.mykhel.com/more-sports/issf-world-cup-final-2026-simranpreet-kaur-brar-wins-silver-in-women-s-25m-pistol-461099.html"
+    ],
+    [
+     "The Bridge (PTI), 8 Dec",
+     "https://thebridge.in/shooting/esha-singh-issfs-woman-pistol-shooter-of-the-year-58628"
+    ],
+    [
+     "IndiaSportsHub, 8 Dec",
+     "https://www.indiasportshub.com/articles/esha-singh-wins-double-honours-at-issf-athlete-of-the-year-2026-awards-shahu-tushar-mane-takes-people-s-choice-men"
+    ]
+   ],
+   "where": {
+    "n": "Rome, Italy",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "g-neanderthal-workshop",
+   "scope": "global",
+   "cat": "history",
+   "emoji": "🪨",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Neanderthals made stone tools here again and again",
+    "b": [
+     "[[neanderthal|Neanderthals]] were early humans who lived long ago. They made tools by chipping a hard stone called [[flint|flint]].",
+     "[[archaeologist|Archaeologists]] in northern France found a place where they did this. About 100,000 chipped stones were found there.",
+     "Neanderthals came back to this spot many times, over a very long time. Some tools were made somewhere else and carried here."
+    ]
+   },
+   "o": {
+    "t": "Neanderthal tool workshops found in northern France",
+    "b": [
+     "[[archaeologist|Archaeologists]] have found a site in northern France where [[neanderthal|Neanderthals]], an early kind of human, made stone tools again and again. At the site, called Ruyaulcourt, they made tools by flintknapping. This means chipping pieces off a hard stone called [[flint|flint]] to shape it.",
+     "The dig was done by [[inrap|Inrap]], France's national institute for preventive archaeology, which studies sites before building work begins. The team found about 100,000 worked flints and 246 clusters, which are spots where tools were made. The finds lie in nine layers of earth. Neanderthals used the site at different times between about 250,000 and 80,000 years ago.",
+     "A few bifaces, which are stone tools shaped on both sides, were probably made somewhere else and brought to the site. Archaeologists think so because the waste chips from making them were not found there."
+    ]
+   },
+   "think": "If you found a pile of stone chips in the ground, what clues could tell you how people made tools long ago?",
+   "quiz": {
+    "q": "About how many worked flints were found at the site?",
+    "a": [
+     "About 100",
+     "About 1,000",
+     "About 100,000",
+     "About 10 million"
+    ],
+    "c": 2
+   },
+   "where": {
+    "n": "Ruyaulcourt, France",
+    "lat": 50.1,
+    "lon": 3.0
+   },
+   "src": [
+    [
+     "Vice, 6 Dec",
+     "https://www.vice.com/en/article/archaeologists-just-discovered-what-was-essentially-a-neanderthal-home-depot-from-250000-years-ago/"
+    ],
+    [
+     "Archaeology Magazine, 7 Dec",
+     "https://archaeology.org/news/2026/12/07/neanderthal-flintknapping-site-investigated-in-france/"
+    ]
+   ]
+  },
+  {
+   "id": "g-blue-origin-funding",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🚀",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Rocket company Blue Origin raises money from investors",
+    "b": [
+     "[[blue-origin|Blue Origin]] is a company that builds rockets. Jeff Bezos started it in 2000. Until now, he paid for it himself.",
+     "On 7 December, Blue Origin said it had raised more than 10 billion dollars. [[investor|Investors]] give money to a company. In return, they own a small part of it.",
+     "The money will help Blue Origin launch its [[new-glenn|New Glenn]] rocket much more often."
+    ]
+   },
+   "o": {
+    "t": "Blue Origin raises more than $10 billion from outside investors",
+    "b": [
+     "On Monday 7 December, the space company [[blue-origin|Blue Origin]] announced that it had raised more than $10 billion from outside [[investor|investors]] for the first time. Investors give a company money in return for owning a share of it. Jeff Bezos founded Blue Origin in 2000 and had paid for it himself until now.",
+     "The deal values the company at more than $140 billion. A company's [[valuation|valuation]] is what investors think the whole business is worth. The round was led by the investment firm Coatue and by Bezos, and Amazon, Nvidia and OpenAI also put in money.",
+     "The money is meant to help Blue Origin launch its [[new-glenn|New Glenn]] rocket much more often. It will also go towards building and launching satellites for two planned networks, called TeraWave and Project Sunrise."
+    ]
+   },
+   "think": "If you started a big project, would you rather pay for all of it yourself or share it with others who help pay? Why?",
+   "quiz": {
+    "q": "Who founded Blue Origin in 2000?",
+    "a": [
+     "Jeff Bezos",
+     "Coatue",
+     "Nvidia",
+     "OpenAI"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Via Satellite, 7 Dec",
+     "https://www.satellitetoday.com/finance/2026/12/07/blue-origin-raises-outside-capital-for-first-time-in-10b-raise/"
+    ],
+    [
+     "Yahoo Finance, 7 Dec",
+     "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html"
+    ],
+    [
+     "The News International, 7 Dec",
+     "https://www.thenews.com.pk/amp/1426755-nvidia-and-openai-join-blue-origins-10-billion-raise-at-140-billion-valuation"
+    ]
+   ]
+  },
+  {
+   "id": "in-rbi-ai-agents",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "🤖",
+   "date": "2026-12-07",
+   "kind": "news",
+   "x": {
+    "t": "Bank leader says people must stay in charge of AI helpers",
+    "b": [
+     "Some [[ai|AI]] programs can now do jobs for people, not just answer questions. They are called [[ai-agent|AI agents]].",
+     "A leader at [[rbi|India's central bank]] spoke about these helpers. He said banks must set clear limits on them.",
+     "An AI might look at what you spend. That does not mean it may pay for things. People should be able to watch, limit or switch off what an agent does."
+    ]
+   },
+   "o": {
+    "t": "RBI deputy governor says banks must set clear limits on AI agents",
+    "b": [
+     "In a speech published on Monday 7 December, Swaminathan J, Deputy Governor of the [[rbi|Reserve Bank of India]] (RBI), said banks must set clear limits on what [[ai-agent|AI agents]] can do for customers. The RBI is India's central bank. An AI agent is a computer program that can plan and carry out tasks for a person, not just answer questions.",
+     "He explained that asking an AI to study your spending does not mean it is allowed to make payments or move money. Customers, he said, must be able to monitor, restrict or cancel what an agent is allowed to do. Banks can hand tasks to technology, but they stay responsible for what happens.",
+     "He first gave the speech at a summit in [[singapore|Singapore]] on 20 November. It was not a new rule, but it set out what the RBI expects from banks that use AI agents."
+    ]
+   },
+   "think": "If an AI helper could do jobs for your family, which jobs would you let it do, and which would you keep for people?",
+   "quiz": {
+    "q": "What did the RBI Deputy Governor say customers must be able to do?",
+    "a": [
+     "Monitor, restrict or cancel what an AI agent can do",
+     "Let AI agents make any payment they like",
+     "Stop using banks altogether",
+     "Build their own AI agents"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Business Standard, 7 Dec",
+     "https://www.business-standard.com/finance/news/institutions-must-set-clear-limits-on-ai-agents-rbi-dg-swaminathan-j-126120700881_1.html"
+    ],
+    [
+     "Free Press Journal, 8 Dec",
+     "https://www.freepressjournal.in/business/rbi-deputy-governor-calls-for-stricter-controls-on-agentic-ai-in-banking"
+    ],
+    [
+     "UNI, 8 Dec",
+     "https://www.uniindia.com/business-economy/economy-banks-ai-agents-rbi/269999"
+    ]
+   ],
+   "where": {
+    "n": "Singapore",
+    "lat": 1.4,
+    "lon": 103.8
+   }
+  },
+  {
+   "id": "g-heather-knight",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-08",
+   "kind": "news",
+   "x": {
+    "t": "Cricket star Heather Knight retires from the game",
+    "b": [
+     "Heather Knight used to be the [[captain|captain]] of England's women's cricket team. Now she has stopped playing [[professional|professional]] cricket.",
+     "In 2017, she led England to win the Women's [[world-cup|World Cup]]. She played for England 320 times. No other England woman has played more.",
+     "Her last match was in November, for Sydney Thunder in Australia."
+    ]
+   },
+   "o": {
+    "t": "Former England captain Heather Knight retires from cricket",
+    "b": [
+     "Former England [[captain|captain]] Heather Knight, 35, has retired from [[professional|professional]] cricket, which means playing as a paid job. She shared the news on social media. She had already left international cricket in July 2026, during a women's Test match, the longest form of the game, at [[lords|Lord's]].",
+     "Knight became England captain in 2016, taking over from Charlotte Edwards, and led the team in 199 matches. In 2017 she captained England to the Women's [[world-cup|World Cup]] title at Lord's. She was the first England cricketer to score an international hundred, which is 100 runs in one innings, in all three formats of the game.",
+     "She played for England 320 times, an England women's record. She scored more than 8,000 international runs and took 84 [[wicket|wickets]], which means getting batters out. Her last professional match was for Sydney Thunder against Sydney Sixers in Australia's Women's Big Bash League on 28 November."
+    ]
+   },
+   "think": "Heather Knight played for England 320 times. What do you think helps a player keep going for so many years?",
+   "quiz": {
+    "q": "Which title did Heather Knight lead England to win in 2017?",
+    "a": [
+     "An Olympic gold medal",
+     "The Women's World Cup",
+     "The Wimbledon trophy",
+     "The Asia Cup"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "NewsHub, 7 Dec",
+     "https://www.newshub.co.uk/sport/2026/12/07/heather-knight-retires-from-all-cricket-after-wbbl-final-match/"
+    ],
+    [
+     "ETV Bharat, 8 Dec",
+     "https://www.etvbharat.com/en/sports/former-england-women-cricket-team-captain-heather-knight-retirement-enn26120801635"
+    ],
+    [
+     "CricTracker, 8 Dec",
+     "https://www.crictracker.com/cricket-news/former-england-captain-heather-knight-announces-retirement-from-professional-cricket-4643/"
+    ],
+    [
+     "myKhel, 8 Dec",
+     "https://www.mykhel.com/more-sports/sports-bulletin-december-8-gukesh-bounces-back-pant-eyes-vijay-hazare-return-patel-set-for-aiff-c-461117.html"
+    ]
+   ]
+  }
+ ],
+ "glossary": {
+  "endgame": [
+   "endgame",
+   "words",
+   "The last part of a chess game.",
+   "The last stage of a chess game, when most of the pieces have gone from the board."
+  ],
+  "resign": [
+   "resign",
+   "words",
+   "To stop playing a game and accept that you have lost.",
+   "In chess, to give up a game and accept defeat."
+  ],
+  "challenger": [
+   "challenger",
+   "words",
+   "A player who tries to win the title from the champion.",
+   "A person who competes against a champion to try to take the title."
+  ],
+  "chess-championship": [
+   "World Chess Championship",
+   "words",
+   "The match that decides who is world chess champion.",
+   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
+  ],
+  "telescope": [
+   "telescope",
+   "science",
+   "A tool for looking at faraway things, like objects in space.",
+   "An instrument for viewing distant objects, such as objects in outer space, by focusing light with mirrors or lenses."
+  ],
+  "fossil": [
+   "fossil",
+   "science",
+   "A trace, a print or the remains of a plant or animal from long ago, kept in earth or rock.",
+   "A trace, a print or the remains of a plant or animal of a past age, preserved in earth or rock."
+  ],
+  "imd": [
+   "IMD",
+   "civics",
+   "India's weather office. It watches the weather and warns people about storms.",
+   "The India Meteorological Department, India's weather office. It forecasts the weather and tracks storms."
+  ],
+  "depression": [
+   "depression",
+   "science",
+   "In weather, a patch of low air pressure that brings wind and rain. It is weaker than a cyclone.",
+   "In weather, an area of low air pressure that brings wind and rain. Over the sea, it can grow into a cyclonic storm."
+  ],
+  "cyclone": [
+   "cyclone",
+   "science",
+   "A big spinning storm that forms over the sea, with strong wind and rain.",
+   "A large storm that forms over the sea, with strong winds turning around a centre."
+  ],
+  "maldives": [
+   "Maldives",
+   "places",
+   "A country made of many small islands in the Indian Ocean.",
+   "A country in the Indian Ocean made up of many small islands. Its capital is Malé."
+  ],
+  "issf": [
+   "ISSF",
+   "civics",
+   "The group that runs the sport of shooting around the world.",
+   "The International Shooting Sport Federation, the world organisation that runs the sport of shooting and its World Cup events."
+  ],
+  "rome": [
+   "Rome",
+   "places",
+   "The capital city of Italy.",
+   "The capital city of Italy."
+  ],
+  "esha-singh": [
+   "Esha Singh",
+   "people",
+   "A pistol shooter from India.",
+   "An Indian pistol shooter, named the ISSF's woman pistol shooter of the year."
+  ],
+  "rbi": [
+   "Reserve Bank of India",
+   "civics",
+   "India's central bank. It looks after the country's money.",
+   "The Reserve Bank of India (RBI), India's central bank, which looks after the country's money and its banking system."
+  ],
+  "ai": [
+   "AI",
+   "tech",
+   "Short for artificial intelligence: computer programs that can learn and make choices.",
+   "Artificial intelligence: computer systems that learn patterns from data to understand language, recognise images or make predictions."
+  ],
+  "ai-agent": [
+   "AI agent",
+   "tech",
+   "An AI program that can do jobs for a person, not just answer questions.",
+   "AI software that can plan and carry out tasks with several steps for a user, for example across apps or websites."
+  ],
+  "singapore": [
+   "Singapore",
+   "places",
+   "A small island country in South-east Asia.",
+   "An island country and city in South-east Asia."
+  ],
+  "blue-origin": [
+   "Blue Origin",
+   "tech",
+   "A company that builds rockets. Jeff Bezos started it.",
+   "A space company founded by Jeff Bezos in 2000. It builds rockets, including New Glenn."
+  ],
+  "investor": [
+   "investor",
+   "words",
+   "A person or company that gives money to a business and owns a small part of it in return.",
+   "A person or organisation that puts money into a business in return for a share of it."
+  ],
+  "valuation": [
+   "valuation",
+   "words",
+   "How much something is thought to be worth.",
+   "An estimate of how much a whole company is worth, based on what investors are willing to pay for a share of it."
+  ],
+  "new-glenn": [
+   "New Glenn",
+   "tech",
+   "A rocket made by the company Blue Origin.",
+   "A rocket built by the space company Blue Origin to carry satellites and other loads into space."
+  ],
+  "nature-journal": [
+   "Nature",
+   "science",
+   "A science magazine. Scientists share new discoveries in it.",
+   "A science journal, a magazine where researchers publish and report on new scientific work."
+  ],
+  "glacier": [
+   "glacier",
+   "science",
+   "A huge, slow-moving river of ice.",
+   "A large mass of ice, formed from snow over many years, that moves slowly over land."
+  ],
+  "nasa": [
+   "NASA",
+   "science",
+   "The space agency of the United States.",
+   "The National Aeronautics and Space Administration, the space agency of the United States."
+  ],
+  "subatomic-particle": [
+   "subatomic particle",
+   "science",
+   "A tiny bit of matter that is smaller than an atom.",
+   "Any particle smaller than an atom, such as an electron or a proton."
+  ],
+  "neanderthal": [
+   "Neanderthals",
+   "science",
+   "Early humans who lived a very long time ago.",
+   "An early kind of human that lived long ago and has since died out."
+  ],
+  "flint": [
+   "flint",
+   "science",
+   "A very hard stone. It breaks into pieces with sharp edges.",
+   "A hard stone that breaks into pieces with sharp edges, used by early humans to make tools."
+  ],
+  "archaeologist": [
+   "archaeologist",
+   "people",
+   "A scientist who studies the past by looking at things people left behind.",
+   "A scientist who studies the past through the things people left behind."
+  ],
+  "inrap": [
+   "Inrap",
+   "civics",
+   "A French group of experts who dig to learn about the past before new building work.",
+   "France's National Institute of Preventive Archaeological Research. Preventive archaeology means studying a site before building work begins."
+  ],
+  "captain": [
+   "captain",
+   "words",
+   "The leader of a sports team.",
+   "The player who leads a sports team on the field and makes decisions during a match."
+  ],
+  "professional": [
+   "professional",
+   "words",
+   "Doing something as a paid job.",
+   "Doing an activity, such as a sport, as a paid job rather than as a hobby."
+  ],
+  "world-cup": [
+   "World Cup",
+   "words",
+   "A big contest where teams from many countries play to be the best.",
+   "An international competition in which teams from many countries compete for a world title."
+  ],
+  "lords": [
+   "Lord's",
+   "places",
+   "A famous cricket ground in London, England.",
+   "A famous cricket ground in London, England."
+  ],
+  "wicket": [
+   "wicket",
+   "words",
+   "In cricket, getting a batter out.",
+   "In cricket, a wicket is taken when a bowler or fielder gets a batter out."
+  ]
+ },
+ "keys": {
+  "in-simranpreet-silver": {
+   "type": "number",
+   "v": "35",
+   "l": "hits, Simranpreet's score in the final, enough for silver"
+  },
+  "g-blue-origin-funding": {
+   "type": "number",
+   "v": "$10 billion",
+   "l": "Blue Origin raised more than this in its first outside funding round"
+  },
+  "g-natures-10": {
+   "type": "number",
+   "v": "10",
+   "l": "people on Nature's yearly list of those who shaped science"
+  },
+  "g-neanderthal-workshop": {
+   "type": "number",
+   "v": "100,000",
+   "l": "worked flints, about how many were found at the site"
+  },
+  "g-heather-knight": {
+   "type": "number",
+   "v": "320",
+   "l": "times Heather Knight played for England, an England women's record"
+  }
+ },
+ "xkeys": {
+  "in-storm-maldives": {
+   "type": "check",
+   "q": "Which way is the storm moving?",
+   "a": [
+    "Away from India, towards the Maldives",
+    "Towards the middle of India"
+   ],
+   "c": 0,
+   "right": "Right! The storm is moving away from India, towards the Maldives.",
+   "wrong": "Not quite. The storm is moving away from India, towards the Maldives."
+  },
+  "in-simranpreet-silver": {
+   "type": "check",
+   "q": "Which medal did Simranpreet win?",
+   "a": [
+    "Silver",
+    "Bronze"
+   ],
+   "c": 0,
+   "right": "Right! Simranpreet won silver. Only a shooter from China did better.",
+   "wrong": "Not quite. Simranpreet won silver. Only a shooter from China did better."
+  },
+  "in-rbi-ai-agents": {
+   "type": "check",
+   "q": "If an AI looks at your spending, may it also pay for things?",
+   "a": [
+    "No, that is a different permission",
+    "Yes, always"
+   ],
+   "c": 0,
+   "right": "Right! Looking at spending is not the same as being allowed to pay. People should stay in charge.",
+   "wrong": "Not quite. Looking at spending is not the same as being allowed to pay. People should stay in charge."
+  },
+  "g-blue-origin-funding": {
+   "type": "check",
+   "q": "What do investors get when they give money to a company?",
+   "a": [
+    "A small part of the company",
+    "A free rocket ride"
+   ],
+   "c": 0,
+   "right": "Right! Investors give money and own a small part of the company in return.",
+   "wrong": "Not quite. Investors give money and own a small part of the company in return."
+  },
+  "g-natures-10": {
+   "type": "check",
+   "q": "What does Nature's list show?",
+   "a": [
+    "Ten people who shaped science this year",
+    "The ten fastest runners in the world"
+   ],
+   "c": 0,
+   "right": "Right! The journal Nature picks ten people who shaped science each year.",
+   "wrong": "Not quite. The journal Nature picks ten people who shaped science each year."
+  },
+  "g-neanderthal-workshop": {
+   "type": "check",
+   "q": "What did Neanderthals make at this place?",
+   "a": [
+    "Stone tools",
+    "Clay pots"
+   ],
+   "c": 0,
+   "right": "Right! Neanderthals made stone tools here by chipping flint.",
+   "wrong": "Not quite. Neanderthals made stone tools here by chipping flint."
+  },
+  "g-heather-knight": {
+   "type": "check",
+   "q": "What did Heather Knight do in 2017?",
+   "a": [
+    "Led England to win the Women's World Cup",
+    "Won a swimming race"
+   ],
+   "c": 0,
+   "right": "Right! In 2017, she led England to win the Women's World Cup.",
+   "wrong": "Not quite. In 2017, she led England to win the Women's World Cup."
+  }
+ },
+ "deep": {
+  "in-storm-maldives": {
+   "ctx": "On the morning of 8 December, IMD placed the system about 730 km south-east of Kanniyakumari in Tamil Nadu, moving west-southwest. Maldivian reports say it is expected to cross the Maldives between 10 and 12 December. The Maldives National Disaster Management Authority has held a coordination meeting with emergency and response agencies, and people are getting sandbags ready.",
+   "ask": "Should fishing families always stay on shore when a storm is forecast, even if it may turn away, or should they decide for themselves? What are the costs and benefits of each choice?",
+   "jobs": [
+    "Meteorologist",
+    "Disaster management officer",
+    "Satellite data analyst"
+   ]
+  },
+  "in-simranpreet-silver": {
+   "ctx": "In qualification for the 25m pistol final in Rome, Esha Singh placed fourth and Simranpreet sixth, and both went through to the final. Later, in the final, Esha finished sixth after a shoot-off, a tie-break round, with Simranpreet when both had 20 hits. Simranpreet went on to take silver.",
+   "ask": "Should big awards like 'shooter of the year' be chosen by experts, by a public vote, or by both? What does each way of choosing do well?",
+   "jobs": [
+    "Sports coach",
+    "Sports psychologist",
+    "Sports journalist"
+   ]
+  },
+  "in-rbi-ai-agents": {
+   "ctx": "An AI agent can plan and carry out tasks with several steps for a user, across apps or the web. The Deputy Governor drew a line between letting an AI analyse spending and letting it make payments or transfers. The RBI has not announced a new rule: the speech set out what it expects of banks.",
+   "ask": "Should AI agents be allowed to make small payments for people on their own, or should a person always approve each one? What are the benefits and drawbacks of each?",
+   "jobs": [
+    "Banking regulator",
+    "AI engineer",
+    "Cybersecurity analyst"
+   ]
+  },
+  "g-blue-origin-funding": {
+   "ctx": "Blue Origin calls this a Series A round, its first round of money from outside investors. Other investors include Goldman Sachs Asset and Wealth Management and JPMorganChase's Strategic Investment Group. In May, an explosion during a test damaged the company's launch pad in Florida.",
+   "ask": "Is it better for a company doing big projects like rockets to be paid for by one rich owner or by many investors? What could each way change about how the company is run?",
+   "jobs": [
+    "Aerospace engineer",
+    "Investment analyst",
+    "Satellite engineer"
+   ]
+  },
+  "g-natures-10": {
+   "ctx": "Nature's 10 is a list the journal Nature publishes each year of people who shaped science. Besides the scientists in this story, the 2026 list includes Marie-Roseline Bélizaire of the World Health Organization, who led a health response in central Africa, and neuroscientist Mohammed Khallaf. It also includes Brian Wolpin, a cancer doctor honoured for work on a medicine.",
+   "ask": "Science is usually done by many people working together. Does a list that honours a few people inspire others to take up science, or does it risk overlooking the many team members behind each discovery?",
+   "jobs": [
+    "Glaciologist",
+    "Planetary geologist",
+    "Particle physicist"
+   ]
+  },
+  "g-neanderthal-workshop": {
+   "ctx": "Neanderthals used the Ruyaulcourt site in northern France at different times between about 250,000 and 80,000 years ago, and the finds are spread across nine layers of earth. The excavation was carried out by Inrap, France's National Institute of Preventive Archaeological Research. Because the waste chips from a few two-sided tools, called bifaces, were not found there, archaeologists think those tools were made elsewhere and brought in.",
+   "ask": "Stone tools can show where and how Neanderthals worked. How much can tools like these really tell us about how Neanderthals thought and planned, and what else would scientists need to know to be sure?",
+   "jobs": [
+    "Archaeologist",
+    "Geologist",
+    "Museum curator"
+   ]
+  },
+  "g-heather-knight": {
+   "ctx": "Knight was England captain for nine years, starting in 2016. In Australia's Women's Big Bash League she played for the Hobart Hurricanes and the Sydney Thunder. At her last match on 28 November she was given a guard of honour, when players line up and clap a player onto or off the field.",
+   "ask": "Knight left international cricket months before she stopped playing for her club team. Should top players step away from the national team while still playing well, to make room for younger players, or keep playing as long as they can help the team win?",
+   "jobs": [
+    "Cricket coach",
+    "Sports commentator",
+    "Sports physiotherapist"
+   ]
+  }
+ },
+ "bigStory": {
+  "week": "2026-12-07",
+  "story": "in-gukesh-game11",
+  "cat": "sports",
+  "t": "Can the champion catch up in the world chess match?",
+  "sub": "India's D Gukesh won Game 11 in Geneva, and Javokhir Sindarov leads 6-5 with up to three games left",
+  "x": {
+   "why": "The world chess match in Geneva is near its end. India's D Gukesh is behind, but he has just won a game. At most three games are left."
+  },
+  "o": {
+   "why": "The World Chess Championship is close to its end. Defending champion D Gukesh of India trails challenger Javokhir Sindarov of Uzbekistan 6-5, with up to three games left. Tie-breaks are planned for 12 December if the score reaches 7-7."
+  },
+  "facts": [
+   [
+    "6-5",
+    "the score after 11 games, with Sindarov ahead"
+   ],
+   [
+    "14",
+    "games in the match, at most"
+   ],
+   [
+    "7.5",
+    "points needed to win the title"
+   ],
+   [
+    "68",
+    "moves in Game 11"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-07",
+    "h": "The match so far",
+    "o": "The World Chess Championship 2026 is being played at the Fondation Martin Bodmer in Cologny, Geneva. D Gukesh of India is the defending champion. Javokhir Sindarov of Uzbekistan is the challenger, the player trying to take the title. The match has up to 14 games, and the first player to reach 7.5 points wins. Sindarov won Games 5 and 6, so he was in the lead when Game 11 began on Monday 7 December.",
+    "x": "Two players are playing for the world chess title in Geneva. D Gukesh of India is the champion. Javokhir Sindarov of Uzbekistan wants to take the title. The match has up to 14 games. Sindarov won Games 5 and 6, so he was ahead."
+   },
+   {
+    "d": "2026-12-08",
+    "h": "The comeback game",
+    "o": "Game 11 was played on Monday 7 December. Gukesh had the black pieces and won, his first win of the match. The game was decided in a rook endgame, and an endgame is the last stage of a chess game. Sindarov resigned after 68 moves. To resign is to accept defeat. Sindarov now leads 6-5 with up to three games left. Game 12 is this evening, Tuesday 8 December, and Gukesh has the white pieces.",
+    "x": "Gukesh won Game 11 on Monday. He played with the black pieces. It was his first win of the match. Sindarov stopped the game and accepted the loss after 68 moves. Sindarov is still ahead, 6-5. Up to three games are left. Game 12 is this evening."
+   },
+   {
+    "d": "2026-12-09",
+    "h": "After Game 12",
+    "lock": "Wednesday: what happened in Game 12, and how chess players rest and get ready for the next game."
+   },
+   {
+    "d": "2026-12-10",
+    "h": "Under pressure",
+    "lock": "Thursday: looking ahead to Game 13, if the match is still going, and how players stay calm when every game counts."
+   },
+   {
+    "d": "2026-12-11",
+    "h": "The last game?",
+    "lock": "Friday: Game 14 on 11 December, if it is needed, and the tie-breaks planned for 12 December if the score is 7-7."
+   }
+  ],
+  "words": [
+   "chess-championship",
+   "challenger",
+   "resign",
+   "endgame"
+  ],
+  "poll": {
+   "q": "What helps you most when you are behind in a game?",
+   "a": [
+    [
+     "Staying calm",
+     "A calm mind can make it easier to think."
+    ],
+    [
+     "One step at a time",
+     "You can think about the next move, not the whole score."
+    ],
+    [
+     "Trying a new idea",
+     "A fresh plan can change how a game feels."
+    ],
+    [
+     "Remembering it is a game",
+     "Win or lose, you can still enjoy playing."
+    ]
+   ]
+  },
+  "talk": "Think of a time you were behind in a game or a contest. What did you do next, and what would you tell a friend in the same spot?"
+ },
+ "puzzles": {
+  "week": "2026-12-07",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      2,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      2
+     ]
+    ],
+    "s": [
+     [
+      2,
+      3,
+      4,
+      1
+     ],
+     [
+      1,
+      4,
+      2,
+      3
+     ],
+     [
+      3,
+      2,
+      1,
+      4
+     ],
+     [
+      4,
+      1,
+      3,
+      2
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      4,
+      1,
+      0,
+      3,
+      6,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      4,
+      2,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      5,
+      4,
+      6
+     ],
+     [
+      0,
+      3,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      6,
+      5,
+      0
+     ]
+    ],
+    "s": [
+     [
+      4,
+      1,
+      2,
+      3,
+      6,
+      5
+     ],
+     [
+      3,
+      5,
+      6,
+      1,
+      2,
+      4
+     ],
+     [
+      5,
+      6,
+      4,
+      2,
+      3,
+      1
+     ],
+     [
+      1,
+      2,
+      3,
+      5,
+      4,
+      6
+     ],
+     [
+      6,
+      3,
+      5,
+      4,
+      1,
+      2
+     ],
+     [
+      2,
+      4,
+      1,
+      6,
+      5,
+      3
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      0,
+      7,
+      1,
+      5,
+      4,
+      9,
+      6,
+      2
+     ],
+     [
+      6,
+      0,
+      4,
+      8,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      7,
+      2,
+      9
+     ],
+     [
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     [
+      7,
+      8,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      9,
+      0,
+      0,
+      0,
+      4,
+      0,
+      5,
+      8,
+      7
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      3,
+      6
+     ],
+     [
+      0,
+      0,
+      6,
+      0,
+      0,
+      5,
+      0,
+      0,
+      4
+     ]
+    ],
+    "s": [
+     [
+      5,
+      2,
+      1,
+      9,
+      3,
+      6,
+      4,
+      7,
+      8
+     ],
+     [
+      8,
+      3,
+      7,
+      1,
+      5,
+      4,
+      9,
+      6,
+      2
+     ],
+     [
+      6,
+      9,
+      4,
+      8,
+      7,
+      2,
+      3,
+      1,
+      5
+     ],
+     [
+      1,
+      4,
+      3,
+      5,
+      6,
+      8,
+      7,
+      2,
+      9
+     ],
+     [
+      2,
+      6,
+      9,
+      4,
+      1,
+      7,
+      8,
+      5,
+      3
+     ],
+     [
+      7,
+      8,
+      5,
+      3,
+      2,
+      9,
+      6,
+      4,
+      1
+     ],
+     [
+      9,
+      1,
+      2,
+      6,
+      4,
+      3,
+      5,
+      8,
+      7
+     ],
+     [
+      4,
+      5,
+      8,
+      7,
+      9,
+      1,
+      2,
+      3,
+      6
+     ],
+     [
+      3,
+      7,
+      6,
+      2,
+      8,
+      5,
+      1,
+      9,
+      4
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "TELESCOPE",
+     "NASA's new one in space has shown its first seven pictures"
+    ],
+    [
+     "CHESS",
+     "The game D Gukesh is playing for the world title in Geneva"
+    ],
+    [
+     "WATER",
+     "A big United Nations meeting in Abu Dhabi is about this"
+    ],
+    [
+     "FOSSIL",
+     "The remains of a plant or animal from long ago, kept in rock"
+    ],
+    [
+     "GOLD",
+     "Indian wrestlers won all 30 senior medals of this kind"
+    ]
+   ],
+   "o": [
+    [
+     "ASTEROID",
+     "A rocky body that orbits the Sun"
+    ],
+    [
+     "GENEVA",
+     "The city in Switzerland where the World Chess Championship is being played"
+    ],
+    [
+     "SATELLITE",
+     "Eutelsat launched 32 of these for its OneWeb constellation"
+    ],
+    [
+     "SPECIES",
+     "A kind of living thing; a study found more than one among Velociraptor fossils"
+    ],
+    [
+     "SANITATION",
+     "Keeping places clean and healthy by removing waste safely"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-07",
+  "t": "Be a water detective",
+  "why": "This week's news includes a United Nations meeting in Abu Dhabi about clean water and sanitation for all. Water is part of your day too, and finding out how it reaches you and where it goes is real reporting.",
+  "tips": [
+   "For one day, list every way water is used at your home or school. Count the uses and see which one surprises you most.",
+   "Ask a grown-up where the tap water comes from and where it goes afterwards. Ask at home or school only, and never go near rivers, ponds, tanks or wells on your own.",
+   "Find one way your family or class already saves water. Check it with a second person, and leave names and addresses out of your report."
+  ],
+  "sample": []
+ },
+ "today": {
+  "days": [
+   {
+    "name": "SAARC Charter Day",
+    "what": "SAARC Charter Day is observed every year on 8 December. It marks the day the SAARC Charter was adopted at the first summit of a group called SAARC, held in Dhaka, Bangladesh, in December 1985. Seven South Asian countries founded the group: Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sri Lanka. It has eight members today because Afghanistan joined later."
+   }
+  ],
+  "born": [
+   {
+    "name": "Diego Rivera",
+    "year": 1886,
+    "what": "A painter born in Mexico. He is known for his murals, which are paintings made on walls."
+   },
+   {
+    "name": "Jean Sibelius",
+    "year": 1865,
+    "what": "A composer from Finland. A composer is a person who writes music."
+   },
+   {
+    "name": "E. C. Segar",
+    "year": 1894,
+    "what": "An American cartoonist who created the cartoon sailor Popeye."
+   }
+  ]
+ },
+ "learn": {
+  "subject": "Science",
+  "cat": "science",
+  "link": "From the Velociraptor story: fossils that long shared one name are more than one species",
+  "x": {
+   "t": "What is a fossil?",
+   "b": [
+    "A fossil is a trace, a print or the remains of a plant or animal. It comes from a past age. It is kept in earth or rock.",
+    "The word fossil comes from Latin. The Latin word fossilis means dug up. It comes from fodere, which means to dig.",
+    "Scientists compare fossils to tell species, or kinds, apart. A new study did this with Velociraptor fossils from the Gobi Desert. It used numbers to compare features of the bones. It found more than one species."
+   ],
+   "remember": "A fossil is a trace or the remains of a plant or animal from a past age, kept in earth or rock.",
+   "q": "What does the Latin word fodere mean?",
+   "a": [
+    "To fly",
+    "To dig",
+    "To sleep"
+   ],
+   "c": 1
+  },
+  "o": {
+   "t": "What is a fossil, and how do scientists tell species apart?",
+   "b": [
+    "A fossil is a trace, a print or the remains of a plant or animal of a past age, preserved in earth or rock. The word comes from the Latin fossilis, meaning dug up or obtained by digging. That word comes from fodere, to dig.",
+    "Naming fossils means deciding which ones belong to the same species, or kind of living thing. In the new Velociraptor study, scientists used a statistical method, meaning one built on numbers. It draws the boundaries between species from features of the bones.",
+    "The team's work began with a study of alligators living today. Used on fossils from the Gobi Desert that had long been given one name, Velociraptor mongoliensis, it found more than one species. So a new study of the same fossils can change an old answer."
+   ],
+   "remember": "A fossil is a trace or the remains of a plant or animal of a past age, preserved in earth or rock. Scientists compare features of fossil bones to decide which belong to the same species.",
+   "q": "Which living animals did the team's work begin with?",
+   "a": [
+    "Camels",
+    "Eagles",
+    "Alligators"
+   ],
+   "c": 2
+  }
+ },
+ "backThen": {
+  "y": 2010,
+  "t": "A company's spacecraft flies to orbit and comes back safely",
+  "o": "On 8 December 2010, a company called SpaceX launched its Dragon capsule on a Falcon 9 rocket from Cape Canaveral in Florida. Later the same day, Dragon splashed down in the Pacific Ocean. It was the first time a company, not a government, had launched a spacecraft into orbit and brought it back safely. It was a demonstration flight for a NASA programme, meant to lead to cargo flights to the International Space Station.",
+  "x": "On this day in 2010, a company called SpaceX launched a spacecraft named Dragon. It rode on a rocket from Florida. The same day, it splashed down in the Pacific Ocean. It was the first time a company flew a spacecraft to orbit and back safely.",
+  "why": "It showed that companies, not only governments, can fly spacecraft to orbit and bring them back."
+ },
+ "hiddenWords": [
+  {
+   "k": "telescope",
+   "o": "Telescope comes from the Greek word teleskopos, which means far-seeing. The last part, skopos, means watcher."
+  },
+  {
+   "k": "fossil",
+   "o": "Fossil comes from the Latin word fossilis, which means dug up. It comes from fodere, which means to dig."
+  },
+  {
+   "k": "cyclone",
+   "o": "Henry Piddington, a British expert on weather, first used the word cyclone for storms in the 1840s. He took it from Greek words to do with circles and wheels, because the winds of a cyclone turn around a centre."
+  }
+ ]
+}

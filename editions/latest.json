@@ -1,917 +1,600 @@
 {
  "schema": 1,
  "date": "2026-12-10",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-gukesh-game13",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "♟️",
-   "date": "2026-12-10",
-   "kind": "calendar",
-   "when": "Today, 10 December",
-   "x": {
-    "t": "Gukesh has to win a big chess game today",
-    "b": [
-     "India's D Gukesh plays a big chess game today. It is Game 13 of the [[chess-championship|World Chess Championship]]. It is due to start at 7:30 pm in India.",
-     "Javokhir Sindarov leads 7-5. He needs only a [[draw|draw]] to win the title. A draw is a game nobody wins.",
-     "So Gukesh has to win today. He would have to win again on Friday too."
-    ]
-   },
-   "o": {
-    "t": "Game 13 today: Gukesh must win, Sindarov needs only a draw",
-    "b": [
-     "Game 13 of the [[chess-championship|World Chess Championship]] is due to be played on Thursday 10 December in Cologny, near Geneva, Switzerland. It is due to start at 3 pm there, which is 7:30 pm in India. India's D Gukesh, the world champion, has the black pieces. Javokhir Sindarov has the white pieces.",
-     "Sindarov leads 7-5 after 12 games. The first player to reach 7.5 points wins the match. Sindarov is half a point short of that, and a [[draw|draw]], a game nobody wins, would give him the half point. So Gukesh has to win Game 13 to keep the match going.",
-     "If Gukesh wins, Game 14 is due on Friday 11 December, and he would have to win that as well to make the score 7-7. Level scores would lead to [[tie-break|tie-breaks]], an extra stage used to pick a winner, on Saturday 12 December."
-    ]
-   },
-   "think": "Gukesh has to win when a draw is not enough. How do you stay calm and do your best when a lot depends on one game or one test?",
-   "quiz": {
-    "q": "What is due to happen if the score reaches 7-7 after Game 14?",
-    "a": [
-     "Sindarov wins the title straight away",
-     "The players share the title",
-     "Tie-breaks are played on Saturday 12 December",
-     "The whole match starts again"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "FIDE, 8 Dec",
-     "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
-    ],
-    [
-     "World Chess, 2026",
-     "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
-    ],
-    [
-     "ChessBase, Dec 2026",
-     "https://en.chessbase.com/post/world-championship-2026-9"
-    ],
-    [
-     "Chess.com, Dec 2026",
-     "https://chess.com/news/view/2026-fide-world-chess-championship-game-10-1"
-    ]
-   ],
-   "where": {
-    "n": "Geneva, Switzerland",
-    "lat": 46.2,
-    "lon": 6.2
-   }
-  },
-  {
    "id": "g-cyclone-kaani",
    "scope": "global",
    "cat": "planet",
    "emoji": "🌀",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "kind": "news",
    "x": {
-    "t": "Maldives schools pause as people get ready for storm Kaani",
+    "t": "Maldives works together to stay safe from storm Kaani",
     "b": [
-     "People in the [[maldives|Maldives]] are getting ready for a storm called Kaani.",
-     "Schools will stop classes from Thursday to Saturday. People are asked not to travel by sea.",
-     "Kaani is a [[cyclone|cyclone]], a big spinning storm. Weather scientists expect it to cross the Maldives on Friday. On Wednesday, India's weather office had no heavy rain warning for India."
+     "The leader of the [[maldives|Maldives]] called storm Kaani a national disaster. This helps the country protect people and homes.",
+     "The army is leading the work. Sea travel was stopped. Fishing boats must not go out to sea.",
+     "Kaani is a [[cyclone|cyclone]], a big spinning storm. It should pass on Friday. After that, it is expected to get weaker."
     ]
    },
    "o": {
-    "t": "Cyclone Kaani grows stronger as the Maldives gets ready",
+    "t": "Maldives declares Cyclone Kaani a national disaster",
     "b": [
-     "People across the [[maldives|Maldives]] are getting ready for Cyclone Kaani. Schools will stop classes from Thursday 10 to Saturday 12 December. People have been asked to avoid travelling by sea.",
-     "Kaani is a [[cyclone|cyclone]], a large spinning storm. On Wednesday 9 December it grew into a severe cyclonic storm, a stronger level. [[forecast|Forecasters]] expect it to cross the [[atoll|atolls]] of the Maldives on Friday 11 December, with winds of 110 to 120 km an hour. Its expected path has moved slightly south.",
-     "As of Wednesday, India's weather department, the [[imd|IMD]], had issued no heavy rain warning for India. It advised fishermen to stay out of nearby seas. Officials have placed the Maldives on alert."
+     "On Thursday 10 December, President Mohamed Muizzu declared [[cyclone|Cyclone]] Kaani a national disaster in the [[maldives|Maldives]]. He used a law called the Disaster Management Act. The government said the step will help protect lives, homes and property.",
+     "The Maldives National Defence Force, the country's military, is leading the response. The Maldives authorities stopped sea travel from 5 pm Thursday to 5 pm Friday. Fishermen were told not to go to sea, and water sports were halted.",
+     "[[forecast|Forecasters]] expect Kaani to cross the Maldives between Friday morning and noon as a severe cyclonic storm, with winds of 110 to 120 km an hour and stronger gusts. India's weather office, the [[imd|IMD]], is tracking the storm. Kaani is expected to get weaker after it passes, and the weather should improve from Saturday."
     ]
    },
-   "local": {
-    "IN": "India's weather department had issued no heavy rain warning for India as of Wednesday 9 December, but it advised fishermen to stay out of the seas off south Tamil Nadu, south Kerala and Lakshadweep."
-   },
-   "think": "Schools in the Maldives are stopping classes before the storm arrives. Why do you think it helps to act before a storm, not during it?",
+   "think": "When a big storm is coming, why might it help for everyone to follow one plan led by one team?",
    "quiz": {
-    "q": "What will schools in the Maldives do from Thursday 10 to Saturday 12 December?",
+    "q": "Who is leading the response to Cyclone Kaani in the Maldives?",
     "a": [
-     "Hold a sports week",
-     "Start a new school year",
-     "Stop classes",
-     "Move to another island"
+     "India's weather office",
+     "The Maldives National Defence Force",
+     "A group of tourists",
+     "The schools"
     ],
-    "c": 2
+    "c": 1
    },
    "src": [
     [
-     "The Edition, 9 Dec",
-     "https://edition.mv/news/56453?ref=article-more-on"
+     "Atoll Times, 10 Dec",
+     "https://atolltimes.mv/post/news/17938"
     ],
     [
-     "MV+, 9 Dec",
-     "https://www.plus.mv/english/education-ministry-suspends-school-classes-nationwide-until-saturday-as-cyclone-kaani-intensifies/"
+     "Maldives Independent, 10 Dec",
+     "https://maldivesindependent.com/environment/cyclone-kaani-what-to-expect-on-friday-and-how-to-prepare-545b"
     ],
     [
-     "The Edition (photo report), 9 Dec",
-     "https://edition.mv/news/56454?ref=article-more-on"
+     "Asianet Newsable, 10 Dec",
+     "https://newsable.asianetnews.com/india/cyclone-kaani-update-imd-warns-of-130-kmph-winds-maldives-landfall-december-11-articleshow-g4gm70t"
     ],
     [
-     "ETV Bharat, 9 Dec",
-     "https://www.etvbharat.com/en/bharat/cyclone-kaani-likely-to-cross-maldives-on-december-11-no-heavy-rain-warning-for-india-enn26120901153"
-    ],
-    [
-     "The Week, 9 Dec",
-     "https://www.theweek.in/news/india/2026/12/09/imd-weather-alert-cyclonic-storm-kaani-gathers-strength-expected-to-cross-maldives.html"
+     "DD News, 10 Dec",
+     "https://ddnews.gov.in/en/cyclone-kaani-has-begun-affecting-the-maldives-with-the-island-nation-on-yellow-alert-and-authorities-stepping-up-safety-measures/"
     ]
    ],
    "where": {
     "n": "Maldives",
-    "lat": 3.2,
-    "lon": 73.2
+    "lat": 4.2,
+    "lon": 73.5
    }
   },
   {
-   "id": "in-iaf-woman-commander",
-   "scope": "IN",
-   "cat": "civics",
-   "emoji": "🚁",
-   "date": "2026-12-07",
+   "id": "g-aus-u16-one-year",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "📱",
+   "date": "2026-12-10",
    "kind": "news",
    "x": {
-    "t": "A woman pilot now leads an Air Force flying unit",
+    "t": "Australia's teen social media rule turns one year old",
     "b": [
-     "Khushboo Gupta flies [[helicopter|helicopters]] for the [[indian-air-force|Indian Air Force]]. Her rank is [[wing-commander|Wing Commander]].",
-     "Now she is the leader of a helicopter unit. She is the first woman to lead a working flying unit in the Air Force.",
-     "She has flown for more than 4,200 hours. She is also trained to teach other pilots."
+     "One year ago today, Australia made a new rule about [[social-media|social media]]. App companies must try to stop children under 16 having accounts.",
+     "Children and parents do not get in trouble. The rule is for the companies. TikTok got the first [[fine|fine]], for not handing over papers, officials say.",
+     "Fewer children now have accounts. But most still use the apps. People disagree about how much it helps."
     ]
    },
    "o": {
-    "t": "Khushboo Gupta is first woman to command an IAF flying unit",
+    "t": "Australia's under-16 social media rule turns one, with mixed results",
     "b": [
-     "[[wing-commander|Wing Commander]] Khushboo Gupta has become the first woman officer to command an operational flying unit of the [[indian-air-force|Indian Air Force]] (IAF). The news was reported on 7 December. She is now [[commanding-officer|Commanding Officer]], which means leader, of a helicopter unit. An operational unit is one that is working and ready for its duties.",
-     "She became an officer in the IAF's helicopter branch in June 2007. She has more than 4,200 [[flying-hours|flying hours]], which is the time a pilot has spent in the air. She is also a Qualified Flying Instructor, which means she is trained to teach other pilots.",
-     "She is not the first woman to command any IAF unit. In March 2023, Group Captain Shaliza Dhami took charge of a missile squadron, another kind of unit. An official statement said Wing Commander Gupta's appointment reflects merit and dedication, and a commitment to giving women officers equal opportunities."
+     "On 10 December 2025, Australia began the world's first rule keeping under-16s off [[social-media|social media]] accounts. Platforms including Instagram, YouTube, TikTok and Snapchat must take \"reasonable steps\" to stop under-16s having accounts. Children and parents face no penalty: the legal duty is on the companies.",
+     "TikTok received the first penalty under the age rules: a [[fine|fine]] of 364,000 Australian dollars for not handing over documents that the [[esafety|eSafety Commissioner]], Australia's online safety [[regulator|regulator]], asked for, the regulator says. eSafety found the share of under-16s with an account fell from 49% to 42% in six months. But more than four in five 10 to 15 year olds still used restricted social media.",
+     "Supporters, including the government, point to surveys showing fewer reports of harms such as [[cyberbullying|cyberbullying]]. Critics and researchers say results are mixed and that fewer accounts do not by themselves mean children are safer. Next, the UK plans a similar rule from May 2027."
     ]
    },
-   "think": "Khushboo Gupta flew for many years before she became the leader of a unit. What would you like to become very good at, and how could you practise?",
+   "think": "If you were checking whether a new rule really works, what would you measure, and why?",
    "quiz": {
-    "q": "What is Wing Commander Khushboo Gupta the first woman in the IAF to do?",
+    "q": "Under Australia's rule, who has the legal duty to stop under-16s having accounts?",
     "a": [
-     "Become an officer in the IAF",
-     "Train as a helicopter pilot",
-     "Command an operational flying unit",
-     "Take charge of a missile squadron"
+     "Children",
+     "Parents",
+     "The social media companies",
+     "Teachers"
     ],
     "c": 2
    },
    "src": [
     [
-     "News On AIR, 7 Dec",
-     "https://newsonair.gov.in/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/"
+     "Reuters via WTAQ, 10 Dec",
+     "https://wtaq.com/2026/12/09/australia-marks-first-year-of-world-first-teen-social-media-ban-with-mixed-results/"
     ],
     [
-     "India Blooms, 8 Dec",
-     "https://www.indiablooms.com/news/iaf-makes-history-wing-commander-khushboo-gupta-becomes-first-woman-to-command-operational-flying-unit/details"
+     "AAP via SBS News, 10 Dec",
+     "https://www.sbs.com.au/news/article/social-media-ban-one-year/v4342dioq"
     ],
     [
-     "India Sentinels, 7 Dec",
-     "https://www.indiasentinels.com/air-force/who-is-wing-commander-khushboo-gupta-first-woman-to-command-an-indian-air-force-flying-unit-7740"
-    ]
-   ]
-  },
-  {
-   "id": "g-chandra-black-holes",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌌",
-   "date": "2026-12-09",
-   "kind": "news",
-   "x": {
-    "t": "NASA telescope confirms two giant black holes",
-    "b": [
-     "NASA's Chandra telescope looked very far into space. Scientists are now sure two giant [[black-hole|black holes]] are there.",
-     "A black hole pulls so hard that even light cannot get out. A [[galaxy|galaxy]], a huge group of stars, sits in between. It bends light from there, like a magnifying glass.",
-     "Scientists saw a clue in 2021. They looked again to be sure. NASA shared the news on 9 December."
-    ]
-   },
-   "o": {
-    "t": "NASA telescope confirms two giant black holes close together",
-    "b": [
-     "NASA announced on 9 December that its Chandra X-ray Observatory has confirmed two giant [[black-hole|black holes]] in a distant system called MG B2016+112. A black hole is a place in space where gravity is so strong that not even light can escape. NASA says the two appear to be about 570 [[light-year|light-years]] apart. A light-year is the distance light travels in one year.",
-     "The light from the system left when the universe was about 2 billion years old. A [[galaxy|galaxy]] lying in between bends and magnifies that light, like a magnifying glass. Scientists call this [[gravitational-lensing|gravitational lensing]].",
-     "In 2021, Dan Schwartz's team used Chandra and found signs of two objects there, but could not be sure the second was a black hole. Newer Chandra data now show that it is. NASA says the two may take about 2 billion years to join into one."
-    ]
-   },
-   "think": "Scientists went back to a puzzle from 2021 to make sure of the answer. When have you checked something a second time, and what did you find?",
-   "quiz": {
-    "q": "About how far apart do the two black holes appear to be?",
-    "a": [
-     "About 57 light-years",
-     "About 570 light-years",
-     "About 2,021 light-years",
-     "About 2 billion light-years"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "NASA, 9 Dec",
-     "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
-    ],
-    [
-     "Center for Astrophysics | Harvard & Smithsonian, 9 Dec",
-     "https://www.cfa.harvard.edu/news/nasas-chandra-confirms-record-breaking-black-hole-pair"
-    ],
-    [
-     "SpaceAndSky, 9 Dec",
-     "https://spaceandsky.com/chandra-record-close-black-hole-pair-mg-b2016-112/"
-    ],
-    [
-     "CASRAI News, 9 Dec",
-     "https://casrai.org/news/chandra-record-black-hole-pair-mg-b2016-112-2026"
-    ]
-   ]
-  },
-  {
-   "id": "g-human-rights-day",
-   "scope": "global",
-   "cat": "civics",
-   "emoji": "🤝",
-   "date": "2026-12-10",
-   "kind": "calendar",
-   "when": "Today, 10 December",
-   "x": {
-    "t": "Today is Human Rights Day",
-    "b": [
-     "Today, 10 December, is [[human-rights|Human Rights]] Day. It is marked around the world every year.",
-     "On this day in 1948, countries agreed on a big promise in Paris. It is called the Universal [[declaration|Declaration]] of Human Rights.",
-     "It sets out rights for every person, everywhere. It has 30 parts, called articles."
-    ]
-   },
-   "o": {
-    "t": "Human Rights Day marks a promise the world made in 1948",
-    "b": [
-     "Today, Thursday 10 December, is [[human-rights|Human Rights]] Day. It is observed around the world every year on this date. It marks the anniversary of the Universal [[declaration|Declaration]] of Human Rights, a document that sets out rights for every person, everywhere.",
-     "The [[united-nations|United Nations]] [[general-assembly|General Assembly]] proclaimed, or formally announced, the Declaration in Paris on 10 December 1948. It has 30 articles, or sections. Eleanor Roosevelt led the committee that wrote it. No country voted against it, and eight chose not to vote either way.",
-     "The General Assembly set up Human Rights Day in 1950. The UN says the Declaration is the most translated document in the world. Today, the day is being marked around the world once again."
-    ]
-   },
-   "think": "What does it mean to treat everyone fairly at school or at home? Can you think of one example from this week?",
-   "quiz": {
-    "q": "How many articles does the Universal Declaration of Human Rights have?",
-    "a": [
-     "10",
-     "30",
-     "50",
-     "100"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "United Nations, Human Rights Day",
-     "https://www.un.org/en/observances/human-rights-day"
-    ],
-    [
-     "Britannica, Human Rights Day",
-     "https://www.britannica.com/topic/Human-Rights-Day"
-    ],
-    [
-     "United Nations, History of the Declaration",
-     "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
-    ],
-    [
-     "Britannica, Universal Declaration of Human Rights",
-     "https://britannica.com/summary/Universal-Declaration-of-Human-Rights"
-    ],
-    [
-     "timeanddate.com, Human Rights Day",
-     "https://www.timeanddate.com/holidays/un/human-rights-day"
-    ]
-   ]
-  },
-  {
-   "id": "g-betis-toy-rain",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🧸",
-   "date": "2026-12-09",
-   "kind": "news",
-   "x": {
-    "t": "Football fans make it rain soft toys for charity",
-    "b": [
-     "Fans of Real Betis did something kind at a football match in Seville, Spain. At [[half-time|half-time]], they threw soft toys onto the pitch.",
-     "The toys are collected and given to [[charity|charities]]. It is a [[tradition|tradition]] before Christmas. Betis fans have done it since 2018.",
-     "The match was against Como. It ended 0-0."
-    ]
-   },
-   "o": {
-    "t": "Betis fans throw soft toys onto the pitch for charity",
-    "b": [
-     "On Wednesday 9 December, Real Betis played Como in Seville, Spain, in the [[champions-league|Champions League]], a football competition for clubs from across Europe. The match ended 0-0. But at [[half-time|half-time]], the break in the middle of a match, something else landed on the pitch: soft toys thrown by Betis fans.",
-     "This is a [[tradition|tradition]], which means something people do again and again over the years. Betis fans have done it since 2018, at a match just before Christmas.",
-     "The toys are not left on the grass. They are collected and given to [[charity|charities]], which are groups that help people in need. So a night with no goals still ended with plenty of gifts to share."
-    ]
-   },
-   "think": "Betis fans turn a football match into a way of giving. What could your class, team or family do together to help others?",
-   "quiz": {
-    "q": "What happens to the soft toys that Betis fans throw onto the pitch?",
-    "a": [
-     "The players take them home",
-     "They are collected and given to charities",
-     "They are thrown back to the fans",
-     "They are left on the pitch until the match ends"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Football Italia, 9 Dec",
-     "https://football-italia.net/ucl-real-betis-0-0-como-fabregas-rides-luck/"
-    ],
-    [
-     "NewsBeep, 9 Dec",
-     "https://www.newsbeep.com/us/944732/"
-    ],
-    [
-     "Yahoo Sports, 9 Dec",
-     "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html"
-    ],
-    [
-     "AFP via theScore, 9 Dec",
-     "https://www.thescore.com/news/3679897/uefa-champions-league-results-collated"
-    ],
-    [
-     "CBS Sports, 9 Dec",
-     "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/"
+     "Open Magazine, 10 Dec",
+     "https://openthemagazine.com/world/a-year-after-australia-banned-social-media-accounts-for-under-16s-are-children-safer"
     ]
    ],
    "where": {
-    "n": "Seville, Spain",
-    "lat": 37.4,
-    "lon": -6.0
+    "n": "Australia",
+    "lat": -25.3,
+    "lon": 133.8
    }
   },
   {
-   "id": "g-canva-cora",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🎨",
-   "date": "2026-12-08",
+   "id": "in-modi-four-nation-tour",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "✈️",
+   "date": "2026-12-10",
    "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
    "x": {
-    "t": "A design company swaps many AI helpers for one",
+    "t": "India's Prime Minister sets off to visit four countries",
     "b": [
-     "Canva is a design company. On 8 December it showed a new [[ai|AI]] helper called Cora. AI means computer programs that can learn.",
-     "A person tells Cora what they want. Cora can then make a slideshow or a website. People can still change every part themselves.",
-     "Before, Canva used more than twelve AI helpers. Now there is one. Canva says Cora [[running-cost|costs much less to run]]."
+     "India's Prime Minister, Narendra Modi, set off on a long trip on Thursday. He will visit four countries in eight days.",
+     "His first stop is the [[czech-republic|Czech Republic]]. No Indian Prime Minister has visited it before.",
+     "Then he will go to Canada, the United States and Belgium. In the United States, he will join a meeting of the [[g20|G20]], a group of big countries."
     ]
    },
    "o": {
-    "t": "Canva swaps many AI helpers for one called Cora",
+    "t": "PM Modi begins an eight-day, four-nation tour",
     "b": [
-     "On Tuesday 8 December, the design company Canva introduced Cora, a new [[ai-agent|AI agent]]. An AI agent is a computer program that uses [[ai|artificial intelligence]] to carry out tasks for a person. Cora can make presentations, websites and [[spreadsheet|spreadsheets]] from a description. Every part of a design can still be changed afterwards.",
-     "Cora takes the place of more than a dozen separate AI agents that Canva used before. Canva launched that earlier AI in April. Its use grew very fast and the [[running-cost|running costs]] became too high, so Canva paused its release to more users. Canva spent about eight months building Cora.",
-     "Canva says Cora costs more than 90% less to run than the AI it launched in April. Canva says more than 80 million people have used its AI features. Cora began reaching users on 8 December and is due to reach more users over the coming weeks."
+     "Prime Minister Narendra Modi set off on Thursday 10 December on an eight-day tour of four countries: the [[czech-republic|Czech Republic]], Canada, the United States and Belgium.",
+     "His first stop, on 10 and 11 December, is Prague. It is the first visit by an Indian Prime Minister to the Czech Republic, which became a country in 1993. He will hold talks with President Petr Pavel and Prime Minister Andrej Babis on trade (buying and selling between countries), investment (money put into businesses), defence, and science and technology.",
+     "In Canada, on 11 and 12 December, he will meet Prime Minister Mark Carney in Ottawa and visit Toronto. On 14 and 15 December he will attend the 21st [[g20|G20]] Leaders' Summit, a meeting of leaders, in Miami. He is going at the invitation of US President Donald Trump. The tour ends in Brussels, Belgium, with talks on India's partnership with the [[eu|European Union]]."
     ]
    },
-   "think": "If a computer helper made a poster or slideshow for you, would it still feel like your own work? Why or why not?",
+   "think": "Why do you think leaders of different countries travel to meet and talk with each other?",
    "quiz": {
-    "q": "What does Canva say about the cost of running Cora?",
+    "q": "Which country is the first stop on the Prime Minister's tour?",
     "a": [
-     "It costs twice as much to run as the April AI",
-     "It costs more than 90% less to run than the April AI",
-     "It costs exactly the same to run as the April AI",
-     "It costs nothing at all to run"
+     "Belgium",
+     "Czech Republic",
+     "Canada",
+     "United States"
     ],
     "c": 1
    },
    "src": [
     [
-     "TechCrunch, 8 Dec",
-     "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+     "PIB, 8 Dec",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346862&reg=1&lang=1"
     ],
     [
-     "Fast Company, 8 Dec",
-     "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora"
+     "ETV Bharat, 10 Dec",
+     "https://www.etvbharat.com/en/bharat/prime-minister-narendra-modi-four-nation-visit-czech-republic-canada-us-belgium-enn26121000577"
     ],
     [
-     "9to5Mac, 8 Dec",
-     "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+     "Outlook, 10 Dec",
+     "https://www.outlookindia.com/national/pm-modi-four-nation-tour-2026-canada-trade-deal-cepa-trump-g20-summit-india-eu-fta-signing-brussels"
     ],
     [
-     "Analytics India Magazine, 9 Dec",
-     "https://analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite"
+     "The Tribune, 10 Dec",
+     "https://www.tribuneindia.com/news/india/will-deepen-indias-strategic-economic-ties-pm-modi-embarks-on-four-nation-tour/"
+    ],
+    [
+     "DD News, 10 Dec",
+     "https://ddnews.gov.in/en/pm-modi-to-undertake-four-nation-visit-to-czech-republic-canada-us-and-belgium-from-december-10-17/"
+    ],
+    [
+     "IANS via NationPress",
+     "https://www.nationpress.com/international/modis-historic-czech-visit-first-since-1993"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Prague, Czech Republic",
+    "lat": 50.1,
+    "lon": 14.4
+   }
   },
   {
-   "id": "in-women-test-day1",
+   "id": "g-araeoscelis-hearing",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "👂",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "A tiny, very old skull may show early hearing",
+    "b": [
+     "Scientists studied a tiny skull that is more than 270 million years old. It belonged to an animal called [[araeoscelis|Araeoscelis]], a relative of reptiles.",
+     "The skull is about as big as a strawberry. Special X-ray scans showed clues that it may have had an [[eardrum|eardrum]].",
+     "So it may have heard sounds in the air. Not every expert agrees. The skull is now on show at a museum."
+    ]
+   },
+   "o": {
+    "t": "Tiny 270-million-year-old skull may hold early clue to hearing",
+    "b": [
+     "A skull about the size of a strawberry may hold what researchers say is the earliest fossil evidence of land animals hearing sounds through the air. It belongs to [[araeoscelis|Araeoscelis]], an ancient relative of reptiles that lived more than 270 million years ago. The fossil was found in Texas, USA.",
+     "A team led by Kelsey Jenkins of the Smithsonian National Museum of Natural History used [[micro-ct|micro-CT scans]], X-ray scans that make very detailed 3D pictures. A tiny ear bone called the [[stapes|stapes]] could flex and move, and the shape of the skull suggests a small [[eardrum|eardrum]], the thin skin that picks up sound.",
+     "Eardrums are soft and do not become fossils, so the clues come from bones. One outside expert doubted that such a small eardrum could pass on enough force. The skull is on display at the Smithsonian's natural history museum until 15 December."
+    ]
+   },
+   "think": "Scientists worked out something about a soft eardrum from the hard bones that were left. What clues could someone find in your room to work out what you like?",
+   "quiz": {
+    "q": "About how big is the Araeoscelis skull?",
+    "a": [
+     "A pea",
+     "A strawberry",
+     "A football",
+     "A watermelon"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Smithsonian, 10 Dec",
+     "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
+    ],
+    [
+     "Agencia SINC, 10 Dec",
+     "https://agenciasinc.es/Noticias/un-fosil-de-hace-270-millones-de-anos-revela-los-origenes-de-la-audicion-terrestre"
+    ],
+    [
+     "Smithsonian Magazine",
+     "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/"
+    ]
+   ],
+   "where": {
+    "n": "Texas, USA",
+    "lat": 31.0,
+    "lon": -100.0
+   }
+  },
+  {
+   "id": "in-lakshadweep-coral",
+   "scope": "IN",
+   "cat": "nature",
+   "emoji": "🪸",
+   "date": "2026-12-09",
+   "kind": "news",
+   "x": {
+    "t": "Scientists find a new kind of coral in Lakshadweep",
+    "b": [
+     "Scientists in India found a new kind of [[coral|coral]]. Corals are small sea animals that build reefs.",
+     "It was found in the sea off an island in [[lakshadweep|Lakshadweep]], about 35 metres down. It is violet to blue, with green edges.",
+     "Only six kinds like it are known in the world. Three of them were found in India. India's seas still hold surprises!"
+    ]
+   },
+   "o": {
+    "t": "Indian scientists describe a new violet coral in Lakshadweep",
+    "b": [
+     "Scientists from the [[zsi|Zoological Survey of India]] (ZSI) have described a new [[species|species]] of hard [[coral|coral]] called Blastomussa angularis. Corals are small sea animals that build reefs. It was found off Bangaram Island in [[lakshadweep|Lakshadweep]], about 35 metres below the surface.",
+     "Dr Tamal Mondal and Dr C Raghunathan of the ZSI described the coral. It was found during SCUBA diving surveys between October 2019 and February 2020. SCUBA divers carry air tanks so they can stay underwater. The coral is violet to blue in colour, with green edges.",
+     "There are now six known living species in this coral group, called Blastomussa, around the world. Three of them have been found in India. The find shows there is still much to learn about life in India's seas."
+    ]
+   },
+   "think": "Scientists still find new animals in the sea. If you could explore one hidden place on Earth, where would you go?",
+   "quiz": {
+    "q": "About how deep was the new coral found?",
+    "a": [
+     "About 3 metres",
+     "About 35 metres",
+     "About 350 metres",
+     "About 3,500 metres"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "NewsBytes, 9 Dec",
+     "https://www.newsbytesapp.com/news/science/indian-scientists-find-blastomussa-angularis-coral-near-bangaram-island-lakshadweep/tldr"
+    ],
+    [
+     "Insights IAS (from PIB), 9 Dec",
+     "https://www.insightsonindia.com/2026/12/09/blastomussa-angularis/"
+    ],
+    [
+     "The Reader, 10 Dec",
+     "https://thereader.ai/news/science/lakshadweeps-new-coral-discovery-comes-amid-growing-threats-to-indias-reef-ecosystems-6b1a84d92f1f76d1ffa2b13e"
+    ],
+    [
+     "Inshorts, 9 Dec",
+     "https://inshorts.com/en/news/new-coral-species-discovered-in-lakshadweep-1796809912267"
+    ]
+   ],
+   "where": {
+    "n": "Bangaram Island, Lakshadweep",
+    "lat": 10.9,
+    "lon": 72.3
+   }
+  },
+  {
+   "id": "g-eu-hen-cages",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "🐔",
+   "date": "2026-12-09",
+   "kind": "news",
+   "x": {
+    "t": "EU suggests a plan to end cages for hens",
+    "b": [
+     "The [[eu|European Union]] is a group of countries in Europe. On 9 December, the [[european-commission|European Commission]], which suggests EU laws, put forward a plan. Farms would stop keeping hens in cages.",
+     "Farmers would get up to 12 years to change. Animal groups are glad, but say that is too long. Farmers worry about the cost.",
+     "Many people signed requests for this idea. Now EU lawmakers and countries must agree to it."
+    ]
+   },
+   "o": {
+    "t": "EU proposes ending cages for hens over 12 years",
+    "b": [
+     "On Wednesday 9 December, the [[european-commission|European Commission]], the [[eu|European Union]] body that proposes laws, put forward new [[animal-welfare|animal welfare]] rules. Keeping hens in cages would be phased out over up to 12 years. Imported eggs and poultry would have to meet the same standards.",
+     "The plan responds to [[citizens-initiative|citizens' initiatives]], where many people sign to ask the EU for a law. Animal welfare groups welcomed it, but some said 12 years is far too long. Farmers' groups worry about the cost and time. The Commission says the timing matches the time farmers need to pay off their equipment and helps keep egg prices steady.",
+     "Next, the [[european-parliament|European Parliament]] and the governments of member countries must approve the plan before it becomes law."
+    ]
+   },
+   "think": "How would you balance what is best for the animals with what farmers can afford?",
+   "quiz": {
+    "q": "What must happen before the EU plan becomes law?",
+    "a": [
+     "Nothing, it is already law",
+     "The European Parliament and member governments must approve it",
+     "Every farmer must vote on it",
+     "Only one country must agree"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Euronews, 9 Dec",
+     "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply"
+    ],
+    [
+     "EUobserver, 9 Dec",
+     "https://euobserver.com/254947/eu-finally-plans-caged-chicken-ban-and-fur-farm-phase-out-but-meps-criticise-implementation-of-up-to-12-years/"
+    ],
+    [
+     "Agriland, 10 Dec",
+     "https://www.agriland.ie/farming-news/farmers-demand-achievable-timeline-for-eu-cage-ban/"
+    ],
+    [
+     "Ara in English, 9 Dec",
+     "https://en.ara.cat/society/brussels-wants-to-ban-the-rearing-of-chickens-in-cages-and-the-culling-of-male-chicks_1_5937958.html"
+    ]
+   ],
+   "where": {
+    "n": "Brussels, Belgium",
+    "lat": 50.8,
+    "lon": 4.4
+   }
+  },
+  {
+   "id": "in-bwf-sindhu-out",
    "scope": "IN",
    "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-09",
+   "emoji": "🏸",
+   "date": "2026-12-10",
    "kind": "news",
    "x": {
-    "t": "India's bowlers get South Africa all out for 276",
+    "t": "Sindhu is out of the semi-final race in China",
     "b": [
-     "India's women are playing a [[test-match|Test match]] in South Africa. A Test is a long cricket match. It is played over more than one day.",
-     "On Wednesday, South Africa batted first and made 276 runs. Sayali Satghare took four [[wicket|wickets]] for India. A wicket means a batter is out.",
-     "Jintimani Kalita took a wicket in her first Test. India will bat next."
+     "PV Sindhu is a badminton player from India. She is playing at the [[bwf-world-tour-finals|World Tour Finals]] in China.",
+     "Players are put in [[group-stage|groups]] of four. Only the top two go on to the [[semi-final|semi-finals]]. On Thursday, Sindhu lost to Akane Yamaguchi of Japan. It was her second loss, so she cannot go on.",
+     "She has one more match left. India's Lakshya Sen was due to play on Thursday."
     ]
    },
    "o": {
-    "t": "India bowl South Africa out for 276 on day 1 of the Test",
+    "t": "Sindhu out of semi-final race at the World Tour Finals",
     "b": [
-     "India's women bowled South Africa out for 276 runs on Wednesday 9 December. It was day 1 of a one-off [[test-match|Test match]] at St George's Park in [[gqeberha|Gqeberha]], South Africa. A Test is a long form of cricket played over more than one day. One-off means the teams are playing only one Test.",
-     "South Africa chose to bat first. Sayali Satghare took four [[wicket|wickets]] for India, which means she got four batters out. Sneh Rana took three wickets and Deepti Sharma took two. Jintimani Kalita, playing her first Test, took one. For South Africa, Marizanne Kapp scored 60 runs and Sune Luus scored 51.",
-     "India did not bat on day 1. Their first [[innings|innings]], which means a team's turn to bat, is due to begin on day 2."
+     "India's PV Sindhu can no longer reach the semi-finals of the [[bwf-world-tour-finals|BWF World Tour Finals]]. On Thursday 10 December in [[hangzhou|Hangzhou]], China, she lost to Akane Yamaguchi of Japan 21-17, 21-12.",
+     "The tournament begins with a [[group-stage|group stage]]. Players are put in groups of four, and only the top two in each group go through to the [[semi-final|semi-finals]], the round before the final. Sindhu lost her first match to Chen Yu Fei of China, so this second loss means she cannot finish in the top two.",
+     "Her last group match is against Pornpawee Chochuwong of Thailand, but it cannot change the result. Another Indian player, Lakshya Sen, beat the world No. 1, Kunlavut Vitidsarn, 21-10, 21-12 on Wednesday. He was due to play Anders Antonsen of Denmark on Thursday."
     ]
    },
-   "think": "Jintimani Kalita took a wicket in her very first Test match. How do you get ready to do your best the first time you try something at a new level?",
+   "think": "Sindhu still has one more match to play, even though she cannot go through. How do you keep doing your best when you know you cannot win the prize?",
    "quiz": {
-    "q": "How many wickets did Sayali Satghare take on day 1?",
+    "q": "Who beat PV Sindhu on Thursday?",
+    "a": [
+     "Akane Yamaguchi",
+     "Pornpawee Chochuwong",
+     "Kunlavut Vitidsarn",
+     "Anders Antonsen"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "IANS, 10 Dec",
+     "https://ianslive.in/world-tour-finals-sindhu-bows-out-in-group-stage-after-losing-to-yamaguchi--20261210164705"
+    ],
+    [
+     "Sportstar (via KioskNews), 10 Dec",
+     "https://kiosknews.app/article/464340d56dc3e83a"
+    ],
+    [
+     "All India Radio, 10 Dec",
+     "https://newsonair.gov.in/lakshya-sen-to-face-denmarks-anders-antonsen-in-bwf-world-tour-finals-today/"
+    ]
+   ],
+   "where": {
+    "n": "Hangzhou, China",
+    "lat": 30.3,
+    "lon": 120.2
+   }
+  },
+  {
+   "id": "g-alps-warmest",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🏔️",
+   "date": "2026-12-09",
+   "kind": "news",
+   "x": {
+    "t": "The Alps had their warmest May to October on record",
+    "b": [
+     "Weather experts studied the [[alps|Alps]], big mountains in Europe. From May to October, it was the warmest since records began. It was very dry too.",
+     "One high mountain spot in Germany had no snow for 82 days in a row. That is a new record.",
+     "Some rivers got low. Scientists say the effects of [[climate-change|climate change]] are clear in the Alps."
+    ]
+   },
+   "o": {
+    "t": "Alps record their warmest May to October as snow days shrink",
+    "b": [
+     "Weather services in three countries say the [[alps|Alps]] had their warmest May to October on record. The joint report, published on 9 December, came from Germany's weather service (DWD), MeteoSwiss in Switzerland and GeoSphere Austria.",
+     "The six months were also very dry. Some weather stations were more than 3 degrees Celsius warmer than the 1991 to 2020 average. On the Zugspitzplatt, a high, rocky plateau about 2,650 metres up below Germany's highest mountain, there was no snow for 82 days in a row. The old record was 62 days, set in 2022.",
+     "The scientists say the effects of [[climate-change|climate change]], the long-term warming of Earth's climate, are clearly visible in the Alps. Snow disappeared unusually early high in the mountains, and some river levels fell."
+    ]
+   },
+   "think": "The Alps are getting less snow. How might less snow change life for people who live in the mountains?",
+   "quiz": {
+    "q": "For how many days in a row did the Zugspitzplatt have no snow?",
+    "a": [
+     "22 days",
+     "62 days",
+     "82 days",
+     "120 days"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Euronews with AFP, 9 Dec",
+     "https://www.euronews.com/2026/12/09/alps-endure-hottest-summer-half-year-on-record-as-snow-cover-dwindles"
+    ],
+    [
+     "dpa via Yahoo News, 9 Dec",
+     "https://www.yahoo.com/news/weather-news/articles/alpine-region-endures-warmest-six-171900823.html"
+    ]
+   ],
+   "where": {
+    "n": "The Alps, Europe",
+    "lat": 46.5,
+    "lon": 10.0
+   }
+  },
+  {
+   "id": "in-youth-hockey5s-wins",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏑",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "India's young hockey teams win their first matches",
+    "b": [
+     "India's young hockey players are in [[cairo|Cairo]], Egypt. They are at the first [[hockey5s|Hockey5s]] World Cup for young players. In hockey5s, each team has five players.",
+     "On Wednesday, India's women's team won two matches. They beat Egypt 7-0. India's men's team won its match too. One player scored five goals!",
+     "Both teams were due to play again on Thursday."
+    ]
+   },
+   "o": {
+    "t": "India's youth teams win openers at first Hockey5s World Cup",
+    "b": [
+     "India's youth hockey teams won all their opening matches at the first [[fih|FIH]] Youth [[hockey5s|Hockey5s]] World Cup, which is being held in [[cairo|Cairo]], Egypt. The FIH is the International Hockey Federation, which runs the sport around the world. Hockey5s is a version of hockey with five players on each side.",
+     "On Wednesday 9 December, India's women beat Brazil 4-3. They then beat the hosts, Egypt, 7-0. The hosts are the country holding the event.",
+     "India's men had a harder start. Bangladesh took a 2-0 lead early, but India came back to win 8-4, and one player scored five goals. On Thursday 10 December, the women were due to play Kazakhstan, and the men Switzerland and Chile."
+    ]
+   },
+   "think": "In hockey5s there are only five players on each side. How do you think that changes the way the game is played?",
+   "quiz": {
+    "q": "How many goals did India's men score against Bangladesh?",
     "a": [
      "Two",
-     "Three",
      "Four",
-     "Six"
+     "Five",
+     "Eight"
     ],
-    "c": 2
+    "c": 3
    },
    "src": [
     [
-     "IANS, 9 Dec",
-     "https://ianslive.in/one-off-test-sayali-satghare-takes-four-as-india-bowl-out-south-africa-for-276-on-day-1--20261209212905"
+     "The Pioneer (PTI)",
+     "https://dailypioneer.com/world/indian-youth-teams-off-to-winning-starts-in-fih-youth-hockey5s-world-cup"
     ],
     [
-     "The Tribune (ANI), 9 Dec",
-     "https://www.tribuneindia.com/news/sports/one-off-test-sayali-satghares-four-wicket-haul-helps-india-bowl-out-south-africa-women-for-276-on-day-1"
+     "myKhel",
+     "https://www.mykhel.com/hockey/fih-youth-hockey-5s-world-cup-2026-india-start-on-a-winning-note-in-both-mens-womens-competition-461325.html"
     ],
     [
-     "RevSportz, 9 Dec",
-     "https://revsportz.in/sa-w-vs-ind-w-satghare-rana-lead-indias-fightback-as-south-africa-bowled-out-for-276-on-day-1/"
-    ],
-    [
-     "NationPress, 9 Dec",
-     "https://www.nationpress.com/sports/satghares-four-skittle-sa-for-276-in-gqeberha"
+     "African Hockey Federation",
+     "https://www.africahockey.org/cairo-comes-alive-as-first-ever-fih-youth-hockey5s-world-cup-gets-under-way/"
     ]
    ],
    "where": {
-    "n": "Gqeberha, South Africa",
-    "lat": -34.0,
-    "lon": 25.6
+    "n": "Cairo, Egypt",
+    "lat": 30.0,
+    "lon": 31.2
    }
   },
   {
-   "id": "in-air-india-a350",
-   "scope": "IN",
-   "cat": "business",
-   "emoji": "✈️",
-   "date": "2026-12-09",
-   "kind": "news",
-   "x": {
-    "t": "A brand new big plane lands in Delhi",
-    "b": [
-     "A brand new aeroplane landed in [[delhi|Delhi]] on Wednesday. It belongs to Air India. A company called [[airbus|Airbus]] made it.",
-     "The plane flew from France without stopping. The trip took about eight and a half hours. Air India pilots flew it.",
-     "This trip is called a [[delivery-flight|delivery flight]]. The plane is not carrying passengers yet. First, Air India must get ready and get permission."
-    ]
-   },
-   "o": {
-    "t": "Air India's first Airbus A350-1000 lands in Delhi",
-    "b": [
-     "On Wednesday 9 December, a new aeroplane landed at Indira Gandhi International Airport in [[delhi|Delhi]]. It is Air India's first [[airbus|Airbus]] A350-1000, the largest member of the A350 family. It is also the first of its type in India.",
-     "The plane arrived on a [[delivery-flight|delivery flight]], which is the trip a new aircraft makes from its maker to the [[airline|airline]] that ordered it. Air India pilots flew it non-stop from the Airbus Delivery Centre in Toulouse, France. The journey took about eight and a half hours. The plane is painted in Air India's new [[livery|livery]], the colours and design an airline puts on its aircraft.",
-     "Air India already flies six A350-900 planes and has ordered 50 A350s in all. The new aeroplane is not carrying passengers yet. It will begin passenger flights after official approvals and other preparations are complete. By Wednesday, no date or first route had been announced."
-    ]
-   },
-   "think": "A new aeroplane does not carry passengers until approvals and preparations are finished. What other things do people check carefully before they use them for the first time?",
-   "quiz": {
-    "q": "Why is Air India's new aeroplane not carrying passengers yet?",
-    "a": [
-     "It has to fly back to France first",
-     "It still needs to be painted",
-     "Official approvals and other preparations must be completed first",
-     "It is waiting for six more planes to arrive"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "FlightGlobal, 9 Dec",
-     "https://www.flightglobal.com/airlines/2026/12/air-india-receives-first-a350-1000/"
-    ],
-    [
-     "The Week, 9 Dec",
-     "https://www.theweek.in/news/biz-tech/2026/12/09/air-india-airbus-a350-1000-delivery.html"
-    ],
-    [
-     "Siasat (PTI), 9 Dec",
-     "https://www.siasat.com/airbus-a350-1000-makes-india-debut-with-air-india-3596798/"
-    ],
-    [
-     "Open magazine (ANI), 9 Dec",
-     "https://openthemagazine.com/india/air-india-welcomes-first-a350-1000-aircraft-in-delhi-marks-fleet-modernisation-milestone"
-    ],
-    [
-     "Aerospace Global News, 9 Dec",
-     "https://aerospaceglobalnews.com/news/air-india-first-airbus-a350-1000-delivery/"
-    ]
-   ],
-   "where": {
-    "n": "Delhi, India",
-    "lat": 28.6,
-    "lon": 77.2
-   }
-  },
-  {
-   "id": "g-france-reactors",
+   "id": "g-garter-snake-jar",
    "scope": "global",
-   "cat": "tech",
-   "emoji": "⚡",
-   "date": "2026-12-08",
-   "kind": "news",
-   "x": {
-    "t": "France will build eight more nuclear reactors",
-    "b": [
-     "[[france|France]] has decided to build eight more [[nuclear-reactor|nuclear reactors]]. A nuclear reactor is a machine that helps make [[electricity|electricity]].",
-     "The country's president, Emmanuel Macron, shared the news on Tuesday. The reactors will be built in pairs at four places.",
-     "France expects to need more electricity in the years ahead. People in France are talking about the plan. Some worry that it will cost a lot of money."
-    ]
-   },
-   "o": {
-    "t": "France decides to build eight more nuclear reactors",
-    "b": [
-     "[[france|France]] has decided to build eight more [[nuclear-reactor|nuclear reactors]], machines used to make [[electricity|electricity]]. President Emmanuel Macron announced the decision on Tuesday 8 December, after a meeting of France's Nuclear Policy Council.",
-     "The reactors will be built in pairs at four sites: Chinon, Nogent-sur-Seine, Blayais and Creys-Mépieu. They add to six reactors announced in 2022, making 14 in all. France already has 57 reactors, and many are ageing. France expects demand for electricity to rise as buildings, transport and industry switch to electric power.",
-     "No cost has been given for the eight new reactors, and the first six are estimated to cost nearly 73 billion euros. There are concerns about the high cost, and about whether rivers will always have enough water to cool the reactors. EDF, the state energy company, has been asked to study by 2030 whether to build six more."
-    ]
-   },
-   "think": "Where does the electricity in your home come from? How could you find out?",
-   "quiz": {
-    "q": "How many more nuclear reactors has France decided to build?",
-    "a": [
-     "Six",
-     "Eight",
-     "Fourteen",
-     "Fifty-seven"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Reuters via TimesLIVE, 8 Dec",
-     "https://www.timeslive.co.za/news/world/2026-12-08-macron-unveils-8-new-nuclear-reactors-for-france/"
-    ],
-    [
-     "Al Jazeera and AFP, 8 Dec",
-     "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion"
-    ],
-    [
-     "Euronews, 8 Dec",
-     "https://www.euronews.com/2026/12/07/macron-to-confirm-eight-new-reactors-amid-debate-over-frances-nuclear-revival"
-    ]
-   ],
-   "where": {
-    "n": "France",
-    "lat": 46.2,
-    "lon": 2.2
-   },
-   "olderOnly": true,
-   "sensitive": "politics"
-  },
-  {
-   "id": "in-handicrafts-awards",
-   "scope": "IN",
-   "cat": "culture",
-   "emoji": "🧵",
+   "cat": "nature",
+   "emoji": "🐍",
    "date": "2026-12-09",
    "kind": "news",
    "x": {
-    "t": "India will honour people who make things by hand",
+    "t": "A student spots a new snake in an old museum collection",
     "b": [
-     "This is National Handicrafts Week in India. It runs from 8 to 14 December.",
-     "[[handicraft|Handicrafts]] are things people make by hand. Think of wooden toys, woven cloth and clay pots.",
-     "On Friday, awards for handicrafts will be given in [[new-delhi|New Delhi]]. The [[president-of-india|President]] of India will give the awards."
+     "A student looked at old snakes kept at a museum. One snake looked a bit different.",
+     "Scientists checked its [[dna|DNA]]. DNA is like a recipe inside every living thing. It was a new kind of [[garter-snake|garter snake]]!",
+     "The first one was collected in [[mexico|Mexico]] in 1965. Six more were found. Old museum collections can still hold surprises."
     ]
    },
    "o": {
-    "t": "National awards for handicrafts will be given on Friday",
+    "t": "Snake kept in a museum since 1965 turns out to be a new species",
     "b": [
-     "India is marking National Handicrafts Week, which runs from 8 to 14 December. [[handicraft|Handicrafts]] are things made by hand with skill, such as wooden toys, woven cloth, pottery and carving. A person who makes them is called an [[artisan|artisan]].",
-     "During the week, national awards for handicrafts will be given. They are called the Shilp Guru and National Handicrafts Awards, and this set is for the year 2025. The National Handicrafts Awards were started in 1965, and the Shilp Guru Awards were added in 2002.",
-     "The ceremony will be held on Friday 11 December at the Dr. Ambedkar International Centre in [[new-delhi|New Delhi]]. [[president-of-india|President]] Droupadi Murmu will present the awards. The awards are given by the Ministry of Textiles. A [[ministry|ministry]] is a part of the government, and textiles means cloth. Textiles Minister Giriraj Singh will also attend."
+     "Scientists have named a new [[species|species]] of [[garter-snake|garter snake]], Thamnophis citlaltepetl. The first [[specimen|specimen]] was collected in [[mexico|Mexico]] in 1965 and kept in a museum collection.",
+     "In early 2022, student Nathan Kutok noticed that it looked unusual. Back in 1972, scientist Douglas Rossman had also found it puzzling. Mark Davis of the Illinois Natural History Survey worked on the study with Kutok and PhD student Kaitlin Karl, who led the [[dna|DNA]] work. DNA is the set of instructions inside living things. The snake's DNA is about 5% different from its closest relatives.",
+     "Six more snakes like it have been found. They live in Veracruz and Hidalgo in Mexico. Its name comes from Citlaltepetl, the Indigenous Nahuatl name for the mountain Pico de Orizaba. The study was published in the journal ZooKeys."
     ]
    },
-   "think": "Is there something made by hand in your home? Who do you think made it, and how long might it have taken?",
+   "think": "A student noticed something others had missed for years. Why is it useful to look closely at things everyone thinks they already know?",
    "quiz": {
-    "q": "In which year were the National Handicrafts Awards started?",
+    "q": "In which year was the first specimen of the new snake collected?",
     "a": [
-     "1947",
+     "1925",
      "1965",
-     "2002",
-     "2025"
+     "1972",
+     "2022"
     ],
     "c": 1
    },
    "src": [
     [
-     "PIB, 7 Dec",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346426&reg=48&lang=2"
+     "ScienceDaily (University of Illinois), 9 Dec",
+     "https://www.sciencedaily.com/releases/2026/12/261207182458.htm"
     ],
     [
-     "DD India, 7 Dec",
-     "https://ddindia.co.in/2026/12/president-murmu-to-confer-national-handicrafts-and-shilp-guru-awards-on-december-11/"
-    ],
-    [
-     "The Hans India, 9 Dec",
-     "https://www.thehansindia.com/news/cities/hyderabad/national-handicrafts-award-for-saikiran-1149755"
+     "Discover Magazine, 8 Dec",
+     "https://www.discovermagazine.com/new-snake-species-identified-after-student-noticed-an-odd-specimen-in-a-60-year-old-museum-collection-50085"
     ]
    ],
    "where": {
-    "n": "New Delhi, India",
-    "lat": 28.6,
-    "lon": 77.2
+    "n": "Veracruz, Mexico",
+    "lat": 18.95,
+    "lon": -97.1
    }
   }
  ],
  "glossary": {
-  "chess-championship": [
-   "World Chess Championship",
-   "words",
-   "The match that decides who is world chess champion.",
-   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
-  ],
-  "draw": [
-   "draw",
-   "words",
-   "A game that ends with no winner.",
-   "A game that ends with no winner. In this chess match, a draw is worth half a point."
-  ],
-  "tie-break": [
-   "tie-break",
-   "words",
-   "An extra part of a contest. It picks a winner when the scores are the same.",
-   "An extra stage of a contest, used to decide a winner when the scores are level."
-  ],
-  "cyclone": [
-   "cyclone",
-   "science",
-   "A very big storm with strong winds that spin in a circle.",
-   "A large storm in which strong winds spin around a centre. Weather offices track cyclones and give warnings so that people can get ready."
-  ],
-  "maldives": [
-   "Maldives",
+  "alps": [
+   "Alps",
    "places",
-   "A country made of many small islands in the Indian Ocean.",
-   "A country in the Indian Ocean made up of many small islands."
+   "A long line of tall mountains in Europe.",
+   "A large mountain range in Europe that stretches across countries including France, Switzerland, Italy, Germany and Austria."
   ],
-  "forecast": [
-   "forecast",
-   "words",
-   "What experts expect the weather to do next.",
-   "A statement of what is expected to happen, such as the weather over the next few days. People who make weather forecasts are called forecasters."
-  ],
-  "atoll": [
-   "atoll",
-   "places",
-   "A ring of small coral islands in the sea.",
-   "A ring-shaped group of coral islands around a shallow lagoon. The Maldives is made up of many atolls."
-  ],
-  "imd": [
-   "IMD",
-   "civics",
-   "India's weather office. It watches the weather and warns people about storms.",
-   "The India Meteorological Department, India's weather office. It forecasts the weather and tracks storms."
-  ],
-  "helicopter": [
-   "helicopter",
-   "tech",
-   "A flying machine with big spinning blades on top.",
-   "An aircraft that is lifted by large spinning blades on top instead of fixed wings."
-  ],
-  "indian-air-force": [
-   "Indian Air Force",
-   "civics",
-   "The part of India's forces that flies aircraft.",
-   "The part of India's armed forces that works in the air, using aeroplanes and helicopters. It is often called the IAF."
-  ],
-  "wing-commander": [
-   "Wing Commander",
-   "words",
-   "A rank in an air force. A rank shows an officer's level.",
-   "A rank in an air force. A rank is the level an officer has reached."
-  ],
-  "commanding-officer": [
-   "Commanding Officer",
-   "words",
-   "The officer who leads a unit.",
-   "The officer who is in charge of a unit and is responsible for it."
-  ],
-  "flying-hours": [
-   "flying hours",
-   "words",
-   "The time a pilot has spent flying.",
-   "The total time a pilot has spent in the air. It is one way to show how much experience a pilot has."
-  ],
-  "black-hole": [
-   "black hole",
+  "animal-welfare": [
+   "animal welfare",
    "science",
-   "A place in space that pulls so hard that even light cannot get out.",
-   "A region of space where gravity is so strong that nothing, not even light, can escape from it."
+   "How well an animal is cared for.",
+   "How well an animal is living, including its health, comfort and ability to behave naturally, and the rules that protect it."
   ],
-  "galaxy": [
-   "galaxy",
+  "araeoscelis": [
+   "Araeoscelis",
    "science",
-   "A huge group of stars in space.",
-   "A very large group of stars, gas and dust held together by gravity."
+   "An animal that lived long ago. It was a relative of reptiles.",
+   "An ancient animal related to reptiles that lived more than 270 million years ago."
   ],
-  "light-year": [
-   "light-year",
-   "science",
-   "How far light travels in one year. It is a very, very long way.",
-   "The distance that light travels in one year. Astronomers use it to measure very large distances in space."
-  ],
-  "gravitational-lensing": [
-   "gravitational lensing",
-   "science",
-   "When something heavy in space bends the light from things behind it.",
-   "The bending of light from a distant object by the gravity of a massive object in front of it. It can make the distant object look bigger or brighter."
-  ],
-  "human-rights": [
-   "human rights",
-   "civics",
-   "Things every person should have or be free to do, just because they are a person.",
-   "Basic rights and freedoms that belong to every person, whoever they are and wherever they live."
-  ],
-  "declaration": [
-   "declaration",
+  "bwf-world-tour-finals": [
+   "BWF World Tour Finals",
    "words",
-   "An important statement that is shared with everyone.",
-   "A formal statement that announces something important, such as a set of shared promises."
+   "A big badminton tournament at the end of the season.",
+   "The badminton tournament that ends the season. BWF stands for Badminton World Federation, which runs the sport."
   ],
-  "united-nations": [
-   "United Nations",
-   "civics",
-   "A group of countries from around the world that meet to work together.",
-   "An organisation of countries from around the world, often called the UN, where they meet to work on shared problems."
-  ],
-  "general-assembly": [
-   "General Assembly",
-   "civics",
-   "A big meeting of the United Nations where countries talk and vote.",
-   "The part of the United Nations where member countries meet to discuss and vote."
-  ],
-  "half-time": [
-   "half-time",
-   "words",
-   "The short break in the middle of a match.",
-   "The break between the two halves of a match."
-  ],
-  "charity": [
-   "charity",
-   "words",
-   "A group that helps people who need it.",
-   "An organisation that collects money or things and uses them to help people in need."
-  ],
-  "tradition": [
-   "tradition",
-   "words",
-   "Something people do again and again, year after year.",
-   "A custom that a group of people repeats over many years."
-  ],
-  "champions-league": [
-   "Champions League",
-   "words",
-   "A football contest for clubs from many countries in Europe.",
-   "A football competition for clubs from across Europe, run by UEFA, the body in charge of European football."
-  ],
-  "ai": [
-   "AI",
-   "tech",
-   "Short for artificial intelligence: computer programs that can learn and make choices.",
-   "Artificial intelligence: computer systems that learn patterns from data to understand language, recognise images or make predictions."
-  ],
-  "ai-agent": [
-   "AI agent",
-   "tech",
-   "A computer helper that uses AI to do a job for a person.",
-   "A computer program that uses artificial intelligence to carry out a task for a person, often in several steps."
-  ],
-  "spreadsheet": [
-   "spreadsheet",
-   "tech",
-   "A computer page with rows and boxes for numbers and lists.",
-   "A computer document that arranges numbers and words in rows and columns, often used for sums and lists."
-  ],
-  "running-cost": [
-   "running cost",
-   "words",
-   "The money it takes to keep something working.",
-   "The money a company spends to keep a product or service working, such as paying for computers and electricity."
-  ],
-  "test-match": [
-   "Test match",
-   "words",
-   "A long cricket match between two countries. It is played over more than one day.",
-   "A long form of cricket between two national teams, played over more than one day."
-  ],
-  "wicket": [
-   "wicket",
-   "words",
-   "In cricket, when a bowler takes a wicket, a batter is out.",
-   "In cricket, taking a wicket means getting a batter out."
-  ],
-  "innings": [
-   "innings",
-   "words",
-   "One team's turn to bat in cricket.",
-   "In cricket, one team's turn to bat."
-  ],
-  "gqeberha": [
-   "Gqeberha",
+  "cairo": [
+   "Cairo",
    "places",
-   "A city in South Africa.",
-   "A city in South Africa. The St George's Park cricket ground is there."
-  ],
-  "delhi": [
-   "Delhi",
-   "places",
-   "A very big city in India.",
-   "A very large city in northern India. India's capital, New Delhi, is part of it."
-  ],
-  "airbus": [
-   "Airbus",
-   "tech",
-   "A company that makes aeroplanes.",
-   "A company that builds aeroplanes for airlines."
-  ],
-  "delivery-flight": [
-   "delivery flight",
-   "words",
-   "The trip that takes a new plane to the airline that will use it.",
-   "The flight that takes a newly built aircraft from its maker to the airline that ordered it."
-  ],
-  "airline": [
-   "airline",
-   "words",
-   "A company that flies people from place to place in planes.",
-   "A company that carries passengers or goods by air."
-  ],
-  "livery": [
-   "livery",
-   "words",
-   "The colours and pictures painted on a plane.",
-   "The colours, logo and design that a company puts on its vehicles, such as an airline's aircraft."
-  ],
-  "nuclear-reactor": [
-   "nuclear reactor",
-   "tech",
-   "A machine that makes heat. The heat is used to make electricity.",
-   "A machine that releases energy from atoms as heat. In a power station, that heat is used to make electricity."
-  ],
-  "electricity": [
-   "electricity",
-   "science",
-   "The power that makes lights, fans and phones work.",
-   "A form of energy that flows through wires and powers lights, machines and devices."
-  ],
-  "france": [
-   "France",
-   "places",
-   "A country in Europe. Its capital city is Paris.",
-   "A country in western Europe. Its capital is Paris."
-  ],
-  "handicraft": [
-   "handicraft",
-   "words",
-   "Something a person makes by hand, like a toy, a pot or a basket.",
-   "Something made by hand with skill rather than by a machine, such as a carved toy, a woven cloth or a clay pot."
-  ],
-  "artisan": [
-   "artisan",
-   "people",
-   "A person who is skilled at making things by hand.",
-   "A skilled worker who makes things by hand."
-  ],
-  "new-delhi": [
-   "New Delhi",
-   "places",
-   "The capital city of India.",
-   "The capital city of India, where the national government is based."
-  ],
-  "president-of-india": [
-   "President of India",
-   "civics",
-   "The head of the country of India.",
-   "India's head of state, the person who holds the country's highest office."
-  ],
-  "ministry": [
-   "ministry",
-   "civics",
-   "A part of the government that looks after one kind of work.",
-   "A part of the government that looks after one area of work. A minister is in charge of it."
+   "The capital city of Egypt.",
+   "The capital and largest city of Egypt, on the River Nile."
   ],
   "challenger": [
    "challenger",
@@ -919,297 +602,476 @@
    "A player who tries to win the title from the champion.",
    "A person who competes against a champion to try to take the title."
   ],
-  "resign": [
-   "resign",
+  "chess-championship": [
+   "World Chess Championship",
    "words",
-   "To stop playing a game and accept that you have lost.",
-   "In chess, to give up a game and accept defeat."
+   "The match that decides who is world chess champion.",
+   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
+  ],
+  "citizens-initiative": [
+   "citizens' initiative",
+   "civics",
+   "When lots of people sign to ask for a new law.",
+   "A way for people in the EU to ask for a new law: if enough people sign, the European Commission must consider it."
+  ],
+  "climate-change": [
+   "climate change",
+   "science",
+   "When Earth's weather gets warmer and changes over many years.",
+   "Long-term change in Earth's climate, including warming, caused mainly by gases released when people burn coal, oil and gas."
+  ],
+  "coral": [
+   "coral",
+   "science",
+   "Tiny sea animals that build hard homes called reefs.",
+   "Small sea animals that live in groups. Hard corals build stony skeletons that together form reefs."
+  ],
+  "cyberbullying": [
+   "cyberbullying",
+   "words",
+   "Being unkind to someone again and again online.",
+   "Bullying that happens online, such as sending or sharing hurtful messages, pictures or posts about someone."
+  ],
+  "cyclone": [
+   "cyclone",
+   "science",
+   "A very big storm with strong winds that spin in a circle.",
+   "A large storm in which strong winds spin around a centre. Weather offices track cyclones and give warnings so that people can get ready."
+  ],
+  "czech-republic": [
+   "Czech Republic",
+   "places",
+   "A country in Europe.",
+   "A country in Europe. It became a country in 1993."
+  ],
+  "dna": [
+   "DNA",
+   "science",
+   "Tiny instructions inside every living thing.",
+   "The chemical inside cells that carries the instructions for how a living thing grows and works."
+  ],
+  "eardrum": [
+   "eardrum",
+   "science",
+   "A thin piece of skin inside the ear. It moves when sound hits it.",
+   "A thin layer of skin inside the ear that vibrates when sound waves reach it, helping us hear."
   ],
   "endgame": [
    "endgame",
    "words",
    "The last part of a chess game.",
    "The last stage of a chess game, when most of the pieces have gone from the board."
+  ],
+  "esafety": [
+   "eSafety Commissioner",
+   "civics",
+   "The official in Australia who checks that the internet is safe.",
+   "Australia's online safety regulator, the official body that checks online platforms follow the country's safety rules."
+  ],
+  "eu": [
+   "European Union",
+   "places",
+   "A group of countries in Europe that work together.",
+   "A group of European countries that make some laws and decisions together."
+  ],
+  "european-commission": [
+   "European Commission",
+   "civics",
+   "A group that helps run the European Union.",
+   "The part of the European Union that proposes new laws and checks that EU rules are followed."
+  ],
+  "european-parliament": [
+   "European Parliament",
+   "civics",
+   "A group of people who help make EU laws.",
+   "One of the bodies that must agree before a proposed EU law can become law."
+  ],
+  "fih": [
+   "FIH",
+   "civics",
+   "The group that runs hockey around the world.",
+   "The International Hockey Federation, the body that runs field hockey around the world."
+  ],
+  "fine": [
+   "fine",
+   "civics",
+   "Money someone must pay for breaking a rule.",
+   "An amount of money a person or company must pay as a penalty for breaking a rule or law."
+  ],
+  "forecast": [
+   "forecast",
+   "words",
+   "What experts expect the weather to do next.",
+   "A statement of what is expected to happen, such as the weather over the next few days. People who make weather forecasts are called forecasters."
+  ],
+  "g20": [
+   "G20",
+   "civics",
+   "A group of big countries whose leaders meet to talk.",
+   "A group of countries with big economies, which means lots of money and business, whose leaders meet to talk."
+  ],
+  "galaxy": [
+   "galaxy",
+   "science",
+   "A huge group of stars in space.",
+   "A very large group of stars, gas and dust held together by gravity."
+  ],
+  "garter-snake": [
+   "garter snake",
+   "science",
+   "A kind of small snake with stripes.",
+   "A group of mostly small, often striped snakes found in North and Central America."
+  ],
+  "group-stage": [
+   "group stage",
+   "words",
+   "The first part of a tournament. Players are put in small groups and play each other.",
+   "The first part of a tournament, where players or teams are put in small groups and the best in each group go through."
+  ],
+  "hangzhou": [
+   "Hangzhou",
+   "places",
+   "A big city in eastern China.",
+   "A large city in eastern China."
+  ],
+  "hockey5s": [
+   "Hockey5s",
+   "words",
+   "A kind of hockey with five players on each team.",
+   "A version of field hockey played with five players on each side."
+  ],
+  "imd": [
+   "IMD",
+   "civics",
+   "India's weather office. It watches the weather and warns people about storms.",
+   "The India Meteorological Department, India's weather office. It forecasts the weather and tracks storms."
+  ],
+  "lakshadweep": [
+   "Lakshadweep",
+   "places",
+   "A group of small Indian islands in the sea.",
+   "A group of small islands off India's southwest coast in the Arabian Sea. It is a union territory of India."
+  ],
+  "maldives": [
+   "Maldives",
+   "places",
+   "A country made of many small islands in the Indian Ocean.",
+   "A country in the Indian Ocean made up of many small islands."
+  ],
+  "mexico": [
+   "Mexico",
+   "places",
+   "A big country south of the United States.",
+   "A country in North America, south of the United States. Its capital is Mexico City."
+  ],
+  "micro-ct": [
+   "micro-CT scan",
+   "tech",
+   "A special X-ray scan that makes a very detailed picture.",
+   "A kind of X-ray scan that makes very detailed 3D pictures of small objects, including their insides."
+  ],
+  "regulator": [
+   "regulator",
+   "civics",
+   "An official group that checks that rules are followed.",
+   "An official body that makes sure the rules are followed in one area of activity."
+  ],
+  "resign": [
+   "resign",
+   "words",
+   "To stop playing a game and accept that you have lost.",
+   "In chess, to give up a game and accept defeat."
+  ],
+  "semi-final": [
+   "semi-final",
+   "words",
+   "The round just before the final.",
+   "The round just before the final. The winners of the semi-finals play in the final."
+  ],
+  "social-media": [
+   "social media",
+   "tech",
+   "Websites and apps where people share messages, pictures and videos.",
+   "Websites and apps that let people share messages, pictures and videos and connect with each other."
+  ],
+  "species": [
+   "species",
+   "science",
+   "One kind of living thing.",
+   "A group of living things of the same kind, which scientists give one shared name."
+  ],
+  "specimen": [
+   "specimen",
+   "words",
+   "An animal or plant kept so scientists can study it.",
+   "A plant, animal or part of one that is collected and kept, often in a museum, so scientists can study it."
+  ],
+  "stapes": [
+   "stapes",
+   "science",
+   "A very small bone inside the ear.",
+   "A tiny bone in the ear that helps pass sound vibrations inward. In humans it is the smallest bone in the body."
+  ],
+  "zsi": [
+   "Zoological Survey of India",
+   "science",
+   "A group of Indian scientists who study animals.",
+   "A government organisation in India that finds, studies and records the country's animals."
   ]
  },
  "keys": {
-  "in-gukesh-game13": {
-   "type": "number",
-   "v": "7-5",
-   "l": "the score before Game 13, with Sindarov ahead. The first to 7.5 points wins"
-  },
   "g-cyclone-kaani": {
    "type": "number",
-   "v": "10 to 12 Dec",
-   "l": "the days schools in the Maldives will stop classes as Cyclone Kaani approaches"
+   "v": "110 to 120 km/h",
+   "l": "the wind speed expected as Cyclone Kaani crosses the Maldives on Friday"
   },
-  "in-iaf-woman-commander": {
+  "in-modi-four-nation-tour": {
    "type": "number",
-   "v": "Over 4,200",
-   "l": "hours Wing Commander Khushboo Gupta has spent flying"
+   "v": "4 countries in 8 days",
+   "l": "Prime Minister Modi's tour, from 10 to 17 December"
   },
-  "g-chandra-black-holes": {
+  "g-aus-u16-one-year": {
    "type": "number",
-   "v": "570 light-years",
-   "l": "About how far apart the two giant black holes appear to be"
+   "v": "49% to 42%",
+   "l": "Share of under-16s in Australia with a social media account, first six months of the rule"
   },
-  "g-human-rights-day": {
+  "g-eu-hen-cages": {
    "type": "number",
-   "v": "30",
-   "l": "articles in the Universal Declaration of Human Rights, proclaimed on 10 December 1948"
+   "v": "12 years",
+   "l": "Longest time the EU plan gives farms to stop keeping hens in cages"
   },
-  "g-betis-toy-rain": {
+  "g-alps-warmest": {
    "type": "number",
-   "v": "2018",
-   "l": "The year Real Betis fans began their soft toy tradition"
+   "v": "82 days",
+   "l": "How long a high, rocky plateau below Germany's highest mountain had no snow"
   },
-  "g-canva-cora": {
+  "in-lakshadweep-coral": {
    "type": "number",
-   "v": "more than 90%",
-   "l": "How much less Canva says Cora costs to run than the AI it launched in April"
+   "v": "35 metres",
+   "l": "About how deep under the sea the new coral was found"
   },
-  "in-women-test-day1": {
-   "type": "number",
-   "v": "276",
-   "l": "runs South Africa made before India bowled them out on day 1"
-  },
-  "in-air-india-a350": {
-   "type": "number",
-   "v": "About 8.5 hours",
-   "l": "the length of the non-stop delivery flight from Toulouse, France, to Delhi"
-  },
-  "g-france-reactors": {
-   "type": "number",
-   "v": "8",
-   "l": "more nuclear reactors France has decided to build, in pairs at four sites"
-  },
-  "in-handicrafts-awards": {
+  "g-garter-snake-jar": {
    "type": "number",
    "v": "1965",
-   "l": "the year the National Handicrafts Awards were started"
+   "l": "The year the first specimen of the new snake was collected"
+  },
+  "in-bwf-sindhu-out": {
+   "type": "number",
+   "v": "21-17, 21-12",
+   "l": "the score as Akane Yamaguchi beat Sindhu on Thursday"
+  },
+  "in-youth-hockey5s-wins": {
+   "type": "number",
+   "v": "8-4",
+   "l": "the score as India's men came back from 2-0 down to beat Bangladesh"
+  },
+  "g-araeoscelis-hearing": {
+   "type": "number",
+   "v": "270 million",
+   "l": "years: the skull is older than this"
   }
  },
  "xkeys": {
-  "in-gukesh-game13": {
-   "type": "check",
-   "q": "What does Gukesh have to do in Game 13?",
-   "a": [
-    "Win the game",
-    "Get a draw"
-   ],
-   "c": 0,
-   "right": "Right! A draw would give Sindarov the title, so Gukesh has to win.",
-   "wrong": "Not quite. A draw would give Sindarov the title, so Gukesh has to win."
-  },
   "g-cyclone-kaani": {
    "type": "check",
-   "q": "What will schools in the Maldives do from Thursday to Saturday?",
+   "q": "What were fishermen in the Maldives told to do?",
    "a": [
-    "Stop classes",
-    "Hold a big sports day"
+    "Not go out to sea",
+    "Sail far out to sea"
    ],
    "c": 0,
-   "right": "Right! Schools will stop classes from Thursday to Saturday while people get ready.",
-   "wrong": "Not quite. Schools will stop classes from Thursday to Saturday while people get ready."
+   "right": "Right! Fishermen were told not to go to sea while the storm passes.",
+   "wrong": "Not quite. Fishermen were told not to go to sea while the storm passes."
   },
-  "in-iaf-woman-commander": {
+  "in-modi-four-nation-tour": {
    "type": "check",
-   "q": "What does Khushboo Gupta fly?",
+   "q": "How many countries will the Prime Minister visit on this trip?",
    "a": [
-    "Helicopters",
-    "Rockets"
-   ],
-   "c": 0,
-   "right": "Right! She flies helicopters and now leads a helicopter unit.",
-   "wrong": "Not quite. She flies helicopters and now leads a helicopter unit."
-  },
-  "g-chandra-black-holes": {
-   "type": "check",
-   "q": "How many giant black holes are scientists now sure about there?",
-   "a": [
-    "Two",
+    "Four",
     "Ten"
    ],
    "c": 0,
-   "right": "Right! Scientists are now sure there are two giant black holes.",
-   "wrong": "Not quite. Scientists are now sure there are two giant black holes."
+   "right": "Right! He will visit four countries in eight days.",
+   "wrong": "Not quite. He will visit four countries in eight days."
   },
-  "g-human-rights-day": {
+  "g-aus-u16-one-year": {
    "type": "check",
-   "q": "In which year did countries agree on the Universal Declaration of Human Rights?",
+   "q": "Who must follow Australia's new rule?",
    "a": [
-    "1948",
-    "2026"
+    "The app companies",
+    "Children"
    ],
    "c": 0,
-   "right": "Right! Countries agreed on it in Paris on 10 December 1948.",
-   "wrong": "Not quite. Countries agreed on it in Paris on 10 December 1948."
+   "right": "Right! The app companies must try to stop under-16s having accounts.",
+   "wrong": "Not quite. The rule is for the app companies, not for children."
   },
-  "g-betis-toy-rain": {
+  "g-eu-hen-cages": {
    "type": "check",
-   "q": "Where do the soft toys go after they are collected?",
+   "q": "How long would farmers get to stop using cages?",
    "a": [
-    "To charities",
-    "Back to the fans"
+    "Up to 12 years",
+    "One week"
    ],
    "c": 0,
-   "right": "Right! The toys are collected and given to charities.",
-   "wrong": "Not quite. The toys are collected and given to charities."
+   "right": "Right! The plan gives farmers up to 12 years.",
+   "wrong": "Not quite. The plan gives farmers up to 12 years."
   },
-  "g-canva-cora": {
+  "g-alps-warmest": {
    "type": "check",
-   "q": "How many AI helpers does Canva use now in place of many?",
+   "q": "Was the Alps' May to October warm or cool?",
    "a": [
-    "One, called Cora",
-    "More than twelve"
+    "The warmest on record",
+    "The coolest on record"
    ],
    "c": 0,
-   "right": "Right! One helper called Cora takes the place of more than twelve.",
-   "wrong": "Not quite. One helper called Cora takes the place of more than twelve."
+   "right": "Right! It was the warmest May to October on record.",
+   "wrong": "Not quite. It was the warmest May to October on record."
   },
-  "in-women-test-day1": {
+  "in-lakshadweep-coral": {
    "type": "check",
-   "q": "Did India bat on day 1?",
+   "q": "What colour is the new coral?",
    "a": [
-    "Yes, India batted",
-    "No, India will bat next"
+    "Violet to blue",
+    "Red and yellow"
+   ],
+   "c": 0,
+   "right": "Right! It is violet to blue, with green edges.",
+   "wrong": "Not quite. It is violet to blue, with green edges."
+  },
+  "g-garter-snake-jar": {
+   "type": "check",
+   "q": "Where did a student spot the new snake?",
+   "a": [
+    "In a museum",
+    "In a garden"
+   ],
+   "c": 0,
+   "right": "Right! It had been kept at a museum.",
+   "wrong": "Not quite. It had been kept at a museum."
+  },
+  "in-bwf-sindhu-out": {
+   "type": "check",
+   "q": "Can Sindhu still reach the semi-finals?",
+   "a": [
+    "Yes, she can",
+    "No, she lost two matches"
    ],
    "c": 1,
-   "right": "Right! South Africa batted on day 1. India will bat next.",
-   "wrong": "Not quite. South Africa batted on day 1. India will bat next."
+   "right": "Right! Sindhu lost two matches, so she cannot reach the semi-finals.",
+   "wrong": "Not quite. Sindhu lost two matches, so she cannot reach the semi-finals."
   },
-  "in-air-india-a350": {
+  "in-youth-hockey5s-wins": {
    "type": "check",
-   "q": "Is the new plane carrying passengers yet?",
+   "q": "Who did India's women beat 7-0?",
    "a": [
-    "Yes, it is",
-    "No, not yet"
-   ],
-   "c": 1,
-   "right": "Right! Air India must get ready and get permission first.",
-   "wrong": "Not quite. Air India must get ready and get permission first."
-  },
-  "g-france-reactors": {
-   "type": "check",
-   "q": "What is a nuclear reactor used to make?",
-   "a": [
-    "Electricity",
-    "Rain"
+    "Egypt",
+    "Brazil"
    ],
    "c": 0,
-   "right": "Right! A nuclear reactor is a machine that helps make electricity.",
-   "wrong": "Not quite. A nuclear reactor is a machine that helps make electricity."
+   "right": "Right! India's women beat Egypt 7-0.",
+   "wrong": "Not quite. India's women beat Egypt 7-0. They beat Brazil 4-3."
   },
-  "in-handicrafts-awards": {
+  "g-araeoscelis-hearing": {
    "type": "check",
-   "q": "What are handicrafts?",
+   "q": "What did the scans find clues of?",
    "a": [
-    "Things people make by hand",
-    "Things made only by big machines"
+    "An eardrum",
+    "A long tail"
    ],
    "c": 0,
-   "right": "Right! Handicrafts are things people make by hand.",
-   "wrong": "Not quite. Handicrafts are things people make by hand."
+   "right": "Right! The scans showed clues of a small eardrum.",
+   "wrong": "Not quite. The scans showed clues of a small eardrum."
   }
  },
  "deep": {
-  "in-gukesh-game13": {
-   "ctx": "Sindarov won Game 12 with the black pieces on Tuesday 8 December, which made the score 7-5, and Wednesday 9 December was a rest day. The match is being played at the Fondation Martin Bodmer in Cologny, near Geneva. Tie-breaks, if they are needed, and the closing ceremony are set for Saturday 12 December.",
-   "ask": "If a long match ends level at 7-7, is it fairer to decide it with extra tie-break games, or should the champion keep the title because the challenger did not beat him?",
-   "jobs": [
-    "Chess coach",
-    "Chess arbiter (the referee of a chess game)",
-    "Sports journalist"
-   ]
-  },
   "g-cyclone-kaani": {
-   "ctx": "Kaani grew into a severe cyclonic storm on Wednesday 9 December. The same day, the Maldives Education Ministry told schools to stop teaching from 10 to 12 December, and the weather service said the storm's forecast track had shifted slightly south. India's weather department advised fishermen to stay out of nearby seas, with no heavy rain warning for India.",
-   "ask": "Stopping classes and limiting sea travel before a storm helps keep people safe, but it also interrupts lessons, work and journeys. How should leaders decide when a forecast is strong enough to take such steps?",
+   "ctx": "President Mohamed Muizzu declared Cyclone Kaani a national disaster on Thursday 10 December under the Disaster Management Act. The Maldives National Defence Force, the country's military, is leading the response. India's weather office, the IMD, expects the storm to weaken to a cyclonic storm by 12 December after it crosses the Maldives.",
+   "ask": "Stopping sea travel, fishing and water sports keeps people safe, but it also stops work and journeys for a day. How should leaders weigh safety against those costs when a storm is forecast?",
    "jobs": [
     "Meteorologist",
     "Disaster management officer",
-    "Civil engineer"
+    "Coast guard officer"
    ]
   },
-  "in-iaf-woman-commander": {
-   "ctx": "Wing Commander Khushboo Gupta was commissioned into the helicopter stream of the Indian Air Force in June 2007, has more than 4,200 flying hours and is a graduate of the Defence Services Staff College. In March 2023, Group Captain Shaliza Dhami took command of a missile squadron, so this first is specifically about an operational flying unit. An official statement said the appointment reflects individual merit and dedication.",
-   "ask": "News reports often make a lot of someone being 'the first' to hold a job. Does celebrating a first help other people to follow, or can it take attention away from the person's own skill and years of work?",
+  "in-modi-four-nation-tour": {
+   "ctx": "The tour takes in four countries in eight days, from 10 to 17 December. It includes the first visit by an Indian Prime Minister to the Czech Republic and the 21st G20 Leaders' Summit in Miami. In Brussels, he is due to meet European Council President Antonio Costa, European Commission President Ursula von der Leyen and Belgian Prime Minister Bart De Wever.",
+   "ask": "Leaders can now talk by video call at any time. Thinking about cost, time and trust, does meeting in person still matter more, or could more of this work be done online?",
    "jobs": [
-    "Helicopter pilot",
-    "Flying instructor",
-    "Aircraft engineer"
+    "Diplomat",
+    "Trade negotiator",
+    "Interpreter"
    ]
   },
-  "g-chandra-black-holes": {
-   "ctx": "In 2021, Dan Schwartz's team could not rule out that the second object was a magnified jet from the black hole already known there, and deeper Chandra data have now settled the question. The new work also used the MUSE instrument on the Very Large Telescope, and it is published in two papers, in The Astrophysical Journal and The Astrophysical Journal Letters. NASA says each black hole has at least ten million times the mass of the Sun, and that the two are not yet bound together by gravity.",
-   "ask": "Scientists went back to an object they had already studied in 2021 to make sure of what they saw. When time on a big telescope has to be shared, should it go first to checking earlier findings or to looking at new places?",
+  "g-aus-u16-one-year": {
+   "ctx": "Australia's rule puts the duty on platforms to take \"reasonable steps\", rather than punishing children or parents. The regulator's figures use two different measures: having an account, which fell from 49% to 42% in six months, and using the apps, which most 10 to 15 year olds still did. The UK plans a similar under-16 rule from May 2027.",
+   "ask": "Is banning accounts for under-16s or making the apps themselves safer the better way to protect children online?",
    "jobs": [
-    "Astronomer",
-    "Astrophysicist",
-    "Science writer"
+    "Online safety regulator",
+    "Data analyst",
+    "Child psychologist"
    ]
   },
-  "g-human-rights-day": {
-   "ctx": "Human Rights Day has been marked on 10 December since 1950, when the UN General Assembly set it up. The date is the anniversary of the Universal Declaration of Human Rights, which the Assembly proclaimed in Paris in 1948 with no country voting against it and eight abstaining. The UN says the Declaration is the most translated document in the world.",
-   "ask": "Why might it matter to write rights down in one document that people can read in their own language? Is writing a promise down enough, or what else is needed for it to be kept?",
+  "g-eu-hen-cages": {
+   "ctx": "Citizens' initiatives, where many people sign to ask the EU for a law, helped push the European Commission to act. The Commission proposes laws, but the European Parliament and member governments must agree before a proposal becomes law. The Commission says its 12-year timing matches the time farmers need to pay off their equipment and helps keep egg prices steady.",
+   "ask": "Should the move away from cages happen faster for the animals' sake, or more slowly so farmers can afford it?",
    "jobs": [
-    "Human rights lawyer",
-    "Translator",
-    "Diplomat"
+    "Vet",
+    "Poultry farmer",
+    "Policy adviser"
    ]
   },
-  "g-betis-toy-rain": {
-   "ctx": "Real Betis and Como drew 0-0 on Wednesday 9 December on matchday 6 of the league phase of the UEFA Champions League. Reports say Betis fans have thrown soft toys onto the pitch at a match just before Christmas since 2018, and that the toys are collected and donated to charities.",
-   "ask": "Some people give to charity quietly, and others give together in public, as these fans do. Does giving in public encourage more people to help, or is giving better kept private?",
+  "g-alps-warmest": {
+   "ctx": "The joint report came from Germany's weather service (DWD), MeteoSwiss and GeoSphere Austria. Besides the record warmth, the six months were very dry, and some weather stations were more than 3 degrees Celsius warmer than the 1991 to 2020 average. The Zugspitzplatt's 82 days without snow broke a record of 62 days set only in 2022.",
+   "ask": "Mountain areas depend on winter snow for water and for winter sports. Should mountain towns spend more on adapting to less snow, or on trying to protect the snow they have?",
    "jobs": [
-    "Charity fundraiser",
-    "Football club community officer",
+    "Meteorologist",
+    "Glaciologist",
+    "Water resources engineer"
+   ]
+  },
+  "in-lakshadweep-coral": {
+   "ctx": "The Zoological Survey of India found the coral during SCUBA diving surveys off Bangaram Island between October 2019 and February 2020, and has now described it as a new species. Only six living species of the coral group Blastomussa are known worldwide, and three of them have been found in India.",
+   "ask": "Should more money go to exploring the sea to find and record life we do not know about yet, or to looking after the reefs we already know?",
+   "jobs": [
+    "Marine biologist",
+    "Taxonomist",
+    "Scientific diver"
+   ]
+  },
+  "g-garter-snake-jar": {
+   "ctx": "The first specimen was collected in Mexico in 1965, and in 1972 scientist Douglas Rossman found it puzzling, but it was not named until now. After student Nathan Kutok noticed it in early 2022, six more snakes like it were found, and a team with Mark Davis of the Illinois Natural History Survey compared their DNA, which is about 5% different from the closest relatives.",
+   "ask": "Museums keep millions of specimens that cost money to store and care for. Should museums keep collecting and storing specimens, or spend more on studying the ones they already have?",
+   "jobs": [
+    "Herpetologist",
+    "Museum curator",
+    "Geneticist"
+   ]
+  },
+  "in-bwf-sindhu-out": {
+   "ctx": "Sindhu's group had four players, and she was drawn to play each of the other three: Chen Yu Fei of China, Akane Yamaguchi of Japan and Pornpawee Chochuwong of Thailand. Only the top two in each group reach the semi-finals, and after two losses she can no longer finish in the top two. On day 1, India's Lakshya Sen beat world No. 1 Kunlavut Vitidsarn 21-10, 21-12.",
+   "ask": "Should a tournament start with a group stage, where one bad match does not knock you out, or with knockout matches, where every match decides who goes home?",
+   "jobs": [
+    "Badminton coach",
+    "Sports physiotherapist",
+    "Sports data analyst"
+   ]
+  },
+  "in-youth-hockey5s-wins": {
+   "ctx": "This is the first time the FIH has held a Youth Hockey5s World Cup, with men's and women's competitions in Cairo, Egypt. India's women won one close match, 4-3 against Brazil, and one big one, 7-0 against Egypt, while India's men came back from 2-0 down to beat Bangladesh 8-4.",
+   "ask": "Is a version of a sport with fewer players a good way to get more people playing, or could it take attention away from the traditional game?",
+   "jobs": [
+    "Hockey coach",
+    "Hockey umpire",
     "Sports journalist"
    ]
   },
-  "g-canva-cora": {
-   "ctx": "Canva launched its earlier AI in April, and reports say its use grew so fast that it cost too much to keep expanding, so the company paused the rollout and rebuilt it. The saving of more than 90% is Canva's own figure, and Cora runs on AI models that Canva built in-house. Reports also say people can start from templates made by people, and that Canva pays the creator when one of those templates is chosen.",
-   "ask": "An AI helper can build a slideshow from a short description. If you use one for school work, how much of the finished work is yours, and should you say that AI helped?",
+  "g-araeoscelis-hearing": {
+   "ctx": "The study was published on 10 December in the journal Palaeontology, and the team used nearly 2,300 scan images to build a digital model of the skull. The animal was about the size of a large gecko, and the researchers say it was not a good listener but could hear higher sounds than earlier reptile relatives. The fossil was collected in Texas in 1989.",
+   "ask": "When the evidence is indirect, like clues in bones, should scientists announce a finding like this now, or wait for stronger proof?",
    "jobs": [
-    "Graphic designer",
-    "AI engineer",
-    "Product manager"
-   ]
-  },
-  "in-women-test-day1": {
-   "ctx": "South Africa won the toss and chose to bat, and their innings lasted 98.5 overs. They were 92 for 2 at lunch, Alexandra Candler made 41 and Annerie Dercksen 29, and the last pair added 30 runs. Satghare finished with four wickets for 52 runs and Rana with three for 75, and South Africa fielded six players making their Test debuts.",
-   "ask": "This tour has only one Test match. Is a single match enough to show which team is better, or should a contest be decided over several matches?",
-   "jobs": [
-    "Cricket coach",
-    "Cricket scorer (the person who records every run and wicket)",
-    "Sports physiotherapist"
-   ]
-  },
-  "in-air-india-a350": {
-   "ctx": "The A350-1000 is the largest member of the Airbus A350 family, and Air India is the first Indian airline to receive one. The airline already operates six A350-900s, so this is its seventh A350, and it has ordered 50 A350s in all. The new plane will enter commercial service only after regulatory and operational preparations are complete, and no date or first route has been announced.",
-   "ask": "When an airline receives a brand new type of plane, should it start passenger flights as soon as the rules allow, or take extra time to prepare even if travellers have to wait longer?",
-   "jobs": [
-    "Airline pilot",
-    "Aircraft maintenance engineer",
-    "Air traffic controller"
-   ]
-  },
-  "g-france-reactors": {
-   "ctx": "France has 57 nuclear reactors, and the eight new ones add to six announced in 2022, making 14 planned in all. President Macron said the European Commission has approved French state funding for the first six, which are estimated to cost nearly 73 billion euros at 2020 prices. President Macron has also asked EDF, the state energy company, to study by 2030 building six more reactors at three further sites.",
-   "ask": "A country has to decide today how it will make its electricity many years from now. What should count most in that choice: cost, how long things take to build, a steady supply, the effect on nature, or something else? Why might thoughtful people disagree?",
-   "jobs": [
-    "Nuclear engineer",
-    "Energy economist",
-    "Power grid operator"
-   ]
-  },
-  "in-handicrafts-awards": {
-   "ctx": "National Handicrafts Week runs from 8 to 14 December. The National Handicrafts Awards were instituted in 1965 and the Shilp Guru Awards were introduced in 2002. The awards for the year 2025 will be given on 11 December 2026 at a ceremony in New Delhi. The Ministry of Textiles confers the awards.",
-   "ask": "Machines can often make things faster and more cheaply than people can by hand. Should a country put effort into keeping handmade crafts going, or should it simply let people buy whatever they prefer?",
-   "jobs": [
-    "Potter",
-    "Textile designer",
-    "Museum curator"
+    "Palaeontologist (a scientist who studies fossils)",
+    "Museum curator",
+    "Radiographer (a person who takes X-ray and CT scans)"
    ]
   }
  },

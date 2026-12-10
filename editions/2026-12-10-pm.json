@@ -1,0 +1,1681 @@
+{
+ "schema": 1,
+ "date": "2026-12-10",
+ "edition": "pm",
+ "countries": [
+  "IN"
+ ],
+ "stories": [
+  {
+   "id": "g-cyclone-kaani",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌀",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "Maldives works together to stay safe from storm Kaani",
+    "b": [
+     "The leader of the [[maldives|Maldives]] called storm Kaani a national disaster. This helps the country protect people and homes.",
+     "The army is leading the work. Sea travel was stopped. Fishing boats must not go out to sea.",
+     "Kaani is a [[cyclone|cyclone]], a big spinning storm. It should pass on Friday. After that, it is expected to get weaker."
+    ]
+   },
+   "o": {
+    "t": "Maldives declares Cyclone Kaani a national disaster",
+    "b": [
+     "On Thursday 10 December, President Mohamed Muizzu declared [[cyclone|Cyclone]] Kaani a national disaster in the [[maldives|Maldives]]. He used a law called the Disaster Management Act. The government said the step will help protect lives, homes and property.",
+     "The Maldives National Defence Force, the country's military, is leading the response. The Maldives authorities stopped sea travel from 5 pm Thursday to 5 pm Friday. Fishermen were told not to go to sea, and water sports were halted.",
+     "[[forecast|Forecasters]] expect Kaani to cross the Maldives between Friday morning and noon as a severe cyclonic storm, with winds of 110 to 120 km an hour and stronger gusts. India's weather office, the [[imd|IMD]], is tracking the storm. Kaani is expected to get weaker after it passes, and the weather should improve from Saturday."
+    ]
+   },
+   "think": "When a big storm is coming, why might it help for everyone to follow one plan led by one team?",
+   "quiz": {
+    "q": "Who is leading the response to Cyclone Kaani in the Maldives?",
+    "a": [
+     "India's weather office",
+     "The Maldives National Defence Force",
+     "A group of tourists",
+     "The schools"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Atoll Times, 10 Dec",
+     "https://atolltimes.mv/post/news/17938"
+    ],
+    [
+     "Maldives Independent, 10 Dec",
+     "https://maldivesindependent.com/environment/cyclone-kaani-what-to-expect-on-friday-and-how-to-prepare-545b"
+    ],
+    [
+     "Asianet Newsable, 10 Dec",
+     "https://newsable.asianetnews.com/india/cyclone-kaani-update-imd-warns-of-130-kmph-winds-maldives-landfall-december-11-articleshow-g4gm70t"
+    ],
+    [
+     "DD News, 10 Dec",
+     "https://ddnews.gov.in/en/cyclone-kaani-has-begun-affecting-the-maldives-with-the-island-nation-on-yellow-alert-and-authorities-stepping-up-safety-measures/"
+    ]
+   ],
+   "where": {
+    "n": "Maldives",
+    "lat": 4.2,
+    "lon": 73.5
+   }
+  },
+  {
+   "id": "g-aus-u16-one-year",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "📱",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "Australia's teen social media rule turns one year old",
+    "b": [
+     "One year ago today, Australia made a new rule about [[social-media|social media]]. App companies must try to stop children under 16 having accounts.",
+     "Children and parents do not get in trouble. The rule is for the companies. TikTok got the first [[fine|fine]], for not handing over papers, officials say.",
+     "Fewer children now have accounts. But most still use the apps. People disagree about how much it helps."
+    ]
+   },
+   "o": {
+    "t": "Australia's under-16 social media rule turns one, with mixed results",
+    "b": [
+     "On 10 December 2025, Australia began the world's first rule keeping under-16s off [[social-media|social media]] accounts. Platforms including Instagram, YouTube, TikTok and Snapchat must take \"reasonable steps\" to stop under-16s having accounts. Children and parents face no penalty: the legal duty is on the companies.",
+     "TikTok received the first penalty under the age rules: a [[fine|fine]] of 364,000 Australian dollars for not handing over documents that the [[esafety|eSafety Commissioner]], Australia's online safety [[regulator|regulator]], asked for, the regulator says. eSafety found the share of under-16s with an account fell from 49% to 42% in six months. But more than four in five 10 to 15 year olds still used restricted social media.",
+     "Supporters, including the government, point to surveys showing fewer reports of harms such as [[cyberbullying|cyberbullying]]. Critics and researchers say results are mixed and that fewer accounts do not by themselves mean children are safer. Next, the UK plans a similar rule from May 2027."
+    ]
+   },
+   "think": "If you were checking whether a new rule really works, what would you measure, and why?",
+   "quiz": {
+    "q": "Under Australia's rule, who has the legal duty to stop under-16s having accounts?",
+    "a": [
+     "Children",
+     "Parents",
+     "The social media companies",
+     "Teachers"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Reuters via WTAQ, 10 Dec",
+     "https://wtaq.com/2026/12/09/australia-marks-first-year-of-world-first-teen-social-media-ban-with-mixed-results/"
+    ],
+    [
+     "AAP via SBS News, 10 Dec",
+     "https://www.sbs.com.au/news/article/social-media-ban-one-year/v4342dioq"
+    ],
+    [
+     "Open Magazine, 10 Dec",
+     "https://openthemagazine.com/world/a-year-after-australia-banned-social-media-accounts-for-under-16s-are-children-safer"
+    ]
+   ],
+   "where": {
+    "n": "Australia",
+    "lat": -25.3,
+    "lon": 133.8
+   }
+  },
+  {
+   "id": "in-modi-four-nation-tour",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "✈️",
+   "date": "2026-12-10",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
+   "x": {
+    "t": "India's Prime Minister sets off to visit four countries",
+    "b": [
+     "India's Prime Minister, Narendra Modi, set off on a long trip on Thursday. He will visit four countries in eight days.",
+     "His first stop is the [[czech-republic|Czech Republic]]. No Indian Prime Minister has visited it before.",
+     "Then he will go to Canada, the United States and Belgium. In the United States, he will join a meeting of the [[g20|G20]], a group of big countries."
+    ]
+   },
+   "o": {
+    "t": "PM Modi begins an eight-day, four-nation tour",
+    "b": [
+     "Prime Minister Narendra Modi set off on Thursday 10 December on an eight-day tour of four countries: the [[czech-republic|Czech Republic]], Canada, the United States and Belgium.",
+     "His first stop, on 10 and 11 December, is Prague. It is the first visit by an Indian Prime Minister to the Czech Republic, which became a country in 1993. He will hold talks with President Petr Pavel and Prime Minister Andrej Babis on trade (buying and selling between countries), investment (money put into businesses), defence, and science and technology.",
+     "In Canada, on 11 and 12 December, he will meet Prime Minister Mark Carney in Ottawa and visit Toronto. On 14 and 15 December he will attend the 21st [[g20|G20]] Leaders' Summit, a meeting of leaders, in Miami. He is going at the invitation of US President Donald Trump. The tour ends in Brussels, Belgium, with talks on India's partnership with the [[eu|European Union]]."
+    ]
+   },
+   "think": "Why do you think leaders of different countries travel to meet and talk with each other?",
+   "quiz": {
+    "q": "Which country is the first stop on the Prime Minister's tour?",
+    "a": [
+     "Belgium",
+     "Czech Republic",
+     "Canada",
+     "United States"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "PIB, 8 Dec",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346862&reg=1&lang=1"
+    ],
+    [
+     "ETV Bharat, 10 Dec",
+     "https://www.etvbharat.com/en/bharat/prime-minister-narendra-modi-four-nation-visit-czech-republic-canada-us-belgium-enn26121000577"
+    ],
+    [
+     "Outlook, 10 Dec",
+     "https://www.outlookindia.com/national/pm-modi-four-nation-tour-2026-canada-trade-deal-cepa-trump-g20-summit-india-eu-fta-signing-brussels"
+    ],
+    [
+     "The Tribune, 10 Dec",
+     "https://www.tribuneindia.com/news/india/will-deepen-indias-strategic-economic-ties-pm-modi-embarks-on-four-nation-tour/"
+    ],
+    [
+     "DD News, 10 Dec",
+     "https://ddnews.gov.in/en/pm-modi-to-undertake-four-nation-visit-to-czech-republic-canada-us-and-belgium-from-december-10-17/"
+    ],
+    [
+     "IANS via NationPress",
+     "https://www.nationpress.com/international/modis-historic-czech-visit-first-since-1993"
+    ]
+   ],
+   "where": {
+    "n": "Prague, Czech Republic",
+    "lat": 50.1,
+    "lon": 14.4
+   }
+  },
+  {
+   "id": "g-araeoscelis-hearing",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "👂",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "A tiny, very old skull may show early hearing",
+    "b": [
+     "Scientists studied a tiny skull that is more than 270 million years old. It belonged to an animal called [[araeoscelis|Araeoscelis]], a relative of reptiles.",
+     "The skull is about as big as a strawberry. Special X-ray scans showed clues that it may have had an [[eardrum|eardrum]].",
+     "So it may have heard sounds in the air. Not every expert agrees. The skull is now on show at a museum."
+    ]
+   },
+   "o": {
+    "t": "Tiny 270-million-year-old skull may hold early clue to hearing",
+    "b": [
+     "A skull about the size of a strawberry may hold what researchers say is the earliest fossil evidence of land animals hearing sounds through the air. It belongs to [[araeoscelis|Araeoscelis]], an ancient relative of reptiles that lived more than 270 million years ago. The fossil was found in Texas, USA.",
+     "A team led by Kelsey Jenkins of the Smithsonian National Museum of Natural History used [[micro-ct|micro-CT scans]], X-ray scans that make very detailed 3D pictures. A tiny ear bone called the [[stapes|stapes]] could flex and move, and the shape of the skull suggests a small [[eardrum|eardrum]], the thin skin that picks up sound.",
+     "Eardrums are soft and do not become fossils, so the clues come from bones. One outside expert doubted that such a small eardrum could pass on enough force. The skull is on display at the Smithsonian's natural history museum until 15 December."
+    ]
+   },
+   "think": "Scientists worked out something about a soft eardrum from the hard bones that were left. What clues could someone find in your room to work out what you like?",
+   "quiz": {
+    "q": "About how big is the Araeoscelis skull?",
+    "a": [
+     "A pea",
+     "A strawberry",
+     "A football",
+     "A watermelon"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Smithsonian, 10 Dec",
+     "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
+    ],
+    [
+     "Agencia SINC, 10 Dec",
+     "https://agenciasinc.es/Noticias/un-fosil-de-hace-270-millones-de-anos-revela-los-origenes-de-la-audicion-terrestre"
+    ],
+    [
+     "Smithsonian Magazine",
+     "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/"
+    ]
+   ],
+   "where": {
+    "n": "Texas, USA",
+    "lat": 31.0,
+    "lon": -100.0
+   }
+  },
+  {
+   "id": "in-lakshadweep-coral",
+   "scope": "IN",
+   "cat": "nature",
+   "emoji": "🪸",
+   "date": "2026-12-09",
+   "kind": "news",
+   "x": {
+    "t": "Scientists find a new kind of coral in Lakshadweep",
+    "b": [
+     "Scientists in India found a new kind of [[coral|coral]]. Corals are small sea animals that build reefs.",
+     "It was found in the sea off an island in [[lakshadweep|Lakshadweep]], about 35 metres down. It is violet to blue, with green edges.",
+     "Only six kinds like it are known in the world. Three of them were found in India. India's seas still hold surprises!"
+    ]
+   },
+   "o": {
+    "t": "Indian scientists describe a new violet coral in Lakshadweep",
+    "b": [
+     "Scientists from the [[zsi|Zoological Survey of India]] (ZSI) have described a new [[species|species]] of hard [[coral|coral]] called Blastomussa angularis. Corals are small sea animals that build reefs. It was found off Bangaram Island in [[lakshadweep|Lakshadweep]], about 35 metres below the surface.",
+     "Dr Tamal Mondal and Dr C Raghunathan of the ZSI described the coral. It was found during SCUBA diving surveys between October 2019 and February 2020. SCUBA divers carry air tanks so they can stay underwater. The coral is violet to blue in colour, with green edges.",
+     "There are now six known living species in this coral group, called Blastomussa, around the world. Three of them have been found in India. The find shows there is still much to learn about life in India's seas."
+    ]
+   },
+   "think": "Scientists still find new animals in the sea. If you could explore one hidden place on Earth, where would you go?",
+   "quiz": {
+    "q": "About how deep was the new coral found?",
+    "a": [
+     "About 3 metres",
+     "About 35 metres",
+     "About 350 metres",
+     "About 3,500 metres"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "NewsBytes, 9 Dec",
+     "https://www.newsbytesapp.com/news/science/indian-scientists-find-blastomussa-angularis-coral-near-bangaram-island-lakshadweep/tldr"
+    ],
+    [
+     "Insights IAS (from PIB), 9 Dec",
+     "https://www.insightsonindia.com/2026/12/09/blastomussa-angularis/"
+    ],
+    [
+     "The Reader, 10 Dec",
+     "https://thereader.ai/news/science/lakshadweeps-new-coral-discovery-comes-amid-growing-threats-to-indias-reef-ecosystems-6b1a84d92f1f76d1ffa2b13e"
+    ],
+    [
+     "Inshorts, 9 Dec",
+     "https://inshorts.com/en/news/new-coral-species-discovered-in-lakshadweep-1796809912267"
+    ]
+   ],
+   "where": {
+    "n": "Bangaram Island, Lakshadweep",
+    "lat": 10.9,
+    "lon": 72.3
+   }
+  },
+  {
+   "id": "g-eu-hen-cages",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "🐔",
+   "date": "2026-12-09",
+   "kind": "news",
+   "x": {
+    "t": "EU suggests a plan to end cages for hens",
+    "b": [
+     "The [[eu|European Union]] is a group of countries in Europe. On 9 December, the [[european-commission|European Commission]], which suggests EU laws, put forward a plan. Farms would stop keeping hens in cages.",
+     "Farmers would get up to 12 years to change. Animal groups are glad, but say that is too long. Farmers worry about the cost.",
+     "Many people signed requests for this idea. Now EU lawmakers and countries must agree to it."
+    ]
+   },
+   "o": {
+    "t": "EU proposes ending cages for hens over 12 years",
+    "b": [
+     "On Wednesday 9 December, the [[european-commission|European Commission]], the [[eu|European Union]] body that proposes laws, put forward new [[animal-welfare|animal welfare]] rules. Keeping hens in cages would be phased out over up to 12 years. Imported eggs and poultry would have to meet the same standards.",
+     "The plan responds to [[citizens-initiative|citizens' initiatives]], where many people sign to ask the EU for a law. Animal welfare groups welcomed it, but Compassion in World Farming called the 12 years \"unnecessarily long\". Farmers' groups worry about the cost and time. Olivér Várhelyi, the commissioner in charge, says the timing matches the time farmers need to pay off their equipment and helps keep egg prices steady.",
+     "Next, the [[european-parliament|European Parliament]] and the governments of member countries must approve the plan before it becomes law."
+    ]
+   },
+   "think": "How would you balance what is best for the animals with what farmers can afford?",
+   "quiz": {
+    "q": "What must happen before the EU plan becomes law?",
+    "a": [
+     "Nothing, it is already law",
+     "The European Parliament and member governments must approve it",
+     "Every farmer must vote on it",
+     "Only one country must agree"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Euronews, 9 Dec",
+     "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply"
+    ],
+    [
+     "EUobserver, 9 Dec",
+     "https://euobserver.com/254947/eu-finally-plans-caged-chicken-ban-and-fur-farm-phase-out-but-meps-criticise-implementation-of-up-to-12-years/"
+    ],
+    [
+     "Agriland, 10 Dec",
+     "https://www.agriland.ie/farming-news/farmers-demand-achievable-timeline-for-eu-cage-ban/"
+    ],
+    [
+     "Ara in English, 9 Dec",
+     "https://en.ara.cat/society/brussels-wants-to-ban-the-rearing-of-chickens-in-cages-and-the-culling-of-male-chicks_1_5937958.html"
+    ]
+   ],
+   "where": {
+    "n": "Brussels, Belgium",
+    "lat": 50.8,
+    "lon": 4.4
+   }
+  },
+  {
+   "id": "in-bwf-sindhu-out",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏸",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "Sindhu is out of the semi-final race in China",
+    "b": [
+     "PV Sindhu is a badminton player from India. She is playing at the [[bwf-world-tour-finals|World Tour Finals]] in China.",
+     "Players are put in [[group-stage|groups]] of four. Only the top two go on to the [[semi-final|semi-finals]]. On Thursday, Sindhu lost to Akane Yamaguchi of Japan. It was her second loss, so she cannot go on.",
+     "She has one more match left. India's Lakshya Sen was due to play on Thursday."
+    ]
+   },
+   "o": {
+    "t": "Sindhu out of semi-final race at the World Tour Finals",
+    "b": [
+     "India's PV Sindhu can no longer reach the semi-finals of the [[bwf-world-tour-finals|BWF World Tour Finals]]. On Thursday 10 December in [[hangzhou|Hangzhou]], China, she lost to Akane Yamaguchi of Japan 21-17, 21-12.",
+     "The tournament begins with a [[group-stage|group stage]]. Players are put in groups of four, and only the top two in each group go through to the [[semi-final|semi-finals]], the round before the final. Sindhu lost her first match to Chen Yu Fei of China, so this second loss means she cannot finish in the top two.",
+     "Her last group match is against Pornpawee Chochuwong of Thailand, but it cannot change the result. Another Indian player, Lakshya Sen, beat the world No. 1, Kunlavut Vitidsarn, 21-10, 21-12 on Wednesday. He was due to play Anders Antonsen of Denmark on Thursday."
+    ]
+   },
+   "think": "Sindhu still has one more match to play, even though she cannot go through. How do you keep doing your best when you know you cannot win the prize?",
+   "quiz": {
+    "q": "Who beat PV Sindhu on Thursday?",
+    "a": [
+     "Akane Yamaguchi",
+     "Pornpawee Chochuwong",
+     "Kunlavut Vitidsarn",
+     "Anders Antonsen"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "IANS, 10 Dec",
+     "https://ianslive.in/world-tour-finals-sindhu-bows-out-in-group-stage-after-losing-to-yamaguchi--20261210164705"
+    ],
+    [
+     "Sportstar (via KioskNews), 10 Dec",
+     "https://kiosknews.app/article/464340d56dc3e83a"
+    ],
+    [
+     "All India Radio, 10 Dec",
+     "https://newsonair.gov.in/lakshya-sen-to-face-denmarks-anders-antonsen-in-bwf-world-tour-finals-today/"
+    ]
+   ],
+   "where": {
+    "n": "Hangzhou, China",
+    "lat": 30.3,
+    "lon": 120.2
+   }
+  },
+  {
+   "id": "g-alps-warmest",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🏔️",
+   "date": "2026-12-09",
+   "kind": "news",
+   "x": {
+    "t": "The Alps had their warmest May to October on record",
+    "b": [
+     "Weather experts studied the [[alps|Alps]], big mountains in Europe. From May to October, it was the warmest since records began. It was very dry too.",
+     "One high mountain spot in Germany had no snow for 82 days in a row. That is a new record.",
+     "Some rivers got low. Scientists say the effects of [[climate-change|climate change]] are clear in the Alps."
+    ]
+   },
+   "o": {
+    "t": "Alps record their warmest May to October as snow days shrink",
+    "b": [
+     "Weather services in three countries say the [[alps|Alps]] had their warmest May to October on record. The joint report, published on 9 December, came from Germany's weather service (DWD), MeteoSwiss in Switzerland and GeoSphere Austria.",
+     "The six months were also very dry. Some weather stations were more than 3 degrees Celsius warmer than the 1991 to 2020 average. On the Zugspitzplatt, a high, rocky plateau about 2,650 metres up below Germany's highest mountain, there was no snow for 82 days in a row. The old record was 62 days, set in 2022.",
+     "The scientists say the effects of [[climate-change|climate change]], the long-term warming of Earth's climate, are clearly visible in the Alps. Snow disappeared unusually early high in the mountains, and some river levels fell."
+    ]
+   },
+   "think": "The Alps are getting less snow. How might less snow change life for people who live in the mountains?",
+   "quiz": {
+    "q": "For how many days in a row did the Zugspitzplatt have no snow?",
+    "a": [
+     "22 days",
+     "62 days",
+     "82 days",
+     "120 days"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Euronews with AFP, 9 Dec",
+     "https://www.euronews.com/2026/12/09/alps-endure-hottest-summer-half-year-on-record-as-snow-cover-dwindles"
+    ],
+    [
+     "dpa via Yahoo News, 9 Dec",
+     "https://www.yahoo.com/news/weather-news/articles/alpine-region-endures-warmest-six-171900823.html"
+    ]
+   ],
+   "where": {
+    "n": "The Alps, Europe",
+    "lat": 46.5,
+    "lon": 10.0
+   }
+  },
+  {
+   "id": "in-youth-hockey5s-wins",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏑",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "India's young hockey teams win their first matches",
+    "b": [
+     "India's young hockey players are in [[cairo|Cairo]], Egypt. They are at the first [[hockey5s|Hockey5s]] World Cup for young players. In hockey5s, each team has five players.",
+     "On Wednesday, India's women's team won two matches. They beat Egypt 7-0. India's men's team won its match too. One player scored five goals!",
+     "Both teams were due to play again on Thursday."
+    ]
+   },
+   "o": {
+    "t": "India's youth teams win openers at first Hockey5s World Cup",
+    "b": [
+     "India's youth hockey teams won all their opening matches at the first [[fih|FIH]] Youth [[hockey5s|Hockey5s]] World Cup, which is being held in [[cairo|Cairo]], Egypt. The FIH is the International Hockey Federation, which runs the sport around the world. Hockey5s is a version of hockey with five players on each side.",
+     "On Wednesday 9 December, India's women beat Brazil 4-3. They then beat the hosts, Egypt, 7-0. The hosts are the country holding the event.",
+     "India's men had a harder start. Bangladesh took a 2-0 lead early, but India came back to win 8-4, and one player scored five goals. On Thursday 10 December, the women were due to play Kazakhstan, and the men Switzerland and Chile."
+    ]
+   },
+   "think": "In hockey5s there are only five players on each side. How do you think that changes the way the game is played?",
+   "quiz": {
+    "q": "How many goals did India's men score against Bangladesh?",
+    "a": [
+     "Two",
+     "Four",
+     "Five",
+     "Eight"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "The Pioneer (PTI)",
+     "https://dailypioneer.com/world/indian-youth-teams-off-to-winning-starts-in-fih-youth-hockey5s-world-cup"
+    ],
+    [
+     "myKhel",
+     "https://www.mykhel.com/hockey/fih-youth-hockey-5s-world-cup-2026-india-start-on-a-winning-note-in-both-mens-womens-competition-461325.html"
+    ],
+    [
+     "African Hockey Federation",
+     "https://www.africahockey.org/cairo-comes-alive-as-first-ever-fih-youth-hockey5s-world-cup-gets-under-way/"
+    ]
+   ],
+   "where": {
+    "n": "Cairo, Egypt",
+    "lat": 30.0,
+    "lon": 31.2
+   }
+  },
+  {
+   "id": "g-garter-snake-jar",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🐍",
+   "date": "2026-12-09",
+   "kind": "news",
+   "x": {
+    "t": "A student spots a new snake in an old museum collection",
+    "b": [
+     "A student looked at old snakes kept at a museum. One snake looked a bit different.",
+     "Scientists checked its [[dna|DNA]]. DNA is like a recipe inside every living thing. It was a new kind of [[garter-snake|garter snake]]!",
+     "The first one was collected in [[mexico|Mexico]] in 1965. Six more were found. Old museum collections can still hold surprises."
+    ]
+   },
+   "o": {
+    "t": "Snake kept in a museum since 1965 turns out to be a new species",
+    "b": [
+     "Scientists have named a new [[species|species]] of [[garter-snake|garter snake]], Thamnophis citlaltepetl. The first [[specimen|specimen]] was collected in [[mexico|Mexico]] in 1965 and kept in a museum collection.",
+     "In early 2022, student Nathan Kutok noticed that it looked unusual. Back in 1972, scientist Douglas Rossman had also found it puzzling. Mark Davis of the Illinois Natural History Survey led the study together with Kutok and PhD student Kaitlin Karl, who led the [[dna|DNA]] work. DNA is the set of instructions inside living things. The snake's DNA is about 5% different from its closest relatives.",
+     "Kutok found six more snakes like it, which live in Veracruz and Hidalgo in Mexico. Its name comes from Citlaltepetl, the Indigenous Nahuatl name for the mountain Pico de Orizaba. The study was published in the journal ZooKeys."
+    ]
+   },
+   "think": "A student noticed something others had missed for years. Why is it useful to look closely at things everyone thinks they already know?",
+   "quiz": {
+    "q": "In which year was the first specimen of the new snake collected?",
+    "a": [
+     "1925",
+     "1965",
+     "1972",
+     "2022"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "ScienceDaily (University of Illinois), 9 Dec",
+     "https://www.sciencedaily.com/releases/2026/12/261207182458.htm"
+    ],
+    [
+     "Discover Magazine, 8 Dec",
+     "https://www.discovermagazine.com/new-snake-species-identified-after-student-noticed-an-odd-specimen-in-a-60-year-old-museum-collection-50085"
+    ]
+   ],
+   "where": {
+    "n": "Veracruz, Mexico",
+    "lat": 18.95,
+    "lon": -97.1
+   }
+  }
+ ],
+ "glossary": {
+  "alps": [
+   "Alps",
+   "places",
+   "A long line of tall mountains in Europe.",
+   "A large mountain range in Europe that stretches across countries including France, Switzerland, Italy, Germany and Austria."
+  ],
+  "animal-welfare": [
+   "animal welfare",
+   "science",
+   "How well an animal is cared for.",
+   "How well an animal is living, including its health, comfort and ability to behave naturally, and the rules that protect it."
+  ],
+  "araeoscelis": [
+   "Araeoscelis",
+   "science",
+   "An animal that lived long ago. It was a relative of reptiles.",
+   "An ancient animal related to reptiles that lived more than 270 million years ago."
+  ],
+  "bwf-world-tour-finals": [
+   "BWF World Tour Finals",
+   "words",
+   "A big badminton tournament at the end of the season.",
+   "The badminton tournament that ends the season. BWF stands for Badminton World Federation, which runs the sport."
+  ],
+  "cairo": [
+   "Cairo",
+   "places",
+   "The capital city of Egypt.",
+   "The capital and largest city of Egypt, on the River Nile."
+  ],
+  "challenger": [
+   "challenger",
+   "words",
+   "A player who tries to win the title from the champion.",
+   "A person who competes against a champion to try to take the title."
+  ],
+  "chess-championship": [
+   "World Chess Championship",
+   "words",
+   "The match that decides who is world chess champion.",
+   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
+  ],
+  "citizens-initiative": [
+   "citizens' initiative",
+   "civics",
+   "When lots of people sign to ask for a new law.",
+   "A way for people in the EU to ask for a new law: if enough people sign, the European Commission must consider it."
+  ],
+  "climate-change": [
+   "climate change",
+   "science",
+   "When Earth's weather gets warmer and changes over many years.",
+   "Long-term change in Earth's climate, including warming, caused mainly by gases released when people burn coal, oil and gas."
+  ],
+  "coral": [
+   "coral",
+   "science",
+   "Tiny sea animals that build hard homes called reefs.",
+   "Small sea animals that live in groups. Hard corals build stony skeletons that together form reefs."
+  ],
+  "cyberbullying": [
+   "cyberbullying",
+   "words",
+   "Being unkind to someone again and again online.",
+   "Bullying that happens online, such as sending or sharing hurtful messages, pictures or posts about someone."
+  ],
+  "cyclone": [
+   "cyclone",
+   "science",
+   "A very big storm with strong winds that spin in a circle.",
+   "A large storm in which strong winds spin around a centre. Weather offices track cyclones and give warnings so that people can get ready."
+  ],
+  "czech-republic": [
+   "Czech Republic",
+   "places",
+   "A country in Europe.",
+   "A country in Europe. It became a country in 1993."
+  ],
+  "dna": [
+   "DNA",
+   "science",
+   "Tiny instructions inside every living thing.",
+   "The chemical inside cells that carries the instructions for how a living thing grows and works."
+  ],
+  "eardrum": [
+   "eardrum",
+   "science",
+   "A thin piece of skin inside the ear. It moves when sound hits it.",
+   "A thin layer of skin inside the ear that vibrates when sound waves reach it, helping us hear."
+  ],
+  "endgame": [
+   "endgame",
+   "words",
+   "The last part of a chess game.",
+   "The last stage of a chess game, when most of the pieces have gone from the board."
+  ],
+  "esafety": [
+   "eSafety Commissioner",
+   "civics",
+   "The official in Australia who checks that the internet is safe.",
+   "Australia's online safety regulator, the official body that checks online platforms follow the country's safety rules."
+  ],
+  "eu": [
+   "European Union",
+   "places",
+   "A group of countries in Europe that work together.",
+   "A group of European countries that make some laws and decisions together."
+  ],
+  "european-commission": [
+   "European Commission",
+   "civics",
+   "A group that helps run the European Union.",
+   "The part of the European Union that proposes new laws and checks that EU rules are followed."
+  ],
+  "european-parliament": [
+   "European Parliament",
+   "civics",
+   "A group of people who help make EU laws.",
+   "One of the bodies that must agree before a proposed EU law can become law."
+  ],
+  "fih": [
+   "FIH",
+   "civics",
+   "The group that runs hockey around the world.",
+   "The International Hockey Federation, the body that runs field hockey around the world."
+  ],
+  "fine": [
+   "fine",
+   "civics",
+   "Money someone must pay for breaking a rule.",
+   "An amount of money a person or company must pay as a penalty for breaking a rule or law."
+  ],
+  "forecast": [
+   "forecast",
+   "words",
+   "What experts expect the weather to do next.",
+   "A statement of what is expected to happen, such as the weather over the next few days. People who make weather forecasts are called forecasters."
+  ],
+  "g20": [
+   "G20",
+   "civics",
+   "A group of big countries whose leaders meet to talk.",
+   "A group of countries with big economies, which means lots of money and business, whose leaders meet to talk."
+  ],
+  "galaxy": [
+   "galaxy",
+   "science",
+   "A huge group of stars in space.",
+   "A very large group of stars, gas and dust held together by gravity."
+  ],
+  "garter-snake": [
+   "garter snake",
+   "science",
+   "A kind of small snake with stripes.",
+   "A group of mostly small, often striped snakes found in North and Central America."
+  ],
+  "group-stage": [
+   "group stage",
+   "words",
+   "The first part of a tournament. Players are put in small groups and play each other.",
+   "The first part of a tournament, where players or teams are put in small groups and the best in each group go through."
+  ],
+  "hangzhou": [
+   "Hangzhou",
+   "places",
+   "A big city in eastern China.",
+   "A large city in eastern China."
+  ],
+  "hockey5s": [
+   "Hockey5s",
+   "words",
+   "A kind of hockey with five players on each team.",
+   "A version of field hockey played with five players on each side."
+  ],
+  "imd": [
+   "IMD",
+   "civics",
+   "India's weather office. It watches the weather and warns people about storms.",
+   "The India Meteorological Department, India's weather office. It forecasts the weather and tracks storms."
+  ],
+  "lakshadweep": [
+   "Lakshadweep",
+   "places",
+   "A group of small Indian islands in the sea.",
+   "A group of small islands off India's southwest coast in the Arabian Sea. It is a union territory of India."
+  ],
+  "maldives": [
+   "Maldives",
+   "places",
+   "A country made of many small islands in the Indian Ocean.",
+   "A country in the Indian Ocean made up of many small islands."
+  ],
+  "mexico": [
+   "Mexico",
+   "places",
+   "A big country south of the United States.",
+   "A country in North America, south of the United States. Its capital is Mexico City."
+  ],
+  "micro-ct": [
+   "micro-CT scan",
+   "tech",
+   "A special X-ray scan that makes a very detailed picture.",
+   "A kind of X-ray scan that makes very detailed 3D pictures of small objects, including their insides."
+  ],
+  "regulator": [
+   "regulator",
+   "civics",
+   "An official group that checks that rules are followed.",
+   "An official body that makes sure the rules are followed in one area of activity."
+  ],
+  "resign": [
+   "resign",
+   "words",
+   "To stop playing a game and accept that you have lost.",
+   "In chess, to give up a game and accept defeat."
+  ],
+  "semi-final": [
+   "semi-final",
+   "words",
+   "The round just before the final.",
+   "The round just before the final. The winners of the semi-finals play in the final."
+  ],
+  "social-media": [
+   "social media",
+   "tech",
+   "Websites and apps where people share messages, pictures and videos.",
+   "Websites and apps that let people share messages, pictures and videos and connect with each other."
+  ],
+  "species": [
+   "species",
+   "science",
+   "One kind of living thing.",
+   "A group of living things of the same kind, which scientists give one shared name."
+  ],
+  "specimen": [
+   "specimen",
+   "words",
+   "An animal or plant kept so scientists can study it.",
+   "A plant, animal or part of one that is collected and kept, often in a museum, so scientists can study it."
+  ],
+  "stapes": [
+   "stapes",
+   "science",
+   "A very small bone inside the ear.",
+   "A tiny bone in the ear that helps pass sound vibrations inward. In humans it is the smallest bone in the body."
+  ],
+  "zsi": [
+   "Zoological Survey of India",
+   "science",
+   "A group of Indian scientists who study animals.",
+   "A government organisation in India that finds, studies and records the country's animals."
+  ]
+ },
+ "keys": {
+  "g-cyclone-kaani": {
+   "type": "number",
+   "v": "110 to 120 km/h",
+   "l": "the wind speed expected as Cyclone Kaani crosses the Maldives on Friday"
+  },
+  "in-modi-four-nation-tour": {
+   "type": "number",
+   "v": "4 countries in 8 days",
+   "l": "Prime Minister Modi's tour, from 10 to 17 December"
+  },
+  "g-aus-u16-one-year": {
+   "type": "number",
+   "v": "49% to 42%",
+   "l": "Share of under-16s in Australia with a social media account, first six months of the rule"
+  },
+  "g-eu-hen-cages": {
+   "type": "number",
+   "v": "12 years",
+   "l": "Longest time the EU plan gives farms to stop keeping hens in cages"
+  },
+  "g-alps-warmest": {
+   "type": "number",
+   "v": "82 days",
+   "l": "How long a high, rocky plateau below Germany's highest mountain had no snow"
+  },
+  "in-lakshadweep-coral": {
+   "type": "number",
+   "v": "35 metres",
+   "l": "About how deep under the sea the new coral was found"
+  },
+  "g-garter-snake-jar": {
+   "type": "number",
+   "v": "1965",
+   "l": "The year the first specimen of the new snake was collected"
+  },
+  "in-bwf-sindhu-out": {
+   "type": "number",
+   "v": "21-17, 21-12",
+   "l": "the score as Akane Yamaguchi beat Sindhu on Thursday"
+  },
+  "in-youth-hockey5s-wins": {
+   "type": "number",
+   "v": "8-4",
+   "l": "the score as India's men came back from 2-0 down to beat Bangladesh"
+  },
+  "g-araeoscelis-hearing": {
+   "type": "number",
+   "v": "270 million",
+   "l": "years: the skull is older than this"
+  }
+ },
+ "xkeys": {
+  "g-cyclone-kaani": {
+   "type": "check",
+   "q": "What were fishermen in the Maldives told to do?",
+   "a": [
+    "Not go out to sea",
+    "Sail far out to sea"
+   ],
+   "c": 0,
+   "right": "Right! Fishermen were told not to go to sea while the storm passes.",
+   "wrong": "Not quite. Fishermen were told not to go to sea while the storm passes."
+  },
+  "in-modi-four-nation-tour": {
+   "type": "check",
+   "q": "How many countries will the Prime Minister visit on this trip?",
+   "a": [
+    "Four",
+    "Ten"
+   ],
+   "c": 0,
+   "right": "Right! He will visit four countries in eight days.",
+   "wrong": "Not quite. He will visit four countries in eight days."
+  },
+  "g-aus-u16-one-year": {
+   "type": "check",
+   "q": "Who must follow Australia's new rule?",
+   "a": [
+    "The app companies",
+    "Children"
+   ],
+   "c": 0,
+   "right": "Right! The app companies must try to stop under-16s having accounts.",
+   "wrong": "Not quite. The rule is for the app companies, not for children."
+  },
+  "g-eu-hen-cages": {
+   "type": "check",
+   "q": "How long would farmers get to stop using cages?",
+   "a": [
+    "Up to 12 years",
+    "One week"
+   ],
+   "c": 0,
+   "right": "Right! The plan gives farmers up to 12 years.",
+   "wrong": "Not quite. The plan gives farmers up to 12 years."
+  },
+  "g-alps-warmest": {
+   "type": "check",
+   "q": "Was the Alps' May to October warm or cool?",
+   "a": [
+    "The warmest on record",
+    "The coolest on record"
+   ],
+   "c": 0,
+   "right": "Right! It was the warmest May to October on record.",
+   "wrong": "Not quite. It was the warmest May to October on record."
+  },
+  "in-lakshadweep-coral": {
+   "type": "check",
+   "q": "What colour is the new coral?",
+   "a": [
+    "Violet to blue",
+    "Red and yellow"
+   ],
+   "c": 0,
+   "right": "Right! It is violet to blue, with green edges.",
+   "wrong": "Not quite. It is violet to blue, with green edges."
+  },
+  "g-garter-snake-jar": {
+   "type": "check",
+   "q": "Where did a student spot the new snake?",
+   "a": [
+    "In a museum",
+    "In a garden"
+   ],
+   "c": 0,
+   "right": "Right! It had been kept at a museum.",
+   "wrong": "Not quite. It had been kept at a museum."
+  },
+  "in-bwf-sindhu-out": {
+   "type": "check",
+   "q": "Can Sindhu still reach the semi-finals?",
+   "a": [
+    "Yes, she can",
+    "No, she lost two matches"
+   ],
+   "c": 1,
+   "right": "Right! Sindhu lost two matches, so she cannot reach the semi-finals.",
+   "wrong": "Not quite. Sindhu lost two matches, so she cannot reach the semi-finals."
+  },
+  "in-youth-hockey5s-wins": {
+   "type": "check",
+   "q": "Who did India's women beat 7-0?",
+   "a": [
+    "Egypt",
+    "Brazil"
+   ],
+   "c": 0,
+   "right": "Right! India's women beat Egypt 7-0.",
+   "wrong": "Not quite. India's women beat Egypt 7-0. They beat Brazil 4-3."
+  },
+  "g-araeoscelis-hearing": {
+   "type": "check",
+   "q": "What did the scans find clues of?",
+   "a": [
+    "An eardrum",
+    "A long tail"
+   ],
+   "c": 0,
+   "right": "Right! The scans showed clues of a small eardrum.",
+   "wrong": "Not quite. The scans showed clues of a small eardrum."
+  }
+ },
+ "deep": {
+  "g-cyclone-kaani": {
+   "ctx": "President Mohamed Muizzu declared Cyclone Kaani a national disaster on Thursday 10 December under the Disaster Management Act. The Maldives National Defence Force, the country's military, is leading the response. India's weather office, the IMD, expects the storm to weaken to a cyclonic storm by 12 December after it crosses the Maldives.",
+   "ask": "Stopping sea travel, fishing and water sports keeps people safe, but it also stops work and journeys for a day. How should leaders weigh safety against those costs when a storm is forecast?",
+   "jobs": [
+    "Meteorologist",
+    "Disaster management officer",
+    "Coast guard officer"
+   ]
+  },
+  "in-modi-four-nation-tour": {
+   "ctx": "The tour takes in four countries in eight days, from 10 to 17 December. It includes the first visit by an Indian Prime Minister to the Czech Republic and the 21st G20 Leaders' Summit in Miami. In Brussels, he is due to meet European Council President Antonio Costa, European Commission President Ursula von der Leyen and Belgian Prime Minister Bart De Wever.",
+   "ask": "Leaders can now talk by video call at any time. Thinking about cost, time and trust, does meeting in person still matter more, or could more of this work be done online?",
+   "jobs": [
+    "Diplomat",
+    "Trade negotiator",
+    "Interpreter"
+   ]
+  },
+  "g-aus-u16-one-year": {
+   "ctx": "Australia's rule puts the duty on platforms to take \"reasonable steps\", rather than punishing children or parents. The regulator's figures use two different measures: having an account, which fell from 49% to 42% in six months, and using the apps, which most 10 to 15 year olds still did. The UK plans a similar under-16 rule from May 2027.",
+   "ask": "Is banning accounts for under-16s or making the apps themselves safer the better way to protect children online?",
+   "jobs": [
+    "Online safety regulator",
+    "Data analyst",
+    "Child psychologist"
+   ]
+  },
+  "g-eu-hen-cages": {
+   "ctx": "Citizens' initiatives, where many people sign to ask the EU for a law, helped push the European Commission to act. The Commission proposes laws, but the European Parliament and member governments must agree before a proposal becomes law. The Commission says its 12-year timing matches the time farmers need to pay off their equipment and helps keep egg prices steady.",
+   "ask": "Should the move away from cages happen faster for the animals' sake, or more slowly so farmers can afford it?",
+   "jobs": [
+    "Vet",
+    "Poultry farmer",
+    "Policy adviser"
+   ]
+  },
+  "g-alps-warmest": {
+   "ctx": "The joint report came from Germany's weather service (DWD), MeteoSwiss and GeoSphere Austria. Besides the record warmth, the six months were very dry, and some weather stations were more than 3 degrees Celsius warmer than the 1991 to 2020 average. The Zugspitzplatt's 82 days without snow broke a record of 62 days set only in 2022.",
+   "ask": "Mountain areas depend on winter snow for water and for winter sports. Should mountain towns spend more on adapting to less snow, or on trying to protect the snow they have?",
+   "jobs": [
+    "Meteorologist",
+    "Glaciologist",
+    "Water resources engineer"
+   ]
+  },
+  "in-lakshadweep-coral": {
+   "ctx": "The Zoological Survey of India found the coral during SCUBA diving surveys off Bangaram Island between October 2019 and February 2020, and has now described it as a new species. Only six living species of the coral group Blastomussa are known worldwide, and three of them have been found in India.",
+   "ask": "Should more money go to exploring the sea to find and record life we do not know about yet, or to looking after the reefs we already know?",
+   "jobs": [
+    "Marine biologist",
+    "Taxonomist",
+    "Scientific diver"
+   ]
+  },
+  "g-garter-snake-jar": {
+   "ctx": "The first specimen was collected in Mexico in 1965, and in 1972 scientist Douglas Rossman found it puzzling, but it was not named until now. After student Nathan Kutok noticed it in early 2022, he found six more snakes like it, and a team with Mark Davis of the Illinois Natural History Survey compared their DNA, which is about 5% different from the closest relatives.",
+   "ask": "Museums keep millions of specimens that cost money to store and care for. Should museums keep collecting and storing specimens, or spend more on studying the ones they already have?",
+   "jobs": [
+    "Herpetologist",
+    "Museum curator",
+    "Geneticist"
+   ]
+  },
+  "in-bwf-sindhu-out": {
+   "ctx": "Sindhu's group had four players, and she was drawn to play each of the other three: Chen Yu Fei of China, Akane Yamaguchi of Japan and Pornpawee Chochuwong of Thailand. Only the top two in each group reach the semi-finals, and after two losses she can no longer finish in the top two. On day 1, India's Lakshya Sen beat world No. 1 Kunlavut Vitidsarn 21-10, 21-12.",
+   "ask": "Should a tournament start with a group stage, where one bad match does not knock you out, or with knockout matches, where every match decides who goes home?",
+   "jobs": [
+    "Badminton coach",
+    "Sports physiotherapist",
+    "Sports data analyst"
+   ]
+  },
+  "in-youth-hockey5s-wins": {
+   "ctx": "This is the first time the FIH has held a Youth Hockey5s World Cup, with men's and women's competitions in Cairo, Egypt. India's women won one close match, 4-3 against Brazil, and one big one, 7-0 against Egypt, while India's men came back from 2-0 down to beat Bangladesh 8-4.",
+   "ask": "Is a version of a sport with fewer players a good way to get more people playing, or could it take attention away from the traditional game?",
+   "jobs": [
+    "Hockey coach",
+    "Hockey umpire",
+    "Sports journalist"
+   ]
+  },
+  "g-araeoscelis-hearing": {
+   "ctx": "The study was published on 10 December in the journal Palaeontology, and the team used nearly 2,300 scan images to build a digital model of the skull. The animal was about the size of a large gecko, and the researchers say it was not a good listener but could hear higher sounds than earlier reptile relatives. The fossil was collected in Texas in 1989.",
+   "ask": "When the evidence is indirect, like clues in bones, should scientists announce a finding like this now, or wait for stronger proof?",
+   "jobs": [
+    "Palaeontologist (a scientist who studies fossils)",
+    "Museum curator",
+    "Radiographer (a person who takes X-ray and CT scans)"
+   ]
+  }
+ },
+ "today": {
+  "days": [
+   {
+    "name": "Human Rights Day",
+    "what": "Human Rights Day is observed around the world on 10 December each year. It has been marked since 1950."
+   }
+  ],
+  "born": [
+   {
+    "name": "Ada Lovelace",
+    "year": 1815,
+    "what": "An English mathematician who has been called the first computer programmer. She was the daughter of the poet Lord Byron. She worked with the inventor Charles Babbage, and her notes about his machine, the Analytical Engine, date from 1843."
+   },
+   {
+    "name": "Emily Dickinson",
+    "year": 1830,
+    "what": "An American poet, born in Amherst, Massachusetts. She wrote nearly 1,800 poems, but very few were published while she was alive. She gathered many of her poems into small books that she bound by hand."
+   },
+   {
+    "name": "C. Rajagopalachari",
+    "year": 1878,
+    "what": "An Indian leader and writer, popularly known as Rajaji, born in Thorapalli, near Hosur. He was the last Governor-General of India, from June 1948 until 26 January 1950, when India became a republic. His retelling of the Mahabharata was published in English in 1951.",
+    "where": [
+     "IN"
+    ]
+   }
+  ]
+ },
+ "learn": {
+  "subject": "Civics",
+  "cat": "civics",
+  "link": "From the Human Rights Day story: the day marks a Declaration proclaimed in Paris on 10 December 1948",
+  "x": {
+   "t": "What are human rights?",
+   "b": [
+    "Human rights are rights that belong to every person, everywhere. A right is something every person should have. Being free is one human right. Going to school is another.",
+    "The United Nations, or UN, is a group of countries that work together. In 1948 the UN met in Paris. On 10 December it agreed on a list of human rights. The list is called the Universal Declaration of Human Rights. It has 30 parts, called articles. No country voted against it.",
+    "Eleanor Roosevelt of the United States led the group that wrote it. People from many countries helped. The UN says it is the most translated document in the world. Human Rights Day is on 10 December every year."
+   ],
+   "remember": "Human rights belong to every person, everywhere. The Universal Declaration of Human Rights was agreed in Paris on 10 December 1948.",
+   "q": "In which city did the UN agree on the list of human rights in 1948?",
+   "a": [
+    "Paris",
+    "Geneva",
+    "Delhi"
+   ],
+   "c": 0
+  },
+  "o": {
+   "t": "What are human rights, and what is the Universal Declaration?",
+   "b": [
+    "Human rights are rights that belong to every person, everywhere. The best known list of them is the Universal Declaration of Human Rights. It was proclaimed, which means formally announced, by the United Nations General Assembly in Paris on 10 December 1948. The General Assembly is the meeting where the member countries of the United Nations, or UN, discuss and vote.",
+    "The Declaration has 30 articles, or numbered parts. They set out rights such as life, liberty (which means freedom) and education. Eleanor Roosevelt of the United States chaired the committee that drafted it. People from many countries helped to write it, including René Cassin of France, Charles Malik of Lebanon, Peng Chung Chang of China and John Humphrey of Canada. When the General Assembly voted, no country voted against it. Eight countries abstained, which means they chose not to vote either way.",
+    "The Declaration is a shared promise, not a law by itself. The UN says the Declaration is the most translated document in the world. Since 1950, 10 December has been marked each year as Human Rights Day."
+   ],
+   "remember": "The Universal Declaration of Human Rights has 30 articles. The UN General Assembly proclaimed it in Paris on 10 December 1948, and no country voted against it.",
+   "q": "How many countries voted against the Declaration in 1948?",
+   "a": [
+    "None",
+    "Eight",
+    "Thirty"
+   ],
+   "c": 0
+  }
+ },
+ "backThen": {
+  "y": 1901,
+  "t": "The first Nobel Prizes are awarded",
+  "o": "On 10 December 1901, the first Nobel Prizes were awarded. The prizes were set up by the will of Alfred Nobel, and a will is the written instructions a person leaves for after their death. The date was the fifth anniversary of the day he died. His will asked for prizes in five fields: physics, chemistry, physiology or medicine, literature and peace. Four prizes were given in Stockholm, Sweden. The Peace Prize was given in Christiania, as Oslo was then called. Wilhelm Conrad Röntgen won the first physics prize for discovering X-rays. The first Peace Prize was shared by Henry Dunant and Frédéric Passy.",
+  "x": "On this day in 1901, the first Nobel Prizes were given out. A man named Alfred Nobel asked for them in his will. A will says what a person wants done after they die. There were five prizes. They were for physics, chemistry, medicine, literature and peace. Four were given in Stockholm, in Sweden. The physics prize was for finding X-rays.",
+  "why": "The Nobel Prizes are still presented on 10 December each year, in Stockholm and Oslo, so the ceremonies are due to be held today."
+ },
+ "hiddenWords": [
+  {
+   "k": "cyclone",
+   "o": "Cyclone comes from the Greek word kyklos, which means circle. The word was first recorded in English in 1848."
+  },
+  {
+   "k": "galaxy",
+   "o": "Galaxy comes from the Greek word gala, which means milk. It first meant the Milky Way, and it has been in English since the late 1300s."
+  }
+ ],
+ "bigStory": {
+  "week": "2026-12-07",
+  "story": "in-gukesh-game13",
+  "cat": "sports",
+  "t": "Can the champion catch up in the world chess match?",
+  "sub": "Javokhir Sindarov won Game 12 in Geneva and leads India's D Gukesh 7-5 with two games left",
+  "x": {
+   "why": "The world chess match in Geneva is near its end. Javokhir Sindarov leads 7-5. He needs one draw to win the title. India's D Gukesh must win both games that are left."
+  },
+  "o": {
+   "why": "The World Chess Championship is close to its end. Challenger Javokhir Sindarov of Uzbekistan leads defending champion D Gukesh of India 7-5, with two games left. Sindarov needs one draw to win the title. Gukesh must win both games to force tie-breaks, which are planned for 12 December if the score reaches 7-7."
+  },
+  "facts": [
+   [
+    "7-5",
+    "the score after 12 games, with Sindarov ahead"
+   ],
+   [
+    "14",
+    "games in the match, at most"
+   ],
+   [
+    "7.5",
+    "points needed to win the title"
+   ],
+   [
+    "33",
+    "moves in Game 12"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-07",
+    "h": "The match so far",
+    "o": "The World Chess Championship 2026 is being played at the Fondation Martin Bodmer in Cologny, Geneva. D Gukesh of India is the defending champion. Javokhir Sindarov of Uzbekistan is the challenger, the player trying to take the title. The match has up to 14 games, and the first player to reach 7.5 points wins. Sindarov won Games 5 and 6, so he was in the lead when Game 11 began on Monday 7 December.",
+    "x": "Two players are playing for the world chess title in Geneva. D Gukesh of India is the champion. Javokhir Sindarov of Uzbekistan wants to take the title. The match has up to 14 games. Sindarov won Games 5 and 6, so he was ahead."
+   },
+   {
+    "d": "2026-12-08",
+    "h": "The comeback game",
+    "o": "Game 11 was played on Monday 7 December. Gukesh had the black pieces and won, his first win of the match. The game was decided in a rook endgame, and an endgame is the last stage of a chess game. Sindarov resigned after 68 moves. To resign is to accept defeat. Sindarov now leads 6-5 with up to three games left. Game 12 is this evening, Tuesday 8 December, and Gukesh has the white pieces.",
+    "x": "Gukesh won Game 11 on Monday. He played with the black pieces. It was his first win of the match. Sindarov stopped the game and accepted the loss after 68 moves. Sindarov is still ahead, 6-5. Up to three games are left. Game 12 is this evening."
+   },
+   {
+    "d": "2026-12-09",
+    "h": "After Game 12",
+    "o": "Game 12 was played on Tuesday 8 December. Gukesh had the white pieces, but Sindarov won with the black pieces in 33 moves. He finished with a queen sacrifice, which means he gave up his queen on purpose, and Gukesh resigned. It was Sindarov's birthday. Sindarov now leads 7-5 with two games left. He needs only half a point, which is one draw, to win the title. Gukesh must win both remaining games to force tie-breaks. Today, Wednesday 9 December, is a rest day. Game 13 is on Thursday 10 December, and Sindarov has the white pieces.",
+    "x": "Sindarov won Game 12 on Tuesday. He played with the black pieces. It was his birthday. He now leads 7-5. Two games are left. One draw would win him the title. Gukesh must win both games to reach the tie-breaks. Today is a rest day. Game 13 is on Thursday."
+   },
+   {
+    "d": "2026-12-10",
+    "h": "Under pressure",
+    "o": "Game 13 is scheduled for today, Thursday 10 December, at the Fondation Martin Bodmer in Cologny, near Geneva. The start time is 3 pm in Geneva, which is 7:30 pm in India. Before the game, the score is 7-5 to Sindarov, and he has the white pieces. With that score he needs only half a point, which is one draw, to become world champion. Gukesh must win both remaining games to make it 7-7. Game 14 is planned for Friday 11 December, and tie-breaks for Saturday 12 December, if they are needed. Pressure is the feeling that a lot depends on what you do next. Many people find that slow breathing, and thinking about one step at a time, helps them stay calm.",
+    "x": "Game 13 is planned for today, Thursday. The start time is 7:30 pm in India. Before the game, Sindarov leads 7-5. He has the white pieces. One draw would make him world champion. Gukesh must win both games that are left. Then the score would be 7-7. Many people find that slow breathing helps them stay calm and think."
+   },
+   {
+    "d": "2026-12-11",
+    "h": "The last game?",
+    "lock": "Friday: what happened in Game 13, and what comes next in Geneva."
+   }
+  ],
+  "words": [
+   "chess-championship",
+   "challenger",
+   "resign",
+   "endgame"
+  ],
+  "poll": {
+   "q": "What helps you most when you are behind in a game?",
+   "a": [
+    [
+     "Staying calm",
+     "A calm mind can make it easier to think."
+    ],
+    [
+     "One step at a time",
+     "You can think about the next move, not the whole score."
+    ],
+    [
+     "Trying a new idea",
+     "A fresh plan can change how a game feels."
+    ],
+    [
+     "Remembering it is a game",
+     "Win or lose, you can still enjoy playing."
+    ]
+   ]
+  },
+  "talk": "Think of a time you were behind in a game or a contest. What did you do next, and what would you tell a friend in the same spot?"
+ },
+ "puzzles": {
+  "week": "2026-12-07",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      2,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      2
+     ]
+    ],
+    "s": [
+     [
+      2,
+      3,
+      4,
+      1
+     ],
+     [
+      1,
+      4,
+      2,
+      3
+     ],
+     [
+      3,
+      2,
+      1,
+      4
+     ],
+     [
+      4,
+      1,
+      3,
+      2
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      4,
+      1,
+      0,
+      3,
+      6,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      4,
+      2,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      5,
+      4,
+      6
+     ],
+     [
+      0,
+      3,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      6,
+      5,
+      0
+     ]
+    ],
+    "s": [
+     [
+      4,
+      1,
+      2,
+      3,
+      6,
+      5
+     ],
+     [
+      3,
+      5,
+      6,
+      1,
+      2,
+      4
+     ],
+     [
+      5,
+      6,
+      4,
+      2,
+      3,
+      1
+     ],
+     [
+      1,
+      2,
+      3,
+      5,
+      4,
+      6
+     ],
+     [
+      6,
+      3,
+      5,
+      4,
+      1,
+      2
+     ],
+     [
+      2,
+      4,
+      1,
+      6,
+      5,
+      3
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      0,
+      7,
+      1,
+      5,
+      4,
+      9,
+      6,
+      2
+     ],
+     [
+      6,
+      0,
+      4,
+      8,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      7,
+      2,
+      9
+     ],
+     [
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     [
+      7,
+      8,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      9,
+      0,
+      0,
+      0,
+      4,
+      0,
+      5,
+      8,
+      7
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      3,
+      6
+     ],
+     [
+      0,
+      0,
+      6,
+      0,
+      0,
+      5,
+      0,
+      0,
+      4
+     ]
+    ],
+    "s": [
+     [
+      5,
+      2,
+      1,
+      9,
+      3,
+      6,
+      4,
+      7,
+      8
+     ],
+     [
+      8,
+      3,
+      7,
+      1,
+      5,
+      4,
+      9,
+      6,
+      2
+     ],
+     [
+      6,
+      9,
+      4,
+      8,
+      7,
+      2,
+      3,
+      1,
+      5
+     ],
+     [
+      1,
+      4,
+      3,
+      5,
+      6,
+      8,
+      7,
+      2,
+      9
+     ],
+     [
+      2,
+      6,
+      9,
+      4,
+      1,
+      7,
+      8,
+      5,
+      3
+     ],
+     [
+      7,
+      8,
+      5,
+      3,
+      2,
+      9,
+      6,
+      4,
+      1
+     ],
+     [
+      9,
+      1,
+      2,
+      6,
+      4,
+      3,
+      5,
+      8,
+      7
+     ],
+     [
+      4,
+      5,
+      8,
+      7,
+      9,
+      1,
+      2,
+      3,
+      6
+     ],
+     [
+      3,
+      7,
+      6,
+      2,
+      8,
+      5,
+      1,
+      9,
+      4
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "TELESCOPE",
+     "NASA's new one in space has shown its first seven pictures"
+    ],
+    [
+     "CHESS",
+     "The game D Gukesh is playing for the world title in Geneva"
+    ],
+    [
+     "WATER",
+     "A big United Nations meeting in Abu Dhabi is about this"
+    ],
+    [
+     "FOSSIL",
+     "The remains of a plant or animal from long ago, kept in rock"
+    ],
+    [
+     "GOLD",
+     "Indian wrestlers won all 30 senior medals of this kind"
+    ]
+   ],
+   "o": [
+    [
+     "ASTEROID",
+     "A rocky body that orbits the Sun"
+    ],
+    [
+     "GENEVA",
+     "The city in Switzerland where the World Chess Championship is being played"
+    ],
+    [
+     "SATELLITE",
+     "Eutelsat launched 32 of these for its OneWeb constellation"
+    ],
+    [
+     "SPECIES",
+     "A kind of living thing; a study found more than one among Velociraptor fossils"
+    ],
+    [
+     "SANITATION",
+     "Keeping places clean and healthy by removing waste safely"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-07",
+  "t": "Be a water detective",
+  "why": "This week's news includes a United Nations meeting in Abu Dhabi about clean water and sanitation for all. Water is part of your day too, and finding out how it reaches you and where it goes is real reporting.",
+  "tips": [
+   "For one day, list every way water is used at your home or school. Count the uses and see which one surprises you most.",
+   "Ask a grown-up where the tap water comes from and where it goes afterwards. Ask at home or school only, and never go near rivers, ponds, tanks or wells on your own.",
+   "Find one way your family or class already saves water. Check it with a second person, and leave names and addresses out of your report."
+  ],
+  "sample": []
+ }
+}

@@ -456,58 +456,6 @@
    }
   },
   {
-   "id": "in-modi-four-nation-tour",
-   "scope": "IN",
-   "cat": "civics",
-   "emoji": "🤝",
-   "date": "2026-12-11",
-   "kind": "news",
-   "olderOnly": true,
-   "sensitive": "politics",
-   "x": {
-    "t": "India's Prime Minister visits Canada",
-    "b": [
-     "India's Prime Minister, [[narendra-modi|Narendra Modi]], is visiting Canada. He is there on 11 and 12 December.",
-     "On Friday 11 December he was in the city of Toronto. Talks are due on Saturday 12 December in [[ottawa|Ottawa]], Canada's capital.",
-     "He is due to meet Canada's Prime Minister, Mark Carney. They are expected to discuss a [[trade-agreement|trade agreement]]. It makes buying and selling between countries easier."
-    ]
-   },
-   "o": {
-    "t": "PM Modi visits Canada, with talks due in Ottawa on Saturday",
-    "b": [
-     "Prime Minister [[narendra-modi|Narendra Modi]] is visiting Canada on 11 and 12 December, at the invitation of Canada's Prime Minister, Mark Carney. It is the first [[bilateral-visit|bilateral visit]] by an Indian prime minister there since 2015. A bilateral visit is a leader's trip to another country for talks between the two.",
-     "A [[trade-agreement|trade agreement]] called the Comprehensive Economic Partnership Agreement, or CEPA, is expected to be discussed. A trade agreement is a set of rules for buying and selling between countries. Countries make them so people and companies can buy, sell, study and work across borders more easily.",
-     "Relations between the two countries were strained, or tense, from 2023. Both governments say they want to rebuild them. Mr Modi was in Toronto on Friday 11 December, where he was due to speak to the Indian community. Talks with Mr Carney are due on Saturday 12 December in [[ottawa|Ottawa]], Canada's capital."
-    ]
-   },
-   "think": "Look around your home or school. Which things might have come from another country, and how do you think they got here?",
-   "quiz": {
-    "q": "In which city are the talks between the two prime ministers due on Saturday 12 December?",
-    "a": [
-     "Toronto",
-     "Vancouver",
-     "Montreal",
-     "Ottawa"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "PTI on ThePrint, 11 Dec",
-     "https://theprint.in/world/india-canada-sign-series-of-agreements-ahead-of-modis-visit/3124191/"
-    ],
-    [
-     "ANI on webindia123, 11 Dec",
-     "https://news.webindia123.com/news/Articles/World/20261211/4531540.html"
-    ]
-   ],
-   "where": {
-    "n": "Ottawa, Canada",
-    "lat": 45.4,
-    "lon": -75.7
-   }
-  },
-  {
    "id": "g-paraguay-storm",
    "scope": "global",
    "cat": "world",
@@ -972,30 +920,6 @@
    "words",
    "The last part of a chess game.",
    "The last stage of a chess game, when most of the pieces have gone from the board."
-  ],
-  "narendra-modi": [
-   "Narendra Modi",
-   "people",
-   "The Prime Minister of India.",
-   "The Prime Minister of India."
-  ],
-  "ottawa": [
-   "Ottawa",
-   "places",
-   "The capital city of Canada.",
-   "The capital city of Canada. A capital is the city where a country's government is based."
-  ],
-  "bilateral-visit": [
-   "bilateral visit",
-   "civics",
-   "A visit by one country's leader to another country to talk.",
-   "A visit by one country's leader to another country for talks between the two. Bilateral means involving two sides."
-  ],
-  "trade-agreement": [
-   "trade agreement",
-   "civics",
-   "Rules that countries agree on for buying and selling with each other.",
-   "A set of rules that countries agree on for buying and selling with each other. Countries make them so that people and companies can trade across borders more easily."
   ]
  },
  "deep": {
@@ -1097,15 +1021,6 @@
     "Hydrologist",
     "Treaty lawyer"
    ]
-  },
-  "in-modi-four-nation-tour": {
-   "ctx": "This is the first bilateral visit by an Indian prime minister to Canada since 2015. Relations between the two countries were strained from 2023, and both governments now say they want to rebuild them. A trade agreement called CEPA is expected to be discussed.",
-   "ask": "When two countries have had a difficult time, is it better for their leaders to meet face to face soon, or to wait until smaller matters are settled first?",
-   "jobs": [
-    "Diplomat",
-    "Trade negotiator",
-    "Interpreter"
-   ]
   }
  },
  "keys": {
@@ -1163,11 +1078,6 @@
    "type": "number",
    "v": "30 years",
    "l": "How long the Ganga water treaty, signed in 1996, ran"
-  },
-  "in-modi-four-nation-tour": {
-   "type": "number",
-   "v": "2015",
-   "l": "This is the first bilateral visit by an Indian prime minister to Canada since this year"
   }
  },
  "xkeys": {
@@ -1291,17 +1201,6 @@
    "c": 1,
    "right": "Right! The river still flows. Only the agreed sharing rule has ended.",
    "wrong": "Not quite. The river still flows. Only the agreed sharing rule has ended."
-  },
-  "in-modi-four-nation-tour": {
-   "type": "check",
-   "q": "Which country is India's Prime Minister visiting?",
-   "a": [
-    "Brazil",
-    "Canada"
-   ],
-   "c": 1,
-   "right": "Right! He is visiting Canada on 11 and 12 December.",
-   "wrong": "Not quite. He is visiting Canada on 11 and 12 December."
   }
  },
  "today": {

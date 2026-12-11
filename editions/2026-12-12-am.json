@@ -448,6 +448,61 @@
    }
   },
   {
+   "id": "g-paris-agreement-day",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌍",
+   "date": "2026-12-12",
+   "kind": "calendar",
+   "when": "On this day, 12 December 2015",
+   "x": {
+    "t": "The day the world agreed a climate plan",
+    "b": [
+     "On 12 December 2015, countries met in Paris, France. They agreed on a plan for the planet. Saturday 12 December 2026 marks 11 years since then.",
+     "It is called the [[paris-agreement|Paris Agreement]]. It is about [[climate|climate]], the usual weather over many years.",
+     "The goal is to stop the world getting much warmer. Countries write their own plans. They update them every five years."
+    ]
+   },
+   "o": {
+    "t": "On this day in 2015, the Paris Agreement on climate was adopted",
+    "b": [
+     "On 12 December 2015, the [[paris-agreement|Paris Agreement]] was adopted at a [[united-nations|United Nations]] climate conference called COP21 in Paris, France. Adopted means formally agreed. Saturday 12 December 2026 marks 11 years since then.",
+     "The agreement is about [[climate|climate]], the usual weather over many years. Its goal is to keep the rise in the world's average temperature well below 2°C above [[pre-industrial|pre-industrial]] levels, and to try to limit it to 1.5°C. Pre-industrial means before factories and engines began burning lots of coal, oil and gas.",
+     "The agreement entered into force, meaning it began to apply, on 4 November 2016. It is a world agreement under which countries set their plans to cut the gases that warm the planet. Each country sends in its own national climate plan. Countries update these plans every five years."
+    ]
+   },
+   "think": "Under the Paris Agreement, countries look at their plans again every five years. What plan of your own would you like to look at again and improve?",
+   "quiz": {
+    "q": "How often do countries update their climate plans under the Paris Agreement?",
+    "a": [
+     "Every month",
+     "Every year",
+     "Every five years",
+     "Every fifty years"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "UNFCCC, The Paris Agreement",
+     "https://unfccc.int/process-and-meetings/the-Paris-agreement"
+    ],
+    [
+     "UN Audiovisual Library of International Law, Paris Agreement",
+     "https://legal.un.org/avl/ha/pa/pa.html"
+    ],
+    [
+     "Britannica, Paris Agreement",
+     "https://www.britannica.com/topic/Paris-Agreement-2015"
+    ]
+   ],
+   "where": {
+    "n": "Paris, France",
+    "lat": 48.9,
+    "lon": 2.4
+   }
+  },
+  {
    "id": "g-paraguay-storm",
    "scope": "global",
    "cat": "world",
@@ -525,7 +580,7 @@
     "b": [
      "The 30-year [[treaty|treaty]], or written agreement, on sharing [[ganga|Ganga]] water between India and [[bangladesh|Bangladesh]] has reached its end this week. It was signed on 12 December 1996. There is no new agreement, and formal talks have not begun.",
      "The river keeps flowing. What ends is the agreed rule for sharing water at the [[farakka-barrage|Farakka Barrage]] in West Bengal in the dry season, 1 January to 31 May. The treaty does not renew by itself: both countries must agree.",
-     "Bangladesh's water minister has written to India's Jal Shakti (water) minister about the treaty, and India has replied. Bangladesh wants a guaranteed minimum share. Indian officials say India's needs for drinking water, irrigation and power must be counted. The news agency PTI, quoting unnamed people, reports that India wants a fresh agreement and that the [[joint-rivers-commission|Joint Rivers Commission]] can handle issues after the treaty ends. The next sharing season starts on 1 January."
+     "Bangladesh's water minister has written to India's water resources minister about the treaty, and India has replied. Bangladesh wants a guaranteed minimum share. Indian officials say India's needs for drinking water, irrigation and power must be counted. The news agency PTI, quoting unnamed people, reports that India wants a fresh agreement and that the [[joint-rivers-commission|Joint Rivers Commission]] can handle issues after the treaty ends. The next sharing season starts on 1 January."
     ]
    },
    "think": "When a shared rule runs out, how should two neighbours decide what to do until they agree on a new one?",
@@ -912,6 +967,30 @@
    "words",
    "The last part of a chess game.",
    "The last stage of a chess game, when most of the pieces have gone from the board."
+  ],
+  "paris-agreement": [
+   "Paris Agreement",
+   "civics",
+   "A plan for the planet that countries agreed on in Paris in 2015.",
+   "A world agreement on climate change, adopted in Paris, France, on 12 December 2015. Under it, countries set and update their own plans to cut the gases that warm the planet."
+  ],
+  "climate": [
+   "climate",
+   "science",
+   "The usual weather in a place over many years.",
+   "The usual pattern of weather in a place over many years. Weather is what happens day to day, and climate is the long-term picture."
+  ],
+  "pre-industrial": [
+   "pre-industrial",
+   "words",
+   "The time before factories and engines.",
+   "The time before factories and engines began burning lots of coal, oil and gas."
+  ],
+  "united-nations": [
+   "United Nations",
+   "civics",
+   "A big group of countries that work together.",
+   "An organisation of countries from around the world that work together on shared problems. It is often called the UN."
   ]
  },
  "deep": {
@@ -1013,6 +1092,15 @@
     "Hydrologist",
     "Treaty lawyer"
    ]
+  },
+  "g-paris-agreement-day": {
+   "ctx": "The Paris Agreement was adopted on 12 December 2015 at the COP21 climate conference in Paris, France, and entered into force on 4 November 2016. Its goal is to keep the rise in the world's average temperature well below 2°C above pre-industrial levels and to try to limit it to 1.5°C. Under it, countries send in their own national climate plans on a five-year cycle.",
+   "ask": "Is it fairer for each country to set its own climate target, as happens under the Paris Agreement, or for all countries to follow one shared rule?",
+   "jobs": [
+    "Climate scientist",
+    "Diplomat",
+    "Environmental lawyer"
+   ]
   }
  },
  "keys": {
@@ -1070,6 +1158,11 @@
    "type": "number",
    "v": "30 years",
    "l": "How long the Ganga water treaty, signed in 1996, ran"
+  },
+  "g-paris-agreement-day": {
+   "type": "number",
+   "v": "5",
+   "l": "Years between each round of country climate plans under the Paris Agreement"
   }
  },
  "xkeys": {
@@ -1193,6 +1286,17 @@
    "c": 1,
    "right": "Right! The river still flows. Only the agreed sharing rule has ended.",
    "wrong": "Not quite. The river still flows. Only the agreed sharing rule has ended."
+  },
+  "g-paris-agreement-day": {
+   "type": "check",
+   "q": "How often do countries update their plans?",
+   "a": [
+    "Every five years",
+    "Every fifty years"
+   ],
+   "c": 0,
+   "right": "Right! Countries update their plans every five years.",
+   "wrong": "Not quite. Countries update their plans every five years."
   }
  },
  "today": {

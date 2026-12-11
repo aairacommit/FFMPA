@@ -16,7 +16,7 @@
    "x": {
     "t": "India's girls reach the Hockey5s World Cup final",
     "b": [
-     "India's girls have reached a World Cup final. They are playing [[hockey5s|Hockey5s]] in [[cairo|Cairo]], Egypt. Each team has five players.",
+     "India's girls have reached a World Cup final. They are playing [[hockey5s|Hockey5s]] in [[cairo|Cairo]], Egypt.",
      "On Friday, India were losing 4-3 to China. They scored with six seconds left. That made it 4-4.",
      "Then came a [[shootout|shootout]]. Players take turns to try to score. India won it 3-1. The final against Ukraine is due on Saturday."
     ]
@@ -24,7 +24,7 @@
    "o": {
     "t": "India's girls reach Youth Hockey5s World Cup final after shootout",
     "b": [
-     "India's girls' team has reached the final of the first [[fih|FIH]] Youth [[hockey5s|Hockey5s]] World Cup in [[cairo|Cairo]], Egypt. The FIH is the International Hockey Federation, which runs the sport. Hockey5s is a version of hockey with five players on each side.",
+     "India's girls' team has reached the final of the first [[fih|FIH]] Youth [[hockey5s|Hockey5s]] World Cup in [[cairo|Cairo]], Egypt. The FIH is the International Hockey Federation, which runs the sport.",
      "On Friday 11 December, India played China in the semi-final, the round before the final. China were ahead near the end. India scored with six seconds left to make it 4-4. A goal that makes the scores level is called an equaliser.",
      "Because the match was a draw, it went to a [[shootout|shootout]]. In a shootout, players from each team take turns to try to score against the other team's goalkeeper. India won it 3-1, and India's goalkeeper made a save. India's boys' team also reached the semi-finals. The girls' final against Ukraine is due on Saturday 12 December, when the medal matches are scheduled."
     ]
@@ -52,14 +52,6 @@
     [
      "Telangana Today (PTI), 27 Nov",
      "https://telanganatoday.com/indian-teams-begin-youth-hockey5s-world-cup-campaigns-on-december-9"
-    ],
-    [
-     "The Pioneer (PTI)",
-     "https://dailypioneer.com/world/indian-youth-teams-off-to-winning-starts-in-fih-youth-hockey5s-world-cup"
-    ],
-    [
-     "myKhel",
-     "https://www.mykhel.com/hockey/fih-youth-hockey-5s-world-cup-2026-india-start-on-a-winning-note-in-both-mens-womens-competition-461325.html"
     ]
    ],
    "where": {
@@ -354,7 +346,7 @@
    "o": {
     "t": "Healed bite wounds on a Spinosaurus jaw show rivals bit faces",
     "b": [
-     "A [[fossil|fossil]] lower jaw of [[spinosaurus|Spinosaurus]], found in Morocco, has 11 deep wounds. A fossil is the remains of a living thing kept in rock. Spinosaurus was one of the largest meat-eating dinosaurs. This one lived more than 90 million years ago.",
+     "A [[fossil|fossil]] lower jaw of [[spinosaurus|Spinosaurus]], found in Morocco, has 11 deep wounds. A fossil is the remains of a living thing kept in rock. Spinosaurus was a giant meat-eating dinosaur.",
      "Seven of the marks line up in two rows, like a row of teeth. Scientists say another Spinosaurus of similar size, a [[rival|rival]], bit it on the face. One bite went almost a centimetre into the bone. The wounds healed while the animal was alive, which proves it survived.",
      "The study was led by Megan Jacobs of the University of Portsmouth and published this week in the Journal of Vertebrate Paleontology. It is the first direct evidence of Spinosaurus being bitten in the face by rivals. The researchers cannot say for certain why they fought. Even so, bones can record [[behaviour|behaviour]], meaning how an animal acted."
     ]
@@ -636,8 +628,8 @@
   "hockey5s": [
    "Hockey5s",
    "words",
-   "A kind of hockey with five players on each team.",
-   "A version of field hockey played with five players on each side."
+   "A fast, short kind of hockey.",
+   "A fast, short kind of hockey."
   ],
   "cairo": [
    "Cairo",
@@ -757,7 +749,7 @@
    "Spinosaurus",
    "science",
    "A very big dinosaur that ate meat.",
-   "A dinosaur that was one of the largest meat-eaters. It lived many millions of years ago."
+   "A giant meat-eating dinosaur. It lived many millions of years ago."
   ],
   "rival": [
    "rival",
@@ -969,7 +961,7 @@
    ]
   },
   "g-spinosaurus-jaw": {
-   "ctx": "The fossil is a lower jaw of Spinosaurus, one of the largest meat-eating dinosaurs, found in Morocco. Because its 11 wounds healed, scientists know the animal lived on after it was bitten. The study calls it the first direct evidence of Spinosaurus being bitten in the face by rivals, though the researchers cannot say for certain why the animals fought.",
+   "ctx": "The fossil is a lower jaw of Spinosaurus, a giant meat-eating dinosaur, found in Morocco. Because its 11 wounds healed, scientists know the animal lived on after it was bitten. The study calls it the first direct evidence of Spinosaurus being bitten in the face by rivals, though the researchers cannot say for certain why the animals fought.",
    "ask": "Nobody was there to watch these dinosaurs. How sure can scientists be about animal behaviour worked out from marks on a single bone, and what extra evidence would make you more confident?",
    "jobs": [
     "Palaeontologist",
@@ -1288,7 +1280,7 @@
  "backThen": {
   "y": 1901,
   "t": "Marconi reports a radio signal from across the Atlantic",
-  "o": "On 12 December 1901, Guglielmo Marconi was at Signal Hill in St. John's, Newfoundland, now part of Canada. He reported hearing three dots, the letter S in Morse code. They were sent by radio from Poldhu in Cornwall, England, about 3,500 km away across the Atlantic Ocean. His aerial was held up by a kite. Many experts had thought the curve of the Earth would stop radio signals. The signal was faint, and some people doubted it at the time.",
+  "o": "On 12 December 1901, Guglielmo Marconi was at Signal Hill in St. John's, Newfoundland, now part of Canada. He reported hearing three dots, the letter S in Morse code. They were sent by radio from Poldhu in Cornwall, England, far across the Atlantic Ocean. His aerial was held up by a kite. Many experts had thought the curve of the Earth would stop radio signals. The signal was faint, and some people doubted it at the time.",
   "x": "On this day in 1901, Guglielmo Marconi listened for a radio signal. He was in Newfoundland, now part of Canada. The signal came from England, far across the Atlantic Ocean. A kite held up his aerial. Marconi reported hearing three faint dots. In Morse code, that means the letter S.",
   "why": "It made many people believe that messages could cross an ocean without wires. 12 December 2026 is 125 years since that day."
  },

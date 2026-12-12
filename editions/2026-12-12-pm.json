@@ -7,7 +7,7 @@
  ],
  "stories": [
   {
-   "id": "in-hockey5s-finals",
+   "id": "in-youth-hockey5s-wins",
    "scope": "IN",
    "cat": "sports",
    "emoji": "🏑",
@@ -18,7 +18,7 @@
     "b": [
      "India's boys beat Austria 6-2 in their [[semi-final|semi-final]]. One player scored three goals. That is called a [[hat-trick|hat-trick]].",
      "India's girls also won their semi-final on Friday. So both teams are in the finals in [[cairo|Cairo]], Egypt.",
-     "Today, the girls are due to play Ukraine. The boys are due to play South Africa. It is the first [[hockey5s|Hockey5s]] World Cup for young players."
+     "Today, the girls play Ukraine in their final. The boys play South Africa. It is the first [[hockey5s|Hockey5s]] World Cup for young players."
     ]
    },
    "o": {
@@ -26,7 +26,7 @@
     "b": [
      "Both of India's youth teams are due to play in the finals of the first [[fih|FIH]] Youth [[hockey5s|Hockey5s]] World Cup on Saturday 12 December in [[cairo|Cairo]], Egypt. The FIH is the International Hockey Federation, which runs the sport. The matches are at Zamalek Sporting Club.",
      "On Friday 11 December, India's boys beat Austria 6-2 in the [[semi-final|semi-final]], the round before the final. One Indian player scored three goals, which is called a [[hat-trick|hat-trick]]. India's girls reached their final on the same day, after beating China.",
-     "In the other semi-finals, Ukraine's girls beat Kazakhstan 7-2 and South Africa's boys beat Poland 6-4. That means India's girls are due to play Ukraine, and India's boys are due to play South Africa. If both teams win, India will take two world titles on the same day."
+     "In the other semi-finals, Ukraine's girls beat Kazakhstan 7-2 and South Africa's boys beat Poland 6-4. That means India's girls are due to play Ukraine, and India's boys are due to play South Africa. The results were not yet known when this edition was written. If both teams win, India will take two world titles on the same day."
     ]
    },
    "think": "If your school had two teams playing finals on the same day, how could the players cheer each other on?",
@@ -179,7 +179,7 @@
     "b": [
      "Scientists studied old lumps buried in the Amazon rainforest. People once thought the lumps were a [[fungus|fungus]].",
      "Now scientists know they are bread! [[indigenous|Indigenous]] people made them from plants like manioc. Some are at least 750 years old.",
-     "The team used tiny clues inside the bread to work this out. It shows that people in the Amazon had their own way of making bread long ago."
+     "The team used tiny clues inside the bread to work this out. It shows that people in the Amazon made their own bread long ago."
     ]
    },
    "o": {
@@ -223,7 +223,7 @@
     "t": "A new art museum with giant cones in Abu Dhabi",
     "b": [
      "A new art [[museum|museum]] called the Guggenheim Abu Dhabi has opened. Abu Dhabi is a city in the United Arab Emirates.",
-     "A famous [[architect|architect]], Frank Gehry, designed it. The building has giant cone shapes. The cones give shade and let air flow through.",
+     "A famous [[architect|architect]], Frank Gehry, designed it. The building has giant cone shapes. The cones help air flow through the building.",
      "It shows art from West Asia, North Africa and South Asia. It opened to everyone on Friday."
     ]
    },
@@ -231,7 +231,7 @@
     "t": "Frank Gehry's Guggenheim museum opens in Abu Dhabi",
     "b": [
      "The Guggenheim Abu Dhabi, a new [[museum|museum]] of [[contemporary-art|contemporary art]], opened to the public on Friday 11 December. Contemporary art is art of our own time. It had been officially opened on Tuesday 8 December by Sheikh Khaled bin Mohamed bin Zayed, the Crown Prince of Abu Dhabi.",
-     "It stands on [[saadiyat-island|Saadiyat Island]], in the Saadiyat Cultural District of Abu Dhabi, in the United Arab Emirates. It was designed by the late [[architect|architect]] Frank Gehry. An architect is a person who designs buildings. Large cone shapes on the building give shade and let air flow through.",
+     "It stands on [[saadiyat-island|Saadiyat Island]] in Abu Dhabi, in the United Arab Emirates. It was designed by the late [[architect|architect]] Frank Gehry. An architect is a person who designs buildings. Large cone shapes on the building help air flow through the building.",
      "The museum highlights artists from West Asia, North Africa and South Asia alongside artists from around the world. Since Friday, members of the public have been able to walk in and see these works for themselves."
     ]
    },
@@ -240,7 +240,7 @@
     "q": "What do the cone shapes on the Guggenheim Abu Dhabi help do?",
     "a": [
      "Make music",
-     "Give shade and let air flow through",
+     "Help air flow through the building",
      "Collect rain",
      "Hold paintings"
     ],
@@ -289,7 +289,7 @@
     "t": "Paraguay power company says it misjudged storm repair time",
     "b": [
      "Repair crews are still working to bring back power in [[asuncion|Asunción]], the capital of [[paraguay|Paraguay]], after a strong storm hit earlier this week. All of the city's hospitals now have [[electricity|electricity]] again.",
-     "Late on Friday 11 December, about 110,000 customers were still without power. A customer here means a home, shop or other building that pays for electricity. Félix Sosa, the president of the state power company, ANDE, said it had misjudged how long repairs would take. He said: \"Nos equivocamos en el tiempo previsto de reposición del servicio.\" In English, that means: \"We were wrong about the planned time to restore the service.\"",
+     "Late on Friday 11 December, about 110,000 customers were still without power. A customer here means a home, shop or other building that pays for electricity. Félix Sosa, the president of the state power company, ANDE, said it had misjudged how long repairs would take.",
      "The storm brought down about 1,500 trees, mainly in Asunción. Fallen trees can block roads and damage power lines, which can make repairs slower. Repair crews are carrying on with the work to reconnect the customers who are still waiting."
     ]
    },
@@ -588,17 +588,8 @@
   ]
  },
  "deep": {
-  "in-hockey5s-finals": {
-   "ctx": "This is the first FIH Youth Hockey5s World Cup, held at Zamalek Sporting Club in Cairo. In Friday's semi-finals, India's girls beat China in a shootout and India's boys beat Austria 6-2, while Ukraine's girls beat Kazakhstan 7-2 and South Africa's boys beat Poland 6-4.",
-   "ask": "Should the names of young players be kept out of the news to protect them, or should they get public credit for their wins? What are the arguments on each side?",
-   "jobs": [
-    "Hockey coach",
-    "Sports physiotherapist",
-    "Sports journalist"
-   ]
-  },
   "g-paraguay-storm": {
-   "ctx": "A strong storm hit Asunción earlier this week, and Paraguay's government declared a state of emergency. By late on Friday 11 December, about 110,000 customers were still without power, while all hospitals in the capital had electricity again. The head of ANDE, the state power company, said it had misjudged how long repairs would take.",
+   "ctx": "A strong storm hit Asunción earlier this week, and Paraguay declared an emergency. By late on Friday 11 December, about 110,000 customers were still without power, while all hospitals in the capital had electricity again. The head of ANDE, the state power company, said it had misjudged how long repairs would take.",
    "ask": "When a public company gets something wrong, what should its leaders tell people, and when? What are the risks of saying too much too early, or too little too late?",
    "jobs": [
     "Electrical line worker",
@@ -607,7 +598,7 @@
    ]
   },
   "g-voyager1-data": {
-   "ctx": "Voyager 1 has been working for 49 years and was launched in 1977. Similar breaks, when its signal arrived with no data, happened in 1981 and 2023. The spacecraft reached one light-day from Earth four days after this problem began.",
+   "ctx": "Voyager 1 has been working for 49 years and was launched in 1977. Similar breaks, when its signal arrived with no data, happened in 1981 and 2023.",
    "ask": "Voyager 1 is very old and very far away. Should space agencies keep spending time and money on old missions like this, or put those resources into new ones?",
    "jobs": [
     "Spacecraft engineer",
@@ -625,7 +616,7 @@
    ]
   },
   "g-guggenheim-abu-dhabi": {
-   "ctx": "Architects design buildings to suit their place. In Abu Dhabi, the museum's cone shapes give shade and let air flow through. The museum stands in the Saadiyat Cultural District and focuses on contemporary art, highlighting artists from West Asia, North Africa and South Asia.",
+   "ctx": "Architects design buildings to suit their place. In Abu Dhabi, the museum's cone shapes help air flow through the building. The museum stands focuses on contemporary art, highlighting artists from West Asia, North Africa and South Asia.",
    "ask": "Is it better for a city to build one large, famous museum that draws visitors from far away, or many smaller museums spread across different neighbourhoods?",
    "jobs": [
     "Architect",
@@ -643,21 +634,25 @@
    ]
   },
   "in-india-eu-trade-deal": {
-   "ctx": "India and the EU finished negotiating this free trade agreement on 27 January 2026, at the 16th EU-India Summit. The Council of the EU authorised its signing on 9 December, and trade between the two sides is worth about 180 billion euros a year. The signing is due in Brussels on 16 December.",
+   "ctx": "India and the EU finished negotiating this free trade agreement on 27 January 2026, at an EU-India summit in New Delhi. The Council of the EU authorised its signing on 9 December, and trade between the two sides is worth about 180 billion euros a year. The signing is due in Brussels on 16 December.",
    "ask": "When tariffs are cut, shoppers may pay less for imported goods, but local makers may face more competition from abroad. How should a country weigh these two sides?",
    "jobs": [
     "Trade negotiator",
     "Customs officer",
     "Economist"
    ]
+  },
+  "in-youth-hockey5s-wins": {
+   "ctx": "This is the first FIH Youth Hockey5s World Cup, held at Zamalek Sporting Club in Cairo. In Friday's semi-finals, India's girls beat China in a shootout and India's boys beat Austria 6-2, while Ukraine's girls beat Kazakhstan 7-2 and South Africa's boys beat Poland 6-4.",
+   "ask": "Should the names of young players be kept out of the news to protect them, or should they get public credit for their wins? What are the arguments on each side?",
+   "jobs": [
+    "Hockey coach",
+    "Sports physiotherapist",
+    "Sports journalist"
+   ]
   }
  },
  "keys": {
-  "in-hockey5s-finals": {
-   "type": "number",
-   "v": "6-2",
-   "l": "India boys' semi-final win over Austria"
-  },
   "g-paraguay-storm": {
    "type": "number",
    "v": "About 110,000",
@@ -682,20 +677,14 @@
    "type": "number",
    "v": "About 180 billion euros",
    "l": "Value of trade between India and the EU each year"
+  },
+  "in-youth-hockey5s-wins": {
+   "type": "number",
+   "v": "6-2",
+   "l": "India boys' semi-final win over Austria"
   }
  },
  "xkeys": {
-  "in-hockey5s-finals": {
-   "type": "check",
-   "q": "How many goals is a hat-trick?",
-   "a": [
-    "Two",
-    "Three"
-   ],
-   "c": 1,
-   "right": "Right! A hat-trick is three goals by one player.",
-   "wrong": "Not quite. A hat-trick is three goals by one player."
-  },
   "g-paraguay-storm": {
    "type": "check",
    "q": "Do Asunción's hospitals have power again?",
@@ -737,8 +726,8 @@
     "Giant stars"
    ],
    "c": 0,
-   "right": "Right! The building has giant cone shapes that give shade and let air flow through.",
-   "wrong": "Not quite. The building has giant cone shapes that give shade and let air flow through."
+   "right": "Right! The building has giant cone shapes that help air flow through the building.",
+   "wrong": "Not quite. The building has giant cone shapes that help air flow through the building."
   },
   "g-rome-aqueduct": {
    "type": "check",
@@ -761,6 +750,17 @@
    "c": 1,
    "right": "Right! The deal is due to be signed on 16 December in Brussels.",
    "wrong": "Not quite. The deal is due to be signed on 16 December in Brussels."
+  },
+  "in-youth-hockey5s-wins": {
+   "type": "check",
+   "q": "How many goals is a hat-trick?",
+   "a": [
+    "Two",
+    "Three"
+   ],
+   "c": 1,
+   "right": "Right! A hat-trick is three goals by one player.",
+   "wrong": "Not quite. A hat-trick is three goals by one player."
   }
  },
  "today": {
@@ -846,7 +846,7 @@
   },
   {
    "k": "museum",
-   "o": "Museum comes from the Greek word mouseion, which means a place of the Muses, the goddesses of music, poetry, the arts and learning in Greek stories. It came into English through the Latin word museum, which meant a place for study and learning."
+   "o": "Museum comes from the Latin word museum, a place for learned work and study. The Latin word comes from the Greek word mouseion, which means a place of the Muses."
   }
  ],
  "backThen": {

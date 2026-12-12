@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-12",
- "edition": "pm",
+ "date": "2026-12-13",
+ "edition": "am",
  "countries": [
   "IN"
  ],
@@ -14,48 +14,44 @@
    "date": "2026-12-12",
    "kind": "news",
    "x": {
-    "t": "Both of India's youth hockey teams reach World Cup finals",
+    "t": "India's girls and boys both win hockey world cups",
     "b": [
-     "India's boys beat Austria 6-2 in their [[semi-final|semi-final]]. One player scored three goals. That is called a [[hat-trick|hat-trick]].",
-     "India's girls also won their semi-final on Friday. So both teams are in the finals in [[cairo|Cairo]], Egypt.",
-     "Today, the girls play Ukraine in their final. The boys play South Africa. It is the first [[hockey5s|Hockey5s]] World Cup for young players."
+     "India has two new [[world-cup|world cup]] winners. India's girls and boys both won in [[cairo|Cairo]], Egypt, on Saturday.",
+     "The game is called [[hockey5s|Hockey5s]]. It is a fast kind of hockey with five players on each side.",
+     "The girls beat Ukraine 3-2. The boys beat South Africa 8-5. It was the first Youth Hockey5s World Cup ever played."
     ]
    },
    "o": {
-    "t": "India's boys and girls both due to play Youth Hockey5s finals",
+    "t": "India win both titles at first Youth Hockey5s World Cup",
     "b": [
-     "Both of India's youth teams are due to play in the finals of the first [[fih|FIH]] Youth [[hockey5s|Hockey5s]] World Cup on Saturday 12 December in [[cairo|Cairo]], Egypt. The FIH is the International Hockey Federation, which runs the sport. The matches are at Zamalek Sporting Club.",
-     "On Friday 11 December, India's boys beat Austria 6-2 in the [[semi-final|semi-final]], the round before the final. One Indian player scored three goals, which is called a [[hat-trick|hat-trick]]. India's girls reached their final on the same day, after beating China.",
-     "In the other semi-finals, Ukraine's girls beat Kazakhstan 7-2 and South Africa's boys beat Poland 6-4. That means India's girls are due to play Ukraine, and India's boys are due to play South Africa. The results were not yet known when this edition was written. If both teams win, India will take two world titles on the same day."
+     "India's girls and boys both became world champions on Saturday 12 December. They won the two finals of the Youth Hockey5s World Cup in [[cairo|Cairo]], Egypt. It was the first time this [[world-cup|world cup]] had ever been played.",
+     "[[hockey5s|Hockey5s]] is a fast form of hockey with five players on each side. In the girls' [[final|final]], the last match of the tournament, Ukraine scored first, in the second minute. India then scored three goals. Ukraine scored once more, but India won 3-2. The team's [[coach|coach]], the person who trains the players, is Rani Rampal.",
+     "In the boys' final, India beat South Africa 8-5. That means India won both titles on the same day. India's two teams are now the first ever Youth Hockey5s world champions."
     ]
    },
-   "think": "If your school had two teams playing finals on the same day, how could the players cheer each other on?",
+   "think": "India's girls were behind early in their final and still won. What helps you keep going when you are losing a game?",
    "quiz": {
-    "q": "Which team are India's boys due to play in their final?",
+    "q": "Which team did India's girls beat in the final?",
     "a": [
-     "Austria",
-     "Poland",
      "South Africa",
-     "China"
+     "Ukraine",
+     "Egypt",
+     "Canada"
     ],
-    "c": 2
+    "c": 1
    },
    "src": [
     [
-     "FIH, 11 Dec",
-     "https://www.fih.hockey/news/india-ukraine-and-south-africa-book-places-in-youth-hockey5s-world-cup-finals"
+     "News On AIR, 12 Dec",
+     "https://newsonair.gov.in/both-indian-mens-and-womens-teams-win-youth-hockey-world-cup-titles/"
     ],
     [
-     "IANS via The Hawk, 11 Dec",
-     "https://www.thehawk.in/news/sports/hockey/youth-hockey5s-wc-indian-men-storm-into-final-with-commanding-6-2-win-face-sa-next"
+     "PTI via ThePrint, 12 Dec",
+     "https://theprint.in/sport/indian-men-and-women-teams-crowned-champions-at-fih-youth-hockey5s-world-cup/3125045/"
     ],
     [
-     "PTI via The Hans India, 12 Dec",
-     "https://www.thehansindia.com/sports/fih-youth-hockey5s-world-cup-indian-women-beat-china-set-up-title-clash-with-ukraine-1150748"
-    ],
-    [
-     "myKhel, 12 Dec",
-     "https://mykhel.com/more-sports/india-storm-into-fih-youth-hockey5s-world-cup-final-set-up-title-clash-against-south-africa-461503.html"
+     "IANS via The Hans India, 12 Dec",
+     "https://www.thehansindia.com/sports/youth-hockey5s-world-cup-indian-mens-and-womens-teams-crowned-winners-in-cairo-1150948"
     ]
    ],
    "where": {
@@ -65,496 +61,1089 @@
    }
   },
   {
-   "id": "g-voyager1-data",
+   "id": "g-cyclone-kaani",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🏫",
+   "date": "2026-12-11",
+   "kind": "news",
+   "x": {
+    "t": "Cyclone Kaani passes and everyone goes home safely",
+    "b": [
+     "A big storm called [[cyclone|Cyclone]] Kaani crossed the [[maldives|Maldives]] early on Friday. Nobody was reported hurt.",
+     "Schools became safe [[shelter|shelters]]. At the busiest time, 4,532 people stayed in 33 schools.",
+     "By Friday afternoon, everyone had gone home. It was the first cyclone to cross the Maldives since 1878."
+    ]
+   },
+   "o": {
+    "t": "Maldives: no one reported hurt as rare cyclone passes",
+    "b": [
+     "Cyclone Kaani crossed the [[maldives|Maldives]] early on Friday 11 December, and no injuries have been reported. A [[cyclone|cyclone]] is a very large spinning storm with strong winds and heavy rain. Kaani was the first cyclone to cross the country since 1878.",
+     "The country's President, Mohamed Muizzu, declared a national disaster on Thursday, the day before the storm crossed. Schools were closed for lessons and 33 of them became [[shelter|shelters]], safe places to stay during danger. At the peak, around midnight, 4,532 people were sheltering in those schools.",
+     "Some flights were cancelled. The tourism ministry said no significant incidents were reported at tourist facilities. By 3 pm on Friday, everyone who had sheltered in the schools had gone home."
+    ]
+   },
+   "think": "Schools became safe places during the storm. What would help you feel calm if you had to spend a night away from home?",
+   "quiz": {
+    "q": "Where did thousands of people shelter during Cyclone Kaani?",
+    "a": [
+     "On ships",
+     "At the airport",
+     "In schools",
+     "In tents"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "AFP via Gulf News, 12 Dec",
+     "https://gulfnews.com/world/asia/rare-cyclone-leaves-maldives-no-reported-injuries-1.500781085"
+    ],
+    [
+     "The Edition, 11 Dec",
+     "https://edition.mv/news/56519"
+    ],
+    [
+     "Maldives Independent, 12 Dec",
+     "https://maldivesindependent.com/environment/cyclone-kaani-what-the-storm-left-behind-2b5e"
+    ],
+    [
+     "The Edition, 12 Dec",
+     "https://edition.mv/news/56541"
+    ]
+   ],
+   "where": {
+    "n": "Maldives",
+    "lat": 3.2,
+    "lon": 73.2
+   }
+  },
+  {
+   "id": "g-bepicolombo-mercury",
    "scope": "global",
    "cat": "space",
    "emoji": "🛰️",
    "date": "2026-12-10",
    "kind": "news",
    "x": {
-    "t": "Faraway Voyager 1 is sending messages again",
+    "t": "Two spacecraft now circle the planet Mercury",
     "b": [
-     "Voyager 1 is a [[spacecraft|spacecraft]] very far from Earth. On 14 November, it stopped sending useful messages.",
-     "[[engineer|Engineers]] restarted its computer and fixed some settings. Notes from 1981 helped them. On 8 December, messages began arriving again.",
-     "It is so far away that a message takes about a day to arrive. Next, engineers will check the computer's memory."
+     "A space mission has reached the planet [[mercury|Mercury]]. It is shared by Europe and Japan.",
+     "The trip took eight years. Now the [[spacecraft|spacecraft]] has split into two parts. Each part is an [[orbiter|orbiter]], a machine that circles a planet.",
+     "It is the first mission with two spacecraft at Mercury. Science work is planned to start in April 2027."
     ]
    },
    "o": {
-    "t": "Voyager 1 sends data to Earth again after a computer reset",
+    "t": "Europe and Japan's Mercury mission splits into two orbiters",
     "b": [
-     "NASA's [[spacecraft|spacecraft]] Voyager 1 is sending data to Earth again. On 14 November, its signal kept arriving but carried no useful data. On 8 December, engineering data, which reports on the spacecraft's health, started flowing again.",
-     "[[engineer|Engineers]] reset the flight data subsystem, the onboard computer that packages data for sending. They also corrected wrong settings called state vectors. Records from a similar problem in 1981 helped them. Voyager 1 is about 25.9 billion km away, about one [[light-day|light-day]], so each command takes about a day to arrive.",
-     "The cause is still unknown, and finding it could take weeks or longer. Science data stays switched off while the team checks that the spacecraft is healthy. Next, engineers will command a full readout of the computer's memory."
+     "A space mission called BepiColombo has split into two [[spacecraft|spacecraft]] at the planet [[mercury|Mercury]]. The split happened late on 9 December in Europe, which was early on 10 December in India. It is the first mission to have two spacecraft at Mercury.",
+     "BepiColombo is a shared project of the [[space-agency|space agencies]] of Europe and Japan, known as ESA and JAXA. A space agency is an organisation that runs space missions. The mission launched in 2018 and travelled for eight years. It entered [[orbit|orbit]], a looping path around a planet, on 21 November, with its two parts still joined.",
+     "Each part is an [[orbiter|orbiter]], a spacecraft that circles a planet. Europe's is called the Mercury Planetary Orbiter and Japan's is named Mio. The European orbiter is expected to reach its final orbit in March 2027. Science work for both is planned to begin in April 2027."
     ]
    },
-   "think": "Notes written in 1981 helped engineers fix Voyager 1. Why is it useful to write down how you solved a problem?",
+   "think": "Europe and Japan worked together on this mission. What is something big that you could only do as part of a team?",
    "quiz": {
-    "q": "Which old records helped engineers fix Voyager 1?",
+    "q": "When is the science work of the two orbiters planned to begin?",
     "a": [
-     "Notes from 2023",
-     "Notes from 1981",
-     "Notes from 1990",
-     "Notes from 2010"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "NASA, 10 Dec",
-     "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
-    ],
-    [
-     "Weather.com, 10 Dec",
-     "https://weather.com/2026/12/10/science/space/voyager-1-nasa-data-glitch-light-day"
-    ],
-    [
-     "Quartz, 11 Dec",
-     "https://qz.com/voyager-1-resumes-sending-engineering-data-nasa-121126"
-    ]
-   ]
-  },
-  {
-   "id": "in-india-eu-trade-deal",
-   "scope": "IN",
-   "cat": "business",
-   "emoji": "🤝",
-   "date": "2026-12-10",
-   "kind": "news",
-   "x": {
-    "t": "India and the EU get ready to sign a big trade deal",
-    "b": [
-     "India and the [[european-union|European Union]] are getting ready to sign a big trade deal. The EU is a group of countries in Europe.",
-     "When goods cross a border, a tax is often added. This tax is called a [[tariff|tariff]]. The deal will cut many tariffs. Goods can move more easily.",
-     "EU countries gave the go-ahead this week. The deal is due to be signed on 16 December in [[brussels|Brussels]]."
-    ]
-   },
-   "o": {
-    "t": "EU approves signing of India-EU trade deal, due on 16 December",
-    "b": [
-     "On 9 December, the [[council-of-the-eu|Council of the EU]], where EU governments decide things together, approved the signing of a free trade agreement between India and the [[european-union|European Union]]. The deal is due to be signed on 16 December in [[brussels|Brussels]], Belgium, during Prime Minister Modi's visit.",
-     "A free trade agreement cuts [[tariff|tariffs]], taxes added to goods when they cross a border. India will fully remove tariffs on 93% of the value of goods it buys from the EU. The EU will fully remove tariffs on 91.4% of the value of goods it buys from India. EU [[export|exporters]], businesses that sell goods abroad, could save about 4 billion euros a year.",
-     "Trade between India and the EU is worth about 180 billion euros a year. Talks on the deal finished on 27 January 2026. After it is signed, the European Parliament must also approve it before the tariff cuts can start."
-    ]
-   },
-   "think": "Look at a few things in your home. Where do you think they were made, and how did they travel to you?",
-   "quiz": {
-    "q": "What is a tariff?",
-    "a": [
-     "A kind of ship that carries goods",
-     "A tax added to goods when they cross a border",
-     "A type of trade fair",
-     "A government in Europe"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Business Today, 10 Dec",
-     "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
-    ],
-    [
-     "DD News, 10 Dec",
-     "https://ddnews.gov.in/en/eu-council-authorises-signing-of-india-eu-fta-ahead-of-pm-modis-visit-pact-hailed-as-mother-of-all-deals/"
-    ],
-    [
-     "LB.ua, 9 Dec",
-     "https://en.lb.ua/news/2026/12/09/53702_eu_approves_free_trade_agreement.html"
-    ]
-   ],
-   "where": {
-    "n": "Brussels, Belgium",
-    "lat": 50.8,
-    "lon": 4.4
-   }
-  },
-  {
-   "id": "g-amazon-breads",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🍞",
-   "date": "2026-12-10",
-   "kind": "news",
-   "x": {
-    "t": "Old lumps from the Amazon turn out to be bread",
-    "b": [
-     "Scientists studied old lumps buried in the Amazon rainforest. People once thought the lumps were a [[fungus|fungus]].",
-     "Now scientists know they are bread! [[indigenous|Indigenous]] people made them from plants like manioc. Some are at least 750 years old.",
-     "The team used tiny clues inside the bread to work this out. It shows that people in the Amazon made their own bread long ago."
-    ]
-   },
-   "o": {
-    "t": "Lumps once thought to be fungus are ancient Amazon breads",
-    "b": [
-     "Lumps buried in the Amazon rainforest, once classified as a [[fungus|fungus]], are in fact breads made by [[indigenous|Indigenous]] peoples. Some are at least 750 years old. Others may be much younger, possibly from as late as the 20th century. The study was published in the journal Science.",
-     "The breads were made using [[tuber|tubers]], thick plant parts that grow underground and store food. These include manioc, sweet potato, yam and mairá potato. Some also had maize, pepper or palm in them. Some were found at Punaenã, an archaeological site: a place where experts study what people left behind long ago.",
-     "To identify the breads, the team used [[radiocarbon-dating|radiocarbon dating]], which measures how old once-living material is. They also studied starch, the main food that plants store, along with fat traces and the breads' tiny structure. Laura Pereira Furquim of the University of São Paulo led the work."
-    ]
-   },
-   "think": "Bread can be made from many different plants. What foods made from plants that grow near you do people eat?",
-   "quiz": {
-    "q": "Which plants were used to make the ancient Amazon breads?",
-    "a": [
-     "Wheat",
-     "Rice",
-     "Tubers such as manioc",
-     "Oats"
+     "December 2026",
+     "March 2027",
+     "April 2027",
+     "April 2028"
     ],
     "c": 2
    },
    "src": [
     [
-     "Max Planck Society, 10 Dec",
-     "https://www.mpg.de/27135976/ancient-bread-technology-identified-in-the-amazon-rainforest"
+     "ESA, 10 Dec",
+     "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
     ],
     [
-     "Archaeology Magazine, 11 Dec",
-     "https://archaeologymag.com/2026/12/amazon-breads-750-year-old-food-tradition/"
+     "Eos, 10 Dec",
+     "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury"
+    ],
+    [
+     "DLR, 10 Dec",
+     "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
+    ],
+    [
+     "CNN via AccuWeather, 10 Dec",
+     "https://www.accuweather.com/en/space-news/bepicolombo-orbiters-successfully-separate-and-share-first-image-after-bumpy-arrival-around-mercury/1972423"
     ]
    ]
   },
   {
-   "id": "g-guggenheim-abu-dhabi",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🖼️",
+   "id": "in-bullet-train-electronics",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "🚄",
    "date": "2026-12-11",
    "kind": "news",
    "x": {
-    "t": "A new art museum with giant cones in Abu Dhabi",
+    "t": "Minister: bullet train's first part may open in 2027",
     "b": [
-     "A new art [[museum|museum]] called the Guggenheim Abu Dhabi has opened. Abu Dhabi is a city in the United Arab Emirates.",
-     "A famous [[architect|architect]], Frank Gehry, designed it. The building has giant cone shapes. The cones help air flow through the building.",
-     "It shows art from West Asia, North Africa and South Asia. It opened to everyone on Friday."
+     "A [[bullet-train|bullet train]] is a very fast train. A minister spoke about India's bullet train on Friday.",
+     "The minister said its first part could open by about September 2027. He said testing is planned from about April 2027.",
+     "He also said [[electronics|electronics]] are now India's third-biggest [[export|export]]. Exports are things a country sells to other countries."
     ]
    },
    "o": {
-    "t": "Frank Gehry's Guggenheim museum opens in Abu Dhabi",
+    "t": "Minister says bullet train's first section may open in 2027",
     "b": [
-     "The Guggenheim Abu Dhabi, a new [[museum|museum]] of [[contemporary-art|contemporary art]], opened to the public on Friday 11 December. Contemporary art is art of our own time. It had been officially opened on Tuesday 8 December by Sheikh Khaled bin Mohamed bin Zayed, the Crown Prince of Abu Dhabi.",
-     "It stands on [[saadiyat-island|Saadiyat Island]] in Abu Dhabi, in the United Arab Emirates. It was designed by the late [[architect|architect]] Frank Gehry. An architect is a person who designs buildings. Large cone shapes on the building help air flow through the building.",
-     "The museum highlights artists from West Asia, North Africa and South Asia alongside artists from around the world. Since Friday, members of the public have been able to walk in and see these works for themselves."
+     "The first section of India's [[bullet-train|bullet train]], a very fast passenger train, could open by about September 2027, a minister has said. Ashwini Vaishnaw, the [[union-minister|Union minister]] for electronics and information technology, was speaking at the India Economic Conclave in New Delhi on Friday 11 December.",
+     "The minister said testing is planned from about April 2027. He said ticket prices would be set with ordinary people in mind. These are plans, not things that have already happened.",
+     "The minister also said [[electronics|electronics]], devices that work using tiny electric parts, are now India's third-largest [[export|export]]. An export is something a country sells to other countries. He said only [[petroleum|petroleum]], meaning oil and fuels, and gems and jewellery are ahead. The minister said about 2.5 million people work in electronics, and that electronics could move up to second place very soon."
     ]
    },
-   "think": "Buildings in hot places need to stay cool. How would you design a building to suit the weather where you live?",
+   "think": "Look around your home. Which things do you think were made in India, and which came from other countries?",
    "quiz": {
-    "q": "What do the cone shapes on the Guggenheim Abu Dhabi help do?",
+    "q": "According to the minister, where do electronics now rank among India's exports?",
     "a": [
-     "Make music",
-     "Help air flow through the building",
-     "Collect rain",
-     "Hold paintings"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "The National, 8 Dec",
-     "https://www.thenationalnews.com/news/uae/2026/12/08/guggenheim-abu-dhabi-officially-opened-by-sheikh-khaled/"
-    ],
-    [
-     "Dezeen, 10 Dec",
-     "https://dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens"
-    ],
-    [
-     "AFP via Arab News, 10 Dec",
-     "https://arabnews.com/art-culture/abu-dhabi-welcomes-new-guggenheim-with-eye-on-middle-east-3016023"
-    ],
-    [
-     "AP via PBS NewsHour, 11 Dec",
-     "https://www.pbs.org/newshour/arts/guggenheim-abu-dhabi-opens-its-doors-after-a-nearly-two-decade-wait"
-    ]
-   ],
-   "where": {
-    "n": "Abu Dhabi, UAE",
-    "lat": 24.5,
-    "lon": 54.4
-   }
-  },
-  {
-   "id": "g-paraguay-storm",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🔌",
-   "date": "2026-12-12",
-   "kind": "news",
-   "x": {
-    "t": "Repair crews keep working to bring back power in Paraguay",
-    "b": [
-     "Repair crews in [[asuncion|Asunción]] are hard at work. A strong storm hit this week. Asunción is the capital of [[paraguay|Paraguay]].",
-     "All the city's hospitals have [[electricity|electricity]] again. But late on Friday, about 110,000 homes and businesses were still waiting.",
-     "The power company boss said they got the timing wrong. Crews are working to get everyone's power back. If you see a fallen power line, stay away and tell a grown-up."
-    ]
-   },
-   "o": {
-    "t": "Paraguay power company says it misjudged storm repair time",
-    "b": [
-     "Repair crews are still working to bring back power in [[asuncion|Asunción]], the capital of [[paraguay|Paraguay]], after a strong storm hit earlier this week. All of the city's hospitals now have [[electricity|electricity]] again.",
-     "Late on Friday 11 December, about 110,000 customers were still without power. A customer here means a home, shop or other building that pays for electricity. Félix Sosa, the president of the state power company, ANDE, said it had misjudged how long repairs would take.",
-     "The storm brought down about 1,500 trees, mainly in Asunción. Fallen trees can block roads and damage power lines, which can make repairs slower. Repair crews are carrying on with the work to reconnect the customers who are still waiting."
-    ]
-   },
-   "think": "Why might hospitals be one of the most important places to get power back after a storm?",
-   "quiz": {
-    "q": "About how many trees fell in the storm?",
-    "a": [
-     "About 15",
-     "About 150",
-     "About 1,500",
-     "About 15,000"
+     "First",
+     "Second",
+     "Third",
+     "Tenth"
     ],
     "c": 2
    },
    "src": [
     [
-     "Diario HOY (Paraguay), 11 Dec",
-     "https://www.hoy.com.py/nacionales/2026/12/11/ande-admite-que-calculo-mal-el-tiempo-para-restablecer-la-energia-tras-el-temporal"
+     "Business Standard, 11 Dec",
+     "https://www.business-standard.com/economy/news/india-ready-to-build-on-economic-foundation-of-last-decade-says-vaishnaw-126121101230_1.html"
     ],
     [
-     "Europa Press via Demócrata, 12 Dec",
-     "https://www.democrata.es/internacional/la-ande-admite-errores-en-los-plazos-para-recuperar-la-luz-tras-el-temporal-en-paraguay/"
+     "MediaNews4U, 12 Dec",
+     "https://www.medianews4u.com/ashwini-vaishnaw-unveils-indias-2027-roadmap-bullet-train-launch-ai-regulations-and-semiconductor-push-india-economic-conclave-2026/"
     ],
     [
-     "UPI via Yahoo News, 11 Dec",
-     "https://www.yahoo.com/news/weather-news/articles/paraguay-deploys-inmates-clear-streets-183228768.html"
+     "IANS via Morung Express, 9 Dec",
+     "https://www.morungexpress.com/electronics-now-indias-third-largest-goods-export-category-ashwini-vaishnaw"
     ]
    ],
    "where": {
-    "n": "Asunción, Paraguay",
-    "lat": -25.3,
-    "lon": -57.6
+    "n": "New Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
    }
   },
   {
-   "id": "g-rome-aqueduct",
+   "id": "g-unicef-80",
    "scope": "global",
-   "cat": "culture",
-   "emoji": "🌉",
-   "date": "2026-12-12",
+   "cat": "civics",
+   "emoji": "🎂",
+   "date": "2026-12-11",
    "kind": "news",
    "x": {
-    "t": "Visitors ride up to the arches of an old Rome aqueduct",
+    "t": "UNICEF turns 80 and young people take the stage",
     "b": [
-     "In [[rome|Rome]], Italy, people can go up to the arches of a very old [[aqueduct|aqueduct]]. An aqueduct carried water to a city.",
-     "This weekend, on 12 and 13 December, visitors ride a lift up to the arches. They can see the repair work on two arches up close.",
-     "The experts study the old stones first. Then they test repair materials on them. This helps them plan the big [[restoration|restoration]]."
+     "[[unicef|UNICEF]] is a world group that helps children. It began in December 1946. Now it is 80 years old.",
+     "On Friday, a big birthday event was held in New York. It took place at the [[united-nations|United Nations]].",
+     "Young people spoke in the [[general-assembly|General Assembly]] Hall. UNICEF won the [[nobel-peace-prize|Nobel Peace Prize]] in 1965."
     ]
    },
    "o": {
-    "t": "Rome opens repair work on the Claudius Aqueduct to visitors",
+    "t": "UNICEF turns 80 as young people speak at the United Nations",
     "b": [
-     "On 12 and 13 December, Rome's Appia Antica Archaeological Park is letting the public visit repair work on the ancient Claudius [[aqueduct|Aqueduct]]. An aqueduct is a structure built to carry water. Visitors ride a goods lift up to the level of the arches and can explore the [[scaffolding|scaffolding]], a frame that workers stand on.",
-     "The work is a [[pilot|pilot]] [[restoration|restoration]] on two arches. A pilot is a small trial, and restoration means carefully repairing something old. The team studies the building materials and earlier repairs, and tests products before the main restoration of the arches.",
-     "The future restoration will be paid for with money from Italy's national recovery plan. For now, the weekend visits let people see up close how experts care for an ancient structure."
+     "[[unicef|UNICEF]], the [[united-nations|United Nations]] agency for children, marked its 80th anniversary on Friday 11 December. An agency is an organisation with a special job. The event was held in the [[general-assembly|General Assembly]] Hall at UN headquarters in New York.",
+     "The event was called UNICEF80: Choose a Future for Children. Young people were among the speakers, from countries including Pakistan, Madagascar and Colombia. Catherine Russell, UNICEF's Executive Director, which means its head, also spoke.",
+     "UNICEF was created in December 1946 and won the [[nobel-peace-prize|Nobel Peace Prize]] in 1965. A [[vaccine|vaccine]] is a medicine that trains the body to fight a disease. Vaccination coverage for three diseases, meaning the share of children vaccinated, rose from 20% in 1980 to 85% in 2024. Today UNICEF works in more than 190 countries and territories."
     ]
    },
-   "think": "Why do you think people work so hard to look after buildings that are very old?",
+   "think": "If you could speak to world leaders for one minute, what would you ask them to do for children?",
    "quiz": {
-    "q": "What is the trial work on the Claudius Aqueduct doing before the main restoration?",
+    "q": "In which year did UNICEF win the Nobel Peace Prize?",
     "a": [
-     "Painting the arches",
-     "Testing products for the repair",
-     "Building a new water pipe",
-     "Adding lights to the arches"
+     "1946",
+     "1965",
+     "1980",
+     "2024"
     ],
     "c": 1
    },
    "src": [
     [
-     "Euronews, 12 Dec",
-     "https://www.euronews.com/2026/12/12/rome-opens-claudius-aqueduct-restoration-site-to-the-public-for-the-first-time"
+     "UN News, 11 Dec",
+     "https://news.un.org/en/story/2026/12/1168992"
     ],
     [
-     "Appia Antica Archaeological Park, 30 Nov",
-     "https://www.parcoarcheologicoappiaantica.it/eventi/sopra-le-arcate-il-restauro-dellacquedotto-claudio/"
+     "Bangladesh Post, 12 Dec",
+     "https://bangladeshpost.net/posts/unicef-turns-80-as-children-call-for-a-better-future-176430"
+    ],
+    [
+     "UNICEF, 11 Dec",
+     "https://unicef.org/press-releases/unicef-executive-director-catherine-russells-remarks-unicef80-choose-future-children"
+    ],
+    [
+     "Nobel Prize, undated",
+     "https://www.nobelprize.org/prizes/peace/1965/unicef/facts/"
     ]
    ],
    "where": {
-    "n": "Rome, Italy",
-    "lat": 41.9,
-    "lon": 12.5
+    "n": "New York, USA",
+    "lat": 40.7,
+    "lon": -74.0
+   }
+  },
+  {
+   "id": "g-olympicetus-whale",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🐋",
+   "date": "2026-12-11",
+   "kind": "news",
+   "x": {
+    "t": "Ancient whale fossil from New Zealand gets a name",
+    "b": [
+     "Scientists have named a new kind of ancient whale. Its [[fossil|fossil]], or remains in rock, was dug up in New Zealand in 2022.",
+     "The whale lived 26 to 30 million years ago. It was a [[toothed-whale|toothed whale]], like dolphins are today.",
+     "Dolphins find things using sounds and echoes. This is called [[echolocation|echolocation]]. Scientists say this whale seems to come from before that ability was complete."
+    ]
+   },
+   "o": {
+    "t": "New Zealand fossil whale shows a step in how dolphins evolved",
+    "b": [
+     "Scientists have named a new species of ancient [[toothed-whale|toothed whale]], Olympicetus kahurangi. A species is one kind of living thing. Its [[fossil|fossil]], the remains of a living thing kept in rock, was found near Kahurangi Point on the north-western coast of New Zealand's South Island and dug out in 2022.",
+     "The whale lived 26 to 30 million years ago. Modern dolphins use [[echolocation|echolocation]]: they make sounds and listen for the echoes to find things. The researchers say this animal seems to come from a time before that ability had fully [[evolve|evolved]], meaning developed over many generations.",
+     "The lead author is Dr Felix Marx, a curator at the Museum of New Zealand Te Papa Tongarewa. A curator looks after a museum's collections. The name kahurangi was gifted by Manawhenua ki Mohua and recognises the place the fossil was found. The research has been accepted for publication in the journal Current Biology."
+    ]
+   },
+   "think": "Dolphins use sound to find things. If you could have one animal ability, which would you choose and why?",
+   "quiz": {
+    "q": "What is echolocation?",
+    "a": [
+     "Swimming very fast in a group",
+     "Breathing through a blowhole",
+     "Making sounds and listening for the echoes to find things",
+     "Digging fossils out of rock"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "University of Lincoln, 11 Dec",
+     "https://news.lincoln.ac.uk/2026/12/11/ancient-toothed-whale-fossil-reveals-new-clues-to-how-dolphins-evolved/"
+    ],
+    [
+     "Scimex (Te Papa), 12 Dec",
+     "https://www.scimex.org/newsfeed/whales-may-have-evolved-ecolocation-twice"
+    ]
+   ],
+   "where": {
+    "n": "Kahurangi Point, New Zealand",
+    "lat": -40.8,
+    "lon": 172.2
+   }
+  },
+  {
+   "id": "in-india-canada-cepa",
+   "scope": "IN",
+   "cat": "business",
+   "emoji": "🤝",
+   "date": "2026-12-12",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
+   "x": {
+    "t": "India and Canada finish talks on a trade deal",
+    "b": [
+     "India and Canada have finished talks on a [[trade-agreement|trade agreement]]. Their leaders said so in [[ottawa|Ottawa]], Canada, on Saturday.",
+     "A trade agreement is a set of rules. It helps two countries buy and sell things with each other more easily.",
+     "Finishing talks is not the same as signing. A deal like this still has steps to go."
+    ]
+   },
+   "o": {
+    "t": "India and Canada conclude talks on a trade agreement",
+    "b": [
+     "India and Canada have finished their talks on a [[trade-agreement|trade agreement]]. Canada's [[prime-minister|Prime Minister]] Mark Carney and India's Prime Minister Narendra Modi announced it in [[ottawa|Ottawa]], Canada, on Saturday 12 December. It is Mr Modi's first bilateral visit to Canada in more than a decade. Bilateral means between two countries.",
+     "The deal is called a Comprehensive Economic Partnership Agreement, or CEPA. A trade agreement is a set of rules that countries agree on to make buying and selling between them easier. It can lower [[tariff|tariffs]], which are taxes on goods coming from another country.",
+     "Concluded means the negotiating is finished. That is not the same as signing. A trade agreement usually has to be signed and approved by each country before it begins. Mr Modi is next expected at the G20 summit, a meeting of leaders of large economies, in Miami on 14 and 15 December."
+    ]
+   },
+   "think": "Countries make agreements so they can trade more easily. What things in your home might have come from another country?",
+   "quiz": {
+    "q": "What did the leaders of India and Canada announce in Ottawa?",
+    "a": [
+     "That talks on a trade agreement have concluded",
+     "That a trade agreement has been signed",
+     "That talks will begin next year",
+     "That the talks were called off"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Reuters via Yahoo News, 12 Dec",
+     "https://www.yahoo.com/news/articles/canada-concludes-trade-deal-talks-221202860.html"
+    ],
+    [
+     "The Canadian Press via BNN Bloomberg, 12 Dec",
+     "https://www.bnnbloomberg.ca/business/economics/2026/12/12/canada-india-negotiate-trade-agreement-as-narendra-modi-visits-ottawa/"
+    ],
+    [
+     "ANI via The Tribune, 13 Dec",
+     "https://www.tribuneindia.com/news/usa-news/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations"
+    ],
+    [
+     "Reuters via KELO, 12 Dec",
+     "https://kelo.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
+    ]
+   ],
+   "where": {
+    "n": "Ottawa, Canada",
+    "lat": 45.4,
+    "lon": -75.7
+   }
+  },
+  {
+   "id": "g-amazon-leo-rockets",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🚀",
+   "date": "2026-12-10",
+   "kind": "news",
+   "x": {
+    "t": "Amazon books rocket launches for internet satellites",
+    "b": [
+     "Amazon is sending [[satellite|satellites]] into space. They are part of its internet network, called Leo.",
+     "Rockets carry satellites up. Amazon has booked at least 28 rocket [[launch|launches]] for them.",
+     "The rockets belong to a company called Relativity Space. The first flights are expected in 2028."
+    ]
+   },
+   "o": {
+    "t": "Amazon books at least 28 rocket launches for internet satellites",
+    "b": [
+     "Amazon said on Thursday 10 December that it has booked at least 28 rocket [[launch|launches]] with a company called Relativity Space. A launch is one rocket flight into space. The rockets, named Terran R, are to carry [[satellite|satellites]], machines that circle Earth, for Amazon Leo. Leo is the company's [[broadband|broadband]] network. Broadband means fast internet.",
+     "The deal includes the option of more than 70 launches in total. Amazon said its teams have worked closely with Relativity over the past 18 months. Relativity's [[chief-executive|chief executive]], the person who leads a company, is Eric Schmidt.",
+     "Amazon already has more than 400 satellites in [[orbit|orbit]] around Earth. It has now booked more than 200 launches in all, from different rocket providers. The first Leo flights on Terran R are expected in 2028."
+    ]
+   },
+   "think": "Amazon booked these rockets years ahead. What is something you or your family plan a long time before it happens?",
+   "quiz": {
+    "q": "When are the first Amazon Leo flights on the Terran R rocket expected?",
+    "a": [
+     "2026",
+     "2027",
+     "2028",
+     "2030"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Amazon, 10 Dec",
+     "https://aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches"
+    ],
+    [
+     "Reuters via Devdiscourse, 10 Dec",
+     "https://www.devdiscourse.com/article/international/4019528-amazon-books-at-least-28-rocket-launches-with-relativity-space"
+    ],
+    [
+     "Starlust, 11 Dec",
+     "https://starlust.org/space-weekly-recap-december-5-december-11-2026-key-stories-you-may-have-missed/"
+    ]
+   ]
+  },
+  {
+   "id": "in-women-test-day2",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-12",
+   "kind": "news",
+   "x": {
+    "t": "India and South Africa draw their Test match",
+    "b": [
+     "India's women played a long cricket match against South Africa. It is called a [[test-cricket|Test]]. It lasted four days.",
+     "On Saturday it ended in a [[draw|draw]]. That means nobody won.",
+     "India needed 178 runs to win, with little time left. Six Indian batters got out. Then Harmanpreet Kaur and Sneh Rana batted to the end."
+    ]
+   },
+   "o": {
+    "t": "Women's Test ends in a draw as India hold on",
+    "b": [
+     "The women's [[test-cricket|Test]] between India and South Africa ended in a [[draw|draw]] on Saturday 12 December in Gqeberha, South Africa. A Test is cricket's longest form, and this one lasted four days. A draw means time ran out before either team could win.",
+     "South Africa scored 276 in their first innings, a team's turn to bat. India replied with 457, including 131 by Harmanpreet Kaur, her first Test century, a score of 100 or more. South Africa then made 358 for 6 and [[declare|declared]], which means choosing to stop batting. That left India needing 178 runs in 28 [[over|overs]]. An over is six balls.",
+     "India lost six [[wicket|wickets]], meaning six batters were out. South Africa's Nonkululeko Mlaba took three of them. Harmanpreet Kaur and Sneh Rana then batted through the final overs. India finished on 103 for 6, and the teams' only Test ended without a winner."
+    ]
+   },
+   "think": "India could not win at the end, but worked hard not to lose. Is avoiding defeat something to be proud of? Why?",
+   "quiz": {
+    "q": "How many runs did India need to win in their last innings?",
+    "a": [
+     "103",
+     "178",
+     "276",
+     "457"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "PTI via Deccan Herald, 12 Dec",
+     "https://www.deccanherald.com/sports/cricket/india-south-africa-settle-for-draw-in-one-off-womens-test-4252105"
+    ],
+    [
+     "IANS, 12 Dec",
+     "https://ianslive.in/one-off-test-india-hold-onto-draw-in-gqeberha-after-late-collapse-against-south-africa-ld--20261212225659"
+    ],
+    [
+     "Willow Sports via Yahoo Sports, 12 Dec",
+     "https://sports.yahoo.com/womens-college-basketball/articles/india-survive-scare-against-south-221600649.html"
+    ],
+    [
+     "Outlook India, 11 Dec",
+     "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-3-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+    ]
+   ],
+   "where": {
+    "n": "Gqeberha, South Africa",
+    "lat": -34.0,
+    "lon": 25.6
+   }
+  },
+  {
+   "id": "g-bangladesh-culture-festival",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎭",
+   "date": "2026-12-12",
+   "kind": "news",
+   "x": {
+    "t": "Bangladesh opens a festival lasting about six months",
+    "b": [
+     "A big festival has begun in [[bangladesh|Bangladesh]]. It opened on Saturday in the city of [[dhaka|Dhaka]].",
+     "University students sang the [[national-anthem|national anthem]] to start it. The festival shows folk traditions, music, dance, plays, writing and art.",
+     "It is planned to last about six months. Events will be held all across the country."
+    ]
+   },
+   "o": {
+    "t": "Bangladesh opens a six-month National Cultural Festival",
+    "b": [
+     "[[bangladesh|Bangladesh]] opened its National Cultural Festival 2026-27 on Saturday 12 December. Prime Minister Tarique Rahman opened it at the Bangladesh Army Stadium in [[dhaka|Dhaka]]. Students from Dhaka University and Jagannath University sang the [[national-anthem|national anthem]], a country's official song.",
+     "The Ministry of Cultural Affairs is organising the festival. Its aim is to show [[folk-heritage|folk heritage]], which means songs, stories and crafts that people pass down over many years. It also covers music, dance, theatre, literature, fine arts and the cultures of the country's ethnic communities, groups who share a language or customs.",
+     "The festival is described as six months long and is planned to run until 25 May 2027. Programmes are planned in districts and [[upazila|upazilas]], which are smaller areas inside a district, across the country. So it is meant for the whole country, not only the city where it opened."
+    ]
+   },
+   "think": "If your town or village held a festival of its own traditions, what songs, dances or crafts would you want to show?",
+   "quiz": {
+    "q": "Who sang the national anthem at the opening of the festival?",
+    "a": [
+     "A group of film stars",
+     "University students",
+     "An army band",
+     "Visitors from other countries"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "UNB via Dhaka Tribune, 12 Dec",
+     "https://www.dhakatribune.com/bangladesh/427378/pm-inaugurates-six-month-national-cultural"
+    ],
+    [
+     "BSS via The Daily Ittefaq, 12 Dec",
+     "https://en.ittefaq.com.bd/19194/pm-opens-six-month-national-cultural-festival"
+    ]
+   ],
+   "where": {
+    "n": "Dhaka, Bangladesh",
+    "lat": 23.8,
+    "lon": 90.4
+   }
+  },
+  {
+   "id": "g-ukraine-holiday-ceasefire",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🕊️",
+   "date": "2026-12-11",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "conflict",
+   "x": {
+    "t": "Short pauses in fighting are planned for the holidays",
+    "b": [
+     "Russia and Ukraine are two countries at war. Two short pauses in the fighting are planned.",
+     "A pause like this is called a [[ceasefire|ceasefire]]. It is not the end of a war. The pauses are planned for 31 December to 2 January and 6 to 8 January.",
+     "A [[prisoner-exchange|prisoner exchange]] is planned too. That means people held by each side would go home."
+    ]
+   },
+   "o": {
+    "t": "Russia and Ukraine: holiday ceasefires and prisoner swap planned",
+    "b": [
+     "United States President Donald Trump said on Friday 11 December that Russia's President Putin had agreed to two short ceasefires in Ukraine. A [[ceasefire|ceasefire]] is an agreed pause in fighting, not the end of a war. Ukraine's President Zelenskyy said Ukraine supports a ceasefire.",
+     "The pauses are planned for 31 December to 2 January and for 6 to 8 January. A third pause, from 24 to 26 December, is being considered by both sides. Russia and Ukraine give different accounts of who first proposed the idea.",
+     "A [[prisoner-exchange|prisoner exchange]] is also planned. That is when each side lets captured people return home. In total, 3,404 prisoners are expected to be exchanged, 1,702 from each side. An aide to Russia's president said they could return home around 15 to 16 December. These are plans, so people are now waiting to see them carried out."
+    ]
+   },
+   "think": "Why might a short pause in fighting matter to families, even when a war is not over?",
+   "quiz": {
+    "q": "What is a ceasefire?",
+    "a": [
+     "An agreed pause in fighting",
+     "The end of a war",
+     "A meeting of presidents",
+     "A winter holiday"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Al Jazeera, 11 Dec",
+     "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    ],
+    [
+     "CBS News, 11 Dec",
+     "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+    ],
+    [
+     "DW via Yahoo News, 11 Dec",
+     "https://uk.news.yahoo.com/trump-says-putin-agreed-two-181400489.html"
+    ],
+    [
+     "AFP via Asharq Al-Awsat, 12 Dec",
+     "https://english.aawsat.com/world/5351886-eu-chief-says-ukraine-holiday-truce-opportunity-diplomacy"
+    ]
+   ],
+   "where": {
+    "n": "Ukraine",
+    "lat": 48.4,
+    "lon": 31.2
+   }
+  },
+  {
+   "id": "g-belgium-christmas-trees",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🌲",
+   "date": "2026-12-11",
+   "kind": "news",
+   "x": {
+    "t": "Cutting Christmas trees helps a nature reserve in Belgium",
+    "b": [
+     "In [[belgium|Belgium]], people cut their own Christmas tree in a [[nature-reserve|nature reserve]]. The trees are pines.",
+     "Taking the pines away helps nature. Without this, trees could cover the open [[heathland|heathland]].",
+     "Rare [[lichen|lichens]] and some birds need open ground. The event was on 5 and 6 December."
+    ]
+   },
+   "o": {
+    "t": "In Belgium, cutting your own Christmas tree helps rare wildlife",
+    "b": [
+     "On 5 and 6 December 2026, people in Herentals, [[belgium|Belgium]], cut their own Christmas trees in the Heiberg [[nature-reserve|nature reserve]]. Euronews reported on it on 11 December. The event is run by Natuurpunt, a Belgian nature [[conservation|conservation]] group. Visitors cut a pine themselves and can give a voluntary donation.",
+     "Taking trees away is the point. The reserve has [[heathland|heathland]], which is open ground with low plants and few trees. Natuurpunt says trees that grow there by themselves threaten to cover it. Cutting the pines keeps the heathland open for rare [[lichen|lichens]], small living things that grow on soil and rock, and for birds such as the nightjar and the woodlark.",
+     "The organisers estimate that 300 to 400 people came and that more than 300 trees were removed, Euronews reported. The event shows that looking after nature does not always mean planting trees. Some rare living things need open ground."
+    ]
+   },
+   "think": "Cutting down a tree can sometimes help nature. Can you think of another time when looking after nature means changing something?",
+   "quiz": {
+    "q": "Why does cutting pines help the nature reserve in Herentals?",
+    "a": [
+     "It keeps the heathland open for rare lichens and birds",
+     "It makes space for a new road",
+     "It helps more pine trees grow",
+     "It makes the reserve warmer in winter"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Euronews, 11 Dec",
+     "https://www.euronews.com/2026/12/11/can-christmas-trees-help-protect-nature-belgian-initiative-turns-festive-tradition-green"
+    ],
+    [
+     "Natuurpunt, event page for 5 and 6 Dec",
+     "https://www.natuurpunt.be/agenda/zaag-je-eigen-kerstboom-31089"
+    ]
+   ],
+   "where": {
+    "n": "Herentals, Belgium",
+    "lat": 51.2,
+    "lon": 4.8
+   }
+  },
+  {
+   "id": "in-handicrafts-awards",
+   "scope": "IN",
+   "cat": "culture",
+   "emoji": "🧵",
+   "date": "2026-12-11",
+   "kind": "news",
+   "x": {
+    "t": "President gives awards to 27 craftspeople",
+    "b": [
+     "Some people make things by hand, not with big machines. These things are called [[handicraft|handicrafts]].",
+     "On Friday, President Droupadi Murmu gave awards to 27 [[artisan|artisans]] in New Delhi. An artisan is a skilled maker. Eight of the winners were women.",
+     "The President said women are more than half of India's handicraft workers."
+    ]
+   },
+   "o": {
+    "t": "President presents national awards to 27 artisans",
+    "b": [
+     "[[president|President]] Droupadi Murmu presented the Shilp Guru and National Handicrafts Awards for 2025 in New Delhi on Friday 11 December. The awards went to 27 [[artisan|artisans]], skilled people who make things by hand. Eight of them were women.",
+     "[[handicraft|Handicrafts]] are things made by hand rather than by factory machines. The ceremony was organised by the Ministry of Textiles as part of National Handicrafts Week. A [[ministry|ministry]] is a part of the government with its own area of work. Textiles are cloth and woven materials.",
+     "The awards also include Design Innovation and Start-up Venture categories. A start-up is a new business. The President said more than 50 percent of the people working in India's handicrafts sector are women. A sector is one area of a country's work. That means more than half of these craft workers are women."
+    ]
+   },
+   "think": "Is there something handmade in your home? Who made it, and how do you think they learned?",
+   "quiz": {
+    "q": "How many artisans received awards from the President?",
+    "a": [
+     "8",
+     "17",
+     "27",
+     "50"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Press Information Bureau, 11 Dec",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348282&reg=48&lang=2"
+    ],
+    [
+     "Hind Chakra, 12 Dec",
+     "https://www.hindchakra.com/2026/12/12/president-droupadi-murmu-confers-shilp-guru-and-national-handicrafts-awards-2025-giriraj-singh-calls-for-taking-indias-craft-heritage-to-global-markets/"
+    ],
+    [
+     "UdaipurTimes, 12 Dec",
+     "https://udaipurtimes.com/press-release/president-confers-national-handicrafts-awards/cid19703457.htm"
+    ],
+    [
+     "Adda247, 12 Dec",
+     "https://currentaffairs.adda247.com/president-murmu-confers-shilp-guru-handicrafts-awards-2025/"
+    ]
+   ],
+   "where": {
+    "n": "New Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   }
+  },
+  {
+   "id": "g-tasman-new-zealand-1642",
+   "scope": "global",
+   "cat": "history",
+   "emoji": "⛵",
+   "date": "2026-12-13",
+   "kind": "calendar",
+   "when": "On this day, 13 December 1642",
+   "x": {
+    "t": "The day Abel Tasman first saw New Zealand",
+    "b": [
+     "On 13 December 1642, a Dutch explorer named Abel Tasman saw high land. It was the west coast of the South Island of [[new-zealand|New Zealand]].",
+     "He is the first recorded European to see New Zealand. Recorded means written down. But the land was not empty. [[maori|Māori]] people already lived there.",
+     "Tasman had two ships and 110 men. That was 384 years ago today."
+    ]
+   },
+   "o": {
+    "t": "On this day in 1642, Abel Tasman sighted New Zealand",
+    "b": [
+     "Around noon on 13 December 1642, the Dutch explorer Abel Tasman sighted high land. He was off the west coast of the South Island of [[new-zealand|New Zealand]]. He is the first recorded European to see New Zealand. Recorded means written down. That was 384 years ago today.",
+     "Tasman was not the first person there. [[maori|Māori]] already lived in New Zealand. A few days later, his ships anchored in what is now called Golden Bay, and his crew met local Māori. The meeting was not peaceful. So he was the first recorded European to see the land, not the first person to find it.",
+     "Tasman worked for the [[dutch-east-india-company|Dutch East India Company]], a big trading company. He sailed from [[batavia|Batavia]] on 14 August 1642 with two ships and 110 men. The sea he crossed to reach New Zealand now carries his name: the [[tasman-sea|Tasman Sea]]."
+    ]
+   },
+   "think": "People already lived in New Zealand when Abel Tasman first saw it. Why does it matter how we describe who was first?",
+   "quiz": {
+    "q": "Who was already living in New Zealand when Abel Tasman saw it in 1642?",
+    "a": [
+     "Nobody at all",
+     "Dutch traders",
+     "Māori",
+     "Sailors from Batavia"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "NZHistory, New Zealand Ministry for Culture and Heritage",
+     "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz"
+    ],
+    [
+     "Te Ara Encyclopedia of New Zealand, Abel Tasman",
+     "https://teara.govt.nz/en/european-discovery-of-new-zealand/page-2?setlang=en"
+    ],
+    [
+     "Dictionary of New Zealand Biography, Abel Janszoon Tasman",
+     "https://teara.govt.nz/en/biographies/1t17/tasman-abel-janszoon"
+    ],
+    [
+     "Wikipedia via Wikiwand, 13 December",
+     "https://www.wikiwand.com/en/articles/13_December"
+    ]
+   ],
+   "where": {
+    "n": "West coast of South Island, New Zealand",
+    "lat": -42.1,
+    "lon": 171.3
    }
   }
  ],
  "glossary": {
-  "asuncion": [
-   "Asunción",
-   "places",
-   "The capital city of Paraguay.",
-   "The capital city of Paraguay, a country in South America."
-  ],
-  "brussels": [
-   "Brussels",
-   "places",
-   "The capital city of Belgium, in Europe.",
-   "The capital city of Belgium, where many offices of the European Union are based."
+  "world-cup": [
+   "world cup",
+   "words",
+   "A big contest where teams from many countries play.",
+   "A tournament in which teams from many countries compete to be the best in the world at a sport."
   ],
   "cairo": [
    "Cairo",
    "places",
-   "The capital city of Egypt.",
-   "The capital and largest city of Egypt, on the River Nile."
-  ],
-  "council-of-the-eu": [
-   "Council of the EU",
-   "civics",
-   "A group where EU countries make choices together.",
-   "One of the main bodies of the European Union, where ministers from the governments of EU countries meet to take decisions together."
-  ],
-  "electricity": [
-   "electricity",
-   "science",
-   "The power that makes lights, fans and machines work.",
-   "A form of energy that travels along wires and powers lights, machines and many other things."
-  ],
-  "european-union": [
-   "European Union",
-   "civics",
-   "A group that many European countries belong to.",
-   "An economic and political organisation that many European countries belong to. It is often called the EU."
-  ],
-  "export": [
-   "export",
-   "words",
-   "Something a country sells to another country.",
-   "Something a country sells to other countries. To export means to sell goods or services to another country."
-  ],
-  "fih": [
-   "FIH",
-   "civics",
-   "The group that runs hockey around the world.",
-   "The International Hockey Federation, the body that runs field hockey around the world."
-  ],
-  "hat-trick": [
-   "hat-trick",
-   "words",
-   "When one player scores three goals in one game.",
-   "Three goals scored by the same player in one match."
+   "A big city in Egypt, a country in Africa.",
+   "The capital city of Egypt, a country in North Africa."
   ],
   "hockey5s": [
    "Hockey5s",
    "words",
-   "A fast, short kind of hockey.",
-   "A fast, short kind of hockey."
+   "A fast kind of hockey with five players on each side.",
+   "A fast form of hockey played with five players on each side."
   ],
-  "paraguay": [
-   "Paraguay",
-   "places",
-   "A country in South America.",
-   "A country in South America. Its capital is Asunción."
-  ],
-  "semi-final": [
-   "semi-final",
+  "final": [
+   "final",
    "words",
-   "The round just before the final.",
-   "The round just before the final. The winners of the semi-finals play in the final."
+   "The last match. Its winner wins the whole contest.",
+   "The last match of a tournament. The team that wins it wins the whole tournament."
+  ],
+  "coach": [
+   "coach",
+   "people",
+   "A person who trains a team.",
+   "A person who trains a sports team and helps plan how it plays."
+  ],
+  "test-cricket": [
+   "Test",
+   "words",
+   "The longest kind of cricket match. It lasts for days.",
+   "The longest form of cricket. A Test match is played over several days and each team can bat twice."
+  ],
+  "draw": [
+   "draw",
+   "words",
+   "A match that nobody wins.",
+   "A result with no winner. In Test cricket, a match is drawn when time runs out before either team has won."
+  ],
+  "declare": [
+   "declare",
+   "words",
+   "To choose to stop batting in cricket.",
+   "In cricket, to end your team's innings by choice before all the batters are out, usually to leave time to bowl the other team out."
+  ],
+  "over": [
+   "over",
+   "words",
+   "Six balls bowled in a row in cricket.",
+   "A set of six balls bowled by one bowler in cricket."
+  ],
+  "wicket": [
+   "wicket",
+   "words",
+   "When a batter is out in cricket.",
+   "In cricket, a team loses a wicket each time one of its batters is out."
+  ],
+  "trade-agreement": [
+   "trade agreement",
+   "civics",
+   "Rules that help countries buy and sell things with each other.",
+   "A set of rules agreed between countries to make buying and selling goods and services between them easier."
+  ],
+  "ottawa": [
+   "Ottawa",
+   "places",
+   "The capital city of Canada.",
+   "The capital city of Canada, where the country's national government is based."
+  ],
+  "prime-minister": [
+   "Prime Minister",
+   "civics",
+   "The leader of a country's government.",
+   "The head of the government in countries such as India and Canada."
   ],
   "tariff": [
    "tariff",
+   "civics",
+   "A tax on things that come from another country.",
+   "A tax that a country charges on goods brought in from another country."
+  ],
+  "handicraft": [
+   "handicraft",
    "words",
-   "A tax added to things when they are brought in from another country.",
-   "A tax added to goods when they cross a border into a country. Cutting tariffs can make imported goods cheaper."
+   "Something made by hand, not by a big machine.",
+   "An object made by hand, using skill and simple tools, rather than by machines in a factory."
+  ],
+  "artisan": [
+   "artisan",
+   "people",
+   "A person who is skilled at making things by hand.",
+   "A skilled worker who makes things by hand."
+  ],
+  "president": [
+   "President",
+   "civics",
+   "The head of a country. India has a President.",
+   "In India, the President is the head of state, who formally represents the country. The Prime Minister leads the government."
+  ],
+  "ministry": [
+   "ministry",
+   "civics",
+   "A part of the government with its own job.",
+   "A department of a national government that looks after one area, such as health or education."
+  ],
+  "cyclone": [
+   "cyclone",
+   "science",
+   "A very big spinning storm with strong wind and rain.",
+   "A very large spinning storm with strong winds and heavy rain. Cyclones form over warm seas."
+  ],
+  "maldives": [
+   "Maldives",
+   "places",
+   "A country made of many small islands in the Indian Ocean.",
+   "A country in the Indian Ocean, south-west of India, made up of many small, low islands."
+  ],
+  "shelter": [
+   "shelter",
+   "words",
+   "A safe place to stay when there is danger.",
+   "A safe place where people can stay for a while when there is danger, such as a storm."
+  ],
+  "unicef": [
+   "UNICEF",
+   "civics",
+   "A world group that works to help children.",
+   "The United Nations agency for children. It works for children's health, safety and education."
+  ],
+  "united-nations": [
+   "United Nations",
+   "civics",
+   "A group where almost all countries meet to solve problems together.",
+   "An organisation of almost all the world's countries. They meet to work on peace, health and other shared problems. It is often called the UN."
+  ],
+  "general-assembly": [
+   "General Assembly",
+   "civics",
+   "The big meeting of the United Nations, where every member country has a seat.",
+   "The part of the United Nations where every member country has a seat and one vote. It meets in a large hall in New York."
+  ],
+  "nobel-peace-prize": [
+   "Nobel Peace Prize",
+   "words",
+   "A famous prize for people or groups who work for peace.",
+   "A famous international prize given to people or organisations for work that helps peace."
+  ],
+  "vaccine": [
+   "vaccine",
+   "science",
+   "A medicine that teaches your body to fight an illness.",
+   "A medicine that trains the body's defences to recognise and fight a particular disease before a person catches it."
+  ],
+  "ceasefire": [
+   "ceasefire",
+   "civics",
+   "An agreed pause in fighting.",
+   "An agreement between the sides in a conflict to stop fighting, often for a set time. It is not the same as a peace agreement."
+  ],
+  "prisoner-exchange": [
+   "prisoner exchange",
+   "civics",
+   "When two sides each let captured people go home.",
+   "An agreement in which two sides in a conflict each release people they have captured, so that they can return home."
+  ],
+  "mercury": [
+   "Mercury",
+   "science",
+   "The planet closest to the Sun.",
+   "The smallest planet in our solar system and the one closest to the Sun."
   ],
   "spacecraft": [
    "spacecraft",
    "tech",
-   "A machine that travels in space.",
-   "A vehicle built to travel or work in space. Some carry people, and others, like Voyager 1, are robots controlled from Earth."
+   "A machine built to travel in space.",
+   "A vehicle or machine built to travel and work in space. Some carry people and many carry only instruments."
   ],
-  "engineer": [
-   "engineer",
-   "words",
-   "A person who designs and fixes machines.",
-   "A person who uses science and maths to design, build and repair machines, buildings and systems."
+  "orbiter": [
+   "orbiter",
+   "tech",
+   "A spacecraft that goes round and round a planet.",
+   "A spacecraft that circles a planet or moon again and again, studying it from above instead of landing."
   ],
-  "light-day": [
-   "light-day",
+  "orbit": [
+   "orbit",
    "science",
-   "How far light travels in one whole day. It is a very long way.",
-   "A unit of distance: how far light travels in 24 hours, about 25.9 billion kilometres."
+   "The path of something that goes round a planet or star.",
+   "The curved path an object follows around a planet, moon or star. Gravity keeps the object on that path."
   ],
-  "fungus": [
-   "fungus",
+  "space-agency": [
+   "space agency",
+   "civics",
+   "A big team that runs space trips for a country or countries.",
+   "An organisation, usually set up by one or more governments, that plans and runs space missions."
+  ],
+  "satellite": [
+   "satellite",
+   "tech",
+   "A machine that travels round Earth in space.",
+   "A machine sent into space to circle Earth or another body. Satellites can carry signals, take pictures or study weather."
+  ],
+  "launch": [
+   "launch",
+   "words",
+   "When a rocket takes off.",
+   "The moment a rocket takes off and begins its flight into space. One flight is counted as one launch."
+  ],
+  "broadband": [
+   "broadband",
+   "tech",
+   "Fast internet.",
+   "A fast internet connection that can carry a lot of information at once."
+  ],
+  "chief-executive": [
+   "chief executive",
+   "people",
+   "The boss of a company.",
+   "The person in charge of running a company, often called the CEO."
+  ],
+  "bullet-train": [
+   "bullet train",
+   "tech",
+   "A very fast train.",
+   "A very fast passenger train that carries people between cities."
+  ],
+  "union-minister": [
+   "Union minister",
+   "civics",
+   "A leader in India's national government.",
+   "A member of India's national government, called the Union government, who is in charge of one or more areas of its work."
+  ],
+  "electronics": [
+   "electronics",
+   "tech",
+   "Machines with tiny electric parts, like phones and computers.",
+   "Devices that work using tiny electric parts, such as phones, computers and televisions. The word also means the industry that makes them."
+  ],
+  "export": [
+   "export",
+   "words",
+   "Something a country sells to other countries.",
+   "A product or service that one country sells to buyers in other countries."
+  ],
+  "petroleum": [
+   "petroleum",
    "science",
-   "A living thing like a mushroom or mould.",
-   "A living thing, such as a mushroom, mould or yeast, that is neither a plant nor an animal."
+   "Oil from under the ground.",
+   "Oil found under the ground, and the fuels made from it, such as petrol and diesel."
   ],
-  "indigenous": [
-   "Indigenous",
-   "words",
-   "The first people to live in a place.",
-   "Describes the first peoples of a land and their descendants, who often keep their own languages and ways of life."
-  ],
-  "tuber": [
-   "tuber",
+  "fossil": [
+   "fossil",
    "science",
-   "A fat part of a plant that grows underground, like a potato.",
-   "A thick underground part of a plant that stores food. Potatoes and manioc are tubers."
+   "What is left of a living thing from long ago, kept in rock.",
+   "The remains or traces of a plant or animal that lived long ago, kept in rock."
   ],
-  "radiocarbon-dating": [
-   "radiocarbon dating",
+  "toothed-whale": [
+   "toothed whale",
    "science",
-   "A way to find out how old something is.",
-   "A way of working out how old something that was once alive is, by measuring a kind of carbon that slowly changes over time."
+   "A whale with teeth. Dolphins are toothed whales.",
+   "A whale that has teeth. The group includes dolphins, porpoises and sperm whales."
   ],
-  "museum": [
-   "museum",
-   "words",
-   "A building where interesting old or special objects are kept and shown to people.",
-   "A building in which objects of artistic, cultural, historical or scientific interest are kept and shown to the public."
+  "echolocation": [
+   "echolocation",
+   "science",
+   "Finding things by making sounds and listening for the echoes.",
+   "A way of finding objects by making sounds and listening for the echoes that bounce back. Dolphins and bats use it."
   ],
-  "contemporary-art": [
-   "contemporary art",
-   "words",
-   "Art made in our own time.",
-   "Art made in our own time, by living or recent artists, often using new ideas and materials."
+  "evolve": [
+   "evolve",
+   "science",
+   "To change slowly over a very long time.",
+   "To change slowly over many generations. Living things evolve as small differences are passed from parents to their young."
   ],
-  "architect": [
-   "architect",
-   "words",
-   "A person who designs buildings.",
-   "A person trained to design buildings and plan how they are built."
-  ],
-  "saadiyat-island": [
-   "Saadiyat Island",
+  "bangladesh": [
+   "Bangladesh",
    "places",
-   "An island in Abu Dhabi.",
-   "An island in Abu Dhabi, in the United Arab Emirates, with an area set aside for museums and culture."
+   "A country in South Asia, next to India.",
+   "A country in South Asia that shares a long border with India. Its capital city is Dhaka."
   ],
-  "aqueduct": [
-   "aqueduct",
+  "dhaka": [
+   "Dhaka",
+   "places",
+   "The capital city of Bangladesh.",
+   "The capital and largest city of Bangladesh."
+  ],
+  "national-anthem": [
+   "national anthem",
+   "civics",
+   "A country's own special song.",
+   "The official song of a country. People sing or play it at important events."
+  ],
+  "folk-heritage": [
+   "folk heritage",
    "words",
-   "A structure that carried water to a city.",
-   "A structure, often a channel raised on arches, built to carry water over long distances to a town or city."
+   "Old songs, stories and crafts that people pass on.",
+   "The songs, stories, dances and crafts that ordinary people have passed down from parents to children over many years."
   ],
-  "scaffolding": [
-   "scaffolding",
+  "upazila": [
+   "upazila",
+   "civics",
+   "A small area inside a district in Bangladesh.",
+   "A sub-district in Bangladesh, which is a smaller area inside a district."
+  ],
+  "new-zealand": [
+   "New Zealand",
+   "places",
+   "A country of islands in the Pacific Ocean.",
+   "A country in the south-west Pacific Ocean. It has two main islands, the North Island and the South Island, and many smaller ones."
+  ],
+  "maori": [
+   "Māori",
+   "people",
+   "The first people of New Zealand.",
+   "The Indigenous people of New Zealand. Indigenous means their ancestors were the first people to live there."
+  ],
+  "dutch-east-india-company": [
+   "Dutch East India Company",
    "words",
-   "A frame that builders stand on.",
-   "A temporary frame of poles and planks put up around a building so workers can reach high places safely."
+   "A big Dutch trading company from long ago.",
+   "A powerful trading company from the Netherlands. Hundreds of years ago it sent ships to Asia to buy and sell goods."
   ],
-  "pilot": [
-   "pilot",
-   "words",
-   "A small test before the big job.",
-   "A small trial run, done to test methods before a larger project starts."
+  "batavia": [
+   "Batavia",
+   "places",
+   "An old name for the city of Jakarta.",
+   "The old Dutch name for the city now called Jakarta, in Indonesia."
   ],
-  "restoration": [
-   "restoration",
-   "words",
-   "Carefully fixing something old.",
-   "Careful repair of something old, such as a building or painting, to bring it back to good condition and protect it."
+  "tasman-sea": [
+   "Tasman Sea",
+   "places",
+   "The sea between Australia and New Zealand.",
+   "The part of the Pacific Ocean that lies between Australia and New Zealand."
   ],
-  "meteor": [
-   "meteor",
+  "belgium": [
+   "Belgium",
+   "places",
+   "A small country in Europe.",
+   "A country in western Europe. Its neighbours include France, Germany and the Netherlands."
+  ],
+  "nature-reserve": [
+   "nature reserve",
    "science",
-   "A streak of light made when a tiny bit of space rock burns up in the air.",
-   "The streak of light made when a small piece of rock from space burns up in Earth's air. Many people call it a shooting star."
+   "A place kept safe for plants and animals.",
+   "An area of land that is protected and looked after so that wild plants and animals can live there."
   ],
-  "asteroid": [
-   "asteroid",
+  "heathland": [
+   "heathland",
    "science",
-   "A rocky object in space that goes around the Sun.",
-   "A rocky object, much smaller than a planet, that orbits the Sun."
+   "Open land with low plants and few trees.",
+   "Open land with few trees, where low plants such as heather grow, often on sandy soil. Little shades it, so it gets plenty of sunlight."
+  ],
+  "lichen": [
+   "lichen",
+   "science",
+   "A small, slow-growing living thing found on rocks, soil and bark.",
+   "A living thing made of a fungus and tiny algae growing together. Lichens grow slowly on rocks, soil and tree bark."
+  ],
+  "conservation": [
+   "conservation",
+   "science",
+   "Looking after nature.",
+   "The work of protecting nature, such as wild places, plants and animals."
   ],
   "chess-championship": [
    "World Chess Championship",
@@ -579,282 +1168,419 @@
    "words",
    "The last part of a chess game.",
    "The last stage of a chess game, when most of the pieces have gone from the board."
-  ],
-  "rome": [
-   "Rome",
-   "places",
-   "The capital city of Italy.",
-   "The capital city of Italy. Long ago it was the centre of the Roman Empire."
   ]
  },
  "deep": {
-  "g-paraguay-storm": {
-   "ctx": "A strong storm hit Asunción earlier this week, and Paraguay declared an emergency. By late on Friday 11 December, about 110,000 customers were still without power, while all hospitals in the capital had electricity again. The head of ANDE, the state power company, said it had misjudged how long repairs would take.",
-   "ask": "When a public company gets something wrong, what should its leaders tell people, and when? What are the risks of saying too much too early, or too little too late?",
+  "in-youth-hockey5s-wins": {
+   "ctx": "This was the first Youth Hockey5s World Cup, played in Cairo, Egypt. Both finals were held on Saturday 12 December. India's girls beat Ukraine 3-2 after Ukraine had scored first, and India's boys beat South Africa 8-5.",
+   "ask": "Some sports create faster versions of their games with fewer players, such as five-a-side hockey. Do new formats help a sport grow by bringing in new players and fans, or do they take attention away from the traditional game?",
    "jobs": [
-    "Electrical line worker",
-    "Arborist (tree care specialist)",
-    "Emergency planner"
+    "Sports coach",
+    "Physiotherapist",
+    "Sports journalist"
    ]
   },
-  "g-voyager1-data": {
-   "ctx": "Voyager 1 has been working for 49 years and was launched in 1977. Similar breaks, when its signal arrived with no data, happened in 1981 and 2023.",
-   "ask": "Voyager 1 is very old and very far away. Should space agencies keep spending time and money on old missions like this, or put those resources into new ones?",
+  "g-cyclone-kaani": {
+   "ctx": "Kaani was the first cyclone to cross the Maldives since 1878. President Mohamed Muizzu declared a national disaster on Thursday 10 December, and the storm crossed near Laamu Kadhdhoo early on Friday. The Maldives Meteorological Service later issued a green alert.",
+   "ask": "When a rare storm is coming, moving thousands of people early is costly and may turn out not to be needed. Is it better to move people early every time, or to wait until the danger is clearer?",
    "jobs": [
-    "Spacecraft engineer",
-    "Mission operations engineer",
-    "Software engineer"
+    "Meteorologist",
+    "Emergency planner",
+    "School principal"
    ]
   },
-  "g-amazon-breads": {
-   "ctx": "Some of these breads had earlier been classified as fungus, until scientists took a closer look. The study used radiocarbon dating and the study of starch, fat traces and tiny structures. Researchers from the University of São Paulo, the Max Planck Institute of Geoanthropology and the Federal University of the Amazonas took part.",
-   "ask": "These breads were wrongly labelled as fungus for years. How sure should scientists be before changing an old label: is one strong study enough, or should they wait for others to agree?",
+  "g-bepicolombo-mercury": {
+   "ctx": "BepiColombo launched in 2018 and entered orbit around Mercury on 21 November 2026 while its two parts were still joined. The European and Japanese orbiters then separated on the night of 9 December, European time. The European orbiter is expected to reach its final orbit in March 2027, and science work for both is planned from April 2027.",
+   "ask": "This mission took eight years to reach Mercury and the work of teams in Europe and Japan. Should countries put effort into exploring distant planets, or should that effort go first to problems on Earth?",
    "jobs": [
-    "Archaeologist",
-    "Food scientist",
-    "Botanist"
+    "Aerospace engineer",
+    "Planetary scientist",
+    "Spacecraft operations engineer"
    ]
   },
-  "g-guggenheim-abu-dhabi": {
-   "ctx": "Architects design buildings to suit their place. In Abu Dhabi, the museum's cone shapes help air flow through the building. The museum stands on Saadiyat Island and focuses on contemporary art, highlighting artists from West Asia, North Africa and South Asia.",
-   "ask": "Is it better for a city to build one large, famous museum that draws visitors from far away, or many smaller museums spread across different neighbourhoods?",
+  "in-bullet-train-electronics": {
+   "ctx": "The minister was speaking at the India Economic Conclave in New Delhi on 11 December. He said electronics now rank behind only petroleum and gems and jewellery among India's exports, and that about 2.5 million people work in the industry. The train dates are plans stated by the minister, not finished events.",
+   "ask": "When a country plans its transport, should it spend first on a few very fast trains between big cities, or on improving the ordinary trains and buses that most people use every day?",
    "jobs": [
-    "Architect",
+    "Railway engineer",
+    "Electronics engineer",
+    "Export manager"
+   ]
+  },
+  "g-unicef-80": {
+   "ctx": "UNICEF was created in December 1946 and won the Nobel Peace Prize in 1965. It works in more than 190 countries and territories. Vaccination coverage for diphtheria, tetanus and pertussis rose from 20% in 1980 to 85% in 2024, and the share of girls in secondary education rose from 32% in the early 1970s to 77% by 2024.",
+   "ask": "Young people spoke at the United Nations, but adults make the decisions there. Should children have a formal say in decisions that affect them, or is it fairer for adults, who carry the responsibility, to decide after listening?",
+   "jobs": [
+    "Aid worker",
+    "Children's nurse",
+    "Diplomat"
+   ]
+  },
+  "g-olympicetus-whale": {
+   "ctx": "The fossil was excavated in 2022 near Kahurangi Point on the north-western coast of New Zealand's South Island, and the animal lived 26 to 30 million years ago. Its species name, kahurangi, was gifted by Manawhenua ki Mohua and recognises the place it was found. The research, with Dr Felix Marx of Te Papa as lead author, has been accepted for publication in Current Biology.",
+   "ask": "Who should have the biggest say over an important fossil: the scientists who study it, the museum that keeps it, or the people of the place where it was found?",
+   "jobs": [
+    "Palaeontologist",
     "Museum curator",
-    "Art conservator"
+    "Marine biologist"
    ]
   },
-  "g-rome-aqueduct": {
-   "ctx": "Before the main restoration of the arches, experts are studying what the Claudius Aqueduct is made of and how it was repaired in the past. They are testing repair products on two arches first. The work is run by Rome's Appia Antica Archaeological Park, and the future restoration will use money from Italy's national recovery plan.",
-   "ask": "Should ancient sites be opened to visitors while repair work is going on, or should they stay closed until the work is finished?",
-   "jobs": [
-    "Restorer",
-    "Stonemason",
-    "Civil engineer"
-   ]
-  },
-  "in-india-eu-trade-deal": {
-   "ctx": "India and the EU finished negotiating this free trade agreement on 27 January 2026, at an EU-India summit in New Delhi. The Council of the EU authorised its signing on 9 December, and trade between the two sides is worth about 180 billion euros a year. The signing is due in Brussels on 16 December.",
-   "ask": "When tariffs are cut, shoppers may pay less for imported goods, but local makers may face more competition from abroad. How should a country weigh these two sides?",
+  "in-india-canada-cepa": {
+   "ctx": "The agreement is called a Comprehensive Economic Partnership Agreement, or CEPA. The two prime ministers announced the conclusion of negotiations in Ottawa on Saturday 12 December, during Narendra Modi's first bilateral visit to Canada in more than a decade. Concluding talks is one stage: a trade agreement normally still has to be signed and approved before it takes effect.",
+   "ask": "Trade agreements can make some goods cheaper and open new markets, but they can also bring more competition for local farmers and businesses. How should a country weigh these gains and risks when deciding what to agree to?",
    "jobs": [
     "Trade negotiator",
-    "Customs officer",
-    "Economist"
+    "Economist",
+    "Diplomat"
    ]
   },
-  "in-youth-hockey5s-wins": {
-   "ctx": "This is the first FIH Youth Hockey5s World Cup, held at Zamalek Sporting Club in Cairo. In Friday's semi-finals, India's girls beat China in a shootout and India's boys beat Austria 6-2, while Ukraine's girls beat Kazakhstan 7-2 and South Africa's boys beat Poland 6-4.",
-   "ask": "Should the names of young players be kept out of the news to protect them, or should they get public credit for their wins? What are the arguments on each side?",
+  "g-amazon-leo-rockets": {
+   "ctx": "Amazon Leo is Amazon's broadband satellite network, and Amazon says it already has more than 400 satellites in orbit. With this deal, Amazon's booked launches total more than 200 across different rocket providers. Amazon said its teams had worked closely with Relativity over the past 18 months.",
+   "ask": "Amazon has booked more than 200 launches to build its satellite network. Should a company be free to launch as many satellites as it can pay for, or should countries agree limits on how crowded space becomes?",
    "jobs": [
-    "Hockey coach",
-    "Sports physiotherapist",
-    "Sports journalist"
+    "Aerospace engineer",
+    "Satellite communications engineer",
+    "Business analyst"
+   ]
+  },
+  "in-women-test-day2": {
+   "ctx": "India led by 181 runs after the first innings, scoring 457 to South Africa's 276. South Africa then made 358 for 6 declared in their second innings, setting India 178 to win in 28 overs. India finished on 103 for 6, so the one-off Test was drawn.",
+   "ask": "A Test match can last for days and still end with no winner. Is a hard-fought draw a satisfying result, or should every match be played until one team wins?",
+   "jobs": [
+    "Cricket coach",
+    "Umpire",
+    "Sports commentator"
+   ]
+  },
+  "g-bangladesh-culture-festival": {
+   "ctx": "The festival is organised by Bangladesh's Ministry of Cultural Affairs, and the Cultural Affairs Minister, Nitai Roy Chowdhury, chaired the opening. Its aim is to show folk heritage, music, dance, theatre, literature, fine arts and the cultures of ethnic communities. Programmes are planned in districts and upazilas, or sub-districts, across the country until 25 May 2027.",
+   "ask": "Is a big national festival the best way to keep old traditions alive, or do traditions last only when people practise them in everyday life?",
+   "jobs": [
+    "Folk musician",
+    "Theatre director",
+    "Event manager"
+   ]
+  },
+  "g-ukraine-holiday-ceasefire": {
+   "ctx": "Moscow confirmed the two ceasefire windows, 31 December to 2 January and 6 to 8 January, and a third, 24 to 26 December, is being considered by both sides. Russia's government says the pauses were its president's proposal, while Ukraine's president says the United States President proposed them. The exchange of 3,404 prisoners was agreed at talks in Abu Dhabi.",
+   "ask": "A ceasefire of a few days can end with fighting starting again. Is a short pause worth agreeing because it gives people some relief and may build trust, or could it raise hopes without settling what the war is about?",
+   "jobs": [
+    "Diplomat",
+    "Interpreter",
+    "Humanitarian aid worker"
+   ]
+  },
+  "g-belgium-christmas-trees": {
+   "ctx": "Natuurpunt's own event page says the open heathland on the Kempen ridge is threatened by trees that grow there by themselves. Both the group and Euronews say that removing pines helps rare lichens and birds such as the nightjar and the woodlark. The trees cut at the event are pines, and visitors can give a voluntary donation.",
+   "ask": "Heathland stays open only if people keep removing trees. Should people manage a wild place to protect rare species, or let it grow into forest by itself?",
+   "jobs": [
+    "Nature reserve warden",
+    "Ecologist",
+    "Forester"
+   ]
+  },
+  "in-handicrafts-awards": {
+   "ctx": "The Shilp Guru and National Handicrafts Awards for 2025 were presented in New Delhi on 11 December 2026. The Ministry of Textiles organised the ceremony as part of National Handicrafts Week. The President said more than 50 percent of the people active in India's handicrafts sector are women.",
+   "ask": "Machines can make many things faster and more cheaply than people can by hand. Should a country spend money and effort keeping handmade crafts alive, or leave it to shoppers to decide what survives?",
+   "jobs": [
+    "Craft designer",
+    "Museum curator",
+    "Textile designer"
+   ]
+  },
+  "g-tasman-new-zealand-1642": {
+   "ctx": "Tasman was in the service of the Dutch East India Company and left Batavia on 14 August 1642 with two ships and 110 men. On 24 November 1642 he sighted the land he named Van Diemen's Land, after the Dutch governor-general Anthony van Diemen; it was later called Tasmania. After sighting New Zealand on 13 December, his ships sailed north and anchored in what is now Golden Bay on 18 December.",
+   "ask": "Many places carry the names of European explorers. Should maps keep those names as part of history, use the names given by the people who lived there first, or show both?",
+   "jobs": [
+    "Historian",
+    "Map maker (cartographer)",
+    "Ship's navigator"
    ]
   }
  },
  "keys": {
-  "g-paraguay-storm": {
-   "type": "number",
-   "v": "About 110,000",
-   "l": "Customers in Paraguay still without power late on 11 December"
-  },
-  "g-voyager1-data": {
-   "type": "number",
-   "v": "25.9 billion km",
-   "l": "Voyager 1's distance from Earth, about one light-day"
-  },
-  "g-amazon-breads": {
-   "type": "number",
-   "v": "750",
-   "l": "Years old, at least: the age of some of the Amazon breads"
-  },
-  "g-rome-aqueduct": {
-   "type": "number",
-   "v": "2",
-   "l": "Arches in the trial restoration that visitors can see"
-  },
-  "in-india-eu-trade-deal": {
-   "type": "number",
-   "v": "About 180 billion euros",
-   "l": "Value of trade between India and the EU each year"
-  },
   "in-youth-hockey5s-wins": {
    "type": "number",
-   "v": "6-2",
-   "l": "India boys' semi-final win over Austria"
+   "v": "3-2",
+   "l": "Score in the girls' final, India against Ukraine"
+  },
+  "g-cyclone-kaani": {
+   "type": "number",
+   "v": "4,532",
+   "l": "People sheltering in 33 schools at the peak of the storm"
+  },
+  "g-bepicolombo-mercury": {
+   "type": "number",
+   "v": "8 years",
+   "l": "How long the mission travelled before its two orbiters separated at Mercury"
+  },
+  "in-bullet-train-electronics": {
+   "type": "number",
+   "v": "3rd",
+   "l": "Place of electronics among India's exports, the minister said"
+  },
+  "g-unicef-80": {
+   "type": "number",
+   "v": "80",
+   "l": "Years since UNICEF was created in December 1946"
+  },
+  "g-olympicetus-whale": {
+   "type": "number",
+   "v": "26 to 30 million",
+   "l": "Years ago that the newly named whale lived"
+  },
+  "g-amazon-leo-rockets": {
+   "type": "number",
+   "v": "28",
+   "l": "Rocket launches, at least, that Amazon has booked with Relativity Space"
+  },
+  "in-women-test-day2": {
+   "type": "number",
+   "v": "178",
+   "l": "Runs India needed to win, in 28 overs"
+  },
+  "g-bangladesh-culture-festival": {
+   "type": "number",
+   "v": "6 months",
+   "l": "How long the festival is described as lasting, until 25 May 2027"
+  },
+  "g-ukraine-holiday-ceasefire": {
+   "type": "number",
+   "v": "3,404",
+   "l": "Prisoners expected to be exchanged, 1,702 from each side"
+  },
+  "in-handicrafts-awards": {
+   "type": "number",
+   "v": "27",
+   "l": "Artisans who received awards from the President, 8 of them women"
+  },
+  "g-tasman-new-zealand-1642": {
+   "type": "number",
+   "v": "110",
+   "l": "Men who sailed with Abel Tasman on his two ships"
   }
  },
  "xkeys": {
-  "g-paraguay-storm": {
-   "type": "check",
-   "q": "Do Asunción's hospitals have power again?",
-   "a": [
-    "Yes, all of them",
-    "No, none of them"
-   ],
-   "c": 0,
-   "right": "Right! All of the city's hospitals have electricity again.",
-   "wrong": "Not quite. All of the city's hospitals have electricity again."
-  },
-  "g-voyager1-data": {
-   "type": "check",
-   "q": "How long does a message take to reach Voyager 1?",
-   "a": [
-    "About a day",
-    "About a minute"
-   ],
-   "c": 0,
-   "right": "Right! Voyager 1 is so far away that a message takes about a day to arrive.",
-   "wrong": "Not quite. Voyager 1 is so far away that a message takes about a day to arrive."
-  },
-  "g-amazon-breads": {
-   "type": "check",
-   "q": "What did people once think the lumps were?",
-   "a": [
-    "A fungus",
-    "A rock"
-   ],
-   "c": 0,
-   "right": "Right! People once thought the lumps were a fungus. They are really bread.",
-   "wrong": "Not quite. People once thought the lumps were a fungus. They are really bread."
-  },
-  "g-guggenheim-abu-dhabi": {
-   "type": "check",
-   "q": "What shapes are on the new museum building?",
-   "a": [
-    "Giant cones",
-    "Giant stars"
-   ],
-   "c": 0,
-   "right": "Right! The building has giant cone shapes that help air flow through the building.",
-   "wrong": "Not quite. The building has giant cone shapes that help air flow through the building."
-  },
-  "g-rome-aqueduct": {
-   "type": "check",
-   "q": "How do visitors get up to the arches?",
-   "a": [
-    "They ride a lift",
-    "They climb a rope"
-   ],
-   "c": 0,
-   "right": "Right! Visitors ride a lift up to the arches.",
-   "wrong": "Not quite. Visitors ride a lift up to the arches."
-  },
-  "in-india-eu-trade-deal": {
-   "type": "check",
-   "q": "When is the India-EU trade deal due to be signed?",
-   "a": [
-    "Next year",
-    "16 December"
-   ],
-   "c": 1,
-   "right": "Right! The deal is due to be signed on 16 December in Brussels.",
-   "wrong": "Not quite. The deal is due to be signed on 16 December in Brussels."
-  },
   "in-youth-hockey5s-wins": {
    "type": "check",
-   "q": "How many goals is a hat-trick?",
+   "q": "How many players are on each side in Hockey5s?",
    "a": [
-    "Two",
-    "Three"
+    "Five",
+    "Eleven"
+   ],
+   "c": 0,
+   "right": "Right! Hockey5s has five players on each side.",
+   "wrong": "Not quite. Hockey5s has five players on each side."
+  },
+  "g-cyclone-kaani": {
+   "type": "check",
+   "q": "Where did people stay safe during the storm?",
+   "a": [
+    "In schools",
+    "On boats"
+   ],
+   "c": 0,
+   "right": "Right! Schools became safe shelters during Cyclone Kaani.",
+   "wrong": "Not quite. Schools became safe shelters during Cyclone Kaani."
+  },
+  "g-bepicolombo-mercury": {
+   "type": "check",
+   "q": "How long did the trip to Mercury take?",
+   "a": [
+    "Eight years",
+    "Eight days"
+   ],
+   "c": 0,
+   "right": "Right! The trip to Mercury took eight years.",
+   "wrong": "Not quite. The trip to Mercury took eight years."
+  },
+  "in-bullet-train-electronics": {
+   "type": "check",
+   "q": "What is a bullet train?",
+   "a": [
+    "A very slow train",
+    "A very fast train"
    ],
    "c": 1,
-   "right": "Right! A hat-trick is three goals by one player.",
-   "wrong": "Not quite. A hat-trick is three goals by one player."
+   "right": "Right! A bullet train is a very fast train.",
+   "wrong": "Not quite. A bullet train is a very fast train."
+  },
+  "g-unicef-80": {
+   "type": "check",
+   "q": "How old is UNICEF now?",
+   "a": [
+    "8 years old",
+    "80 years old"
+   ],
+   "c": 1,
+   "right": "Right! UNICEF began in December 1946 and is now 80 years old.",
+   "wrong": "Not quite. UNICEF began in December 1946 and is now 80 years old."
+  },
+  "g-olympicetus-whale": {
+   "type": "check",
+   "q": "Where was the whale fossil dug up?",
+   "a": [
+    "New Zealand",
+    "India"
+   ],
+   "c": 0,
+   "right": "Right! The fossil was dug up in New Zealand in 2022.",
+   "wrong": "Not quite. The fossil was dug up in New Zealand in 2022."
+  },
+  "g-amazon-leo-rockets": {
+   "type": "check",
+   "q": "What carries satellites up into space?",
+   "a": [
+    "Rockets",
+    "Aeroplanes"
+   ],
+   "c": 0,
+   "right": "Right! Rockets carry satellites up.",
+   "wrong": "Not quite. Rockets carry satellites up."
+  },
+  "in-women-test-day2": {
+   "type": "check",
+   "q": "How did the Test match end?",
+   "a": [
+    "In a draw",
+    "India won"
+   ],
+   "c": 0,
+   "right": "Right! The match ended in a draw, so nobody won.",
+   "wrong": "Not quite. The match ended in a draw, so nobody won."
+  },
+  "g-bangladesh-culture-festival": {
+   "type": "check",
+   "q": "About how long is the festival planned to last?",
+   "a": [
+    "About six weeks",
+    "About six months"
+   ],
+   "c": 1,
+   "right": "Right! The festival is planned to last about six months.",
+   "wrong": "Not quite. The festival is planned to last about six months."
+  },
+  "g-ukraine-holiday-ceasefire": {
+   "type": "check",
+   "q": "Is a ceasefire the end of a war?",
+   "a": [
+    "No, it is a pause in fighting",
+    "Yes, the war is over"
+   ],
+   "c": 0,
+   "right": "Right! A ceasefire is a pause in fighting. It is not the end of a war.",
+   "wrong": "Not quite. A ceasefire is a pause in fighting. It is not the end of a war."
+  },
+  "g-belgium-christmas-trees": {
+   "type": "check",
+   "q": "What kind of tree did people cut?",
+   "a": [
+    "Pine",
+    "Palm"
+   ],
+   "c": 0,
+   "right": "Right! The trees are pines.",
+   "wrong": "Not quite. The trees are pines."
+  },
+  "in-handicrafts-awards": {
+   "type": "check",
+   "q": "How many of the award winners were women?",
+   "a": [
+    "Eight",
+    "Two"
+   ],
+   "c": 0,
+   "right": "Right! Eight of the 27 winners were women.",
+   "wrong": "Not quite. Eight of the 27 winners were women."
+  },
+  "g-tasman-new-zealand-1642": {
+   "type": "check",
+   "q": "How many ships did Abel Tasman have?",
+   "a": [
+    "Two",
+    "Ten"
+   ],
+   "c": 0,
+   "right": "Right! Tasman had two ships and 110 men.",
+   "wrong": "Not quite. Tasman had two ships and 110 men."
   }
  },
  "today": {
   "days": [
    {
-    "name": "International Universal Health Coverage Day",
-    "what": "International Universal Health Coverage Day is observed on 12 December each year. It is about the idea that everyone should be able to get the health care they need. The United Nations proclaimed the day in 2017. The date marks 12 December 2012, when the UN General Assembly backed that idea."
-   },
-   {
-    "name": "International Day of Neutrality",
-    "what": "The United Nations General Assembly declared 12 December the International Day of Neutrality in 2017. Neutrality means that a country does not take sides in a war between other countries."
+    "name": "Saint Lucy's Day",
+    "what": "Saint Lucy's Day is marked on 13 December in Sweden and some other countries. In Sweden, a girl dressed as Lucia, in a white gown with a crown of candles, leads a singing procession. Others follow, carrying candles. It is a festival of light in the dark Swedish winter. People eat a saffron bun called a lussekatt."
    }
   ],
   "born": [
    {
-    "name": "Yuvraj Singh",
-    "year": 1981,
-    "what": "An Indian cricketer, born in Chandigarh. He hit six sixes in one over at the 2007 T20 World Cup. He later came back to play for India after a serious illness.",
+    "name": "Werner von Siemens",
+    "year": 1816,
+    "what": "A German inventor, born in Lenthe, near Hannover. In 1847 he started the company Siemens & Halske in Berlin with Johann Georg Halske. In 1879 he presented an electric railway in Berlin."
+   },
+   {
+    "name": "Venkatesh",
+    "year": 1960,
+    "what": "An Indian film actor who works in Telugu films. His first lead role was in the 1986 film Kaliyuga Pandavulu, which won him a Nandi Award. His father was the film producer D. Ramanaidu.",
     "where": [
      "IN"
     ]
-   },
-   {
-    "name": "Rajinikanth",
-    "year": 1950,
-    "what": "An Indian film actor, born in Bangalore, which is now called Bengaluru. He worked as a bus conductor before he became an actor. His first film came out in 1975.",
-    "where": [
-     "IN"
-    ]
-   },
-   {
-    "name": "Robert Noyce",
-    "year": 1927,
-    "what": "An American inventor. He is one of the two people credited with inventing the integrated circuit, which is also called the microchip. In 1968 he started the company Intel with Gordon Moore."
    }
   ]
  },
  "learn": {
   "subject": "Science",
-  "cat": "space",
-  "link": "From the Geminid meteor shower story: the Geminids light up the sky in the middle of December",
+  "cat": "planet",
+  "link": "From today's days to know: Saint Lucy's Day is a festival of light in the dark Swedish winter",
   "x": {
-   "t": "What is a meteor shower?",
+   "t": "Why do we have seasons?",
    "b": [
-    "In space there are trails of tiny bits of dust and rock. Sometimes Earth passes through one of these trails.",
-    "The bits hit the air around Earth very fast. They burn up. Each one makes a streak of light. These streaks are called meteors.",
-    "The Geminids' bits come from an asteroid, a big rock in space. Its name is 3200 Phaethon. The streaks seem to come from a group of stars called Gemini. But that is only a direction."
+    "Earth travels around the Sun. Earth is also tilted. That means it leans a little to one side.",
+    "In June, the northern half of Earth leans towards the Sun. It gets the Sun's most direct rays. That half has summer.",
+    "In December, the northern half leans away from the Sun. That half has winter. The southern half has summer then."
    ],
-   "remember": "A meteor shower happens when Earth passes through a trail of tiny bits. The bits burn up in the air and make streaks of light.",
-   "q": "What makes the streaks of light in a meteor shower?",
+   "remember": "We have seasons because Earth is tilted. The half that leans towards the Sun has summer.",
+   "q": "Why do we have seasons?",
    "a": [
-    "Tiny bits burning up in the air",
-    "Stars falling down",
-    "Aeroplanes flying past"
+    "Earth is tilted",
+    "Earth moves closer to the Sun",
+    "The Sun gets smaller"
    ],
    "c": 0
   },
   "o": {
-   "t": "How does a meteor shower work?",
+   "t": "Why does Earth have seasons?",
    "b": [
-    "A meteor shower happens when Earth passes through a trail of debris, the small pieces left behind by a comet or an asteroid. The tiny pieces hit Earth's atmosphere, the layer of air around our planet, very fast. They burn up and make streaks of light called meteors.",
-    "Most meteor showers come from the trails of icy comets. The Geminids are different. Their pieces come from 3200 Phaethon, which is an asteroid, a rocky object in space.",
-    "Geminid meteors seem to stream from one point in the sky, in the constellation Gemini. A constellation is a pattern of stars. That is how the shower got its name. But Gemini is not where the meteors come from. It is only the direction they appear to come from."
+    "Earth has seasons because its axis is tilted. The axis is the imaginary line through the North Pole and the South Pole that Earth spins around. As Earth orbits the Sun, the axis always points the same way. So at different times of the year, different parts of Earth get the Sun's most direct rays.",
+    "In June the North Pole is tilted towards the Sun, and the Northern Hemisphere, the northern half of Earth, has summer. In December the South Pole is tilted towards the Sun. Then the Northern Hemisphere has winter and the Southern Hemisphere has summer.",
+    "Many people think it is summer when Earth is closest to the Sun. That is not right. Earth is closest to the Sun in January and farthest from it in July."
    ],
-   "remember": "A meteor shower happens when Earth passes through a trail of debris and the pieces burn up in the atmosphere. The Geminids' debris comes from the asteroid 3200 Phaethon, and Gemini is only the direction the meteors seem to come from.",
-   "q": "Where do the pieces that make the Geminids come from?",
+   "remember": "Seasons come from Earth's tilt, not from its distance from the Sun. The hemisphere tilted towards the Sun has summer.",
+   "q": "In which month is Earth closest to the Sun?",
    "a": [
-    "The constellation Gemini",
-    "An icy comet",
-    "The asteroid 3200 Phaethon"
+    "January",
+    "June",
+    "July"
    ],
-   "c": 2
+   "c": 0
   }
  },
  "hiddenWords": [
   {
-   "k": "meteor",
-   "o": "Meteor comes from the Greek word meteoron, which means a thing high up. In English it first meant any happening in the sky."
+   "k": "satellite",
+   "o": "Satellite comes from the Latin word satelles, which means attendant. An attendant is someone who stays close to another person."
   },
   {
-   "k": "asteroid",
-   "o": "Asteroid comes from the Greek word asteroeides, which means star-like. It has been used in English since 1802."
-  },
-  {
-   "k": "museum",
-   "o": "Museum comes from the Latin word museum, a place for learned work. The Latin word comes from the Greek word mouseion, which means a place of the Muses."
+   "k": "orbit",
+   "o": "Orbit comes from the Latin word orbita, which means a track or a rut. A rut is the line a wheel leaves in the ground."
   }
  ],
  "backThen": {
-  "y": 1901,
-  "t": "Marconi reports a radio signal from across the Atlantic",
-  "o": "On 12 December 1901, Guglielmo Marconi was at Signal Hill in St. John's, Newfoundland, now part of Canada. He reported hearing three dots, the letter S in Morse code. They were sent by radio from Poldhu in Cornwall, England, far across the Atlantic Ocean. His aerial was held up by a kite. Many experts had thought the curve of the Earth would stop radio signals. The signal was faint, and some people doubted it at the time.",
-  "x": "On this day in 1901, Guglielmo Marconi listened for a radio signal. He was in Newfoundland, now part of Canada. The signal came from England, far across the Atlantic Ocean. A kite held up his aerial. Marconi reported hearing three faint dots. In Morse code, that means the letter S.",
-  "why": "It made many people believe that messages could cross an ocean without wires. 12 December 2026 is 125 years since that day."
+  "y": 1962,
+  "t": "The Relay 1 communications satellite is launched",
+  "o": "On 13 December 1962, a satellite called Relay 1 was launched from Cape Canaveral in the United States on a Delta B rocket. It was built by the company RCA and funded by NASA, the United States space agency. Relay 1 received telephone and television signals from stations on the ground and sent them on. In 1964, together with a satellite called Syncom 3, it helped carry television coverage of the Tokyo Olympic Games.",
+  "x": "On this day in 1962, a satellite called Relay 1 was launched into space. It took telephone and television signals from the ground. Then it sent them on. In 1964 it helped carry television pictures of the Tokyo Olympic Games.",
+  "why": "Relay 1 was an early communications satellite. One story in this edition is about the satellites that companies now launch to carry the internet."
  },
  "puzzles": {
   "week": "2026-12-07",

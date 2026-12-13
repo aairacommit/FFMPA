@@ -86,7 +86,7 @@
     ]
    },
    "local": {
-    "IN": "Prime Minister Narendra Modi will attend and take part in all three working sessions."
+    "IN": "Prime Minister Narendra Modi will attend the summit."
    },
    "think": "What might be good about leaders meeting face to face, and what might be hard about it, when their countries do not agree on everything?",
    "quiz": {
@@ -211,6 +211,10 @@
     [
      "The News Minute, 11 Dec",
      "https://www.thenewsminute.com/kerala/keralam-ldf-udf-join-hands-to-reject-ratification-of-delimitation-bill"
+    ],
+    [
+     "Deccan Herald, 3 Dec",
+     "https://www.deccanherald.com/india/parliament-passes-3-bills-for-implementation-of-33-women-quota-in-lok-sabha-assemblies-4240622"
     ]
    ],
    "where": {
@@ -373,8 +377,8 @@
     "t": "Indian and Canadian students build AI health prototypes in Toronto",
     "b": [
      "Canadian and Indian students met in Toronto, Canada, for a two-day AI [[hackathon|hackathon]], a contest to build new ideas fast. Mixed teams worked with [[clinician|clinicians]], health workers who treat patients, plus researchers and mentors.",
-     "They tackled two challenges: managing sugar levels in hospital patients and spotting early warning signs of heart attacks. The winning team designed a tool for [[diabetes|diabetes]], when the body struggles to control sugar. It uses [[ai|artificial intelligence (AI)]], programs that find patterns in data, to study patients' medical history, lab results and medicines and help choose medicines.",
-     "The tool is a [[prototype|prototype]], an early model. The Canadian government said the prototypes have not passed careful medical tests, which show a tool is safe and works, so they are not for patient care. Partners included the University of Waterloo, the companies Wipro and Cohere, and Unity Health Toronto. Ministers from both countries presented the awards."
+     "They tackled two challenges: managing sugar levels in hospital patients and spotting early warning signs of heart attacks. One team was recognised for a tool for [[diabetes|diabetes]], when the body struggles to control sugar. It uses [[ai|artificial intelligence (AI)]], programs that find patterns in data, to study patients' medical history, lab results and medicines and help choose medicines.",
+     "The tool is a [[prototype|prototype]], an early model. The Canadian government said the prototypes have not passed careful medical tests, which show a tool is safe and works, so they are not for patient care. Partners included the University of Waterloo, the companies Wipro and Cohere, and Unity Health Toronto. Ministers from both countries joined the closing event."
     ]
    },
    "local": {
@@ -382,7 +386,7 @@
    },
    "think": "If you could build a computer tool to help people stay healthy, what problem would you choose, and who would you ask for help?",
    "quiz": {
-    "q": "What did the winning team's tool aim to help with?",
+    "q": "What was the tool that one team was recognised for meant to help with?",
     "a": [
      "Diabetes care",
      "Weather forecasts",
@@ -602,7 +606,7 @@
    ]
   },
   "in-womens-seats-law": {
-   "ctx": "Parliament passed the main bill in a special sitting: the Lok Sabha voted 363 to 166 on 1 December, and the Rajya Sabha, the upper house, voted 177 to 65 on 3 December. An earlier attempt in April 2026 fell short of the two-thirds majority that a change to the Constitution needs. Such a change also needs approval from at least half of the state assemblies, and more than half gave it, while Kerala became the first state to vote against approving it on 10 December.",
+   "ctx": "Parliament passed the main bill: the Lok Sabha voted 363 to 166 on 1 December, and the Rajya Sabha, the upper house, voted 177 to 65 on 3 December. An earlier attempt in April 2026 fell short of the two-thirds majority that a change to the Constitution needs. Such a change also needs approval from at least half of the state assemblies, and more than half gave it, while Kerala became the first state to vote against approving it on 10 December.",
    "ask": "Every state's seats will rise by 50%, so each state keeps the same share of the Lok Sabha until 2051. Seats could be shared by how many people live in each state, or kept in the same shares as now. Which way seems fairer to you, and why?",
    "jobs": [
     "Election official",
@@ -620,7 +624,7 @@
    ]
   },
   "g-world-tour-finals": {
-   "ctx": "Lakshya Sen beat Anders Antonsen, then ranked world number 3, and Kunlavut Vitidsarn of Thailand, the world number 1, in the group stage in Hangzhou. India's PV Sindhu went out in the group stage. In the men's final, Antonsen beat his opponent from Indonesia in two games.",
+   "ctx": "Lakshya Sen beat Anders Antonsen, then ranked world number 3, and Kunlavut Vitidsarn of Thailand, the world number 1, in the group stage in Hangzhou. In the men's final, Antonsen beat his opponent from Indonesia in two games.",
    "ask": "In a tournament with a group stage, a player can lose a match and still win the title. Is that fairer than a straight knockout, where one loss ends your tournament, or does it make each group match matter less?",
    "jobs": [
     "Badminton coach",
@@ -630,7 +634,7 @@
   },
   "g-canada-india-ai-hackathon": {
    "ctx": "The Canada-India AI Hackathon was a two-day event in Toronto with mixed teams of Canadian and Indian students. Partners included the University of Waterloo, Wipro, Cohere and Unity Health Toronto, and ministers from both countries took part in the closing. The Canadian government said the prototypes have not been clinically validated and are not intended for use in patient care.",
-   "ask": "The winning tool is designed to help with prescribing medicines. If a tool like this passes careful testing one day, should it be allowed to make some prescribing decisions by itself, or should a doctor always check every suggestion first?",
+   "ask": "One team's tool is designed to help with prescribing medicines. If a tool like this passes careful testing one day, should it be allowed to make some prescribing decisions by itself, or should a doctor always check every suggestion first?",
    "jobs": [
     "Health data scientist",
     "Machine learning engineer",

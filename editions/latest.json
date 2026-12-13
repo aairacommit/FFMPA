@@ -1,226 +1,224 @@
 {
  "schema": 1,
  "date": "2026-12-13",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-youth-hockey5s-wins",
+   "id": "in-vandalur-tiger",
    "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏑",
-   "date": "2026-12-12",
+   "cat": "nature",
+   "emoji": "🐯",
+   "date": "2026-12-13",
    "kind": "news",
    "x": {
-    "t": "India's young women and men both win hockey world cups",
+    "t": "Escaped tiger in Chennai is caught safely",
     "b": [
-     "India has two new [[world-cup|world cup]] winners. India's young women and young men both won in [[cairo|Cairo]], Egypt, on Saturday.",
-     "The game is called [[hockey5s|Hockey5s]]. It is a fast kind of hockey with five players on each side.",
-     "The women's team beat Ukraine 3-2. The men's team beat South Africa 8-5. It was the first Youth Hockey5s World Cup ever played."
+     "A tiger got out of a [[tiger-rescue-centre|rescue centre]] in Chennai on 5 December. Forest teams searched for it for more than a week.",
+     "They used [[tiger-drone|drones]] with cameras that can sense heat. Early on Sunday, a dart with sleepy medicine helped them catch it.",
+     "The tiger is 12 years old. Officials say it is healthy. A [[tiger-vet|vet]] is now looking after it."
     ]
    },
    "o": {
-    "t": "India win both titles at first Youth Hockey5s World Cup",
+    "t": "Escaped tiger caught safely after more than a week in Chennai",
     "b": [
-     "India's youth women's and youth men's teams both became world champions on Saturday 12 December. They won the two finals of the Youth Hockey5s World Cup in [[cairo|Cairo]], Egypt. It was the first time this [[world-cup|world cup]] had ever been played.",
-     "[[hockey5s|Hockey5s]] is a fast form of hockey with five players on each side. In the women's [[final|final]], the last match of the tournament, Ukraine scored first, in the second minute. India then scored three goals. Ukraine scored once more, but India won 3-2. The team's [[coach|coach]], the person who trains the players, is Rani Rampal.",
-     "In the men's final, India beat South Africa 8-5. That means India won both titles on the same day. India's two teams are now the first ever Youth Hockey5s world champions."
+     "Forest teams caught an escaped tiger alive early on Sunday 13 December. The 12-year-old male tiger had left the Animal Rescue and Rehabilitation Centre at Arignar Anna Zoological Park in Vandalur, Chennai, on 5 December. A [[tiger-rescue-centre|rescue centre]] cares for wild animals that need help.",
+     "The search took more than a week. Teams tracked the tiger with [[tiger-drone|drones]], small flying machines, carrying cameras that sense heat. An earlier dart hit the tiger a day or two before, but it was not caught then. On Sunday, a [[tiger-tranquilliser|tranquilliser]] dart, which carries medicine that makes an animal sleepy, helped the team bring it in safely.",
+     "Tamil Nadu's forest minister said the tiger is in good health. A [[tiger-vet|vet]], an animal doctor, is now caring for it. There will be an inquiry, a careful check into how the tiger got out, and security at the centre will be made stronger."
     ]
    },
-   "think": "India's women's team were behind early in their final and still won. What helps you keep going when you are losing a game?",
+   "think": "The teams worked patiently for more than a week to catch the tiger safely. When have you needed to be patient to do something well?",
    "quiz": {
-    "q": "Which team did India's youth women's team beat in the final?",
+    "q": "How old is the tiger that was caught in Chennai?",
     "a": [
-     "South Africa",
-     "Canada",
-     "Egypt",
-     "Ukraine"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "News On AIR, 12 Dec",
-     "https://newsonair.gov.in/both-indian-mens-and-womens-teams-win-youth-hockey-world-cup-titles/"
-    ],
-    [
-     "PTI via ThePrint, 12 Dec",
-     "https://theprint.in/sport/indian-men-and-women-teams-crowned-champions-at-fih-youth-hockey5s-world-cup/3125045/"
-    ],
-    [
-     "IANS via The Hans India, 12 Dec",
-     "https://www.thehansindia.com/sports/youth-hockey5s-world-cup-indian-mens-and-womens-teams-crowned-winners-in-cairo-1150948"
-    ],
-    [
-     "Olympics.com, Hockey5s rules",
-     "https://olympics.com/en/news/hockey5s-rules-how-to-play"
-    ]
-   ],
-   "where": {
-    "n": "Cairo, Egypt",
-    "lat": 30.0,
-    "lon": 31.2
-   }
-  },
-  {
-   "id": "g-cyclone-kaani",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🏫",
-   "date": "2026-12-11",
-   "kind": "news",
-   "x": {
-    "t": "Cyclone Kaani passes and nobody is reported hurt",
-    "b": [
-     "A big storm called [[cyclone|Cyclone]] Kaani crossed the [[maldives|Maldives]] early on Friday. Nobody was reported hurt.",
-     "Schools became safe [[shelter|shelters]]. Around midnight, 4,532 people were staying in 33 schools.",
-     "By Friday afternoon, everyone in the schools had gone home. It was the first cyclone to cross the Maldives since 1878."
-    ]
-   },
-   "o": {
-    "t": "Maldives: no one reported hurt as rare cyclone passes",
-    "b": [
-     "Cyclone Kaani crossed the [[maldives|Maldives]] early on Friday 11 December, and no injuries have been reported. A [[cyclone|cyclone]] is a very large spinning storm with strong winds and heavy rain. Kaani was the first cyclone to cross the country since 1878.",
-     "The country's President, Mohamed Muizzu, declared a national disaster on Thursday, the day before the storm crossed. Schools were closed for lessons and 33 of them became [[shelter|shelters]], safe places to stay during danger. Around midnight, 4,532 people were sheltering in those schools.",
-     "Some flights were cancelled. By 3 pm on Friday, everyone who had sheltered in the schools had gone home."
-    ]
-   },
-   "think": "Schools became safe places during the storm. Who helps keep people safe where you live?",
-   "quiz": {
-    "q": "Where did thousands of people shelter during Cyclone Kaani?",
-    "a": [
-     "In schools",
-     "At the airport",
-     "On ships",
-     "In tents"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "AFP via Gulf News, 12 Dec",
-     "https://gulfnews.com/world/asia/rare-cyclone-leaves-maldives-no-reported-injuries-1.500781085"
-    ],
-    [
-     "The Edition, 11 Dec",
-     "https://edition.mv/news/56519"
-    ],
-    [
-     "Maldives Independent, 12 Dec",
-     "https://maldivesindependent.com/environment/cyclone-kaani-what-the-storm-left-behind-2b5e"
-    ],
-    [
-     "The Edition, 12 Dec",
-     "https://edition.mv/news/56541"
-    ]
-   ],
-   "where": {
-    "n": "Maldives",
-    "lat": 3.2,
-    "lon": 73.2
-   }
-  },
-  {
-   "id": "g-bepicolombo-mercury",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🛰️",
-   "date": "2026-12-10",
-   "kind": "news",
-   "x": {
-    "t": "Two spacecraft now circle the planet Mercury",
-    "b": [
-     "A space mission has reached the planet [[mercury|Mercury]]. It is shared by Europe and Japan.",
-     "The trip took eight years. Now the [[spacecraft|spacecraft]] has split into two parts. Each part is an [[orbiter|orbiter]], a machine that circles a planet.",
-     "It is the first mission with two spacecraft at Mercury. Science work is planned to start in April 2027."
-    ]
-   },
-   "o": {
-    "t": "Europe and Japan's Mercury mission splits into two orbiters",
-    "b": [
-     "A space mission called BepiColombo has split into two [[spacecraft|spacecraft]] at the planet [[mercury|Mercury]]. The split happened late on 9 December in Europe, which was early on 10 December in India. It is the first mission to have two spacecraft at Mercury.",
-     "BepiColombo is a shared project of the [[space-agency|space agencies]] of Europe and Japan, known as ESA and JAXA. A space agency is an organisation that runs space missions. The mission launched in 2018 and travelled for eight years. It entered [[orbit|orbit]], a looping path around a planet, on 21 November, with its two parts still joined.",
-     "Each part is an [[orbiter|orbiter]], a spacecraft that circles a planet. Europe's is called the Mercury Planetary Orbiter and Japan's is named Mio. The European orbiter is expected to reach its final orbit in March 2027. Science work for both is planned to begin in April 2027."
-    ]
-   },
-   "think": "Europe and Japan worked together on this mission. What is something big that you could only do as part of a team?",
-   "quiz": {
-    "q": "When is the science work of the two orbiters planned to begin?",
-    "a": [
-     "December 2026",
-     "March 2027",
-     "April 2027",
-     "April 2028"
+     "5 years old",
+     "8 years old",
+     "12 years old",
+     "20 years old"
     ],
     "c": 2
    },
    "src": [
     [
-     "ESA, 10 Dec",
-     "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+     "AP via KSAT, 13 Dec",
+     "https://www.ksat.com/news/world/2026/12/13/rescuers-capture-an-elusive-tiger-after-a-frustrating-8-day-search-in-southern-india/"
     ],
     [
-     "Eos, updated 10 Dec",
-     "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury"
+     "Onmanorama, 13 Dec",
+     "https://www.onmanorama.com/news/india/2026/12/13/vandalur-tiger-recaptured-alive-after-days-long-search-animal-in-good-health.html"
     ],
     [
-     "DLR, 10 Dec",
-     "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
-    ],
-    [
-     "CNN via AccuWeather, 10 Dec",
-     "https://www.accuweather.com/en/space-news/bepicolombo-orbiters-successfully-separate-and-share-first-image-after-bumpy-arrival-around-mercury/1972423"
+     "Deccan Herald, 13 Dec",
+     "https://www.deccanherald.com/india/tamil-nadu/elusive-vandalur-tiger-captured-after-9-day-search-remains-in-good-health-4252479"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Vandalur, Chennai, India",
+    "lat": 12.9,
+    "lon": 80.1
+   }
   },
   {
-   "id": "in-bullet-train-electronics",
-   "scope": "IN",
-   "cat": "tech",
-   "emoji": "🚄",
-   "date": "2026-12-11",
+   "id": "g-g20-miami",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🤝",
+   "date": "2026-12-13",
    "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
    "x": {
-    "t": "Minister: bullet train's first part may open in 2027",
+    "t": "World leaders gather near Miami to talk",
     "b": [
-     "A [[bullet-train|bullet train]] is a very fast train. A [[union-minister|minister]], a leader in India's government, spoke about it on Friday.",
-     "The minister said tests on the tracks are planned from around April or May 2027. He said the first part could open around September 2027.",
-     "He also said [[electronics|electronics]] are now India's third-biggest [[export|export]]. Exports are things a country sells to other countries."
+     "Leaders from many countries are arriving in the United States. They will meet on Monday and Tuesday, near the city of Miami.",
+     "The group is called the [[g20|G20]]. It has 19 countries, plus two groups: the European Union and the [[african-union|African Union]].",
+     "They will talk about how businesses grow, about energy and about [[ai|AI]]. The G20 is a place for leaders to talk. It is not a government."
     ]
    },
    "o": {
-    "t": "Minister says bullet train's first section may open in 2027",
+    "t": "G20 leaders gather near Miami for a two-day summit",
     "b": [
-     "The first section of India's [[bullet-train|bullet train]], a very fast passenger train, could open around September 2027, a minister in India's national government has said. Ashwini Vaishnaw, the [[union-minister|Union minister]] for electronics and information technology, was speaking at the India Economic Conclave in New Delhi on Friday 11 December.",
-     "He said testing on the tracks is planned from about April or May 2027. He said the train should also serve poor and middle-class families, and gave no ticket prices. These are plans, not finished events.",
-     "The minister also said [[electronics|electronics]], devices that work using tiny electric parts, are now India's third-largest [[export|export]]. An export is something a country sells to other countries. He said only [[petroleum|petroleum]], meaning oil and fuels, and gems and jewellery are ahead. The minister said about 2.5 million people work in electronics, and that electronics could move up to second place very soon."
+     "Leaders of the world's biggest economies, meaning the countries with the most work and business, are arriving in Florida, in the United States, for the [[g20|G20]] [[summit|summit]], a meeting of top leaders. The summit is on Monday 14 and Tuesday 15 December at Trump National Doral, near Miami, hosted by United States President Donald Trump.",
+     "The G20 is made up of 19 countries plus the European Union and the [[african-union|African Union]], two groups of countries. Leaders will meet in three working sessions: growth and [[deregulation|deregulation]], which means cutting back rules for businesses; energy; and innovation, including AI, or artificial intelligence.",
+     "China's President Xi Jinping will attend, and France's President Emmanuel Macron is expected. Russia's President Putin will not come in person, but President Trump said he will join by video. Foreign Minister Sergey Lavrov will lead Russia's team. The G20 is a place where leaders can talk face to face."
     ]
    },
-   "think": "Look around your home. Which things do you think were made in India, and which came from other countries?",
+   "local": {
+    "IN": "Prime Minister Narendra Modi will attend the summit."
+   },
+   "think": "What might be good about leaders meeting face to face, and what might be hard about it, when their countries do not agree on everything?",
    "quiz": {
-    "q": "According to the minister, where do electronics now rank among India's exports?",
+    "q": "Who will lead Russia's team in person at the summit?",
     "a": [
-     "First",
-     "Third",
-     "Second",
-     "Tenth"
+     "Xi Jinping",
+     "Sergey Lavrov",
+     "Emmanuel Macron",
+     "Donald Trump"
     ],
     "c": 1
    },
    "src": [
     [
-     "Business Standard, 11 Dec",
-     "https://www.business-standard.com/economy/news/india-ready-to-build-on-economic-foundation-of-last-decade-says-vaishnaw-126121101230_1.html"
+     "The Statesman, 12 Dec",
+     "https://www.thestatesman.com/world/g20-summit-2026-in-miami-pm-modi-trump-xi-to-attend-india-us-trade-deal-in-focus-1503673672.html"
     ],
     [
-     "MediaNews4U, 12 Dec",
-     "https://www.medianews4u.com/ashwini-vaishnaw-unveils-indias-2027-roadmap-bullet-train-launch-ai-regulations-and-semiconductor-push-india-economic-conclave-2026/"
+     "Keystone-SDA via Bluewin, 13 Dec",
+     "https://www.bluewin.ch/en/news/trump-video-call-with-putin-at-the-g20-summit-in-miami-li.3709535"
     ],
     [
-     "IANS via Morung Express, 9 Dec",
-     "https://www.morungexpress.com/electronics-now-indias-third-largest-goods-export-category-ashwini-vaishnaw"
+     "Gray Media via Fox8, 11 Dec",
+     "https://www.fox8live.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+    ],
+    [
+     "Greater Kashmir, 12 Dec",
+     "https://www.greaterkashmir.com/national/pm-to-attend-g20-summit-at-trumps-invite-12903333"
+    ],
+    [
+     "AP via Business Standard, 12 Dec",
+     "https://business-standard.com/amp/world-news/g20-leaders-meet-in-miami-as-questions-mount-over-global-forums-relevance-126121201031_1.html"
+    ],
+    [
+     "IANS via The Hans India, 13 Dec",
+     "https://www.thehansindia.com/news/international/trump-says-putin-will-join-miami-g20-via-video-conferencing-1151126"
+    ],
+    [
+     "Türkiye Today, 13 Dec",
+     "https://www.turkiyetoday.com/world/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409"
+    ]
+   ],
+   "where": {
+    "n": "Doral, Florida, USA",
+    "lat": 25.8,
+    "lon": -80.4
+   }
+  },
+  {
+   "id": "in-womens-seats-law",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "🏛️",
+   "date": "2026-12-12",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
+   "x": {
+    "t": "New laws will keep some seats in India's Parliament for women",
+    "b": [
+     "India's President signed three new laws on Saturday. They change India's Parliament, the group that makes the country's laws.",
+     "In the [[seats-lok-sabha|Lok Sabha]], voters choose one person for each seat. One out of every three seats there will be [[seats-reservation|kept for women]]. This starts after [[seats-delimitation|new voting maps]] are drawn.",
+     "Many lawmakers voted for the laws. Some states and parties have worries about how seats are shared."
+    ]
+   },
+   "o": {
+    "t": "India's new laws reserve one third of seats for women",
+    "b": [
+     "President Droupadi Murmu gave [[seats-assent|assent]], or final approval, to three laws on Saturday. One third of seats in the [[seats-lok-sabha|Lok Sabha]], the house of Parliament chosen directly by voters, and in state assemblies will be [[seats-reservation|reserved]], or set aside, for women. It will likely begin at the 2029 election and last 15 years, extendable by Parliament.",
+     "First, [[seats-constituency|constituencies]], the areas that each elect one member, will be redrawn. This is called [[seats-delimitation|delimitation]]. Every state's seats will go up by 50%. The Lok Sabha now has 543 seats and can have up to 850. Each state's share of seats stays the same until 2051.",
+     "Many lawmakers backed it, and over half the states approved it. Kerala was the first state whose assembly voted against approving it, saying it threatened the balance of power between the states and the central government. Opposition parties led by Congress questioned the redrawing."
+    ]
+   },
+   "think": "If your class elected leaders from different groups, how would you make sure every group had a fair say?",
+   "quiz": {
+    "q": "What share of seats in the Lok Sabha and state assemblies will be reserved for women?",
+    "a": [
+     "One third",
+     "One half",
+     "One quarter",
+     "Two thirds"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Onmanorama, 12 Dec",
+     "https://www.onmanorama.com/news/india/2026/12/12/president-murmu-gives-assent-to-delimitation-act-laws-paving-way-for-33-women-s-quota.html"
+    ],
+    [
+     "IANS, 12 Dec",
+     "https://ianslive.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation-lead--20261212194449"
+    ],
+    [
+     "LawBeat, 12 Dec",
+     "https://lawbeat.in/top-stories/women-reservation-president-murmu-gives-assent-to-three-laws-providing-for-50-increase-in-lok-sabha-assembly-seats-1660310"
+    ],
+    [
+     "The Federal, 12 Dec",
+     "https://thefederal.com/category/news/delimitation-and-womens-quota-laws-cross-final-constitutional-hurdle-265987"
+    ],
+    [
+     "LawBeat, 1 Dec",
+     "https://lawbeat.in/top-stories/women-reservation-lok-sabha-passes-3-bills-to-increase-seats-by-50-implement-33-quota-1656955"
+    ],
+    [
+     "Outlook, 1 Dec",
+     "https://www.outlookindia.com/national/delimitation-bill-passed-latest-update-50-percent-lok-sabha-seat-increase-womens-reservation-2026"
+    ],
+    [
+     "Outlook, 3 Dec",
+     "https://www.outlookindia.com/national/ruling-party-celebrates-opposition-cry-foul-as-delimitation-bill-crosses-parliament-hurdle"
+    ],
+    [
+     "Khaleej Times, 1 Dec",
+     "https://www.khaleejtimes.com/asia/indias-lok-sabha-passes-delimitation-womens-reservation-bills-key-details-explained"
+    ],
+    [
+     "News On AIR, 10 Dec",
+     "https://newsonair.gov.in/keralam-assembly-rejected-government-resolution-on-delimitation-bill/"
+    ],
+    [
+     "The News Minute, 11 Dec",
+     "https://www.thenewsminute.com/kerala/keralam-ldf-udf-join-hands-to-reject-ratification-of-delimitation-bill"
+    ],
+    [
+     "Deccan Herald, 3 Dec",
+     "https://www.deccanherald.com/india/parliament-passes-3-bills-for-implementation-of-33-women-quota-in-lok-sabha-assemblies-4240622"
+    ],
+    [
+     "The South First, 10 Dec",
+     "https://thesouthfirst.com/keralam/kerala-assembly-becomes-first-to-reject-delimitation-bill-bjp-mlas-extend-support/"
     ]
    ],
    "where": {
@@ -230,670 +228,354 @@
    }
   },
   {
-   "id": "g-unicef-80",
+   "id": "g-world-tour-finals",
    "scope": "global",
-   "cat": "civics",
-   "emoji": "🎂",
-   "date": "2026-12-11",
+   "cat": "sports",
+   "emoji": "🏸",
+   "date": "2026-12-13",
    "kind": "news",
    "x": {
-    "t": "UNICEF turns 80 and children help host the event",
+    "t": "Badminton champions are crowned in China",
     "b": [
-     "[[unicef|UNICEF]] is a world group that helps children. It began in December 1946. Now it is 80 years old.",
-     "On Friday, a big birthday event was held in New York. It took place at the [[united-nations|United Nations]].",
-     "Children helped to host the event in the [[general-assembly|General Assembly]] Hall. UNICEF won the [[nobel-peace-prize|Nobel Peace Prize]] in 1965."
+     "Top [[badminton|badminton]] players met in [[hangzhou|Hangzhou]], China. The last matches were played on Sunday.",
+     "Wang Zhiyi of China won the women's title. She beat Chen Yufei, who is also from China. Anders Antonsen of Denmark won the men's title.",
+     "Earlier in the week, Antonsen lost two matches. One was to India's Lakshya Sen. Antonsen kept going and still won in the end."
     ]
    },
    "o": {
-    "t": "UNICEF turns 80 as children help host event at the United Nations",
+    "t": "Wang Zhiyi and Anders Antonsen win badminton's World Tour Finals",
     "b": [
-     "[[unicef|UNICEF]], the [[united-nations|United Nations]] agency for children, marked its 80th anniversary on Friday 11 December. An agency is an organisation with a special job. The event was held in the [[general-assembly|General Assembly]] Hall at UN headquarters in New York.",
-     "The event was called UNICEF80: Choose a Future for Children. Children were among the hosts of the event. Catherine Russell, UNICEF's Executive Director, which means its head, also spoke.",
-     "UNICEF was created in December 1946 and won the [[nobel-peace-prize|Nobel Peace Prize]] in 1965. One change in those years is in [[vaccine|vaccines]], medicines that train the body to fight a disease. Vaccination coverage for three diseases, meaning the share of children vaccinated, rose from 20% in 1980 to 85% in 2024. Today UNICEF works in more than 190 countries and territories."
+     "Badminton's World Tour Finals ended on Sunday 13 December in [[hangzhou|Hangzhou]], China. In the women's singles final, where one player faces one player, China's Wang Zhiyi beat Chen Yufei, also from China, 21-19, 21-7. That means Wang won both games.",
+     "In the men's singles final, Anders Antonsen of Denmark beat a player from Indonesia in two games. The tournament began with a [[group-stage|group stage]], where players are put in small groups and play each other. The best in each group go through to the [[semi-final|semi-finals]]. From then on, one loss ends a player's tournament.",
+     "Antonsen lost his first two group matches, to France's Alex Lanier and India's Lakshya Sen. He still went through to the semi-finals and won the title. In this kind of tournament, losing a match does not have to end a player's chances."
     ]
    },
-   "think": "If you could speak to world leaders for one minute, what would you ask them to do for children?",
+   "local": {
+    "IN": "India's Lakshya Sen beat Antonsen and Kunlavut Vitidsarn, then the world number 1, in the group stage and reached the semi-finals."
+   },
+   "think": "Antonsen lost two matches during the week and still won the title. What can you learn from a game you lose?",
    "quiz": {
-    "q": "In which year did UNICEF win the Nobel Peace Prize?",
+    "q": "Who won the women's singles title?",
     "a": [
-     "1946",
-     "2024",
-     "1980",
-     "1965"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "UN News, 11 Dec",
-     "https://news.un.org/en/story/2026/12/1168992"
-    ],
-    [
-     "Bangladesh Post, 12 Dec",
-     "https://bangladeshpost.net/posts/unicef-turns-80-as-children-call-for-a-better-future-176430"
-    ],
-    [
-     "UNICEF, 11 Dec",
-     "https://unicef.org/press-releases/unicef-executive-director-catherine-russells-remarks-unicef80-choose-future-children"
-    ],
-    [
-     "Nobel Prize, undated",
-     "https://www.nobelprize.org/prizes/peace/1965/unicef/facts/"
-    ],
-    [
-     "UNICEF, UNICEF at 80 campaign page",
-     "https://www.unicef.org/take-action/campaigns/unicef-80"
-    ]
-   ],
-   "where": {
-    "n": "New York, USA",
-    "lat": 40.7,
-    "lon": -74.0
-   }
-  },
-  {
-   "id": "g-olympicetus-whale",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🐋",
-   "date": "2026-12-11",
-   "kind": "news",
-   "x": {
-    "t": "Ancient whale fossil from New Zealand gets a name",
-    "b": [
-     "Scientists have named a new kind of ancient whale. Its [[fossil|fossil]], or remains in rock, was dug up in New Zealand in 2022.",
-     "The whale lived 26 to 30 million years ago. It was a [[toothed-whale|toothed whale]], like dolphins are today.",
-     "Dolphins find things using sounds and echoes. This is called [[echolocation|echolocation]]. Scientists say this whale seems to come from a time before that skill was complete."
-    ]
-   },
-   "o": {
-    "t": "New Zealand fossil whale shows a step in how dolphins evolved",
-    "b": [
-     "Scientists have named a new species of ancient [[toothed-whale|toothed whale]], Olympicetus kahurangi. A species is one kind of living thing. Its [[fossil|fossil]], the remains of a living thing kept in rock, was found near Kahurangi Point on the north-western coast of New Zealand's South Island and dug out in 2022.",
-     "The whale lived 26 to 30 million years ago. Modern dolphins use [[echolocation|echolocation]]: they make sounds and listen for the echoes to find things. The researchers say this animal seems to come from a time before that ability had fully [[evolve|evolved]], meaning developed over many generations.",
-     "One of the scientists is Dr Felix Marx, a curator at the Museum of New Zealand Te Papa Tongarewa. A curator looks after a museum's collections. The name kahurangi recognises Kahurangi Point, where the fossil was found. The research has been accepted for publication in the journal Current Biology."
-    ]
-   },
-   "think": "Dolphins use sound to find things. If you could have one animal ability, which would you choose and why?",
-   "quiz": {
-    "q": "What is echolocation?",
-    "a": [
-     "Swimming very fast in a group",
-     "Making sounds and listening for the echoes to find things",
-     "Breathing through a blowhole",
-     "Digging fossils out of rock"
+     "Chen Yufei",
+     "Wang Zhiyi",
+     "Lakshya Sen",
+     "Anders Antonsen"
     ],
     "c": 1
    },
    "src": [
     [
-     "University of Lincoln, 11 Dec",
-     "https://news.lincoln.ac.uk/2026/12/11/ancient-toothed-whale-fossil-reveals-new-clues-to-how-dolphins-evolved/"
+     "Reuters via Free Malaysia Today, 13 Dec",
+     "https://www.freemalaysiatoday.com/category/sports/2026/12/13/china-s-wang-beats-chen-to-claim-world-tour-finals-title"
     ],
     [
-     "Scimex (Te Papa), 12 Dec",
-     "https://www.scimex.org/newsfeed/whales-may-have-evolved-ecolocation-twice"
+     "Star News Korea, 13 Dec",
+     "https://www.starnewskorea.com/en/sports/2026/12/13/2026121316534120518"
+    ],
+    [
+     "CNN Indonesia, 13 Dec",
+     "https://www.cnnindonesia.com/olahraga/20261213170555-170-1438339/hasil-world-tour-finals-kalah-dari-antonsen-alwi-runner-up"
+    ],
+    [
+     "Flashscore, 13 Dec",
+     "https://www.flashscore.co.za/news/badminton-bwf-world-tour-men-new-world-no-1-antonsen-humiliates-rising-indonesian-star-to-win-bwf-world-tour-finals/db6kqCSh/"
+    ],
+    [
+     "Okezone, 13 Dec",
+     "https://sports.okezone.com/read/2026/12/13/38/3259677/hasil-final-bwf-world-tour-finals-2026-alwi-farhan-ditumbangkan-anders-antonsen"
+    ],
+    [
+     "News On AIR, 10 Dec",
+     "https://newsonair.gov.in/lakshya-sen-defeats-world-no-3-anders-antonsen-to-enter-bwf-world-tour-finals-semifinals/"
+    ],
+    [
+     "Onmanorama, 10 Dec",
+     "https://www.onmanorama.com/sports/other-sports/2026/12/10/lakshya-stuns-world-no-3-antonsen-moves-closer-to-world-tour-finals-semis-sindhu-bows-out.html"
+    ],
+    [
+     "IANS via Social News XYZ, 12 Dec",
+     "https://www.socialnews.xyz/2026/12/12/world-tour-finals-lakshya-bows-out-to-antonsen-in-semis-india-sign-off-with-nine-titles-in-2026/"
     ]
    ],
    "where": {
-    "n": "Kahurangi Point, New Zealand",
-    "lat": -40.8,
-    "lon": 172.2
+    "n": "Hangzhou, China",
+    "lat": 30.3,
+    "lon": 120.2
    }
   },
   {
-   "id": "in-india-canada-cepa",
+   "id": "in-dholavira-best-village",
    "scope": "IN",
-   "cat": "business",
-   "emoji": "🤝",
-   "date": "2026-12-12",
-   "kind": "news",
-   "olderOnly": true,
-   "sensitive": "politics",
-   "x": {
-    "t": "India and Canada finish talks on a trade deal",
-    "b": [
-     "India and Canada have finished talks on a [[trade-agreement|trade agreement]]. Their leaders said so in [[ottawa|Ottawa]], Canada, on Saturday.",
-     "A trade agreement is a set of rules. It helps two countries buy and sell things with each other more easily.",
-     "Finishing talks is not the same as signing. The leaders announced only that the talks are finished."
-    ]
-   },
-   "o": {
-    "t": "India and Canada conclude talks on a trade agreement",
-    "b": [
-     "India and Canada have finished their talks on a [[trade-agreement|trade agreement]]. Canada's [[prime-minister|Prime Minister]] Mark Carney and India's Prime Minister Narendra Modi announced it in [[ottawa|Ottawa]], Canada, on Saturday 12 December. It is Mr Modi's first bilateral visit to Canada in more than a decade. Bilateral means between two countries.",
-     "The deal is called a Comprehensive Economic Partnership Agreement, or CEPA. A trade agreement is a set of rules that countries agree on to make buying and selling between them easier. It can lower [[tariff|tariffs]], which are taxes on goods coming from another country.",
-     "Concluded means the negotiating is finished. That is not the same as signing. The leaders announced the end of the talks, not a signed agreement."
-    ]
-   },
-   "think": "Countries make agreements so they can trade more easily. What would you want two countries to agree on before they trade?",
-   "quiz": {
-    "q": "What did the leaders of India and Canada announce in Ottawa?",
-    "a": [
-     "That talks on a trade agreement have concluded",
-     "That a trade agreement has been signed",
-     "That talks will begin next year",
-     "That the talks were called off"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Reuters via Yahoo News, 12 Dec",
-     "https://www.yahoo.com/news/articles/canada-concludes-trade-deal-talks-221202860.html"
-    ],
-    [
-     "The Canadian Press via BNN Bloomberg, 12 Dec",
-     "https://www.bnnbloomberg.ca/business/economics/2026/12/12/canada-india-negotiate-trade-agreement-as-narendra-modi-visits-ottawa/"
-    ],
-    [
-     "ANI via The Tribune, 13 Dec",
-     "https://www.tribuneindia.com/news/usa-news/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations"
-    ]
-   ],
-   "where": {
-    "n": "Ottawa, Canada",
-    "lat": 45.4,
-    "lon": -75.7
-   }
-  },
-  {
-   "id": "g-amazon-leo-rockets",
-   "scope": "global",
-   "cat": "business",
-   "emoji": "🚀",
+   "cat": "culture",
+   "emoji": "🏛️",
    "date": "2026-12-10",
    "kind": "news",
    "x": {
-    "t": "Amazon books rocket launches for internet satellites",
+    "t": "Dholavira is named one of the world's best tourism villages",
     "b": [
-     "A company called Amazon is sending [[satellite|satellites]] into space. They are part of its internet network, called Leo.",
-     "Rockets carry satellites up. Amazon has booked at least 28 rocket [[launch|launches]] for them.",
-     "The rockets belong to a company called Relativity Space. The first flights are expected in 2028."
+     "Dholavira is a village in Gujarat. [[dholavira-un-tourism|UN Tourism]] has named it one of the best tourism villages in the world.",
+     "Dholavira has the ruins of a very old [[dholavira-harappan|Harappan]] city. It is a [[dholavira-world-heritage|World Heritage Site]], a special place to protect.",
+     "This year, 49 villages around the world were chosen. The winners were announced in Buenos Aires, Argentina."
     ]
    },
    "o": {
-    "t": "Amazon books at least 28 rocket launches for internet satellites",
+    "t": "Dholavira named one of UN Tourism's Best Tourism Villages 2026",
     "b": [
-     "The company Amazon said on Thursday 10 December that it has booked at least 28 rocket [[launch|launches]] with a company called Relativity Space. A launch is one rocket flight into space. The rockets, named Terran R, are to carry [[satellite|satellites]], machines that circle Earth, for Amazon Leo. Leo is the company's satellite internet network.",
-     "The deal includes the option of at least 70 launches in total. Amazon said its teams have worked closely with Relativity over the past 18 months. Relativity's [[chief-executive|chief executive]], the person who leads a company, is Eric Schmidt.",
-     "Amazon already has more than 400 satellites in [[orbit|orbit]] around Earth. In all, Amazon has booked more than 200 launches from different rocket providers. The first Leo flights on Terran R are expected in 2028."
+     "Dholavira, a village in the [[dholavira-kutch|Kutch]] district of Gujarat, has been named one of the Best Tourism Villages of 2026. The list is chosen by [[dholavira-un-tourism|UN Tourism]], the United Nations agency for travel and tourism. The winners were announced this week in Buenos Aires, Argentina.",
+     "Dholavira is a [[dholavira-world-heritage|UNESCO World Heritage Site]], a place the world has agreed is important enough to protect for the future. It has the ruins of a [[dholavira-harappan|Harappan]] city. The Harappans, also called the Indus Valley Civilisation, were an ancient people who built cities thousands of years ago.",
+     "This is the sixth edition of the awards, and 49 villages around the world were chosen. Another Indian village, Ahobilam in Andhra Pradesh, joined the Upgrade Programme, a separate list of 20 villages. Dholavira is famous for its ancient past. Now the world is celebrating it as a living village too."
     ]
    },
-   "think": "These satellites are for an internet network. Who do you think internet from space could help, and how?",
+   "think": "If visitors came to your town or village, what would you want to show them, and why?",
    "quiz": {
-    "q": "When are the first Amazon Leo flights on the Terran R rocket expected?",
+    "q": "In which city were the Best Tourism Villages 2026 announced?",
     "a": [
-     "2026",
-     "2027",
-     "2028",
-     "2030"
+     "Buenos Aires",
+     "Paris",
+     "Cairo",
+     "New Delhi"
     ],
-    "c": 2
+    "c": 0
    },
    "src": [
     [
-     "Amazon, 10 Dec",
-     "https://aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches"
+     "UN Tourism, 10 Dec",
+     "https://www.untourism.int/news/un-tourism-announces-best-tourism-villages-2026"
     ],
     [
-     "Reuters via Devdiscourse, 10 Dec",
-     "https://www.devdiscourse.com/article/international/4019528-amazon-books-at-least-28-rocket-launches-with-relativity-space"
+     "News On AIR, 11 Dec",
+     "https://newsonair.gov.in/gujarats-dholavira-named-un-tourisms-best-tourism-village-of-2026/"
     ],
     [
-     "Starlust, 11 Dec",
-     "https://starlust.org/space-weekly-recap-december-5-december-11-2026-key-stories-you-may-have-missed/"
+     "The Tribune, 11 Dec",
+     "https://www.tribuneindia.com/news/india/gujarats-dholavira-named-best-tourism-village-2026-by-un-tourism/"
+    ],
+    [
+     "Business Today, 12 Dec",
+     "https://www.businesstoday.in/india/story/gujarats-dholavira-named-best-tourism-village-2026-by-un-tourism-572711-2026-12-12"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Dholavira, Gujarat, India",
+    "lat": 23.9,
+    "lon": 70.2
+   }
   },
   {
-   "id": "in-women-test-day2",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-12",
+   "id": "g-canada-india-ai-hackathon",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🩺",
+   "date": "2026-12-11",
    "kind": "news",
    "x": {
-    "t": "India and South Africa draw their Test match",
+    "t": "Students build computer helpers for health",
     "b": [
-     "India's women played a long cricket match against South Africa. It is called a [[test-cricket|Test]]. It lasted four days.",
-     "On Saturday it ended in a [[draw|draw]]. That means nobody won.",
-     "India needed 178 runs to win, with little time left. Six Indian batters got out. Then Harmanpreet Kaur and Sneh Rana batted to the end."
+     "Students from Canada and India met in Toronto for a two-day [[hackathon|hackathon]]. That is a contest to build new ideas fast.",
+     "Doctors and experts helped. Teams used [[ai|AI]], computer programs that spot patterns. One team made a [[diabetes|diabetes]] helper.",
+     "It is a [[prototype|prototype]], a first try. The Canadian government says it has not passed careful medical tests. So it is not for real patients yet."
     ]
    },
    "o": {
-    "t": "Women's Test ends in a draw as India hold on",
+    "t": "Indian and Canadian students build AI health prototypes in Toronto",
     "b": [
-     "The women's [[test-cricket|Test]] between India and South Africa ended in a [[draw|draw]] on Saturday 12 December in Gqeberha, South Africa. A Test is cricket's longest form, and this one lasted four days. A draw means time ran out before either team could win.",
-     "South Africa scored 276 in their first innings, a team's turn to bat. India replied with 457, including 131 by Harmanpreet Kaur, her first Test century, a score of 100 or more. South Africa then made 358 for 6 and [[declare|declared]], which means choosing to stop batting. That left India needing 178 runs in 28 [[over|overs]]. An over is six balls.",
-     "India lost six [[wicket|wickets]], meaning six batters were out. South Africa's Nonkululeko Mlaba took three of them. Harmanpreet Kaur and Sneh Rana then batted through the final overs. India finished on 103 for 6, and the one-off Test ended without a winner."
+     "Canadian and Indian students met in Toronto, Canada, for a two-day AI [[hackathon|hackathon]], a contest to build new ideas fast. Mixed teams worked with [[clinician|clinicians]], health workers who treat patients, plus researchers and mentors.",
+     "They tackled two challenges: managing sugar levels in hospital patients and spotting early warning signs of heart attacks. One team was recognised for a tool for [[diabetes|diabetes]], when the body struggles to control sugar. It uses [[ai|artificial intelligence (AI)]], programs that find patterns in data, to study patients' medical history, lab results and medicines and help choose medicines.",
+     "The tool is a [[prototype|prototype]], an early model. The Canadian government said the prototypes have not passed careful medical tests, which show a tool is safe and works, so they are not for patient care. Partners included the University of Waterloo, the companies Wipro and Cohere, and Unity Health Toronto. Ministers from both countries joined the closing event."
     ]
    },
-   "think": "India could not win at the end, but worked hard not to lose. Is avoiding defeat something to be proud of? Why?",
+   "local": {
+    "IN": "Indian students were part of the mixed teams that built health tools at the hackathon."
+   },
+   "think": "If you could build a computer tool to help people stay healthy, what problem would you choose, and who would you ask for help?",
    "quiz": {
-    "q": "How many runs did India need to win in their last innings?",
+    "q": "What was the tool that one team was recognised for meant to help with?",
     "a": [
-     "103",
-     "457",
-     "276",
-     "178"
+     "Diabetes care",
+     "Weather forecasts",
+     "Building bridges",
+     "Playing music"
     ],
-    "c": 3
+    "c": 0
    },
    "src": [
     [
-     "PTI via Deccan Herald, 12 Dec",
-     "https://www.deccanherald.com/sports/cricket/india-south-africa-settle-for-draw-in-one-off-womens-test-4252105"
+     "Government of Canada, 11 Dec",
+     "https://canada.ca/en/innovation-science-economic-development/news/2026/12/canada-and-india-bring-together-students-to-build-ai-prototypes-in-health-care.html"
     ],
     [
      "IANS, 12 Dec",
-     "https://ianslive.in/one-off-test-india-hold-onto-draw-in-gqeberha-after-late-collapse-against-south-africa-ld--20261212225659"
+     "https://ommcomnews.com/world-news/indian-canadian-students-build-ai-diabetes-tool/"
     ],
     [
-     "Willow Sports via Yahoo Sports, 12 Dec",
-     "https://sports.yahoo.com/womens-college-basketball/articles/india-survive-scare-against-south-221600649.html"
-    ],
-    [
-     "Outlook India, 11 Dec",
-     "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-3-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+     "BetaKit, 11 Dec",
+     "https://betakit.com/canadian-indian-university-of-waterloo-students-convene-for-ai-health-hackathon/"
     ]
    ],
    "where": {
-    "n": "Gqeberha, South Africa",
-    "lat": -34.0,
-    "lon": 25.6
-   }
-  },
-  {
-   "id": "g-bangladesh-culture-festival",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🎭",
-   "date": "2026-12-12",
-   "kind": "news",
-   "x": {
-    "t": "Bangladesh opens a festival lasting about six months",
-    "b": [
-     "A big festival has begun in [[bangladesh|Bangladesh]]. It opened on Saturday in the city of [[dhaka|Dhaka]].",
-     "University students sang the [[national-anthem|national anthem]] at the opening. The festival shows folk traditions, music, dance, plays, writing and art.",
-     "It is planned to last about six months. Events will be held all across the country."
-    ]
-   },
-   "o": {
-    "t": "Bangladesh opens a six-month National Cultural Festival",
-    "b": [
-     "[[bangladesh|Bangladesh]] opened its National Cultural Festival 2026-27 on Saturday 12 December. Prime Minister Tarique Rahman opened it at the Bangladesh Army Stadium in [[dhaka|Dhaka]]. Students from Dhaka University and Jagannath University sang the [[national-anthem|national anthem]], a country's official song.",
-     "The Ministry of Cultural Affairs, a part of the government, is organising the festival. Its aim is to show [[folk-heritage|folk heritage]], which means songs, stories and crafts that people pass down over many years. It also covers music, dance, theatre, literature, fine arts and the cultures of the country's ethnic communities, groups who share a language or customs.",
-     "The festival is described as six months long and is planned to run until 25 May 2027. Programmes are planned in districts and [[upazila|upazilas]], which are smaller areas inside a district, across the country. So it is meant for the whole country, not only the city where it opened."
-    ]
-   },
-   "think": "If your town or village held a festival of its own traditions, what songs, dances or crafts would you want to show?",
-   "quiz": {
-    "q": "Who sang the national anthem at the opening of the festival?",
-    "a": [
-     "University students",
-     "A group of film stars",
-     "An army band",
-     "Visitors from other countries"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "UNB via Dhaka Tribune, 12 Dec",
-     "https://www.dhakatribune.com/bangladesh/427378/pm-inaugurates-six-month-national-cultural"
-    ],
-    [
-     "BSS via The Daily Ittefaq, 12 Dec",
-     "https://en.ittefaq.com.bd/19194/pm-opens-six-month-national-cultural-festival"
-    ]
-   ],
-   "where": {
-    "n": "Dhaka, Bangladesh",
-    "lat": 23.8,
-    "lon": 90.4
-   }
-  },
-  {
-   "id": "g-ukraine-holiday-ceasefire",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🕊️",
-   "date": "2026-12-11",
-   "kind": "news",
-   "olderOnly": true,
-   "sensitive": "conflict",
-   "x": {
-    "t": "Short pauses in fighting are planned for the holidays",
-    "b": [
-     "Russia and Ukraine are two countries at war. Two short pauses in the fighting are planned.",
-     "A pause like this is called a [[ceasefire|ceasefire]]. It is not the end of a war. The pauses are planned for 31 December to 2 January and 6 to 8 January.",
-     "A [[prisoner-exchange|prisoner exchange]] is planned too. That means people held by each side would go home."
-    ]
-   },
-   "o": {
-    "t": "Russia and Ukraine: holiday ceasefires and prisoner swap planned",
-    "b": [
-     "United States President Trump said on Friday 11 December that Russia's President Putin had agreed to two short ceasefires in Ukraine. A [[ceasefire|ceasefire]] is an agreed pause in fighting, not the end of a war. Ukraine's President Zelenskyy said Ukraine supports a ceasefire.",
-     "The pauses are planned for 31 December to 2 January and for 6 to 8 January. Mr Trump said a third pause, from 24 to 26 December, had been asked for and was being considered by both sides. Russia and Ukraine give different accounts of who first proposed the idea.",
-     "A [[prisoner-exchange|prisoner exchange]] is also planned. That is when each side lets captured people return home. In total, 3,404 prisoners are expected to be exchanged, 1,702 from each side. These are plans, so people are now waiting to see them carried out."
-    ]
-   },
-   "think": "Why might a short pause in fighting matter to families, even when a war is not over?",
-   "quiz": {
-    "q": "What is a ceasefire?",
-    "a": [
-     "The end of a war",
-     "An agreed pause in fighting",
-     "A meeting of presidents",
-     "A winter holiday"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Al Jazeera, 11 Dec",
-     "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
-    ],
-    [
-     "CBS News, 11 Dec",
-     "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
-    ],
-    [
-     "DW via Yahoo News, 11 Dec",
-     "https://uk.news.yahoo.com/trump-says-putin-agreed-two-181400489.html"
-    ]
-   ],
-   "where": {
-    "n": "Ukraine",
-    "lat": 48.4,
-    "lon": 31.2
-   }
-  },
-  {
-   "id": "g-tasman-new-zealand-1642",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "⛵",
-   "date": "2026-12-13",
-   "kind": "calendar",
-   "when": "On this day, 13 December 1642",
-   "x": {
-    "t": "The day Abel Tasman first saw New Zealand",
-    "b": [
-     "On 13 December 1642, a Dutch explorer named Abel Tasman saw high land. It was the west coast of the South Island of [[new-zealand|New Zealand]].",
-     "He is the first recorded European to see New Zealand. Recorded means written down. But the land was not empty. [[maori|Māori]] people already lived there.",
-     "Tasman had two ships and 110 men. That was 384 years ago today."
-    ]
-   },
-   "o": {
-    "t": "On this day in 1642, Abel Tasman sighted New Zealand",
-    "b": [
-     "Around noon on 13 December 1642, the Dutch explorer Abel Tasman sighted high land. He was off the west coast of the South Island of [[new-zealand|New Zealand]]. He is the first recorded European to see New Zealand. Recorded means written down. That was 384 years ago today.",
-     "Tasman was not the first person there. [[maori|Māori]] already lived in New Zealand. A few days later, his ships anchored in what is now called Golden Bay, and his crew met local Māori. The meeting was not peaceful. So he was the first recorded European to see the land, not the first person to find it.",
-     "Tasman worked for the [[dutch-east-india-company|Dutch East India Company]], a big trading company. He sailed from [[batavia|Batavia]] on 14 August 1642 with two ships and 110 men. The sea he crossed to reach New Zealand now carries his name: the [[tasman-sea|Tasman Sea]]."
-    ]
-   },
-   "think": "People already lived in New Zealand when Abel Tasman first saw it. Why does it matter how we describe who was first?",
-   "quiz": {
-    "q": "Who was already living in New Zealand when Abel Tasman saw it in 1642?",
-    "a": [
-     "Nobody at all",
-     "Dutch traders",
-     "Māori",
-     "Sailors from Batavia"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "NZHistory, New Zealand Ministry for Culture and Heritage",
-     "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz"
-    ],
-    [
-     "Te Ara Encyclopedia of New Zealand, Abel Tasman",
-     "https://teara.govt.nz/en/european-discovery-of-new-zealand/page-2?setlang=en"
-    ],
-    [
-     "Dictionary of New Zealand Biography, Abel Janszoon Tasman",
-     "https://teara.govt.nz/en/biographies/1t17/tasman-abel-janszoon"
-    ],
-    [
-     "Wikipedia via Wikiwand, 13 December",
-     "https://www.wikiwand.com/en/articles/13_December"
-    ]
-   ],
-   "where": {
-    "n": "West coast of South Island, New Zealand",
-    "lat": -42.1,
-    "lon": 171.3
-   }
-  },
-  {
-   "id": "g-belgium-christmas-trees",
-   "scope": "global",
-   "cat": "nature",
-   "emoji": "🌲",
-   "date": "2026-12-11",
-   "kind": "news",
-   "x": {
-    "t": "Cutting Christmas trees helps a nature reserve in Belgium",
-    "b": [
-     "In [[belgium|Belgium]], people cut their own Christmas tree in a [[nature-reserve|nature reserve]]. The trees are pines. A nature group runs the event.",
-     "Taking the pines away helps nature. Without this, trees could cover the open [[heathland|heathland]].",
-     "Rare [[lichen|lichens]] and some birds need open ground. The event was on 5 and 6 December."
-    ]
-   },
-   "o": {
-    "t": "In Belgium, cutting your own Christmas tree helps rare wildlife",
-    "b": [
-     "On 5 and 6 December 2026, people in Herentals, [[belgium|Belgium]], cut their own Christmas trees in the Heiberg [[nature-reserve|nature reserve]]. Euronews reported on it on 11 December. The event is run by Natuurpunt, a Belgian nature [[conservation|conservation]] group. Visitors cut a pine themselves and can give a voluntary donation.",
-     "Taking trees away is the point. The reserve has [[heathland|heathland]], which is open ground with low plants and few trees. Natuurpunt says trees that grow there by themselves threaten to cover it. Cutting the pines keeps the heathland open for rare [[lichen|lichens]], small living things that grow on soil and rock, and for birds such as the nightjar and the woodlark.",
-     "The event shows that looking after nature does not always mean planting trees. Some rare living things need open ground."
-    ]
-   },
-   "think": "Cutting down a tree can sometimes help nature. Can you think of another time when looking after nature means changing something?",
-   "quiz": {
-    "q": "Why does cutting pines help the nature reserve in Herentals?",
-    "a": [
-     "It keeps the heathland open for rare lichens and birds",
-     "It makes space for a new road",
-     "It helps more pine trees grow",
-     "It makes the reserve warmer in winter"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Euronews, 11 Dec",
-     "https://www.euronews.com/2026/12/11/can-christmas-trees-help-protect-nature-belgian-initiative-turns-festive-tradition-green"
-    ],
-    [
-     "Natuurpunt, event page for 5 and 6 Dec",
-     "https://www.natuurpunt.be/agenda/zaag-je-eigen-kerstboom-31089"
-    ]
-   ],
-   "where": {
-    "n": "Herentals, Belgium",
-    "lat": 51.2,
-    "lon": 4.8
+    "n": "Toronto, Canada",
+    "lat": 43.7,
+    "lon": -79.4
    }
   }
  ],
  "glossary": {
-  "world-cup": [
-   "world cup",
-   "words",
-   "A big contest where teams from many countries play.",
-   "A tournament in which teams from many countries compete to be the best in the world at a sport."
-  ],
-  "cairo": [
-   "Cairo",
+  "tiger-rescue-centre": [
+   "rescue centre",
    "places",
-   "A big city in Egypt, a country in Africa.",
-   "The capital city of Egypt, a country in North Africa."
+   "A place where people look after wild animals that need help.",
+   "A place where trained staff care for wild animals that are hurt, sick or cannot look after themselves."
   ],
-  "hockey5s": [
-   "Hockey5s",
-   "words",
-   "A fast kind of hockey with five players on each side.",
-   "A fast form of hockey played with five players on each side."
+  "tiger-drone": [
+   "drone",
+   "tech",
+   "A small flying machine with no pilot on board.",
+   "A small aircraft with no pilot on board, flown by remote control. Some carry cameras that sense heat, so they can spot a warm animal."
   ],
-  "final": [
-   "final",
-   "words",
-   "The last match. Its winner wins the whole contest.",
-   "The last match of a tournament. The team that wins it wins the whole tournament."
+  "tiger-tranquilliser": [
+   "tranquilliser",
+   "science",
+   "A medicine that makes an animal sleepy and calm.",
+   "A medicine that makes an animal calm and sleepy for a while, so people can move it and check it safely. It is often given with a dart."
   ],
-  "coach": [
-   "coach",
+  "tiger-vet": [
+   "vet",
    "people",
-   "A person who trains a team.",
-   "A person who trains a sports team and helps plan how it plays."
+   "A doctor for animals.",
+   "Short for veterinarian: a doctor who looks after the health of animals."
   ],
-  "test-cricket": [
-   "Test",
-   "words",
-   "The longest kind of cricket match. It lasts for days.",
-   "The longest form of cricket. A Test match is played over several days and each team can bat twice."
-  ],
-  "draw": [
-   "draw",
-   "words",
-   "A match that nobody wins.",
-   "A result with no winner. In Test cricket, a match is drawn when time runs out before either team has won."
-  ],
-  "declare": [
-   "declare",
-   "words",
-   "To choose to stop batting in cricket.",
-   "In cricket, to end your team's innings by choice before all the batters are out, usually to leave time to bowl the other team out."
-  ],
-  "over": [
-   "over",
-   "words",
-   "Six balls bowled in a row in cricket.",
-   "A set of six balls bowled by one bowler in cricket."
-  ],
-  "wicket": [
-   "wicket",
-   "words",
-   "When a batter is out in cricket.",
-   "In cricket, a team loses a wicket each time one of its batters is out."
-  ],
-  "trade-agreement": [
-   "trade agreement",
+  "dholavira-un-tourism": [
+   "UN Tourism",
    "civics",
-   "Rules that help countries buy and sell things with each other.",
-   "A set of rules agreed between countries to make buying and selling goods and services between them easier."
+   "A group where countries work together on travel and holidays.",
+   "The United Nations agency for tourism. The United Nations is an organisation where countries work together."
   ],
-  "ottawa": [
-   "Ottawa",
+  "dholavira-harappan": [
+   "Harappan",
+   "words",
+   "From the Harappans, people who built cities long ago.",
+   "To do with the Harappan or Indus Valley Civilisation, an ancient people who built planned cities in parts of what are now India and Pakistan."
+  ],
+  "dholavira-world-heritage": [
+   "World Heritage Site",
+   "civics",
+   "A special place the world agrees to look after.",
+   "A place listed by UNESCO, a United Nations agency, as so important to all people that it should be protected for the future."
+  ],
+  "dholavira-kutch": [
+   "Kutch",
    "places",
-   "The capital city of Canada.",
-   "The capital city of Canada, where the country's national government is based."
+   "A part of Gujarat, a state in western India.",
+   "A district in the state of Gujarat, in western India."
   ],
-  "prime-minister": [
-   "Prime Minister",
+  "seats-lok-sabha": [
+   "Lok Sabha",
    "civics",
-   "The leader of a country's government.",
-   "The head of the government in countries such as India and Canada."
+   "The part of India's Parliament whose members are chosen by voters.",
+   "The lower house of India's Parliament. Its members are elected directly by voters, one from each constituency."
   ],
-  "tariff": [
-   "tariff",
+  "seats-constituency": [
+   "constituency",
    "civics",
-   "A tax on things that come from another country.",
-   "A tax that a country charges on goods brought in from another country."
+   "An area whose voters choose one person to speak for them.",
+   "An area of the country whose voters elect one member to Parliament or to a state assembly."
   ],
-  "cyclone": [
-   "cyclone",
-   "science",
-   "A very big spinning storm with strong wind and rain.",
-   "A very large spinning storm with strong winds and heavy rain. Cyclones form over warm seas."
+  "seats-assent": [
+   "assent",
+   "civics",
+   "Saying yes to a new law.",
+   "The formal approval of the head of state, such as India's President, which turns a bill passed by Parliament into law."
   ],
-  "maldives": [
-   "Maldives",
+  "seats-delimitation": [
+   "delimitation",
+   "civics",
+   "Drawing new lines on the map for voting areas.",
+   "The process of redrawing the boundaries of constituencies and fixing how many seats each area gets."
+  ],
+  "seats-reservation": [
+   "reservation",
+   "civics",
+   "Keeping some places for a certain group of people.",
+   "Setting aside a fixed share of seats, jobs or places for a particular group, such as women, so that the group is represented."
+  ],
+  "g20": [
+   "G20",
+   "civics",
+   "A group of big countries whose leaders meet to talk.",
+   "A group of countries with big economies, which means lots of money and business, whose leaders meet to talk."
+  ],
+  "summit": [
+   "summit",
+   "words",
+   "A meeting of government leaders.",
+   "A meeting between the leaders of two or more governments."
+  ],
+  "african-union": [
+   "African Union",
+   "civics",
+   "A group that countries in Africa belong to.",
+   "An organisation of African countries that work together on shared issues. It is often called the AU."
+  ],
+  "deregulation": [
+   "deregulation",
+   "words",
+   "Cutting back rules for businesses.",
+   "Removing or reducing government rules on how businesses work."
+  ],
+  "ai": [
+   "AI",
+   "tech",
+   "Short for artificial intelligence: computer programs that can learn and make choices.",
+   "Artificial intelligence: computer systems that learn patterns from data to understand language, recognise images or make predictions."
+  ],
+  "badminton": [
+   "badminton",
+   "words",
+   "A sport played with rackets. Players hit a shuttlecock over a net.",
+   "A racket sport in which players hit a shuttlecock over a net. A match is the best of three games."
+  ],
+  "hangzhou": [
+   "Hangzhou",
    "places",
-   "A country made of many small islands in the Indian Ocean.",
-   "A country in the Indian Ocean, south-west of India, made up of many small, low islands."
+   "A big city in eastern China.",
+   "A large city in eastern China."
   ],
-  "shelter": [
-   "shelter",
+  "group-stage": [
+   "group stage",
    "words",
-   "A safe place to stay when there is danger.",
-   "A safe place where people can stay for a while when there is danger, such as a storm."
+   "The first part of a tournament. Players are put in small groups and play each other.",
+   "The first part of a tournament, where players or teams are put in small groups and the best in each group go through."
   ],
-  "unicef": [
-   "UNICEF",
-   "civics",
-   "A world group that works to help children.",
-   "The United Nations agency for children. It works for children's health, safety and education."
-  ],
-  "united-nations": [
-   "United Nations",
-   "civics",
-   "A group where almost all countries meet to solve problems together.",
-   "An organisation of almost all the world's countries. They meet to work on peace, health and other shared problems. It is often called the UN."
-  ],
-  "general-assembly": [
-   "General Assembly",
-   "civics",
-   "The big meeting of the United Nations, where every member country has a seat.",
-   "The part of the United Nations where every member country has a seat and one vote. It meets in a large hall in New York."
-  ],
-  "nobel-peace-prize": [
-   "Nobel Peace Prize",
+  "semi-final": [
+   "semi-final",
    "words",
-   "A famous prize for people or groups who work for peace.",
-   "A famous international prize given to people or organisations for work that helps peace."
+   "The round just before the final.",
+   "The round just before the final. The winners of the semi-finals play in the final."
   ],
-  "vaccine": [
-   "vaccine",
-   "science",
-   "A medicine that teaches your body to fight an illness.",
-   "A medicine that trains the body's defences to recognise and fight a particular disease before a person catches it."
-  ],
-  "ceasefire": [
-   "ceasefire",
-   "civics",
-   "An agreed pause in fighting.",
-   "An agreement between the sides in a conflict to stop fighting, often for a set time. It is not the same as a peace agreement."
-  ],
-  "prisoner-exchange": [
-   "prisoner exchange",
-   "civics",
-   "When two sides each let captured people go home.",
-   "An agreement in which two sides in a conflict each release people they have captured, so that they can return home."
-  ],
-  "mercury": [
-   "Mercury",
-   "science",
-   "The planet closest to the Sun.",
-   "The smallest planet in our solar system and the one closest to the Sun."
-  ],
-  "spacecraft": [
-   "spacecraft",
+  "hackathon": [
+   "hackathon",
    "tech",
-   "A machine built to travel in space.",
-   "A vehicle or machine built to travel and work in space. Some carry people and many carry only instruments."
+   "A contest where teams build a new idea in a short time.",
+   "An event where teams work fast, often over one or two days, to build a working computer project or idea and then share what they made."
   ],
-  "orbiter": [
-   "orbiter",
-   "tech",
-   "A spacecraft that goes round and round a planet.",
-   "A spacecraft that circles a planet or moon again and again, studying it from above instead of landing."
+  "clinician": [
+   "clinician",
+   "people",
+   "A doctor or nurse who looks after patients.",
+   "A health worker, such as a doctor or nurse, who treats and cares for patients directly."
   ],
-  "orbit": [
-   "orbit",
+  "diabetes": [
+   "Diabetes",
    "science",
-   "The path of something that goes round a planet or star.",
-   "The curved path an object follows around a planet, moon or star. Gravity keeps the object on that path."
+   "When the body has trouble controlling its sugar level.",
+   "A condition in which the body has trouble controlling its sugar level, because of problems with insulin."
   ],
-  "space-agency": [
-   "space agency",
-   "civics",
-   "A big team that runs space trips for a country or countries.",
-   "An organisation, usually set up by one or more governments, that plans and runs space missions."
+  "prototype": [
+   "prototype",
+   "words",
+   "A first try at making something new.",
+   "An early model of a new product, built to test an idea. It is checked and improved before anyone relies on it."
   ],
   "satellite": [
    "satellite",
@@ -901,167 +583,11 @@
    "A machine that travels round Earth in space.",
    "A machine sent into space to circle Earth or another body. Satellites can carry signals, take pictures or study weather."
   ],
-  "launch": [
-   "launch",
-   "words",
-   "When a rocket takes off.",
-   "The moment a rocket takes off and begins its flight into space. One flight is counted as one launch."
-  ],
-  "chief-executive": [
-   "chief executive",
-   "people",
-   "The boss of a company.",
-   "The person in charge of running a company, often called the CEO."
-  ],
-  "bullet-train": [
-   "bullet train",
-   "tech",
-   "A very fast train.",
-   "A very fast passenger train that carries people between cities."
-  ],
-  "union-minister": [
-   "Union minister",
-   "civics",
-   "A leader in India's national government.",
-   "A member of India's national government, called the Union government, who is in charge of one or more areas of its work."
-  ],
-  "electronics": [
-   "electronics",
-   "tech",
-   "Machines with tiny electric parts, like phones and computers.",
-   "Devices that work using tiny electric parts, such as phones, computers and televisions. The word also means the industry that makes them."
-  ],
-  "export": [
-   "export",
-   "words",
-   "Something a country sells to other countries.",
-   "A product or service that one country sells to buyers in other countries."
-  ],
-  "petroleum": [
-   "petroleum",
+  "orbit": [
+   "orbit",
    "science",
-   "Oil from under the ground.",
-   "Oil found under the ground, and the fuels made from it, such as petrol and diesel."
-  ],
-  "fossil": [
-   "fossil",
-   "science",
-   "What is left of a living thing from long ago, kept in rock.",
-   "The remains or traces of a plant or animal that lived long ago, kept in rock."
-  ],
-  "toothed-whale": [
-   "toothed whale",
-   "science",
-   "A whale with teeth. Dolphins are toothed whales.",
-   "A whale that has teeth. The group includes dolphins, porpoises and sperm whales."
-  ],
-  "echolocation": [
-   "echolocation",
-   "science",
-   "Finding things by making sounds and listening for the echoes.",
-   "A way of finding objects by making sounds and listening for the echoes that bounce back. Dolphins and bats use it."
-  ],
-  "evolve": [
-   "evolve",
-   "science",
-   "To change slowly over a very long time.",
-   "To change slowly over many generations. Living things evolve as small differences are passed from parents to their young."
-  ],
-  "bangladesh": [
-   "Bangladesh",
-   "places",
-   "A country in South Asia, next to India.",
-   "A country in South Asia that shares a long border with India. Its capital city is Dhaka."
-  ],
-  "dhaka": [
-   "Dhaka",
-   "places",
-   "The capital city of Bangladesh.",
-   "The capital and largest city of Bangladesh."
-  ],
-  "national-anthem": [
-   "national anthem",
-   "civics",
-   "A country's own special song.",
-   "The official song of a country. People sing or play it at important events."
-  ],
-  "folk-heritage": [
-   "folk heritage",
-   "words",
-   "Old songs, stories and crafts that people pass on.",
-   "The songs, stories, dances and crafts that ordinary people have passed down from parents to children over many years."
-  ],
-  "upazila": [
-   "upazila",
-   "civics",
-   "A small area inside a district in Bangladesh.",
-   "A sub-district in Bangladesh, which is a smaller area inside a district."
-  ],
-  "new-zealand": [
-   "New Zealand",
-   "places",
-   "A country of islands in the Pacific Ocean.",
-   "A country in the south-west Pacific Ocean. It has two main islands, the North Island and the South Island, and many smaller ones."
-  ],
-  "maori": [
-   "Māori",
-   "people",
-   "The first people of New Zealand.",
-   "The Indigenous people of New Zealand. Indigenous means their ancestors were the first people to live there."
-  ],
-  "dutch-east-india-company": [
-   "Dutch East India Company",
-   "words",
-   "A big Dutch trading company from long ago.",
-   "A powerful trading company from the Netherlands. Hundreds of years ago it sent ships to Asia to buy and sell goods."
-  ],
-  "batavia": [
-   "Batavia",
-   "places",
-   "An old name for the city of Jakarta.",
-   "The old Dutch name for the city now called Jakarta, in Indonesia."
-  ],
-  "tasman-sea": [
-   "Tasman Sea",
-   "places",
-   "The sea between Australia and New Zealand.",
-   "The part of the Pacific Ocean that lies between Australia and New Zealand."
-  ],
-  "belgium": [
-   "Belgium",
-   "places",
-   "A small country in Europe.",
-   "A country in western Europe. Its neighbours include France, Germany and the Netherlands."
-  ],
-  "nature-reserve": [
-   "nature reserve",
-   "science",
-   "A place kept safe for plants and animals.",
-   "An area of land that is protected and looked after so that wild plants and animals can live there."
-  ],
-  "heathland": [
-   "heathland",
-   "science",
-   "Open land with low plants and few trees.",
-   "Open land with few trees, where low plants such as heather grow, often on sandy soil. Few trees shade it, so it gets plenty of sunlight."
-  ],
-  "lichen": [
-   "lichen",
-   "science",
-   "A small, slow-growing living thing found on rocks, soil and bark.",
-   "A living thing made of a fungus and tiny algae growing together. Lichens grow slowly on rocks, soil and tree bark."
-  ],
-  "conservation": [
-   "conservation",
-   "science",
-   "Looking after nature.",
-   "The work of protecting nature, such as wild places, plants and animals."
-  ],
-  "chess-championship": [
-   "World Chess Championship",
-   "words",
-   "The match that decides who is world chess champion.",
-   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
+   "The path of something that goes round a planet or star.",
+   "The curved path an object follows around a planet, moon or star. Gravity keeps the object on that path."
   ],
   "challenger": [
    "challenger",
@@ -1069,327 +595,179 @@
    "A player who tries to win the title from the champion.",
    "A person who competes against a champion to try to take the title."
   ],
-  "resign": [
-   "resign",
+  "chess-championship": [
+   "World Chess Championship",
    "words",
-   "To stop playing a game and accept that you have lost.",
-   "In chess, to give up a game and accept defeat."
+   "The match that decides who is world chess champion.",
+   "The match that decides who is world chess champion. In 2026 it has up to 14 games, and the first player to reach 7.5 points wins."
   ],
   "endgame": [
    "endgame",
    "words",
    "The last part of a chess game.",
    "The last stage of a chess game, when most of the pieces have gone from the board."
+  ],
+  "resign": [
+   "resign",
+   "words",
+   "To stop playing a game and accept that you have lost.",
+   "In chess, to give up a game and accept defeat."
   ]
  },
  "deep": {
-  "in-youth-hockey5s-wins": {
-   "ctx": "This was the first Youth Hockey5s World Cup, played in Cairo, Egypt. Both finals were held on Saturday 12 December. India's youth women's team beat Ukraine 3-2 after Ukraine had scored first, and India's youth men's team beat South Africa 8-5.",
-   "ask": "Some sports create faster versions of their games with fewer players, such as five-a-side hockey. Do new formats help a sport grow by bringing in new players and fans, or do they take attention away from the traditional game?",
+  "in-vandalur-tiger": {
+   "ctx": "The 12-year-old male tiger left the Animal Rescue and Rehabilitation Centre at Arignar Anna Zoological Park, Vandalur, on 5 December, and teams tracked it with thermal drones. An earlier dart, a day or two before, hit it without stopping it, and it was darted again and caught alive early on Sunday 13 December. News reports differ on whether the search lasted eight or nine days, which is why we say more than a week.",
+   "ask": "Rescue centres care for wild animals that need help, but an escape can worry people who live nearby. Should centres like this be close to big cities, where vets and equipment are easy to reach, or far away from where people live?",
    "jobs": [
-    "Sports coach",
-    "Physiotherapist",
-    "Sports journalist"
+    "Wildlife vet",
+    "Forest officer",
+    "Drone pilot"
    ]
   },
-  "g-cyclone-kaani": {
-   "ctx": "Kaani was the first cyclone to cross the Maldives since 1878. President Mohamed Muizzu declared a national disaster on Thursday 10 December, and the storm crossed near Laamu Kadhdhoo early on Friday. The Maldives Meteorological Service later issued a green alert.",
-   "ask": "When a rare storm is coming, moving thousands of people early is costly and may turn out not to be needed. Is it better to move people early every time, or to wait until the danger is clearer?",
+  "in-dholavira-best-village": {
+   "ctx": "UN Tourism's Best Tourism Villages awards are in their sixth edition, and this year's 49 villages were announced in Buenos Aires, Argentina. Dholavira, in Kutch district, Gujarat, is a UNESCO World Heritage Site with the ruins of a Harappan city. Ahobilam in Andhra Pradesh joined the Upgrade Programme, a separate list of 20 villages.",
+   "ask": "More visitors can bring attention and income to a village, but they can also put pressure on ancient ruins and on everyday life. Should places like Dholavira try to welcome as many tourists as possible, or limit visitor numbers to protect the site?",
    "jobs": [
-    "Meteorologist",
-    "Emergency planner",
-    "School principal"
+    "Archaeologist",
+    "Tour guide",
+    "Heritage conservationist"
    ]
   },
-  "g-bepicolombo-mercury": {
-   "ctx": "BepiColombo launched in 2018 and entered orbit around Mercury on 21 November 2026 while its two parts were still joined. The European and Japanese orbiters then separated on the night of 9 December, European time. The European orbiter is expected to reach its final orbit in March 2027, and science work for both is planned from April 2027.",
-   "ask": "This mission took eight years to reach Mercury and the work of teams in Europe and Japan. Should countries put effort into exploring distant planets, or should that effort go first to problems on Earth?",
+  "in-womens-seats-law": {
+   "ctx": "Parliament passed the main bill: the Lok Sabha voted 363 to 166 on 1 December, and the Rajya Sabha, the upper house, voted 177 to 65 on 3 December. An earlier attempt in April 2026 fell short of the two-thirds majority that a change to the Constitution needs. Such a change also needs approval from at least half of the state assemblies, and more than half gave it, while Kerala became the first state to vote against approving it on 10 December.",
+   "ask": "Every state's seats will rise by 50%, so each state keeps the same share of the Lok Sabha until 2051. Seats could be shared by how many people live in each state, or kept in the same shares as now. Which way seems fairer to you, and why?",
    "jobs": [
-    "Aerospace engineer",
-    "Planetary scientist",
-    "Spacecraft operations engineer"
+    "Election official",
+    "Constitutional lawyer",
+    "Cartographer (mapmaker)"
    ]
   },
-  "in-bullet-train-electronics": {
-   "ctx": "The minister was speaking at the India Economic Conclave in New Delhi on 11 December. He said electronics now rank behind only petroleum and gems and jewellery among India's exports, and that about 2.5 million people work in the industry. The train dates are plans stated by the minister, not finished events.",
-   "ask": "When a country plans its transport, should it spend first on a few very fast trains between big cities, or on improving the ordinary trains and buses that most people use every day?",
-   "jobs": [
-    "Railway engineer",
-    "Electronics engineer",
-    "Export manager"
-   ]
-  },
-  "g-unicef-80": {
-   "ctx": "UNICEF was created in December 1946 and won the Nobel Peace Prize in 1965. It works in more than 190 countries and territories. Vaccination coverage for diphtheria, tetanus and pertussis rose from 20% in 1980 to 85% in 2024.",
-   "ask": "Children helped to host an event at the United Nations, but adults make the decisions there. Should children have a formal say in decisions that affect them, or is it fairer for adults, who carry the responsibility, to decide after listening?",
-   "jobs": [
-    "Aid worker",
-    "Children's nurse",
-    "Diplomat"
-   ]
-  },
-  "g-olympicetus-whale": {
-   "ctx": "The fossil was excavated in 2022 near Kahurangi Point on the north-western coast of New Zealand's South Island, and the animal lived 26 to 30 million years ago. Its species name, kahurangi, was gifted by Manawhenua ki Mohua and recognises the place it was found. The research, by a team including Dr Felix Marx of Te Papa, has been accepted for publication in Current Biology.",
-   "ask": "Who should have the biggest say over an important fossil: the scientists who study it, the museum that keeps it, or the people of the place where it was found?",
-   "jobs": [
-    "Palaeontologist",
-    "Museum curator",
-    "Marine biologist"
-   ]
-  },
-  "in-india-canada-cepa": {
-   "ctx": "The agreement is called a Comprehensive Economic Partnership Agreement, or CEPA. The two prime ministers announced the conclusion of negotiations in Ottawa on Saturday 12 December, during Narendra Modi's first bilateral visit to Canada in more than a decade.",
-   "ask": "Trade agreements can make some goods cheaper and open new markets, but they can also bring more competition for local farmers and businesses. How should a country weigh these gains and risks when deciding what to agree to?",
-   "jobs": [
-    "Trade negotiator",
-    "Economist",
-    "Diplomat"
-   ]
-  },
-  "g-amazon-leo-rockets": {
-   "ctx": "Amazon Leo is Amazon's satellite internet network, and Amazon says it already has more than 400 satellites in orbit. Amazon has booked more than 200 launches in all across different rocket providers. Amazon said its teams had worked closely with Relativity over the past 18 months.",
-   "ask": "Amazon has booked more than 200 launches to build its satellite network. Should a company be free to launch as many satellites as it can pay for, or should countries agree limits on how crowded space becomes?",
-   "jobs": [
-    "Aerospace engineer",
-    "Satellite communications engineer",
-    "Business analyst"
-   ]
-  },
-  "in-women-test-day2": {
-   "ctx": "India led by 181 runs after the first innings, scoring 457 to South Africa's 276. South Africa then made 358 for 6 declared in their second innings, setting India 178 to win in 28 overs. India finished on 103 for 6, so the one-off Test was drawn.",
-   "ask": "A Test match can last for days and still end with no winner. Is a hard-fought draw a satisfying result, or should every match be played until one team wins?",
-   "jobs": [
-    "Cricket coach",
-    "Umpire",
-    "Sports commentator"
-   ]
-  },
-  "g-bangladesh-culture-festival": {
-   "ctx": "The festival is organised by Bangladesh's Ministry of Cultural Affairs, and the Cultural Affairs Minister, Nitai Roy Chowdhury, chaired the opening. Its aim is to show folk heritage, music, dance, theatre, literature, fine arts and the cultures of ethnic communities. Programmes are planned in districts and upazilas, or sub-districts, across the country until 25 May 2027.",
-   "ask": "Is a big national festival the best way to keep old traditions alive, or do traditions last only when people practise them in everyday life?",
-   "jobs": [
-    "Folk musician",
-    "Theatre director",
-    "Event manager"
-   ]
-  },
-  "g-ukraine-holiday-ceasefire": {
-   "ctx": "Moscow confirmed the two ceasefire windows, 31 December to 2 January and 6 to 8 January, and a third, 24 to 26 December, has been asked for and is being considered by both sides, according to the United States President. Russia's government says the pauses were its president's proposal, while Ukraine's president says the United States President proposed them. The exchange of 3,404 prisoners was agreed at talks in Abu Dhabi.",
-   "ask": "A ceasefire of a few days can end with fighting starting again. Is a short pause worth agreeing because it gives people some relief and may build trust, or could it raise hopes without settling what the war is about?",
+  "g-g20-miami": {
+   "ctx": "This is the 21st G20 Leaders' Summit. Ukraine was not invited. South Africa was also not invited, after a disagreement between the South African and United States governments.",
+   "ask": "Some people think big meetings like the G20 help because leaders who disagree can still talk face to face. Others think such meetings produce few real results. Are summits like this worth the time and effort?",
    "jobs": [
     "Diplomat",
     "Interpreter",
-    "Humanitarian aid worker"
+    "Economist"
    ]
   },
-  "g-tasman-new-zealand-1642": {
-   "ctx": "Tasman was in the service of the Dutch East India Company and left Batavia on 14 August 1642 with two ships and 110 men. On 24 November 1642 he sighted the land he named Van Diemen's Land, after the Dutch governor-general Antony van Diemen; it was later called Tasmania. After sighting New Zealand on 13 December, his ships sailed north and anchored in what is now Golden Bay on 18 December.",
-   "ask": "Many places carry the names of European explorers. Should maps keep those names as part of history, use the names given by the people who lived there first, or show both?",
+  "g-world-tour-finals": {
+   "ctx": "Lakshya Sen beat Anders Antonsen, then ranked world number 3, and Kunlavut Vitidsarn of Thailand, then the world number 1, in the group stage in Hangzhou. In the men's final, Antonsen beat his opponent from Indonesia in two games.",
+   "ask": "In a tournament with a group stage, a player can lose a match and still win the title. Is that fairer than a straight knockout, where one loss ends your tournament, or does it make each group match matter less?",
    "jobs": [
-    "Historian",
-    "Map maker (cartographer)",
-    "Ship's navigator"
+    "Badminton coach",
+    "Sports physiotherapist",
+    "Sports journalist"
    ]
   },
-  "g-belgium-christmas-trees": {
-   "ctx": "Natuurpunt's own event page says the open heathland on the Kempen ridge is threatened by trees that grow there by themselves. Both the group and Euronews say that removing pines helps rare lichens and birds such as the nightjar and the woodlark. The trees cut at the event are pines, and visitors can give a voluntary donation.",
-   "ask": "Heathland stays open only if people keep removing trees. Should people manage a wild place to protect rare species, or let it grow into forest by itself?",
+  "g-canada-india-ai-hackathon": {
+   "ctx": "The Canada-India AI Hackathon was a two-day event in Toronto with mixed teams of Canadian and Indian students. Partners included the University of Waterloo, Wipro, Cohere and Unity Health Toronto, and ministers from both countries took part in the closing. The Canadian government said the prototypes have not been clinically validated and are not intended for use in patient care.",
+   "ask": "One team's tool is designed to help with prescribing medicines. If a tool like this passes careful testing one day, should it be allowed to make some prescribing decisions by itself, or should a doctor always check every suggestion first?",
    "jobs": [
-    "Nature reserve warden",
-    "Ecologist",
-    "Forester"
+    "Health data scientist",
+    "Machine learning engineer",
+    "Clinical researcher"
    ]
   }
  },
  "keys": {
-  "in-youth-hockey5s-wins": {
+  "in-vandalur-tiger": {
    "type": "number",
-   "v": "3-2",
-   "l": "Score in the women's final, India against Ukraine"
+   "v": "12",
+   "l": "The tiger's age in years"
   },
-  "g-cyclone-kaani": {
+  "in-dholavira-best-village": {
    "type": "number",
-   "v": "4,532",
-   "l": "People sheltering in 33 schools around midnight during the storm"
+   "v": "49",
+   "l": "Villages around the world named Best Tourism Villages 2026"
   },
-  "g-bepicolombo-mercury": {
+  "in-womens-seats-law": {
    "type": "number",
-   "v": "8 years",
-   "l": "How long the mission travelled before its two orbiters separated at Mercury"
+   "v": "850",
+   "l": "The most seats the Lok Sabha can have after redrawing, up from 543 today"
   },
-  "in-bullet-train-electronics": {
+  "g-g20-miami": {
    "type": "number",
-   "v": "3rd",
-   "l": "Place of electronics among India's exports, the minister said"
+   "v": "19",
+   "l": "Countries in the G20, plus the European Union and the African Union"
   },
-  "g-unicef-80": {
+  "g-world-tour-finals": {
    "type": "number",
-   "v": "80",
-   "l": "Years since UNICEF was created in December 1946"
+   "v": "21-7",
+   "l": "Score of the second game in Wang Zhiyi's final win"
   },
-  "g-olympicetus-whale": {
+  "g-canada-india-ai-hackathon": {
    "type": "number",
-   "v": "26 to 30 million",
-   "l": "Years ago that the newly named whale lived"
-  },
-  "g-amazon-leo-rockets": {
-   "type": "number",
-   "v": "28",
-   "l": "Rocket launches, at least, that Amazon has booked with Relativity Space"
-  },
-  "in-women-test-day2": {
-   "type": "number",
-   "v": "178",
-   "l": "Runs India needed to win, in 28 overs"
-  },
-  "g-bangladesh-culture-festival": {
-   "type": "number",
-   "v": "6 months",
-   "l": "How long the festival is described as lasting, until 25 May 2027"
-  },
-  "g-ukraine-holiday-ceasefire": {
-   "type": "number",
-   "v": "3,404",
-   "l": "Prisoners expected to be exchanged, 1,702 from each side"
-  },
-  "g-tasman-new-zealand-1642": {
-   "type": "number",
-   "v": "110",
-   "l": "Men who sailed with Abel Tasman on his two ships"
+   "v": "2",
+   "l": "Health challenges the student teams worked on"
   }
  },
  "xkeys": {
-  "in-youth-hockey5s-wins": {
+  "in-vandalur-tiger": {
    "type": "check",
-   "q": "How many players are on each side in Hockey5s?",
+   "q": "What did the teams use to search for the tiger?",
    "a": [
-    "Five",
-    "Eleven"
+    "Drones with heat cameras",
+    "A big net"
    ],
    "c": 0,
-   "right": "Right! Hockey5s has five players on each side.",
-   "wrong": "Not quite. Hockey5s has five players on each side."
+   "right": "Right! Drones with cameras that sense heat helped the teams track the tiger.",
+   "wrong": "Not quite. Drones with cameras that sense heat helped the teams track the tiger."
   },
-  "g-cyclone-kaani": {
+  "in-dholavira-best-village": {
    "type": "check",
-   "q": "Where did people stay safe during the storm?",
+   "q": "What old thing can you find at Dholavira?",
    "a": [
-    "In schools",
-    "On boats"
+    "Ruins of an ancient city",
+    "A dinosaur museum"
    ],
    "c": 0,
-   "right": "Right! Schools became safe shelters during Cyclone Kaani.",
-   "wrong": "Not quite. Schools became safe shelters during Cyclone Kaani."
+   "right": "Right! Dholavira has the ruins of a very old Harappan city.",
+   "wrong": "Not quite. Dholavira has the ruins of a very old Harappan city."
   },
-  "g-bepicolombo-mercury": {
+  "in-womens-seats-law": {
    "type": "check",
-   "q": "How long did the trip to Mercury take?",
+   "q": "How many seats will be kept for women?",
    "a": [
-    "Eight years",
-    "Eight days"
+    "One out of every three",
+    "Every seat"
    ],
    "c": 0,
-   "right": "Right! The trip to Mercury took eight years.",
-   "wrong": "Not quite. The trip to Mercury took eight years."
+   "right": "Right! One out of every three seats will be kept for women.",
+   "wrong": "Not quite. One out of every three seats will be kept for women."
   },
-  "in-bullet-train-electronics": {
+  "g-g20-miami": {
    "type": "check",
-   "q": "What is a bullet train?",
+   "q": "Is the G20 a government?",
    "a": [
-    "A very slow train",
-    "A very fast train"
-   ],
-   "c": 1,
-   "right": "Right! A bullet train is a very fast train.",
-   "wrong": "Not quite. A bullet train is a very fast train."
-  },
-  "g-unicef-80": {
-   "type": "check",
-   "q": "How old is UNICEF now?",
-   "a": [
-    "8 years old",
-    "80 years old"
-   ],
-   "c": 1,
-   "right": "Right! UNICEF began in December 1946 and is now 80 years old.",
-   "wrong": "Not quite. UNICEF began in December 1946 and is now 80 years old."
-  },
-  "g-olympicetus-whale": {
-   "type": "check",
-   "q": "Where was the whale fossil dug up?",
-   "a": [
-    "New Zealand",
-    "India"
+    "No, it is a place for leaders to talk",
+    "Yes, it runs the world"
    ],
    "c": 0,
-   "right": "Right! The fossil was dug up in New Zealand in 2022.",
-   "wrong": "Not quite. The fossil was dug up in New Zealand in 2022."
+   "right": "Right! The G20 is a place where leaders meet to talk. It is not a government.",
+   "wrong": "Not quite. The G20 is a place where leaders meet to talk. It is not a government."
   },
-  "g-amazon-leo-rockets": {
+  "g-world-tour-finals": {
    "type": "check",
-   "q": "What carries satellites up into space?",
+   "q": "Can a player lose a match and still win the title?",
    "a": [
-    "Rockets",
-    "Aeroplanes"
+    "Yes, in this kind of contest",
+    "No, never"
    ],
    "c": 0,
-   "right": "Right! Rockets carry satellites up.",
-   "wrong": "Not quite. Rockets carry satellites up."
+   "right": "Right! Antonsen lost two matches earlier in the week and still won the title.",
+   "wrong": "Not quite. Antonsen lost two matches earlier in the week and still won the title."
   },
-  "in-women-test-day2": {
+  "g-canada-india-ai-hackathon": {
    "type": "check",
-   "q": "How did the Test match end?",
+   "q": "What is a prototype?",
    "a": [
-    "In a draw",
-    "India won"
+    "A first try at a new idea",
+    "A finished tool used every day"
    ],
    "c": 0,
-   "right": "Right! The match ended in a draw, so nobody won.",
-   "wrong": "Not quite. The match ended in a draw, so nobody won."
-  },
-  "g-bangladesh-culture-festival": {
-   "type": "check",
-   "q": "About how long is the festival planned to last?",
-   "a": [
-    "About six weeks",
-    "About six months"
-   ],
-   "c": 1,
-   "right": "Right! The festival is planned to last about six months.",
-   "wrong": "Not quite. The festival is planned to last about six months."
-  },
-  "g-ukraine-holiday-ceasefire": {
-   "type": "check",
-   "q": "Is a ceasefire the end of a war?",
-   "a": [
-    "No, it is a pause in fighting",
-    "Yes, the war is over"
-   ],
-   "c": 0,
-   "right": "Right! A ceasefire is a pause in fighting. It is not the end of a war.",
-   "wrong": "Not quite. A ceasefire is a pause in fighting. It is not the end of a war."
-  },
-  "g-tasman-new-zealand-1642": {
-   "type": "check",
-   "q": "How many ships did Abel Tasman have?",
-   "a": [
-    "Two",
-    "Ten"
-   ],
-   "c": 0,
-   "right": "Right! Tasman had two ships and 110 men.",
-   "wrong": "Not quite. Tasman had two ships and 110 men."
-  },
-  "g-belgium-christmas-trees": {
-   "type": "check",
-   "q": "What kind of tree did people cut?",
-   "a": [
-    "Pine",
-    "Palm"
-   ],
-   "c": 0,
-   "right": "Right! The trees are pines.",
-   "wrong": "Not quite. The trees are pines."
+   "right": "Right! A prototype is a first try. It must be tested before people rely on it.",
+   "wrong": "Not quite. A prototype is a first try at a new idea."
   }
  },
  "today": {
@@ -1460,6 +838,10 @@
   {
    "k": "orbit",
    "o": "Orbit comes from the Latin word orbita, which means a track or a rut."
+  },
+  {
+   "k": "prototype",
+   "o": "Prototype comes from the Greek word prototypon, which means a first or original form."
   }
  ],
  "backThen": {
@@ -1467,7 +849,7 @@
   "t": "The Relay 1 communications satellite is launched",
   "o": "On 13 December 1962, a satellite called Relay 1 was launched from Cape Canaveral in the United States on a Delta B rocket. It was built by the company RCA and launched by NASA, the United States space agency. Relay 1 received television signals from stations on the ground and sent them on. In 1964, together with a satellite called Syncom 3, it helped carry television coverage of the Tokyo Olympic Games.",
   "x": "On this day in 1962, a satellite called Relay 1 was launched into space. It took television signals from the ground. Then it sent them on. In 1964 it helped carry television pictures of the Tokyo Olympic Games.",
-  "why": "Relay 1 was an early communications satellite. One story in this edition is about the satellites that companies now launch to carry the internet."
+  "why": "Relay 1 was an early communications satellite."
  },
  "puzzles": {
   "week": "2026-12-07",

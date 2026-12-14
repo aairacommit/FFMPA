@@ -1,452 +1,1076 @@
 {
  "schema": 1,
- "date": "2026-12-14",
- "edition": "pm",
+ "date": "2026-12-15",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-cpi-november",
-   "scope": "IN",
-   "cat": "business",
-   "emoji": "🧅",
+   "id": "g-azure-outage",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "☁️",
    "date": "2026-12-14",
    "kind": "news",
    "x": {
-    "t": "Shop prices in India go up a little faster in November",
+    "t": "A cloud computer fault cancels 287 flights",
     "b": [
-     "Prices in Indian shops went up again in November. When prices rise, it is called [[inflation|inflation]].",
-     "In November, prices were 6.17% higher than a year ago. Food went up even more. Onions cost more than twice as much as a year ago. But tomatoes got cheaper.",
-     "India's central bank is the [[rbi|Reserve Bank of India]]. Its upper limit for rising prices is 6%. November was above it."
+     "On Monday 14 December, an airline in India had a computer problem. The airline is called [[az-indigo|IndiGo]].",
+     "IndiGo uses [[az-cloud|the cloud]]. That means it rents computers from another company over the internet. Those computers had a fault. So 287 flights were cancelled.",
+     "Workers switched on a [[az-backup|backup system]]. Later the main systems were fixed. Many passengers got seats on other flights. Others got their money back."
     ]
    },
    "o": {
-    "t": "India's retail inflation rises to 6.17% in November",
+    "t": "Cloud outage cancels 287 IndiGo flights before systems are fixed",
     "b": [
-     "India's retail [[inflation|inflation]] rose to 6.17% in November, up from 6.09% in October, the Ministry of Statistics said on Monday 14 December. Inflation is a rise in prices over time. Retail inflation tracks the prices families pay in shops, compared with the same month a year earlier.",
-     "Food prices rose faster than prices overall. Food inflation reached 9.04%, up from 8.94% in October. Onions cost 117.87% more than a year ago, which is more than double, while garlic rose 65.84% and sugar 32.64%. But tomato prices fell 19.23%.",
-     "Both October and November were above 6%, the upper limit set for the [[rbi|Reserve Bank of India]], the country's central bank. Separate figures showed [[wholesale|wholesale]] inflation, for goods that businesses buy in bulk, eased to 11.92% from 12.29%. Eased means those prices still rose, but a little more slowly. Wholesale fuel and power prices were 31.22% higher than a year earlier."
+     "A fault in [[az-cloud|the cloud]] disrupted the Indian airline [[az-indigo|IndiGo]] in the early hours of Monday 14 December. The cloud means computing that businesses rent over the internet from another company's [[az-data-centre|data centres]], instead of running only their own computers. IndiGo's reservation and check-in systems were hit by an [[az-outage|outage]] at Microsoft Azure, a cloud service.",
+     "Of 2,253 IndiGo flights scheduled that day, 287 were cancelled, India's Civil Aviation Ministry said. That affected 51,264 passengers. IndiGo switched on a [[az-backup|backup]] check-in system by 12.30 am, and its main systems were working again by 6.30 am. The ministry said 31,134 passengers were rebooked on other flights and 3,497 chose refunds.",
+     "IndiGo said its systems have been restored. The ministry said on Monday that flights were expected to return to normal by late evening. Microsoft found failures in software behind Azure's storage service. It is still investigating the exact cause."
     ]
    },
-   "think": "Onions cost more than twice as much as a year ago, but tomatoes got cheaper. Why do you think the prices of some foods can change so much?",
+   "think": "Many things we use every day depend on computers that are far away. Why is it useful to have a backup plan when something we rely on stops working?",
    "quiz": {
-    "q": "What happened to tomato prices in November, compared with a year ago?",
+    "q": "How many IndiGo flights were cancelled on Monday 14 December?",
     "a": [
-     "They rose by 117.87%",
-     "They fell by 19.23%",
-     "They stayed exactly the same",
-     "They rose by 6%"
+     "27",
+     "287",
+     "2,870",
+     "28,700"
     ],
     "c": 1
    },
    "src": [
     [
-     "PIB, Ministry of Statistics, 14 Dec",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&reg=48&lang=2"
-    ],
-    [
      "Business Standard, 14 Dec",
-     "https://www.business-standard.com/amp/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+     "https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html"
     ],
     [
-     "IANS via OMMCOM News, 14 Dec",
-     "https://ommcomnews.com/india-news/indias-retail-inflation-inches-up-to-6-17-pc-in-november/"
+     "Deccan Herald, 14 Dec",
+     "https://www.deccanherald.com/india/51000-passengers-hit-by-indigo-cancellations-operations-may-normalise-by-late-evening-says-ministry-4253473"
     ],
     [
-     "DD News, 14 Dec",
-     "https://ddnews.gov.in/en/wholesale-inflation-eases-to-11-92-in-november-from-12-29-in-october/"
-    ],
-    [
-     "Deccan Herald (PTI), 14 Dec",
-     "https://www.deccanherald.com/business/wpi-inflation-eases-to-1192-in-november-on-easing-fuel-food-prices-4253509"
+     "Deccan Herald explainer, 14 Dec",
+     "https://www.deccanherald.com/technology/explained-what-is-microsoft-azure-and-what-caused-indigos-flight-disruption-4253362"
     ]
-   ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
+   }
   },
   {
-   "id": "g-gansu-earthquake",
+   "id": "g-hockey5s-youth-world-cup",
    "scope": "global",
-   "cat": "planet",
-   "emoji": "🚒",
-   "date": "2026-12-14",
+   "cat": "sports",
+   "emoji": "🏑",
+   "date": "2026-12-12",
    "kind": "news",
-   "olderOnly": true,
    "x": {
-    "t": "Helpers and rescue dogs work after an earthquake in China",
+    "t": "India's young hockey teams win two World Cups",
     "b": [
-     "An [[earthquake|earthquake]] shook part of [[china|China]] early on Monday morning. It was in [[gansu|Gansu]], in the north-west of the country.",
-     "Lots of helpers came quickly. China said more than 1,500 rescuers were at work. So were 33 rescue dogs. They helped 99 people who were stuck.",
-     "Helpers also sent warm tents, stoves for heat and winter clothes. Rescue teams are busy helping families."
+     "India's young hockey players won two World Cups. Both wins came on Saturday 12 December.",
+     "The matches were in [[cairo|Cairo]], Egypt. India's boys beat South Africa 8-5 in their [[final|final]]. India's girls beat Ukraine 3-2 in theirs.",
+     "It was the first Youth Hockey5s World Cup ever held. Hockey5s is one way of playing hockey. Have you ever tried hockey at school?"
     ]
    },
    "o": {
-    "t": "Rescuers and rescue dogs help after earthquake in Gansu, China",
+    "t": "India win both titles at first Youth Hockey5s World Cup",
     "b": [
-     "An [[earthquake|earthquake]] shook Huining county in [[gansu|Gansu]] province, in north-west [[china|China]], at 5:13 am local time on Monday 14 December. Nearby Ningxia region was also affected. Chinese officials measured its [[magnitude|magnitude]], a number that shows how big an earthquake is, at 5.8, and the US Geological Survey at 5.4.",
-     "China's emergency ministry said that by 2 pm, 1,568 firefighters and rescue workers, 378 vehicles and 33 rescue dogs were at work. They had rescued 99 people who were trapped and helped 538 residents move to safety. Sadly, some people died and others were hurt.",
-     "China started a Level II national response, its second-highest level. President Xi Jinping, who is at the G20 meeting in Miami, ordered an all-out search and rescue. About 14,000 relief items, including cotton tents, heating stoves and winter clothing, are being sent for families."
+     "India's youth hockey teams have won two world [[title|titles]] on the same day. Both the men's team and the women's team won their [[final|finals]] at the FIH Youth Hockey5s World Cup 2026 on Saturday 12 December. The tournament was held in [[cairo|Cairo]], Egypt.",
+     "In the men's final, India beat South Africa 8-5. That means India scored eight goals and South Africa scored five. In the women's final, India beat Ukraine 3-2. A final is the last match of a tournament, and the team that wins it becomes the champion.",
+     "This was the inaugural World Cup of its kind. Inaugural means the very first. Hockey5s is a form of hockey, and the [[fih|FIH]] is the body that runs world hockey. India's two youth teams now hold the first titles of this new event."
     ]
    },
-   "think": "Firefighters, drivers and rescue dogs all helped after the earthquake. What different kinds of helpers can you think of in your town, and what does each one do?",
+   "think": "Both of India's youth teams won on the same day. What do you think helps a team stay calm and play well in a final, when everyone is watching?",
    "quiz": {
-    "q": "How many rescue dogs were working by 2 pm, China's emergency ministry said?",
+    "q": "In which city was the first FIH Youth Hockey5s World Cup held?",
     "a": [
-     "3",
-     "13",
-     "33",
-     "333"
+     "Cairo",
+     "Dubai",
+     "Miami",
+     "Cape Town"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "News On AIR, 12 Dec",
+     "https://newsonair.gov.in/both-indian-mens-and-womens-teams-win-youth-hockey-world-cup-titles/"
+    ],
+    [
+     "myKhel, 13 Dec",
+     "https://www.mykhel.com/hockey/fih-youth-hockey5s-world-cup-2026-india-win-both-men-s-women-s-titles-at-cairo-461585.html"
+    ]
+   ],
+   "where": {
+    "n": "Cairo, Egypt",
+    "lat": 30.0,
+    "lon": 31.2
+   }
+  },
+  {
+   "id": "in-sim-binding",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "📱",
+   "date": "2026-12-12",
+   "kind": "news",
+   "x": {
+    "t": "New chat app accounts in India will need a SIM check",
+    "b": [
+     "Do grown-ups at home use a chat app? India has a new rule for these apps. It starts on 1 January 2027.",
+     "A [[sim-card|SIM]] is the card in a phone that goes with its number. For a new account, the app must check that the SIM is in the phone.",
+     "The rule is meant to stop [[cybercriminal|tricksters]] misusing phone numbers. People with older accounts will get time and help."
+    ]
+   },
+   "o": {
+    "t": "India: new chat app accounts must be tied to a SIM from 1 January",
+    "b": [
+     "From 1 January 2027, messaging apps in India, including WhatsApp and Telegram, must create new accounts only with [[sim-binding|SIM binding]]. The [[dot-india|Department of Telecommunications]] (DoT), India's telecom department, said this on Saturday 12 December.",
+     "A [[sim-card|SIM]] is the card inside a phone that goes with its mobile number. SIM binding means the app checks that the SIM for the account's number is in the device. The reason given is that [[cybercriminal|cybercriminals]] set up an account with a SIM and then keep using the number without it. The rule is meant to stop mobile numbers being misused.",
+     "Accounts that already exist on 31 December 2026 are to be checked automatically through the app. If a check cannot be done, people may get notices inside the app. Only after enough time may an app log an account out, and people can get back in once they follow the steps."
+    ]
+   },
+   "think": "Which apps do the grown-ups in your family use to send messages? How can you tell that a message really comes from the person it says it is from?",
+   "quiz": {
+    "q": "From which date must new chat app accounts in India be made with SIM binding?",
+    "a": [
+     "1 January 2026",
+     "1 June 2027",
+     "1 January 2027",
+     "1 January 2030"
     ],
     "c": 2
    },
    "src": [
     [
-     "China Daily, 14 Dec",
-     "https://www.chinadaily.com.cn/a/202612/14/WS6b1fb5e0e4b03ebf851a2278.html"
+     "PTI via The Hans India, 12 Dec",
+     "https://www.thehansindia.com/news/cities/new-delhi/dot-mandates-sim-binding-for-new-messaging-app-accounts-from-jan-1existing-users-get-phased-rollout-1150883"
     ],
     [
-     "PEOPLE via Yahoo News, 14 Dec",
-     "https://www.yahoo.com/news/world/articles/least-61-killed-more-100-104337155.html"
+     "Inc42, 12 Dec",
+     "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
     ],
     [
-     "Al Jazeera, 14 Dec",
-     "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
-    ],
-    [
-     "Euronews, 14 Dec",
-     "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro"
-    ],
-    [
-     "CBS News (AP), 13 Dec",
-     "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+     "FoneArena, 12 Dec",
+     "https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html"
     ]
    ],
    "where": {
-    "n": "Huining, Gansu, China",
-    "lat": 35.7,
-    "lon": 105.1
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
    }
   },
   {
    "id": "g-g20-miami",
    "scope": "global",
    "cat": "world",
-   "emoji": "🤝",
+   "emoji": "🌐",
    "date": "2026-12-14",
    "kind": "news",
-   "olderOnly": true,
-   "sensitive": "politics",
    "x": {
-    "t": "Prime Minister Modi meets the UK's leader at the G20",
+    "t": "PM Modi shares three ideas at the G20 meeting",
     "b": [
-     "India's Prime Minister Narendra Modi met the UK's Prime Minister, Andy Burnham. They met at the [[g20|G20]] [[summit|summit]] near Miami.",
-     "They talked about a plan for India and the UK to work together. It is called [[vision-2035|Vision 2035]]. It covers things like clean energy and technology.",
-     "Mr Modi invited Mr Burnham to visit India soon."
+     "Leaders of many countries are meeting near Miami, in the United States. The meeting is a [[g20|G20]] [[summit|summit]].",
+     "Prime Minister Narendra Modi spoke there on Monday 14 December. He shared three ideas called DEEP, FAIR and FAST.",
+     "FAST is about sending money to family in another country. He wants that to be faster, cheaper and safer. The leaders are due to meet again on Tuesday 15 December."
     ]
    },
    "o": {
-    "t": "Modi and UK Prime Minister Burnham discuss Vision 2035 at the G20",
+    "t": "Modi proposes DEEP, FAIR and FAST on day one of G20 summit",
     "b": [
-     "Prime Minister Narendra Modi met the United Kingdom's Prime Minister, Andy Burnham, on the sidelines of the [[g20|G20]] [[summit|summit]] near Miami, according to India's government. \"On the sidelines\" means outside the main sessions. The summit runs on 14 and 15 December, and leaders are discussing economic growth, AI (artificial intelligence) and energy.",
-     "The leaders talked about the [[vision-2035|India-UK Vision 2035]], a shared plan for working together, and the progress made on it. India's government says its main areas include growth, defence and security, technology, clean energy and education. They also discussed people-to-people ties, links between ordinary people.",
-     "They shared views on world and regional issues, including the [[commonwealth|Commonwealth]], a group of countries, and the UK's G20 presidency in 2027, when the UK will lead the group. Mr Modi invited Mr Burnham to make an official visit to India at the earliest opportunity."
+     "Prime Minister Narendra Modi spoke at the [[g20|G20]] [[summit|summit]] near Miami, in the United States, on Monday 14 December. He proposed three ideas. Reports say 34 delegations, or official groups, are at the summit.",
+     "DEEP stands for Deregulation Exchange for Enterprise and Prosperity. Countries would share what worked when they reduced rules. FAIR stands for Fair and Accountable International Ratings. It aims to make [[credit-rating|credit ratings]] clearer. FAST stands for Fast, Affordable and Secure Transfers. It aims to make [[remittance|remittances]], money sent home from abroad, faster, cheaper and safer.",
+     "China's President Xi Jinping said the way to fix uneven trade is to work together more, not to limit trade. US President Donald Trump has supported [[tariff|tariffs]], which are taxes on goods from other countries. Day two is Tuesday 15 December, when the leaders are due to meet again. Mr Xi and Mr Trump are due to meet that day."
     ]
    },
-   "think": "If a leader from another country visited your town, what would you most want to show them?",
+   "think": "At a summit, leaders bring their own ideas and do not always agree. When you and your friends want different things, what helps you keep talking and find a plan?",
    "quiz": {
-    "q": "In which year will the UK hold the G20 presidency?",
+    "q": "What does Mr Modi's FAST idea aim to make faster, cheaper and safer?",
     "a": [
-     "2026",
-     "2027",
-     "2030",
-     "2035"
+     "Trains between cities",
+     "Money sent home from another country",
+     "Aeroplane journeys",
+     "School exams"
     ],
     "c": 1
    },
    "src": [
     [
-     "PIB, Prime Minister's Office, 14 Dec",
-     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349201&reg=48&lang=2"
+     "India TV News, 15 Dec",
+     "https://www.indiatvnews.com/news/world/pm-modi-speaks-at-g20-summit-says-most-challenging-decade-for-humanity-since-world-war-pitches-three-initiatives-for-global-south-latest-updates-2026-12-15-1061868"
     ],
     [
-     "DD News, 14 Dec",
-     "https://ddnews.gov.in/en/wonderful-warm-and-friendly-uk-pm-andy-burnham-after-meeting-pm-modi-in-miami/"
+     "DD News (ANI), 14 Dec",
+     "https://ddnews.gov.in/en/pm-modi-proposes-deep-fair-fast-initiatives-at-g20-calls-for-growth-that-delivers-for-people/"
     ],
     [
-     "News On AIR, 14 Dec",
-     "https://newsonair.gov.in/pm-modi-holds-bilateral-meetings-with-german-chancellor-uk-pm-on-sidelines-of-g20-summit/"
-    ],
-    [
-     "Al Jazeera, 14 Dec",
-     "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
-    ],
-    [
-     "AP via ABC News, 14 Dec",
-     "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
-    ],
-    [
-     "NBC Miami, 8 Dec",
-     "https://www.nbcmiami.com/news/local/what-issues-will-world-leaders-discuss-at-the-g20-summit/3897848/"
+     "DD News (Reuters), 14 Dec",
+     "https://ddnews.gov.in/en/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit/"
     ]
    ],
    "where": {
     "n": "Miami, United States",
     "lat": 25.8,
     "lon": -80.2
-   }
+   },
+   "olderOnly": true,
+   "sensitive": "politics"
   },
   {
-   "id": "g-ecuador-el-nino",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🌧️",
-   "date": "2026-12-13",
+   "id": "in-november-trade",
+   "scope": "IN",
+   "cat": "business",
+   "emoji": "🚢",
+   "date": "2026-12-14",
    "kind": "news",
    "x": {
-    "t": "Ecuador acts fast to fix damage from heavy rain",
+    "t": "India sold more abroad, but bought far more",
     "b": [
-     "[[ecuador|Ecuador]] is a country in South America. It has had very heavy rain, linked to [[el-nino|El Niño]].",
-     "El Niño is when part of the Pacific Ocean gets warmer than usual. This changes the weather in many places.",
-     "On Sunday, Ecuador declared a 90-day emergency. This lets the government act faster to fix the damage. Some schools will end their school year early, on 8 January."
+     "Countries buy and sell things with each other. Things a country sells abroad are called [[exports|exports]]. Things it buys from abroad are called [[imports|imports]].",
+     "India's numbers for November came out on Monday 14 December. India's exports of goods went up. Its imports went up much more.",
+     "So the gap between buying and selling grew. This gap is called a [[trade-deficit|trade deficit]]."
     ]
    },
    "o": {
-    "t": "Ecuador declares 90-day emergency after El Niño rains",
+    "t": "India's exports rose in November, but imports rose much more",
     "b": [
-     "[[ecuador|Ecuador]], in South America, declared a 90-day national [[state-of-emergency|state of emergency]] on Sunday 13 December because of heavy rain linked to [[el-nino|El Niño]]. This lets the government act faster. The government plans to borrow about US$980 million to pay for repairs.",
-     "El Niño is a natural warming of part of the Pacific Ocean that changes weather in many places. [[noaa|NOAA]], the US ocean and weather agency, said on 10 December that this El Niño \"will likely peak in the next month or two before beginning to weaken\".",
-     "The UN's weather agency calls it the strongest since 1950, while NOAA gives about a 1 in 4 chance it becomes the strongest on record by its own measure. Conditions are expected to return toward normal by mid-2027. Public schools on Ecuador's coast will end the school year early, on Friday 8 January."
+     "India sold more goods to other countries in November 2026 than a year earlier, official figures released on Monday 14 December show. Goods [[exports|exports]], the things a country sells abroad, were worth $42.08 billion in US dollars, up 11.2 per cent. Counting [[services-trade|services]] as well, total exports were $79.48 billion.",
+     "But [[imports|imports]], the things a country buys from abroad, rose much faster. India bought goods worth $91.71 billion. More gold, silver, oil and electronics came in.",
+     "When a country buys more than it sells, the gap is called a [[trade-deficit|trade deficit]]. In November the goods trade deficit was $49.63 billion, bigger than a year earlier. So the same figures tell two things at once: India is selling more abroad, and it is buying far more."
     ]
    },
-   "think": "El Niño starts with warmer water far out in the Pacific Ocean, but it changes the weather in places far away. How can something happening far away change life where you live?",
+   "think": "Look around your home. Can you find one thing that was made in India and one thing that came from another country? Why might a country buy some things from abroad?",
    "quiz": {
-    "q": "When will public schools on Ecuador's coast end their school year?",
+    "q": "What is a trade deficit?",
     "a": [
-     "Friday 8 January",
-     "Monday 14 December",
-     "In late February",
-     "In mid-2027"
+     "The money a country saves in banks",
+     "The gap when a country buys more than it sells",
+     "A tax on things sold in shops",
+     "The number of ships in a port"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Business Standard, 14 Dec",
+     "https://www.business-standard.com/economy/news/india-s-imports-jump-45-to-91-7-bn-in-nov-driven-by-higher-oil-imports-126121401012_1.html"
+    ],
+    [
+     "Deccan Herald, 15 Dec",
+     "https://www.deccanherald.com/business/indias-trade-deficit-widens-to-record-496-billion-in-november-4254180"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "g-venera-7-venus",
+   "scope": "global",
+   "cat": "history",
+   "emoji": "🪐",
+   "date": "2026-12-15",
+   "kind": "calendar",
+   "when": "Tuesday 15 December",
+   "x": {
+    "t": "The day a spacecraft first sent news from Venus",
+    "b": [
+     "On 15 December 1970, a [[spacecraft|spacecraft]] landed on [[venus|Venus]]. Venus is another [[planet|planet]].",
+     "The spacecraft was called Venera 7. It sent signals back to Earth. No spacecraft had done that from another planet's ground before.",
+     "It found that Venus is very, very hot. That was 56 years ago today."
+    ]
+   },
+   "o": {
+    "t": "On this day in 1970, Venera 7 sent the first data from Venus",
+    "b": [
+     "On 15 December 1970, a [[spacecraft|spacecraft]] called Venera 7 landed on [[venus|Venus]]. It became the first spacecraft to send data from the surface of another [[planet|planet]]. Data means measurements and other information. That was 56 years ago today.",
+     "Venera 7 was a Soviet spacecraft. The [[soviet-union|Soviet Union]] was a large country at that time. The spacecraft was launched from Earth on 17 August 1970, so its trip took about four months. On the way down to Venus, its parachute failed.",
+     "In total, Venera 7 sent signals to Earth for 53 minutes. Its measurements showed that the surface of Venus is about 475 degrees Celsius. The last signals were very weak. Scientists found them later, when they checked their recording tapes."
+    ]
+   },
+   "think": "Venera 7 worked for less than an hour, yet people still remember it. Why can a short success matter so much?",
+   "quiz": {
+    "q": "Which planet did Venera 7 land on in 1970?",
+    "a": [
+     "Mars",
+     "Venus",
+     "Jupiter",
+     "Saturn"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Space.com",
+     "https://www.space.com/30276-venera-7-venus-lander-launch-45th-anniversary.html"
+    ],
+    [
+     "Astronomy.com",
+     "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-15-1970-venera-7-lands-on-venus/"
+    ],
+    [
+     "Wikipedia",
+     "https://en.wikipedia.org/wiki/Venera_7"
+    ]
+   ]
+  },
+  {
+   "id": "in-north-india-fog",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌫️",
+   "date": "2026-12-14",
+   "kind": "news",
+   "x": {
+    "t": "Thick fog is expected in north India",
+    "b": [
+     "The air in north India may look white and misty. India's weather office is called the [[imd|IMD]]. On Monday it said very thick [[fog|fog]] was expected.",
+     "The fog is expected in Delhi, Punjab and Haryana. Fog is a cloud that sits near the ground.",
+     "Cold days are expected too. Families can check the weather office forecast."
+    ]
+   },
+   "o": {
+    "t": "Weather office forecasts dense fog and cold days in north India",
+    "b": [
+     "Thick fog and cold days are in the forecast for north India. The [[imd|India Meteorological Department]] (IMD), the country's weather office, said on Sunday 13 and Monday 14 December that dense to very dense [[fog|fog]] was expected in places including Delhi, Punjab and Haryana. Dense fog was also forecast for Uttar Pradesh.",
+     "Fog is a cloud that forms close to the ground. It is made of tiny drops of water hanging in the air, and it makes it hard to see far. Dense simply means thick.",
+     "The IMD also warned of [[cold-day|cold day conditions]] in Punjab, Haryana and Chandigarh. That is the weather office's name for days that stay much colder than usual. Nights are expected to get colder as well. A forecast can change, so families can check the weather office's latest one."
+    ]
+   },
+   "think": "What does the air look and feel like on a foggy day? What would you want a weather forecast to tell you before you leave home?",
+   "quiz": {
+    "q": "According to the story, what is fog?",
+    "a": [
+     "A cloud that forms close to the ground",
+     "Smoke from cooking fires",
+     "Dust blown in from the desert",
+     "Rain that has frozen"
     ],
     "c": 0
    },
    "src": [
     [
-     "Euronews (AFP), 14 Dec",
-     "https://euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage"
+     "News On AIR, 14 Dec",
+     "https://newsonair.gov.in/dense-to-very-dense-fog-likely-in-north-india-imd-issues-orange-warning/"
     ],
     [
-     "El Universo, 13 Dec",
-     "https://www.eluniverso.com/comunidad/ecuador/las-clases-en-el-regimen-costa-finalizaran-el-8-de-enero-ante-la-declaratoria-de-emergencia-en-el-pais-por-el-fenomeno-de-el-nino-nota/"
+     "UNI, 13 Dec",
+     "https://www.uniindia.com/north-india/weather-north-cold/275989"
     ],
     [
-     "Diario Extra, 13 Dec",
-     "https://www.extra.ec/noticia/ecuador/ecuador-entra-emergencia-nacional-fenomeno-nino-resoluciones-coe-170734.html"
-    ],
-    [
-     "Spokesman-Review (USA Today), 13 Dec",
-     "https://www.spokesman.com/stories/2026/dec/13/a-monstrous-el-nino-is-peaking-soon-and-steering-w/"
-    ],
-    [
-     "CBS San Francisco, 13 Dec",
-     "https://www.cbsnews.com/sanfrancisco/news/why-2026-el-nino-may-not-be-strongest-on-record/"
-    ],
-    [
-     "SnowBrains, 10 Dec",
-     "https://snowbrains.com/noaa-el-nino-update-december-2026/"
+     "UNI, 14 Dec",
+     "https://www.uniindia.com/north-india/weather-punjab-haryana-winter/276640"
     ]
    ],
    "where": {
-    "n": "Ecuador",
-    "lat": -1.8,
-    "lon": -78.2
+    "n": "Punjab, India",
+    "lat": 31.1,
+    "lon": 75.3
    }
   },
   {
-   "id": "in-puri-marathon",
+   "id": "g-bepicolombo-sunshield",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "☀️",
+   "date": "2026-12-15",
+   "kind": "calendar",
+   "when": "Wednesday 16 December",
+   "x": {
+    "t": "A Mercury spacecraft is due to drop its sunshield",
+    "b": [
+     "Two spacecraft are flying around [[mercury|Mercury]]. Mercury is the [[planet|planet]] closest to the Sun.",
+     "They belong to a mission called BepiColombo. Space teams from Europe and Japan sent it together. The trip took eight years.",
+     "One spacecraft carries a sunshield. It is due to let the shield go on Wednesday 16 December."
+    ]
+   },
+   "o": {
+    "t": "Mercury orbiter is due to release its sunshield on Wednesday",
+    "b": [
+     "A European spacecraft at [[mercury|Mercury]] is due to release its sunshield on Wednesday 16 December 2026. The spacecraft is called the Mercury Planetary Orbiter. An [[orbiter|orbiter]] is a spacecraft that circles a planet. Mercury is the [[planet|planet]] closest to the Sun.",
+     "The orbiter is part of BepiColombo, a joint mission of the [[esa|European Space Agency]] and [[jaxa|Japan's space agency, JAXA]]. BepiColombo launched in October 2018 from Kourou, in French Guiana. After eight years of travel, it entered orbit around Mercury on 21 November 2026. It has two orbiters, and they separated on 9 December 2026.",
+     "The second orbiter is Japan's, and it is called Mio. The sunshield protected Mio during the journey to Mercury. Now Mio flies on its own. The release on Wednesday is a plan, so the date could still change. The mission's science work is due to begin in April 2027."
+    ]
+   },
+   "think": "A sunshield protected Mio on its long trip. What things protect you from the Sun on a hot day?",
+   "quiz": {
+    "q": "Which planet are the BepiColombo spacecraft flying around?",
+    "a": [
+     "Mars",
+     "Venus",
+     "Mercury",
+     "Saturn"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "European Space Agency, 10 Dec",
+     "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+    ],
+    [
+     "CNN via AccuWeather, 10 Dec",
+     "https://www.accuweather.com/en/space-news/bepicolombo-orbiters-successfully-separate-and-share-first-image-after-bumpy-arrival-around-mercury/1972423"
+    ],
+    [
+     "EarthSky, 10 Dec",
+     "https://earthsky.org/space/bepicolombo-mission-mercury/?rand=772280"
+    ],
+    [
+     "German Aerospace Center (DLR), 10 Dec",
+     "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
+    ]
+   ]
+  },
+  {
+   "id": "in-u19-women-asia-cup",
    "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-13",
+   "kind": "news",
+   "x": {
+    "t": "India's under-19 girls win by 99 runs in Dubai",
+    "b": [
+     "India's under-19 girls won a cricket match on Sunday 13 December. They beat Pakistan by 99 runs. The match was in Dubai.",
+     "India batted first and scored 188 runs. Pakistan then scored 89 runs. In cricket, the team with more runs wins.",
+     "The match was part of the Under-19 Women's [[t20|T20]] Asia Cup. News On AIR said India are now in the [[semi-final|semi-finals]]."
+    ]
+   },
+   "o": {
+    "t": "India beat Pakistan by 99 runs in Under-19 Women's Asia Cup",
+    "b": [
+     "India's under-19 women's cricket team beat Pakistan by 99 runs on Sunday 13 December. The match was played in Dubai, in the Under-19 Women's T20 Asia Cup. [[t20|T20]] is a short form of cricket in which each team bats for up to 20 [[over|overs]]. An over is a set of balls bowled by one bowler.",
+     "India batted first and scored 188 for 4 in 20 overs. That means 188 runs, with four [[wicket|wickets]] lost. Pakistan then needed 189 to win. They were [[all-out|all out]] for 89 in 19.2 overs. All out means a team's batting has ended because its batters are out.",
+     "News On AIR reported that the win took India into the [[semi-final|semi-finals]]. A semi-final is a match that decides who plays in the final. The team now waits for its next match in the tournament."
+    ]
+   },
+   "think": "India batted first and set a big score for Pakistan to chase. Would you rather bat first and set a target, or bat second and know exactly how many runs you need? Why?",
+   "quiz": {
+    "q": "By how many runs did India beat Pakistan in Dubai on 13 December?",
+    "a": [
+     "89 runs",
+     "99 runs",
+     "188 runs",
+     "20 runs"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "News On AIR, 13 Dec",
+     "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/"
+    ],
+    [
+     "CricTracker scorecard, 13 Dec",
+     "https://www.crictracker.com/live-scores/ind-w-vs-pak-w-6th-match-woment20-acc-womens-u19-asia-cup-13-dec-2026/full-scorecard/"
+    ]
+   ],
+   "where": {
+    "n": "Dubai",
+    "lat": 25.2,
+    "lon": 55.3
+   }
+  },
+  {
+   "id": "g-tea-day",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🍵",
+   "date": "2026-12-15",
+   "kind": "calendar",
+   "when": "Tuesday 15 December",
+   "x": {
+    "t": "Why 15 December is a tea day in some countries",
+    "b": [
+     "Today, 15 December, is International Tea Day in some countries. These countries grow [[tea|tea]].",
+     "The day was first held in [[new-delhi|New Delhi]], in India, in 2005. It is about tea growers and tea workers.",
+     "The [[united-nations|United Nations]] has a tea day too. That one is on 21 May. So tea has two days."
+    ]
+   },
+   "o": {
+    "t": "International Tea Day: one name, two dates",
+    "b": [
+     "Today, 15 December, is International Tea Day in a number of tea-producing countries. Sri Lanka, Kenya and Bangladesh are among them. [[tea|Tea]] is the most consumed drink in the world after water, says the FAO, a [[united-nations|United Nations]] agency for food and farming.",
+     "The idea for the day came from a meeting called the World Social Forum in 2004. The first International Tea Day was held in [[new-delhi|New Delhi]], in India, in 2005. The day draws attention to tea workers and growers, and to how the tea trade affects them.",
+     "There is a second date too. The United Nations General Assembly proclaimed 21 May as International Tea Day, and it asked the FAO to lead that day. So one name now has two dates. If you hear about a tea day in May, that is the United Nations one."
+    ]
+   },
+   "think": "Many people help to make one cup of tea, from the farm to your kitchen. Who do you think they are?",
+   "quiz": {
+    "q": "In which city was the first International Tea Day held, in 2005?",
+    "a": [
+     "London",
+     "New Delhi",
+     "Tokyo",
+     "Nairobi"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "National Day Calendar",
+     "https://www.nationaldaycalendar.com/international/international-tea-day-december-15"
+    ],
+    [
+     "WorldAtlas",
+     "https://www.worldatlas.com/articles/when-is-international-tea-day.html"
+    ],
+    [
+     "FAO (United Nations)",
+     "https://www.fao.org/international-tea-day"
+    ]
+   ]
+  },
+  {
+   "id": "in-ooty-tribal-food-festival",
+   "scope": "IN",
+   "cat": "culture",
+   "emoji": "🍲",
+   "date": "2026-12-13",
+   "kind": "news",
+   "x": {
+    "t": "Ooty hosts a festival of tribal food",
+    "b": [
+     "A food festival was held in [[ooty|Ooty]], Tamil Nadu. It ran on 12 and 13 December. It took place in a big garden.",
+     "[[tribal-community|Tribal communities]] have their own foods and recipes. Chefs and tribal cooks showed how to make them.",
+     "[[millets|Millets]] were part of the festival. Millets are small grains that people cook and eat. There was a quiz for school students too."
+    ]
+   },
+   "o": {
+    "t": "National Tribal Food Festival held in Ooty's Botanical Garden",
+    "b": [
+     "A two-day National Tribal Food Festival was held on 12 and 13 December at the Government Botanical Garden in [[ooty|Ooty]], in the Nilgiris district of Tamil Nadu. The [[ministry-tribal-affairs|Ministry of Tribal Affairs]], which organised it, called it the first-ever National Tribal Food Festival.",
+     "[[tribal-community|Tribal communities]] are groups of people with their own long-held customs, languages and foods. Tribal communities of the Nilgiris include the Toda, Kurumba and Irula. At the festival, professional chefs and tribal cooks showed traditional recipes in masterclasses. [[millets|Millets]], which are small grains, were among the foods talked about.",
+     "Durgadas Uikey, the Minister of State for Tribal Affairs, opened the festival. A book called 'Nilgiris Served' was released, along with an online portal, the National Tribal Cuisine Repository Portal. A repository is a place where things are stored. Food historian Dr Pushpesh Pant led a discussion, and there was a quiz for school students."
+    ]
+   },
+   "think": "Is there a dish in your family that a grandparent or older relative knows how to make? How could you help make sure the recipe is not forgotten?",
+   "quiz": {
+    "q": "In which town was the National Tribal Food Festival held?",
+    "a": [
+     "Chennai",
+     "Ooty",
+     "Mysuru",
+     "Kochi"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "DD India, 12 Dec",
+     "https://ddindia.co.in/2026/12/first-ever-national-tribal-food-festival-begins-in-ooty-showcases-indias-indigenous-culinary-heritage/"
+    ],
+    [
+     "ANI via Asianet Newsable, 11 Dec",
+     "https://newsable.asianetnews.com/india/national-tribal-food-festival-to-showcase-culinary-heritage-in-ooty-articleshow-fataf97"
+    ],
+    [
+     "Deccan Chronicle, 13 Dec",
+     "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/chefs-tribal-gourmets-give-tips-on-culinary-practices-2013402"
+    ]
+   ],
+   "where": {
+    "n": "Ooty, Tamil Nadu",
+    "lat": 11.4,
+    "lon": 76.7
+   }
+  },
+  {
+   "id": "g-planets-this-week",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🔭",
+   "date": "2026-12-15",
+   "kind": "calendar",
+   "when": "This week",
+   "x": {
+    "t": "Planets to look for in the sky this week",
+    "b": [
+     "You can look for [[planet|planets]] in the sky this week. Ask a grown-up to come outside with you.",
+     "After sunset, look toward the south for [[saturn|Saturn]]. On Thursday 17 December, the Moon will be near it.",
+     "Before sunrise, bright [[venus|Venus]] shines in the eastern sky. Which one will you spot first?"
+    ]
+   },
+   "o": {
+    "t": "Saturn, Venus and Jupiter: planets to spot this week",
+    "b": [
+     "Sky guides list three [[planet|planets]] you can look for this week. Go out with a grown-up to find them. In the evening, after sunset, [[saturn|Saturn]] is in the sky toward the south. It looks like a bright point of light.",
+     "Thursday 17 December is a good evening to try. The Moon will be near Saturn that evening, so the Moon can help you find it. On the same date, the Moon reaches [[first-quarter|First Quarter]]. That is a phase when we see about half of the Moon's face lit.",
+     "Later in the evening, [[jupiter|Jupiter]] rises in the east. Early risers can look for [[venus|Venus]], which is very bright in the eastern sky before sunrise. If clouds hide the sky, try again on another evening this week."
+    ]
+   },
+   "think": "People in every country can look up at the same planets. What would you most like to find out about them?",
+   "quiz": {
+    "q": "Which planet will the Moon be near on the evening of Thursday 17 December?",
+    "a": [
+     "Venus",
+     "Jupiter",
+     "Saturn",
+     "Mercury"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "EarthSky, 14 Dec",
+     "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn/"
+    ],
+    [
+     "Astronomy.com, 11 Dec",
+     "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026/"
+    ],
+    [
+     "The Planetary Society, 11 Dec",
+     "https://planetary.org/the-downlink/a-huge-week-for-space"
+    ]
+   ]
+  },
+  {
+   "id": "g-skijump-titisee",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🎿",
+   "date": "2026-12-12",
+   "kind": "news",
+   "x": {
+    "t": "Ski jumper flies 144 metres to win in Germany",
+    "b": [
+     "In [[ski-jumping|ski jumping]], people slide down a big hill on skis. Then they fly through the air.",
+     "A World Cup contest was held in Titisee-Neustadt, Germany, on Saturday 12 December. Marius Lindvik of Norway won the men's contest. His two jumps were 139 metres and 144 metres.",
+     "Nika Prevc of Slovenia won the women's contest. Could you count out 144 big steps in a park?"
+    ]
+   },
+   "o": {
+    "t": "Lindvik and Prevc win ski jumping World Cup contests in Germany",
+    "b": [
+     "Two [[ski-jumping|ski jumping]] [[ski-world-cup|World Cup]] contests were held in Titisee-Neustadt, Germany, on Saturday 12 December. In ski jumping, athletes slide down a steep hill on skis, take off and fly as far as they can before landing. Jumpers are given points for their jumps.",
+     "Marius Lindvik of Norway won the men's contest with 307.9 points. His two jumps measured 139 metres and 144 metres. Ryoyu Kobayashi of Japan finished second and Stephan Embacher of Austria was third. The top three places in a contest are called the [[podium|podium]].",
+     "In the women's contest, Nika Prevc of Slovenia won. Ingvild Midtskogen of Norway was second and Yuki Ito of Japan was third. A World Cup is a series of contests, so the jumpers carry on to more events."
+    ]
+   },
+   "think": "A ski jumper has only a few seconds in the air and cannot try the same jump again. How do you think athletes prepare for a moment that is over so quickly?",
+   "quiz": {
+    "q": "Which country does Marius Lindvik, winner of the men's contest, come from?",
+    "a": [
+     "Japan",
+     "Austria",
+     "Norway",
+     "Slovenia"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "heidelberg24, 12 Dec",
+     "https://www.heidelberg24.de/sport/einzel-skispringen-der-herren-am-samstag-in-titisee-neustadt-zr-94635363.html"
+    ],
+    [
+     "Volksstimme (dpa), 12 Dec",
+     "https://www.volksstimme.de/panorama/olympiasieger-raimund-mit-lichtblick-bei-heim-weltcup-4373034"
+    ],
+    [
+     "Sportschau results, 12 Dec",
+     "https://www.sportschau.de/live-und-ergebnisse/ma12107230/ergebnisse"
+    ]
+   ],
+   "where": {
+    "n": "Titisee-Neustadt, Germany",
+    "lat": 47.9,
+    "lon": 8.2
+   }
+  },
+  {
+   "id": "g-euro-cross-belgrade",
+   "scope": "global",
    "cat": "sports",
    "emoji": "🏃",
    "date": "2026-12-13",
    "kind": "news",
    "x": {
-    "t": "Nearly 16,000 people run a race on sand and road",
+    "t": "Two runners win big cross country races",
     "b": [
-     "Nearly 16,000 people ran in a big race in [[puri|Puri]], in Odisha. It was the first Puri Coastal [[marathon|Marathon]].",
-     "The race started on the beach sand. Then runners moved onto the road by the sea. It was called India's first road-and-sand marathon.",
-     "There were four races, from 42 km down to 5 km. The race finished on Sunday."
+     "[[xc-cross-country|Cross country]] is a running race outdoors. Runners cross grass, mud and hills. There is no track.",
+     "On Sunday 13 December, the European championships were held in [[xc-belgrade|Belgrade]], Serbia. Nadia Battocletti won the senior women's race. It was her third win in a row.",
+     "Yann Schrub of France won the senior men's race. He beat Rodrigue Kwizera of Spain. The finish was very close."
     ]
    },
    "o": {
-    "t": "Nearly 16,000 run India's first road-and-sand marathon in Puri",
+    "t": "Battocletti wins third title in a row, Schrub wins close finish",
     "b": [
-     "Nearly 16,000 runners took part in the first OMC Puri Coastal [[marathon|Marathon]] in [[puri|Puri]], Odisha, which finished on Sunday 13 December. It was billed as India's first road-and-sand marathon, meaning the course used both beach sand and road.",
-     "The race started on Puri's beach sand and then moved onto the coastal road, the road that runs along the sea. Runners could choose from four distances: the full marathon of 42 km, a half marathon of 21 km, and shorter races of 10 km and 5 km.",
-     "The event was organised by the Odisha Tourism Department, the part of the state government that looks after visitors and travel. The total [[prize-purse|prize purse]], the money shared among the winners, was Rs 1 crore, which is 10 million rupees."
+     "The European Cross Country Championships were held in [[xc-belgrade|Belgrade]], Serbia, on Sunday 13 December. [[xc-cross-country|Cross country]] is running away from the track. Runners race over open ground such as grass, mud and hills, so they need strength and balance as well as speed.",
+     "Nadia Battocletti won the senior women's race. Senior means the adult race, not one for younger age groups. She was the [[xc-defending-champion|defending champion]], which means she won last time too. This was her third senior title in a row, sometimes called a hat-trick.",
+     "In the senior men's race, Yann Schrub of France beat Rodrigue Kwizera of Spain in a [[xc-sprint-finish|sprint finish]], where runners dash for the line at the very end. It was very close. The win gave Schrub his second European cross country title. If you run at school, you could try a route on grass next time."
     ]
    },
-   "think": "Would you rather run on soft sand or on a hard road? Why?",
+   "think": "A long race can be decided in the last few steps. Is it better to save energy for the end, or to run fast from the start? Why?",
    "quiz": {
-    "q": "Where did the Puri Coastal Marathon start?",
+    "q": "In which city were the European Cross Country Championships held?",
     "a": [
-     "On the beach sand",
-     "Inside a stadium",
-     "On a mountain path",
-     "In a forest"
+     "Belgrade",
+     "Paris",
+     "Madrid",
+     "Rome"
     ],
     "c": 0
    },
    "src": [
     [
-     "The Statesman, 13 Dec",
-     "https://www.thestatesman.com/bhubaneswar/puri-hosts-indias-first-road-and-sand-marathon-draws-16000-runners-1503674115.html"
+     "Watch Athletics, 14 Dec",
+     "https://www.watchathletics.com/article/13887/battocletti-and-schrub-claim-european-cross-country-titles-as-france-tops-medal-table"
     ],
     [
-     "OMMCOM News, 13 Dec",
-     "https://ommcomnews.com/odisha-news/puri-coastal-marathon-draws-16k-runners-in-indias-first-road-plus-sand-race/"
+     "European Athletics, 13 Dec",
+     "https://www.european-athletics.com/stories/battocletti-glides-to-a-hat-trick-of-senior-titles-in-belgrade"
+    ],
+    [
+     "European Athletics, 13 Dec",
+     "https://www.european-athletics.com/stories/yann-schrub-wins-second-european-cross-country-title-belgrade-2026"
     ]
    ],
    "where": {
-    "n": "Puri, Odisha",
-    "lat": 19.8,
-    "lon": 85.8
-   }
-  },
-  {
-   "id": "g-goggia-super-g",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "⛷️",
-   "date": "2026-12-13",
-   "kind": "news",
-   "x": {
-    "t": "Sofia Goggia wins a fast ski race in the USA",
-    "b": [
-     "Sofia Goggia is a skier from [[italy|Italy]]. On Sunday she won a [[super-g|super-G]] race. It was at [[beaver-creek|Beaver Creek]] in the United States.",
-     "Super-G is a fast ski race. Skiers speed down a course and pass through gates.",
-     "It was the first women's World Cup super-G of the season. Goggia has won there before. The course is called Birds of Prey."
-    ]
-   },
-   "o": {
-    "t": "Sofia Goggia wins first women's World Cup super-G of the season",
-    "b": [
-     "[[italy|Italy]]'s Sofia Goggia won the first women's [[ski-world-cup|World Cup]] [[super-g|super-G]] race of the season on Sunday 13 December. The World Cup is the top series of ski races. This race was held on the Birds of Prey course at [[beaver-creek|Beaver Creek]], in the US state of Colorado.",
-     "Super-G is a fast ski race in which skiers speed down a course, passing through gates. Goggia has won super-G at Beaver Creek before, so Sunday's win was a repeat at the same place.",
-     "Fellow Italian Marta Bassino finished second, just 0.15 seconds behind, and Austria's Ariane Rädler was third. Goggia's winning time was 1 minute 17.32 seconds. Mikaela Shiffrin tied for 10th place, which means she shared that place with another skier, in her first speed race of the season."
-    ]
-   },
-   "think": "Goggia won at Beaver Creek before, and then she did it again. What is something you got better at by practising it again and again?",
-   "quiz": {
-    "q": "Which country is Sofia Goggia from?",
-    "a": [
-     "Italy",
-     "Ecuador",
-     "China",
-     "India"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Ski Racing, 13 Dec",
-     "https://skiracing.com/stifel-birds-of-prey-super-g-goggia-hurt-2026/"
-    ],
-    [
-     "AP via Click2Houston, 13 Dec",
-     "https://www.click2houston.com/sports/2026/12/13/sofia-goggia-wins-season-opening-world-cup-super-g-at-birds-of-prey-mikaela-shiffrin-ties-for-10th/"
-    ],
-    [
-     "NBC Sports, 13 Dec",
-     "https://www.nbcsports.com/olympics/news/sofia-goggia-alpine-ski-world-cup-beaver-creek-super-g"
-    ],
-    [
-     "FIS, 15 Dec 2024",
-     "https://www.fis-ski.com/alpine-skiing/news/2024-25/i-love-to-race-in-america-goggia-lands-super-g-win-with-help-from-vonn"
-    ]
-   ],
-   "where": {
-    "n": "Beaver Creek, Colorado, USA",
-    "lat": 39.6,
-    "lon": -106.5
-   }
-  },
-  {
-   "id": "in-khelo-india-day3",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🚴",
-   "date": "2026-12-13",
-   "kind": "news",
-   "x": {
-    "t": "Maharashtra lead the medal table at the youth games in Hyderabad",
-    "b": [
-     "Young athletes from across India are at the [[khelo-india|Khelo India]] Youth Games. This year the Games are in [[hyderabad|Hyderabad]].",
-     "After three days, Maharashtra is top of the medal table. Karnataka is second, with 5 gold medals.",
-     "Telangana is the host state. It has won 2 gold medals so far. One came in a cycling race called keirin."
-    ]
-   },
-   "o": {
-    "t": "Maharashtra lead the Khelo India Youth Games after day three",
-    "b": [
-     "The 8th [[khelo-india|Khelo India]] Youth Games are under way in [[hyderabad|Hyderabad]], hosted by the state of [[telangana|Telangana]]. Khelo India means \"Play India\", and its Youth Games are a multi-sport event for young athletes from around the country.",
-     "After day three, on Sunday 13 December, Maharashtra was top of the [[medal-table|medal table]], the list that ranks teams by the medals they have won. Reports gave different medal totals for Maharashtra. Karnataka was second, with 5 gold, 8 silver and 3 bronze medals.",
-     "The hosts, Telangana, had 2 gold medals. Their second gold came in the boys' [[keirin|keirin]], a kind of track cycling race. The Games are continuing in Hyderabad, with young athletes from many states still competing for medals."
-    ]
-   },
-   "think": "If you could try any sport at a youth games, which one would you pick, and why?",
-   "quiz": {
-    "q": "In which event did Telangana win its second gold medal?",
-    "a": [
-     "Boys' keirin, a cycling race",
-     "Swimming",
-     "Hockey",
-     "Chess"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "UNI, 13 Dec",
-     "https://www.uniindia.com/sports/sports-khelo-india-telangana-medal-tally/276354"
-    ],
-    [
-     "The Hans India, 14 Dec",
-     "https://www.thehansindia.com/sports/telangana-add-gold-as-maha-dominate-day-3-1151354"
-    ],
-    [
-     "News On AIR, 13 Dec",
-     "https://newsonair.gov.in/maharashtra-retains-top-spot-at-khelo-india-youth-games/"
-    ]
-   ],
-   "where": {
-    "n": "Hyderabad, Telangana",
-    "lat": 17.4,
-    "lon": 78.5
+    "n": "Belgrade, Serbia",
+    "lat": 44.8,
+    "lon": 20.5
    }
   }
  ],
  "glossary": {
-  "batting-partnership": [
-   "partnership",
-   "words",
-   "The runs two batters make while batting together.",
-   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
-  ],
-  "cricket-century": [
-   "century",
-   "words",
-   "In cricket, 100 runs or more made by one batter.",
-   "In cricket, a score of 100 runs or more by one batter in a single innings."
-  ],
-  "robot": [
-   "Robot",
+  "sim-card": [
+   "SIM card",
    "tech",
-   "A machine that can do jobs by itself.",
-   "A machine that can carry out tasks by itself, following instructions from a computer program."
+   "A tiny card inside a phone. It tells the phone network which phone number is yours.",
+   "A small card or chip in a mobile phone that links the phone to a mobile network and to one phone number."
   ],
-  "run-chase": [
-   "chase",
+  "sim-binding": [
+   "SIM binding",
+   "tech",
+   "When an app checks that the SIM for your phone number is inside the phone.",
+   "Tying an app account to a SIM: the app checks that the SIM for the mobile number registered to the account is present in the device."
+  ],
+  "dot-india": [
+   "Department of Telecommunications",
+   "civics",
+   "The part of India's government that looks after phone networks.",
+   "The department of the Government of India that makes rules for telephone and mobile networks. It is often called the DoT."
+  ],
+  "cybercriminal": [
+   "cybercriminal",
    "words",
-   "When the team batting second tries to reach the target.",
-   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+   "A person who uses phones or computers to trick or cheat people.",
+   "A person who breaks the law using phones, computers or the internet, for example by tricking people online."
+  ],
+  "exports": [
+   "exports",
+   "words",
+   "Things a country sells to other countries.",
+   "Goods and services that a country sells to buyers in other countries."
+  ],
+  "imports": [
+   "imports",
+   "words",
+   "Things a country buys from other countries.",
+   "Goods and services that a country buys from sellers in other countries."
+  ],
+  "trade-deficit": [
+   "trade deficit",
+   "words",
+   "The gap when a country buys more from other countries than it sells to them.",
+   "The gap between imports and exports when a country buys more from abroad than it sells abroad."
+  ],
+  "services-trade": [
+   "services",
+   "words",
+   "Work that people do for others, such as teaching or fixing things. It is not a thing you can hold.",
+   "Work done for someone else rather than an object you can hold, such as writing software, banking or tourism. Goods are objects; services are work."
+  ],
+  "imd": [
+   "India Meteorological Department",
+   "civics",
+   "India's weather office. It tells people what the weather is likely to be.",
+   "The Government of India's weather office, known as the IMD. It studies the weather and gives forecasts and warnings."
+  ],
+  "fog": [
+   "fog",
+   "science",
+   "A cloud that sits near the ground. It makes it hard to see far.",
+   "A cloud that forms close to the ground, made of tiny drops of water hanging in the air. It makes it hard to see far."
+  ],
+  "cold-day": [
+   "cold day conditions",
+   "science",
+   "Days that stay much colder than usual.",
+   "A weather office term for days when the daytime stays much colder than is usual for that time of year."
+  ],
+  "ooty": [
+   "Ooty",
+   "places",
+   "A town in the hills of Tamil Nadu, a state in south India.",
+   "A hill town in the Nilgiris district of Tamil Nadu, in south India. Its full name is Udhagamandalam."
+  ],
+  "tribal-community": [
+   "tribal community",
+   "people",
+   "A group of people who have their own old ways, language and food.",
+   "A group of people who share long-held customs, a language and ways of living, often tied to a particular place."
+  ],
+  "millets": [
+   "millets",
+   "science",
+   "Small grains that people cook and eat. Ragi is one kind.",
+   "A group of small-seeded grains, such as ragi, also called finger millet, that are grown for food."
+  ],
+  "ministry-tribal-affairs": [
+   "Ministry of Tribal Affairs",
+   "civics",
+   "The part of India's government that works for tribal communities.",
+   "The ministry of the Government of India that is responsible for matters to do with the country's tribal communities."
+  ],
+  "cairo": [
+   "Cairo",
+   "places",
+   "A very big city in Egypt, a country in Africa.",
+   "The capital city of Egypt, a country in the north-east of Africa."
+  ],
+  "final": [
+   "final",
+   "words",
+   "The last match of a contest. The winner becomes the champion.",
+   "The last match of a tournament. The team or player that wins it becomes the champion."
+  ],
+  "title": [
+   "title",
+   "words",
+   "In sport, winning a title means becoming the champion.",
+   "In sport, a title is the position of champion. A team wins a title by winning a tournament or a league."
+  ],
+  "fih": [
+   "FIH",
+   "civics",
+   "The group that looks after the sport of hockey around the world.",
+   "The International Hockey Federation, the body that runs the sport of hockey around the world. FIH is the short form of its name in French."
+  ],
+  "t20": [
+   "T20",
+   "words",
+   "A short kind of cricket match. Each team bats for up to 20 overs.",
+   "A short form of cricket in which each team bats once, for up to 20 overs. The T stands for Twenty."
+  ],
+  "over": [
+   "over",
+   "words",
+   "A set of balls bowled by one bowler in cricket.",
+   "In cricket, a set of balls bowled one after another by the same bowler from one end of the pitch."
+  ],
+  "wicket": [
+   "wicket",
+   "words",
+   "When a batter is out in cricket, the team loses a wicket.",
+   "In cricket, a team loses a wicket each time one of its batters is out. The word is also used for the three wooden stumps the bowler aims at."
+  ],
+  "all-out": [
+   "all out",
+   "words",
+   "When a cricket team has no more batters left to bat.",
+   "In cricket, a team is all out when so many of its batters are out that its turn to bat is over."
+  ],
+  "semi-final": [
+   "semi-final",
+   "words",
+   "A match near the end of a contest. The winner goes to the final.",
+   "One of the matches that decide which teams or players go through to the final of a tournament."
+  ],
+  "ski-jumping": [
+   "ski jumping",
+   "words",
+   "A winter sport. People slide down a hill on skis and fly through the air.",
+   "A winter sport in which athletes slide down a steep ramp on skis, take off and try to fly as far as they can before landing."
+  ],
+  "ski-world-cup": [
+   "World Cup",
+   "words",
+   "In ski jumping, a set of contests held in different places.",
+   "In ski jumping, the World Cup is a series of contests held in different places, not one single tournament."
+  ],
+  "podium": [
+   "podium",
+   "words",
+   "The place where the first, second and third in a contest stand.",
+   "The raised stand for the athletes who finish first, second and third. Finishing on the podium means finishing in the top three."
+  ],
+  "summit": [
+   "summit",
+   "words",
+   "A meeting of government leaders.",
+   "A meeting between the leaders of two or more governments."
+  ],
+  "g20": [
+   "G20",
+   "civics",
+   "A group of big countries whose leaders meet to talk.",
+   "A group of countries with big economies, which means lots of money and business, whose leaders meet to talk."
+  ],
+  "credit-rating": [
+   "credit rating",
+   "words",
+   "A score that shows how safe it is to lend money to someone.",
+   "A score given to a country or a company that shows how likely it is to pay back money it borrows. A better score usually makes borrowing cheaper."
+  ],
+  "remittance": [
+   "remittance",
+   "words",
+   "Money that a person sends home to family in another country.",
+   "Money that a person working in one country sends to family or others in another country."
+  ],
+  "tariff": [
+   "tariff",
+   "civics",
+   "A tax on things that come in from another country.",
+   "A tax that a government puts on goods brought in from another country. It usually makes those goods cost more."
+  ],
+  "planet": [
+   "Planet",
+   "science",
+   "A big round world that goes around a star, like the Sun.",
+   "A large, round world that travels around a star. Earth is a planet, and it travels around the Sun."
+  ],
+  "spacecraft": [
+   "Spacecraft",
+   "tech",
+   "A machine built to travel in space.",
+   "A machine built to travel in space. Some carry people, and many carry only instruments."
+  ],
+  "venus": [
+   "Venus",
+   "science",
+   "A planet that goes around the Sun, like Earth does.",
+   "One of the planets that travel around the Sun. From Earth it can look like a very bright point of light in the sky."
+  ],
+  "soviet-union": [
+   "Soviet Union",
+   "places",
+   "A very large country of the past. It included Russia.",
+   "A very large country of the past that included Russia and its neighbours. It no longer exists as one country."
+  ],
+  "mercury": [
+   "Mercury",
+   "science",
+   "The planet closest to the Sun.",
+   "The planet that travels closest to the Sun."
+  ],
+  "orbiter": [
+   "Orbiter",
+   "tech",
+   "A spacecraft that goes round and round a planet.",
+   "A spacecraft that circles a planet or moon and studies it from above, without landing."
+  ],
+  "esa": [
+   "European Space Agency",
+   "science",
+   "A group of countries in Europe that work together in space.",
+   "An organisation through which European countries work together on rockets, satellites and space missions. It is known as ESA."
+  ],
+  "jaxa": [
+   "JAXA",
+   "science",
+   "Japan's space agency.",
+   "The Japan Aerospace Exploration Agency, the organisation that runs Japan's space missions."
+  ],
+  "saturn": [
+   "Saturn",
+   "science",
+   "A big planet with rings around it.",
+   "A giant planet with rings that travels around the Sun. From Earth it looks like a point of light."
+  ],
+  "jupiter": [
+   "Jupiter",
+   "science",
+   "The biggest planet that goes around the Sun.",
+   "The largest planet in our solar system, which is the Sun and everything that travels around it."
+  ],
+  "first-quarter": [
+   "First Quarter Moon",
+   "science",
+   "When the Moon looks like half a circle.",
+   "A phase of the Moon when we see about half of its face lit. It comes about a week after the new Moon."
+  ],
+  "tea": [
+   "Tea",
+   "words",
+   "A drink made from the leaves of the tea plant and hot water.",
+   "A drink made by soaking the dried leaves of the tea plant in hot water."
+  ],
+  "new-delhi": [
+   "New Delhi",
+   "places",
+   "The capital city of India.",
+   "The capital of India, where the country's government sits."
+  ],
+  "united-nations": [
+   "United Nations",
+   "civics",
+   "A group where almost all countries meet and talk.",
+   "An organisation of almost every country in the world. Its members meet to talk and to work together on shared problems."
+  ],
+  "az-cloud": [
+   "the cloud",
+   "tech",
+   "Computers in big buildings far away. People and companies use them over the internet.",
+   "Computing power and storage that people and businesses use over the internet. The machines sit in another company's data centres, not in their own offices."
+  ],
+  "az-indigo": [
+   "IndiGo",
+   "words",
+   "An airline in India. An airline is a company that flies people in planes.",
+   "An Indian airline. An airline is a company that carries passengers on planes."
+  ],
+  "az-data-centre": [
+   "data centre",
+   "tech",
+   "A big building full of computers that store and send information.",
+   "A building filled with many powerful computers, called servers, that store information and run programs for people far away."
+  ],
+  "az-outage": [
+   "outage",
+   "words",
+   "A time when something stops working.",
+   "A period when a service, such as electricity or a computer system, stops working."
+  ],
+  "az-backup": [
+   "backup system",
+   "tech",
+   "A spare system that is ready if the main one stops.",
+   "A second system kept ready to take over when the main one fails."
+  ],
+  "xc-cross-country": [
+   "cross country",
+   "words",
+   "A running race outdoors, over grass, mud and hills.",
+   "A running sport held on open ground such as grass, mud and hills, not on a track or a road."
+  ],
+  "xc-belgrade": [
+   "Belgrade",
+   "places",
+   "The capital city of Serbia, a country in Europe.",
+   "The capital city of Serbia, a country in south-east Europe."
+  ],
+  "xc-defending-champion": [
+   "defending champion",
+   "words",
+   "The person who won last time and is trying to win again.",
+   "The winner of the last contest, who is now trying to keep the title."
+  ],
+  "xc-sprint-finish": [
+   "sprint finish",
+   "words",
+   "When runners run as fast as they can at the very end of a race.",
+   "The end of a race when runners who are close together run flat out for the finish line."
   ],
   "odi-cricket": [
    "one-day international (ODI)",
@@ -460,388 +1084,400 @@
    "The number of runs the second team needs to win.",
    "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
   ],
-  "asteroid": [
-   "asteroid",
-   "science",
-   "A rocky object in space that goes around the Sun.",
-   "A rocky object, much smaller than a planet, that orbits the Sun."
-  ],
-  "inflation": [
-   "inflation",
+  "run-chase": [
+   "chase",
    "words",
-   "When prices in the shops keep going up.",
-   "A rise in prices over time, so that the same money buys less than before."
+   "When the team batting second tries to reach the target.",
+   "In cricket, the second team's attempt to reach the target set by the team that batted first."
   ],
-  "rbi": [
-   "Reserve Bank of India",
-   "civics",
-   "India's central bank. It looks after the country's money.",
-   "The Reserve Bank of India (RBI), India's central bank, which looks after the country's money and its banking system."
-  ],
-  "wholesale": [
-   "wholesale",
+  "cricket-century": [
+   "century",
    "words",
-   "Selling goods in big amounts to businesses, not to shoppers.",
-   "The sale of goods in bulk, or large amounts, between businesses, before the goods reach shoppers."
+   "In cricket, 100 runs or more made by one batter.",
+   "In cricket, a score of 100 runs or more by one batter in a single innings."
   ],
-  "puri": [
-   "Puri",
-   "places",
-   "A city by the sea in Odisha, India.",
-   "A city on the coast of Odisha, a state in eastern India."
-  ],
-  "marathon": [
-   "marathon",
+  "batting-partnership": [
+   "partnership",
    "words",
-   "A very long running race.",
-   "A long running race. A full marathon, like the one in Puri, is about 42 km."
-  ],
-  "prize-purse": [
-   "prize purse",
-   "words",
-   "All the prize money for a race.",
-   "The total amount of prize money shared among the winners of a competition."
-  ],
-  "khelo-india": [
-   "Khelo India",
-   "civics",
-   "A plan in India to get more young people playing sport. The name means \"Play India\".",
-   "A national programme in India that encourages sport. Its name means \"Play India\" in Hindi, and its Youth Games are a multi-sport event for young athletes."
-  ],
-  "hyderabad": [
-   "Hyderabad",
-   "places",
-   "A big city in the south of India.",
-   "A large city in southern India. It is the capital of the state of Telangana."
-  ],
-  "telangana": [
-   "Telangana",
-   "places",
-   "A state in the south of India.",
-   "A state in southern India. Its capital is Hyderabad."
-  ],
-  "medal-table": [
-   "medal table",
-   "words",
-   "A list showing which teams have won the most medals.",
-   "A list that ranks teams by the gold, silver and bronze medals they have won."
-  ],
-  "keirin": [
-   "keirin",
-   "words",
-   "A kind of bicycle race on a track.",
-   "A type of track cycling race. Track cycling means bicycle racing on a special track, not on roads."
-  ],
-  "g20": [
-   "G20",
-   "civics",
-   "A group of big countries whose leaders meet to talk.",
-   "A group of countries with big economies, which means lots of money and business, whose leaders meet to talk."
-  ],
-  "summit": [
-   "summit",
-   "words",
-   "A meeting of government leaders.",
-   "A meeting between the leaders of two or more governments."
-  ],
-  "vision-2035": [
-   "India-UK Vision 2035",
-   "civics",
-   "A plan for India and the UK to work together.",
-   "A shared plan for how India and the United Kingdom work together. India's government lists its main areas as growth, defence and security, technology and innovation, climate and clean energy, and education."
-  ],
-  "commonwealth": [
-   "Commonwealth",
-   "civics",
-   "A group of countries. Most were once ruled by Britain.",
-   "An association of countries, most of which were once part of the British Empire."
-  ],
-  "earthquake": [
-   "earthquake",
-   "science",
-   "A sudden shaking of the ground.",
-   "A sudden shaking of the ground."
-  ],
-  "magnitude": [
-   "magnitude",
-   "science",
-   "A number that tells how big an earthquake is.",
-   "A number that shows the size of an earthquake. A bigger number means a bigger earthquake."
-  ],
-  "gansu": [
-   "Gansu",
-   "places",
-   "A part of north-west China.",
-   "A province in north-west China. Huining county, in Baiyin city, is there."
-  ],
-  "china": [
-   "China",
-   "places",
-   "A huge country in Asia.",
-   "A large country in Asia. Its capital is Beijing."
-  ],
-  "ecuador": [
-   "Ecuador",
-   "places",
-   "A country in South America.",
-   "A country in South America. Its capital is Quito."
-  ],
-  "el-nino": [
-   "El Niño",
-   "science",
-   "A time when part of the Pacific Ocean gets warmer than usual. It changes the weather.",
-   "A natural warming of the surface of part of the Pacific Ocean that happens from time to time and changes weather in many places."
-  ],
-  "state-of-emergency": [
-   "state of emergency",
-   "civics",
-   "A special time when a government can act fast to help people.",
-   "A special period, declared by a government, in which it can act more quickly than usual to deal with a serious problem."
-  ],
-  "noaa": [
-   "NOAA",
-   "science",
-   "A United States group that studies the weather and the oceans.",
-   "The National Oceanic and Atmospheric Administration, the United States government agency that studies and forecasts weather, oceans and climate."
-  ],
-  "italy": [
-   "Italy",
-   "places",
-   "A country in Europe.",
-   "A country in southern Europe. Its capital is Rome."
-  ],
-  "super-g": [
-   "super-G",
-   "words",
-   "A fast ski race through gates.",
-   "A fast ski race in which skiers speed down a course, passing through gates."
-  ],
-  "beaver-creek": [
-   "Beaver Creek",
-   "places",
-   "A snowy place for skiing in the United States.",
-   "A ski area in the US state of Colorado, home of the Birds of Prey race course."
-  ],
-  "ski-world-cup": [
-   "World Cup (skiing)",
-   "words",
-   "A set of top ski races held during the winter season.",
-   "The top series of ski races, held at different places during each winter season."
+   "The runs two batters make while batting together.",
+   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
   ]
  },
  "deep": {
-  "in-cpi-november": {
-   "ctx": "The retail figures come from the Ministry of Statistics and Programme Implementation (MoSPI): November's 6.17% is provisional, which means it may still be revised, while October's 6.09% is final. Lemon prices rose 42.48% and ginger 36.01% compared with a year earlier, both less than in October. Wholesale figures come from the Ministry of Commerce and Industry, and wholesale inflation has eased from 12.29% in October to 11.92% in November.",
-   "ask": "When the price of an everyday food such as onions rises very fast, should governments step in to bring prices down, or should they leave farmers, traders and shoppers to adjust on their own? What could go well or badly with each choice?",
+  "in-sim-binding": {
+   "ctx": "The Department of Telecommunications said on 12 December 2026 that messaging apps must create new accounts only with SIM binding from 1 January 2027. Accounts that exist on 31 December 2026 are to be verified automatically, with notices inside the app and time to comply before any account is logged out. The web version on a computer can still be used once it is linked to the SIM-bound phone.",
+   "ask": "Is it worth making chat apps check for a SIM so that cheating is harder, even if this is less convenient for people who use more than one phone or SIM, or who worry about their privacy?",
+   "jobs": [
+    "Cybersecurity analyst",
+    "Telecom engineer",
+    "App developer"
+   ]
+  },
+  "in-november-trade": {
+   "ctx": "Official figures released on Monday 14 December put India's goods exports for November 2026 at $42.08 billion, up 11.2 per cent on a year earlier, and goods imports at $91.71 billion. The goods trade deficit was $49.63 billion. Reports said more gold, silver, oil and electronics were imported.",
+   "ask": "Is a growing trade deficit a problem that a country should try to shrink, or can buying more from abroad also show that people and businesses are able to buy and build more?",
    "jobs": [
     "Economist",
-    "Statistician",
-    "Business journalist"
+    "Export manager",
+    "Customs officer"
    ]
   },
-  "in-puri-marathon": {
-   "ctx": "The OMC Puri Coastal Marathon was organised by the Odisha Tourism Department, and this was its first edition. It was billed as India's first road-and-sand marathon, starting on Puri's beach before moving to the coastal road. Races of 42 km, 21 km, 10 km and 5 km shared a total prize purse of Rs 1 crore.",
-   "ask": "Some people think big sports events are a good way for a state to welcome visitors and show off its coast. Others think the money and effort would do more good spent on everyday sport for local people. Which matters more, and can one event do both?",
+  "in-north-india-fog": {
+   "ctx": "The India Meteorological Department forecast dense to very dense fog in parts of north India on 13 and 14 December, including Delhi, Punjab and Haryana, and warned of cold day conditions in Punjab, Haryana and Chandigarh. It also expected minimum temperatures, the lowest of the night, to fall.",
+   "ask": "When thick fog is forecast, should schools and offices change their timings for everyone, or is it better for each family to decide how and when to travel?",
    "jobs": [
-    "Event manager",
-    "Tourism officer",
-    "Sports physiotherapist"
+    "Meteorologist",
+    "Climate scientist",
+    "Science journalist"
    ]
   },
-  "in-khelo-india-day3": {
-   "ctx": "The 8th Khelo India Youth Games are hosted by Telangana in Hyderabad. After day three, Maharashtra led the medal table, though reports disagreed on its totals, and Karnataka was second with 5 gold, 8 silver and 3 bronze. The hosts had 2 gold medals, the second gold coming in boys' keirin, a track cycling event.",
-   "ask": "Medal tables rank states by how many medals their young athletes win. Some people think this pushes states to support young athletes better. Others worry it puts too much pressure on young people, and that taking part matters more than winning. Should youth games publish medal tables?",
+  "in-ooty-tribal-food-festival": {
+   "ctx": "The National Tribal Food Festival ran on 12 and 13 December 2026 at the Government Botanical Garden in Ooty. It was organised by the Ministry of Tribal Affairs with the Nilgiris District Administration and the Tribal Research Centre, Udhagamandalam. A book, 'Nilgiris Served', and the National Tribal Cuisine Repository Portal were launched there.",
+   "ask": "Are festivals and online collections the best way to keep traditional foods alive, or do recipes last only when families keep cooking them at home?",
    "jobs": [
-    "Sports coach",
-    "Sports scientist",
-    "Sports administrator"
+    "Food historian",
+    "Chef",
+    "Anthropologist"
+   ]
+  },
+  "g-hockey5s-youth-world-cup": {
+   "ctx": "The FIH Youth Hockey5s World Cup 2026 in Cairo, Egypt, was the inaugural edition of the event. India's youth men beat South Africa 8-5 and India's youth women beat Ukraine 3-2 in finals played on Saturday 12 December.",
+   "ask": "Do new, shorter forms of a sport help it grow by bringing in new players and fans, or do they take attention away from the traditional game?",
+   "jobs": [
+    "Hockey coach",
+    "Sports physiotherapist",
+    "Sports journalist"
+   ]
+  },
+  "in-u19-women-asia-cup": {
+   "ctx": "India scored 188 for 4 in 20 overs and Pakistan were all out for 89 in 19.2 overs in Dubai on Sunday 13 December, according to News On AIR and the CricTracker scorecard. News On AIR reported that the win took India into the semi-finals of the Under-19 Women's T20 Asia Cup.",
+   "ask": "Is playing in big international tournaments as a teenager the best way for young athletes to improve, or would more time to train and study away from the spotlight serve them better?",
+   "jobs": [
+    "Cricket coach",
+    "Match scorer or statistician",
+    "Sports psychologist"
+   ]
+  },
+  "g-skijump-titisee": {
+   "ctx": "Men's and women's ski jumping World Cup contests were held in Titisee-Neustadt, Germany, on Saturday 12 December. Marius Lindvik of Norway won the men's contest with 307.9 points and jumps of 139 metres and 144 metres, and Nika Prevc of Slovenia won the women's contest.",
+   "ask": "Ski jumpers are given points instead of being ranked by distance alone. Is a points system the fairest way to choose a winner, or should the longest jump simply win?",
+   "jobs": [
+    "Ski jumping coach",
+    "Sports equipment engineer",
+    "Weather forecaster for sports events"
    ]
   },
   "g-g20-miami": {
-   "ctx": "The G20 summit runs on 14 and 15 December at Trump National Doral near Miami, and leaders are discussing economic growth, AI and energy. A trade deal between the United States and Vietnam is expected to be signed at the summit. India's government says Mr Modi and Mr Burnham also discussed the Commonwealth and the UK's G20 presidency in 2027.",
-   "ask": "Leaders often agree on big long-term plans, like a vision for 2035. Some people say long-term plans help countries work steadily towards shared goals. Others say quick, concrete results that people can see now matter more. Which approach do you think helps two countries work together better, and why?",
+   "ctx": "The two-day G20 summit near Miami is due to conclude on Tuesday 15 December, when the United States is scheduled to hand the G20 presidency to the United Kingdom. On day one, Mr Modi also said GDP should be redefined as \"Growth that Delivers for People\".",
+   "ask": "When many countries meet, should each leader mainly push ideas that help their own country, or ideas that help every country, and can one idea do both?",
    "jobs": [
     "Diplomat",
-    "Trade negotiator",
-    "Clean energy engineer"
+    "Economist",
+    "Interpreter"
    ]
   },
-  "g-gansu-earthquake": {
-   "ctx": "The earthquake struck about 10 km below the ground at 5:13 am local time, which was 2:43 am in India. Chinese officials measured it at magnitude 5.8 and the US Geological Survey at 5.4, so reports give both figures. China started a Level II national response, its second-highest, and President Xi Jinping ordered an all-out search and rescue while at the G20 summit in Miami.",
-   "ask": "After a winter earthquake, helpers must search for trapped people and also keep thousands of families warm. In the first hours, when helpers and supplies are limited, should most of them go to searching, or to shelter and warmth for everyone? What are the reasons on each side?",
+  "g-venera-7-venus": {
+   "ctx": "Venera 7 was a Soviet spacecraft, launched on 17 August 1970. Its parachute failed on the way down to Venus, but it still sent signals for 53 minutes in total. Its measurements showed a surface temperature of about 475 degrees Celsius.",
+   "ask": "Venera 7's parachute failed and its last signals were very weak, yet it is remembered as a first. Should a mission be judged by whether everything went to plan, or by what was learned?",
    "jobs": [
-    "Search and rescue worker",
-    "Seismologist",
-    "Rescue dog handler"
+    "Planetary scientist",
+    "Spacecraft engineer",
+    "Radio astronomer"
    ]
   },
-  "g-ecuador-el-nino": {
-   "ctx": "NOAA's update of 10 December said the central Pacific was about 2.3°C warmer than average. The World Meteorological Organization calls this the strongest El Niño since 1950, while NOAA puts the chance that it becomes the record by its own measure at about 1 in 4. Ecuador's government plans to pay for repairs with about US$980 million in loans.",
-   "ask": "Ending the school year early in an emergency gives families and officials time to deal with the damage, but children miss weeks of lessons. Is it better to close schools early, or to keep classes going wherever it is safe?",
+  "g-bepicolombo-sunshield": {
+   "ctx": "BepiColombo is a joint mission of the European Space Agency and the Japan Aerospace Exploration Agency (JAXA). It launched in October 2018, entered orbit around Mercury on 21 November 2026, and its two orbiters separated on 9 December 2026. Science work is due to begin in April 2027.",
+   "ask": "BepiColombo travelled for eight years before its science work could begin. Is it better to spend many years on one big space mission, or to fly several smaller and quicker ones?",
    "jobs": [
-    "Climate scientist",
-    "Civil engineer",
-    "Oceanographer"
+    "Spacecraft operations engineer",
+    "Planetary scientist",
+    "Thermal engineer"
    ]
   },
-  "g-goggia-super-g": {
-   "ctx": "The race was the season-opening women's World Cup super-G, held on the Birds of Prey course at Beaver Creek, Colorado, on Sunday 13 December. Goggia has now won super-G at Beaver Creek more than once. Marta Bassino of Italy was second and Ariane Rädler of Austria third, while Mikaela Shiffrin tied for 10th.",
-   "ask": "Is the best skier the one who wins a single big race, or the one who does well in race after race all season? Which matters more, and why?",
+  "g-planets-this-week": {
+   "ctx": "Sky guides for mid December 2026 say Saturn is in the evening sky toward the south, Jupiter rises in the east late in the evening, and Venus is bright in the eastern sky before sunrise. The Moon reaches First Quarter on 17 December and is near Saturn that evening.",
+   "ask": "Some people learn the sky by going out and watching it, and others learn from books and apps. Which teaches you more: looking for yourself, or being told what is there?",
    "jobs": [
-    "Ski coach",
+    "Astronomer",
+    "Planetarium educator",
+    "Science writer"
+   ]
+  },
+  "g-tea-day": {
+   "ctx": "International Tea Day on 15 December was created at the World Social Forum in 2004 and first celebrated in New Delhi in 2005. It draws attention to the effect of the tea trade on workers and growers. Separately, the United Nations General Assembly proclaimed 21 May as International Tea Day.",
+   "ask": "There are now two International Tea Days: one begun in tea-producing countries and one proclaimed by the United Nations. Is it better to have one shared date for everyone, or should each group keep the day it chose?",
+   "jobs": [
+    "Tea taster",
+    "Agricultural scientist",
+    "Fair trade officer"
+   ]
+  },
+  "g-azure-outage": {
+   "ctx": "IndiGo's reservation and check-in systems were disrupted by an outage at Microsoft Azure, a cloud platform that lets businesses and governments rent computing over the internet. India's Civil Aviation Ministry gave the figures: 287 of 2,253 scheduled flights cancelled and 51,264 passengers affected. Microsoft's investigation into the exact cause is still going on.",
+   "ask": "Should important services such as airlines rent computing from big cloud companies, or run more of their own computers as a backup, even if that costs more?",
+   "jobs": [
+    "Cloud engineer",
+    "Airline operations controller",
+    "Software reliability engineer"
+   ]
+  },
+  "g-euro-cross-belgrade": {
+   "ctx": "The European Cross Country Championships took place in Belgrade, Serbia, on Sunday 13 December 2026. Nadia Battocletti defended her senior women's title for a third win in a row. Yann Schrub won the senior men's title for the second time after a sprint finish against Rodrigue Kwizera.",
+   "ask": "Is cross country, with its changing ground and weather, a better test of a runner than a race on a flat track, or just a different one?",
+   "jobs": [
+    "Athletics coach",
     "Sports physiotherapist",
-    "Sports photographer"
+    "Sports journalist"
    ]
   }
  },
  "keys": {
-  "in-cpi-november": {
+  "in-sim-binding": {
    "type": "number",
-   "v": "6.17%",
-   "l": "Rise in India's shop prices in November, compared with a year ago"
+   "v": "1 January 2027",
+   "l": "New chat app accounts in India need SIM binding from this date"
   },
-  "in-puri-marathon": {
+  "in-november-trade": {
    "type": "number",
-   "v": "16,000",
-   "l": "Runners, nearly, in the first Puri Coastal Marathon"
+   "v": "$49.63 billion",
+   "l": "India's goods trade deficit in November 2026"
   },
-  "in-khelo-india-day3": {
+  "in-ooty-tribal-food-festival": {
    "type": "number",
-   "v": "8th",
-   "l": "Khelo India Youth Games, hosted by Telangana in Hyderabad"
+   "v": "2",
+   "l": "Days the festival ran in Ooty, 12 and 13 December"
+  },
+  "g-hockey5s-youth-world-cup": {
+   "type": "number",
+   "v": "2",
+   "l": "World Cup finals India's youth teams won on 12 December"
+  },
+  "in-u19-women-asia-cup": {
+   "type": "number",
+   "v": "99",
+   "l": "Runs by which India beat Pakistan"
+  },
+  "g-skijump-titisee": {
+   "type": "number",
+   "v": "144 m",
+   "l": "Marius Lindvik's longer jump on Saturday"
   },
   "g-g20-miami": {
    "type": "number",
-   "v": "2027",
-   "l": "Year the UK will hold the G20 presidency"
+   "v": "3",
+   "l": "Ideas Mr Modi proposed: DEEP, FAIR and FAST"
   },
-  "g-gansu-earthquake": {
+  "g-venera-7-venus": {
    "type": "number",
-   "v": "1,568",
-   "l": "Firefighters and rescue workers at work by 2 pm, China's emergency ministry said"
+   "v": "53",
+   "l": "Minutes of signal Venera 7 sent to Earth in total"
   },
-  "g-ecuador-el-nino": {
+  "g-bepicolombo-sunshield": {
    "type": "number",
-   "v": "90",
-   "l": "Days of Ecuador's national state of emergency"
+   "v": "8",
+   "l": "Years BepiColombo travelled before it reached Mercury"
   },
-  "g-goggia-super-g": {
+  "g-planets-this-week": {
    "type": "number",
-   "v": "0.15",
-   "l": "Seconds between Goggia and second-placed Marta Bassino"
+   "v": "17",
+   "l": "The date in December when the Moon is near Saturn in the evening"
+  },
+  "g-tea-day": {
+   "type": "number",
+   "v": "2005",
+   "l": "Year the first International Tea Day was held, in New Delhi"
+  },
+  "g-azure-outage": {
+   "type": "number",
+   "v": "287",
+   "l": "IndiGo flights cancelled on Monday 14 December"
+  },
+  "g-euro-cross-belgrade": {
+   "type": "number",
+   "v": "3",
+   "l": "Senior titles in a row for Nadia Battocletti"
   }
  },
  "xkeys": {
-  "in-cpi-november": {
+  "in-sim-binding": {
    "type": "check",
-   "q": "Did onions cost more or less than a year ago?",
+   "q": "What must the app check is inside the phone?",
    "a": [
-    "More",
-    "Less"
+    "The SIM",
+    "A photo"
    ],
    "c": 0,
-   "right": "Right! Onions cost more than twice as much as a year ago.",
-   "wrong": "Not quite. Onions cost more than twice as much as a year ago. Tomatoes got cheaper."
+   "right": "Right! The app must check that the SIM for the number is in the phone.",
+   "wrong": "Not quite. The app must check that the SIM for the number is in the phone."
   },
-  "in-puri-marathon": {
+  "in-november-trade": {
    "type": "check",
-   "q": "Where did the Puri race start?",
+   "q": "What do we call things a country sells abroad?",
    "a": [
-    "On beach sand",
-    "On a mountain"
+    "Imports",
+    "Exports"
    ],
-   "c": 0,
-   "right": "Right! It started on the beach sand, then moved onto the road.",
-   "wrong": "Not quite. It started on the beach sand, then moved onto the road."
+   "c": 1,
+   "right": "Right! Things a country sells abroad are called exports.",
+   "wrong": "Not quite. Things a country sells abroad are called exports."
   },
-  "in-khelo-india-day3": {
+  "in-north-india-fog": {
    "type": "check",
-   "q": "Which state was top of the medal table after day three?",
+   "q": "What is fog?",
    "a": [
-    "Maharashtra",
-    "Karnataka"
+    "A cloud near the ground",
+    "Smoke from a fire"
    ],
    "c": 0,
-   "right": "Right! Maharashtra was top. Karnataka was second.",
-   "wrong": "Not quite. Maharashtra was top. Karnataka was second."
+   "right": "Right! Fog is a cloud that sits near the ground.",
+   "wrong": "Not quite. Fog is a cloud that sits near the ground."
+  },
+  "in-ooty-tribal-food-festival": {
+   "type": "check",
+   "q": "What are millets?",
+   "a": [
+    "A kind of fish",
+    "Small grains"
+   ],
+   "c": 1,
+   "right": "Right! Millets are small grains that people cook and eat.",
+   "wrong": "Not quite. Millets are small grains that people cook and eat."
+  },
+  "g-hockey5s-youth-world-cup": {
+   "type": "check",
+   "q": "Where were the hockey finals played?",
+   "a": [
+    "Cairo, Egypt",
+    "Dubai"
+   ],
+   "c": 0,
+   "right": "Right! The finals were played in Cairo, Egypt.",
+   "wrong": "Not quite. The finals were played in Cairo, Egypt."
+  },
+  "in-u19-women-asia-cup": {
+   "type": "check",
+   "q": "Which team batted first?",
+   "a": [
+    "Pakistan",
+    "India"
+   ],
+   "c": 1,
+   "right": "Right! India batted first and scored 188 runs.",
+   "wrong": "Not quite. India batted first and scored 188 runs."
+  },
+  "g-skijump-titisee": {
+   "type": "check",
+   "q": "Who won the women's contest?",
+   "a": [
+    "Nika Prevc",
+    "Marius Lindvik"
+   ],
+   "c": 0,
+   "right": "Right! Nika Prevc of Slovenia won the women's contest.",
+   "wrong": "Not quite. Nika Prevc of Slovenia won the women's contest."
   },
   "g-g20-miami": {
    "type": "check",
-   "q": "Who did Prime Minister Modi meet at the G20?",
+   "q": "How many ideas did Mr Modi share?",
    "a": [
-    "The UK's Prime Minister",
-    "A famous footballer"
+    "Three",
+    "Ten"
    ],
    "c": 0,
-   "right": "Right! He met Andy Burnham, the UK's Prime Minister.",
-   "wrong": "Not quite. He met Andy Burnham, the UK's Prime Minister."
+   "right": "Right! He shared three ideas called DEEP, FAIR and FAST.",
+   "wrong": "Not quite. He shared three ideas called DEEP, FAIR and FAST."
   },
-  "g-gansu-earthquake": {
+  "g-venera-7-venus": {
    "type": "check",
-   "q": "Which animals helped the rescuers?",
+   "q": "What did Venera 7 find out about Venus?",
    "a": [
-    "Dogs",
-    "Horses"
+    "It is very hot",
+    "It is very cold"
    ],
    "c": 0,
-   "right": "Right! 33 rescue dogs were at work with the rescuers.",
-   "wrong": "Not quite. 33 rescue dogs were at work with the rescuers."
+   "right": "Right! Venera 7 found that Venus is very, very hot.",
+   "wrong": "Not quite. Venera 7 found that Venus is very, very hot."
   },
-  "g-ecuador-el-nino": {
+  "g-bepicolombo-sunshield": {
    "type": "check",
-   "q": "What is El Niño?",
+   "q": "Which planet is closest to the Sun?",
    "a": [
-    "Part of the Pacific Ocean getting warmer",
-    "A new kind of rain cloud"
+    "Earth",
+    "Mercury"
    ],
-   "c": 0,
-   "right": "Right! El Niño is when part of the Pacific Ocean gets warmer than usual.",
-   "wrong": "Not quite. El Niño is when part of the Pacific Ocean gets warmer than usual."
+   "c": 1,
+   "right": "Right! Mercury is the planet closest to the Sun.",
+   "wrong": "Not quite. Mercury is the planet closest to the Sun."
   },
-  "g-goggia-super-g": {
+  "g-planets-this-week": {
    "type": "check",
-   "q": "What do skiers pass through in a super-G race?",
+   "q": "When can you look for bright Venus this week?",
    "a": [
-    "Gates",
-    "Tunnels"
+    "Before sunrise",
+    "At lunchtime"
    ],
    "c": 0,
-   "right": "Right! In super-G, skiers speed down a course and pass through gates.",
-   "wrong": "Not quite. In super-G, skiers speed down a course and pass through gates."
+   "right": "Right! Venus shines in the eastern sky before sunrise.",
+   "wrong": "Not quite. Venus shines in the eastern sky before sunrise."
+  },
+  "g-tea-day": {
+   "type": "check",
+   "q": "On which date is the United Nations tea day?",
+   "a": [
+    "21 May",
+    "15 December"
+   ],
+   "c": 0,
+   "right": "Right! The United Nations tea day is on 21 May.",
+   "wrong": "Not quite. The United Nations tea day is on 21 May."
+  },
+  "g-azure-outage": {
+   "type": "check",
+   "q": "What did many passengers get after their flight was cancelled?",
+   "a": [
+    "A seat on another flight",
+    "A new computer"
+   ],
+   "c": 0,
+   "right": "Right! Many passengers got seats on other flights, and others got their money back.",
+   "wrong": "Not quite. Many passengers got seats on other flights, and others got their money back."
+  },
+  "g-euro-cross-belgrade": {
+   "type": "check",
+   "q": "Where do cross country runners race?",
+   "a": [
+    "On a track",
+    "Over grass, mud and hills"
+   ],
+   "c": 1,
+   "right": "Right! Cross country runners race over grass, mud and hills.",
+   "wrong": "Not quite. Cross country runners race over grass, mud and hills, not on a track."
   }
  },
  "today": {
   "days": [
    {
-    "name": "National Energy Conservation Day",
-    "what": "India marks National Energy Conservation Day every year on 14 December. It is organised by the Bureau of Energy Efficiency, under the Ministry of Power. The day highlights India's work on using energy efficiently.",
+    "name": "International Tea Day",
+    "what": "Tea-growing countries, including India, mark International Tea Day on 15 December. It was first celebrated in New Delhi in 2005. The day draws attention to tea workers and growers. The United Nations marks its own International Tea Day on 21 May."
+   },
+   {
+    "name": "Remembering Sardar Vallabhbhai Patel",
+    "what": "India remembers Sardar Vallabhbhai Patel, who died on 15 December 1950. He was India's first deputy prime minister and is known as the Iron Man of India.",
     "where": [
      "IN"
     ]
-   },
-   {
-    "name": "Monkey Day",
-    "what": "Monkey Day is marked on 14 December. It is a fun day about monkeys and other primates, the animal group that monkeys belong to."
    }
   ],
   "born": [
    {
-    "name": "Tycho Brahe",
-    "year": 1546,
-    "what": "A Danish astronomer. He measured the positions of stars very accurately, before telescopes were used."
+    "name": "Gustave Eiffel",
+    "year": 1832,
+    "what": "A French engineer, born in Dijon. He designed and oversaw the building of the Eiffel Tower in Paris. He also designed the metal frame inside the Statue of Liberty."
    },
    {
-    "name": "B. K. S. Iyengar",
-    "year": 1918,
-    "what": "An Indian yoga teacher, born in Karnataka. He helped introduce yoga to the Western world.",
-    "where": [
-     "IN"
-    ]
-   },
-   {
-    "name": "Raj Kapoor",
-    "year": 1924,
-    "what": "An Indian actor, director and producer. His films include Awaara.",
+    "name": "Bhaichung Bhutia",
+    "year": 1976,
+    "what": "An Indian footballer from Sikkim and a former captain of India. In 1999 he signed for the English club Bury.",
     "where": [
      "IN"
     ]
@@ -850,61 +1486,57 @@
  },
  "learn": {
   "subject": "Science",
-  "cat": "planet",
-  "link": "Roald Amundsen's team reached the South Pole on 14 December 1911",
+  "cat": "space",
+  "link": "Venera 7 landed on Venus on 15 December 1970",
   "x": {
-   "t": "Why is the South Pole so cold?",
+   "t": "Why is Venus so hot?",
    "b": [
-    "The South Pole is at the bottom of the world. It is far below freezing all year.",
-    "The South Pole sits on land covered by very thick ice. The top of the ice is high above the sea. High places are colder than low places.",
-    "The Sun rises only once a year at the South Pole. It sets only once a year too. So it is dark for about half the year. Scientists and helpers live and work at a station."
+    "Mercury is the closest planet to the Sun. Venus is the second planet. Yet Venus is the hottest planet of all.",
+    "Why? Venus is wrapped in thick air. The air is full of a gas called carbon dioxide. This gas traps heat, like a thick blanket.",
+    "The heat cannot get away easily, so Venus stays very hot. It is hot enough to melt a metal called lead. Thick clouds cover Venus too."
    ],
-   "remember": "The South Pole sits high up on very thick ice. High places are colder.",
-   "q": "What does the South Pole sit on?",
+   "remember": "Venus is the hottest planet because its thick air traps heat.",
+   "q": "Why is Venus so hot?",
    "a": [
-    "Warm sea water",
-    "Land covered by very thick ice",
-    "A sandy beach"
+    "It is the closest planet to the Sun",
+    "Its thick air traps heat",
+    "It has no air at all"
    ],
    "c": 1
   },
   "o": {
-   "t": "Why is the South Pole so cold, and who works there?",
+   "t": "Why is Venus hotter than Mercury?",
    "b": [
-    "The South Pole is in Antarctica, at the bottom of the world. It is far below freezing all year. One big reason is height. The pole sits on land covered by a very thick ice sheet, which is a huge layer of ice lying over the land. The surface there is about 2,835 metres above sea level, and air is colder the higher you go. The North Pole is different: it is sea ice, which is frozen sea water, floating on an ocean.",
-    "The Sun behaves in an unusual way there. The South Pole has only one sunrise and one sunset every year, so it is dark for about half the year.",
-    "Scientists and support staff, the people who keep everything running, live and work at the Amundsen-Scott South Pole Station. It has been open since 1956. The ice under the station is not still: it slides about 10 metres a year."
+    "Mercury is the innermost planet, the one closest to the Sun, and Venus is the second. You might expect Mercury to be the hottest. In fact Venus is the hottest planet in our solar system, with a surface hot enough to melt the metal lead.",
+    "The reason is its atmosphere, the layer of gases around a planet. Venus has a very thick atmosphere made mostly of carbon dioxide, a gas that holds in heat. Gases like this are called greenhouse gases, because they trap heat like the glass of a greenhouse. This trapping is called the greenhouse effect. Dense clouds cover the planet as well.",
+    "The Soviet Union sent a series of probes, which are spacecraft with no people on board, and those that reached the surface worked only briefly. Earth has a greenhouse effect too. NASA says it keeps our planet warm enough to support life."
    ],
-   "remember": "The South Pole sits on a very thick ice sheet, about 2,835 metres above sea level, and higher places are colder. The North Pole is sea ice floating on an ocean.",
-   "q": "About how far does the ice under the South Pole station slide each year?",
+   "remember": "Venus is the hottest planet because its thick atmosphere, mostly carbon dioxide, traps heat. This is called the greenhouse effect.",
+   "q": "Which gas makes up most of the atmosphere of Venus?",
    "a": [
-    "About 10 metres",
-    "About 10 kilometres",
-    "It does not move at all"
+    "Oxygen",
+    "Helium",
+    "Carbon dioxide"
    ],
-   "c": 0
+   "c": 2
   }
  },
  "hiddenWords": [
   {
-   "k": "asteroid",
-   "o": "Asteroid comes from Greek words that mean star-like. The word dates from 1802."
+   "k": "planet",
+   "o": "Planet comes from the Greek phrase asteres planetai, which means wandering stars. It goes back to a Greek word that means to wander."
   },
   {
-   "k": "robot",
-   "o": "Robot comes from the Czech word robota, which means forced labour. The word was made famous in the early 1920s by R.U.R., a play by Karel Čapek."
-  },
-  {
-   "k": "marathon",
-   "o": "Marathon is named after the town of Marathon in Greece, the site of a famous battle long ago. The word was first used for a long running race in 1896."
+   "k": "summit",
+   "o": "Summit comes from the Latin word summus, which means highest. It has also meant a meeting of leaders since 1950, from a phrase used by Winston Churchill."
   }
  ],
  "backThen": {
-  "y": 1962,
-  "t": "Mariner 2 flies past Venus",
-  "o": "On 14 December 1962, a spacecraft called Mariner 2 flew past the planet Venus. NASA, the United States space agency, had launched it from Cape Canaveral on 27 August 1962. At its closest, Mariner 2 passed about 35,000 kilometres from Venus. It found that Venus is extremely hot. Mariner 2 stayed in contact with Earth until 3 January 1963. It was the first spacecraft to successfully study another planet up close.",
-  "x": "On this day in 1962, a spacecraft called Mariner 2 flew past the planet Venus. NASA had launched it in August 1962. It passed about 35,000 kilometres from Venus. It found that Venus is extremely hot. No spacecraft had successfully studied another planet up close before.",
-  "why": "Mariner 2 was the first spacecraft from Earth to successfully study another planet up close. Every later mission to another planet follows from it."
+  "y": 1965,
+  "t": "Two spacecraft meet in space for the first time",
+  "o": "On 15 December 1965, two NASA spacecraft met in space for the first time. This is called a rendezvous, which means meeting up in orbit and flying close together. Gemini VII, with Frank Borman and James Lovell on board, had launched on 4 December. Gemini VI-A, with Walter Schirra and Thomas Stafford, launched on 15 December and caught up with Gemini VII within about six hours. The two flew together for about five hours. A NASA photo from that day shows them about 43 feet apart. They did not dock. They flew side by side.",
+  "x": "On this day in 1965, two spacecraft met in space for the first time. Each one carried two astronauts. Gemini VI-A launched that day and caught up with Gemini VII. They flew side by side for about five hours. They did not join together. Meeting up in space is called a rendezvous.",
+  "why": "Meeting up in orbit was a skill NASA needed for the Moon landings, where two spacecraft had to find each other around the Moon."
  },
  "puzzles": {
   "week": "2026-12-14",
@@ -1377,7 +2009,8 @@
    {
     "d": "2026-12-15",
     "h": "How does a run chase work?",
-    "lock": "Tuesday: how does a run chase work? What a target is, and how the batting side plans to reach it."
+    "o": "In a one-day international, or ODI, each side bats once for up to 50 overs. The side that bats second must score more runs than the first side to win. The number it needs is called the target, and trying to reach it is called a run chase. On Sunday India were all out for 340, so Sri Lanka needed 341. The run rate is the average number of runs a side scores in each over. The required run rate is the number of runs still needed, divided by the number of overs left. A chase can fail in two ways: the side can be all out, which means it has lost 10 wickets, or its overs can run out. If both sides have batted and the scores are equal, the result is a tie. When the side batting last wins, the result is given as the number of wickets it still had left. Sri Lanka had lost only four of their ten wickets, so they won by six wickets. When the side that batted first wins, the result is given in runs. Sri Lanka lead the series 1-0, and the second ODI is on Wednesday 16 December in Bengaluru.",
+    "x": "In cricket, the side batting second must score more runs to win. The number of runs it needs is called the target. Trying to reach it is called a chase. On Sunday India made 340. So Sri Lanka needed 341. A chase can fail in two ways. The side can lose all its wickets. Or its overs can run out. If the scores are equal, it is a tie. The next match is on Wednesday in Bengaluru."
    },
    {
     "d": "2026-12-16",

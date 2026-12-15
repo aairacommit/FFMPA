@@ -1,978 +1,558 @@
 {
  "schema": 1,
  "date": "2026-12-15",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-azure-outage",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "☁️",
-   "date": "2026-12-14",
-   "kind": "news",
-   "x": {
-    "t": "A cloud computer fault cancels 287 flights",
-    "b": [
-     "On Monday 14 December, an airline in India had a computer problem. The airline is called [[az-indigo|IndiGo]].",
-     "IndiGo uses [[az-cloud|the cloud]]. That means it rents computers from another company over the internet. Those computers had a fault. So 287 flights were cancelled.",
-     "Workers switched on a [[az-backup|backup system]]. Later the main systems were fixed. Many passengers got seats on other flights. Others got their money back."
-    ]
-   },
-   "o": {
-    "t": "Cloud outage cancels 287 IndiGo flights before systems are fixed",
-    "b": [
-     "A fault in [[az-cloud|the cloud]] disrupted the Indian airline [[az-indigo|IndiGo]] in the early hours of Monday 14 December. The cloud means computing that businesses rent over the internet from another company's [[az-data-centre|data centres]], instead of running only their own computers. IndiGo's reservation and check-in systems were hit by an [[az-outage|outage]] at Microsoft Azure, a cloud service.",
-     "Of 2,253 IndiGo flights scheduled that day, 287 were cancelled, India's Civil Aviation Ministry said. That affected 51,264 passengers. IndiGo switched on a [[az-backup|backup]] check-in system by 12.30 am, and its main systems were working again by 6.30 am. The ministry said 31,134 passengers were rebooked on other flights and 3,497 chose refunds.",
-     "IndiGo said its systems are restored. The ministry said on Monday that flights were expected to return to normal by late evening. Deccan Herald reported that Microsoft found failures in software behind Azure's storage service and is still investigating the cause."
-    ]
-   },
-   "think": "Many things we use every day depend on computers that are far away. Why is it useful to have a backup plan when something we rely on stops working?",
-   "quiz": {
-    "q": "How many IndiGo flights were cancelled on Monday 14 December?",
-    "a": [
-     "27",
-     "287",
-     "2,870",
-     "28,700"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Business Standard, 14 Dec",
-     "https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html"
-    ],
-    [
-     "Deccan Herald, 14 Dec",
-     "https://www.deccanherald.com/india/51000-passengers-hit-by-indigo-cancellations-operations-may-normalise-by-late-evening-says-ministry-4253473"
-    ],
-    [
-     "Deccan Herald explainer, 14 Dec",
-     "https://www.deccanherald.com/technology/explained-what-is-microsoft-azure-and-what-caused-indigos-flight-disruption-4253362"
-    ]
-   ],
-   "where": {
-    "n": "India",
-    "lat": 20.6,
-    "lon": 79.0
-   }
-  },
-  {
-   "id": "in-sim-binding",
+   "id": "in-buxa-tigress",
    "scope": "IN",
-   "cat": "tech",
-   "emoji": "📱",
-   "date": "2026-12-12",
-   "kind": "news",
-   "x": {
-    "t": "New chat app accounts in India will need a SIM check",
-    "b": [
-     "Do grown-ups at home use a chat app? India has a rule for these apps. It starts on 1 January 2027.",
-     "A [[sim-card|SIM]] is the card in a phone that goes with its number. For a new account, the app must check that the SIM is in the phone.",
-     "The rule is meant to stop [[cybercriminal|tricksters]] misusing phone numbers. People with older accounts will get time and help."
-    ]
-   },
-   "o": {
-    "t": "India: new chat app accounts must be tied to a SIM from 1 January",
-    "b": [
-     "From 1 January 2027, messaging apps in India, including WhatsApp and Telegram, must create new accounts only with [[sim-binding|SIM binding]]. The [[dot-india|Department of Telecommunications]] (DoT), India's government office for phone networks, said this on Saturday 12 December.",
-     "A [[sim-card|SIM]] is the card inside a phone that goes with its mobile number. SIM binding means the app checks that the SIM for the account's number is in the device. The reason given is that [[cybercriminal|cybercriminals]] set up an account with a SIM and then keep using the number without it. The rule is meant to stop mobile numbers being misused.",
-     "Accounts that already exist on 31 December 2026 are to be checked automatically. If a check cannot be done, people may get notices inside the app. An app may log an account out only after people have had enough time. They can get back in by following the steps."
-    ]
-   },
-   "think": "Which apps do the grown-ups in your family use to send messages? How can you tell that a message really comes from the person it says it is from?",
-   "quiz": {
-    "q": "From which date must new chat app accounts in India be made with SIM binding?",
-    "a": [
-     "1 January 2026",
-     "1 June 2027",
-     "1 January 2027",
-     "1 January 2030"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "PTI via The Hans India, 12 Dec",
-     "https://www.thehansindia.com/news/cities/new-delhi/dot-mandates-sim-binding-for-new-messaging-app-accounts-from-jan-1existing-users-get-phased-rollout-1150883"
-    ],
-    [
-     "Inc42, 12 Dec",
-     "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
-    ],
-    [
-     "FoneArena, 12 Dec",
-     "https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html"
-    ]
-   ],
-   "where": {
-    "n": "India",
-    "lat": 20.6,
-    "lon": 79.0
-   }
-  },
-  {
-   "id": "g-g20-miami",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🌐",
+   "cat": "nature",
+   "emoji": "🐅",
    "date": "2026-12-14",
    "kind": "news",
    "x": {
-    "t": "PM Modi shares three ideas at the G20 meeting",
+    "t": "Tigress Dooars Rani is back in Buxa forest",
     "b": [
-     "Leaders of many countries are meeting near Miami, in the United States. The meeting is a [[g20|G20]] [[summit|summit]].",
-     "Prime Minister Narendra Modi spoke there on Monday 14 December. He shared three ideas called DEEP, FAIR and FAST.",
-     "FAST is about sending money to family in another country. He wants that to be faster, cheaper and safer. The leaders are due to meet again on Tuesday 15 December."
+     "A tigress called Dooars Rani is back in [[bx-buxa|Buxa Tiger Reserve]]. It is a forest in West Bengal. She is three years old.",
+     "She first came in October. Then she walked far away, even into Bhutan. Now she is finding her own food in Buxa.",
+     "For a long time, tigers did not stay in Buxa. Experts are checking how her move was handled. The state plans to bring another tiger."
     ]
    },
    "o": {
-    "t": "Modi proposes DEEP, FAIR and FAST on day one of G20 summit",
+    "t": "Tigress is back in Buxa after long trips to Assam and Bhutan",
     "b": [
-     "Prime Minister Narendra Modi spoke at the [[g20|G20]] [[summit|summit]] near Miami, in the United States, on Monday 14 December. He proposed three ideas called DEEP, FAIR and FAST.",
-     "DEEP is about countries sharing what worked when they reduced rules. FAIR aims to make [[credit-rating|credit ratings]] clearer. These are scores that show how likely a country is to repay loans. FAST aims to make [[remittance|remittances]], money sent home from abroad, faster, cheaper and safer.",
-     "Reuters reported that China's President Xi Jinping said that when trade between countries is uneven, the answer is to work together more, not to add new limits. US President Donald Trump has supported [[tariff|tariffs]], which are taxes on goods from other countries. Day two is Tuesday 15 December, when the leaders are due to meet again. Reuters also reported that Mr Xi and Mr Trump are due to meet that day."
+     "A three-year-old tigress called Dooars Rani is back in the [[bx-core-area|core area]], or inner part, of [[bx-buxa|Buxa Tiger Reserve]] in West Bengal. Forest Minister Manoj Kumar Oraon said on Monday 14 December that she is healthy and strong. Officials have found signs that she is hunting for herself.",
+     "She came from Bihar and was released on 2 October. This is a [[bx-reintroduction|reintroduction]]: bringing an animal back to a place it was lost from. She walked more than 100 kilometres, into Assam, and was brought back in November. She then left her enclosure, entered Bhutan and returned. India's tiger authority is looking into health problems she had, and wants better enclosures before more releases.",
+     "To prepare the forest, more than 800 [[bx-chital|chital]], or spotted deer, have been released as [[bx-prey|prey]], the animals tigers hunt. The state plans to bring another tiger within about two months."
     ]
    },
-   "think": "At a summit, leaders bring their own ideas and do not always agree. When you and your friends want different things, what helps you keep talking and find a plan?",
+   "think": "If you were getting a forest ready for a tiger, what would you check first, and why?",
    "quiz": {
-    "q": "What does Mr Modi's FAST idea aim to make faster, cheaper and safer?",
+    "q": "What does West Bengal plan to bring to Buxa next?",
     "a": [
-     "Trains between cities",
-     "Money sent home from another country",
-     "Aeroplane journeys",
-     "School exams"
+     "A herd of camels",
+     "Another tiger",
+     "A group of lions",
+     "A pair of penguins"
     ],
     "c": 1
    },
    "src": [
     [
-     "India TV News, 15 Dec",
-     "https://www.indiatvnews.com/news/world/pm-modi-speaks-at-g20-summit-says-most-challenging-decade-for-humanity-since-world-war-pitches-three-initiatives-for-global-south-latest-updates-2026-12-15-1061868"
+     "The Statesman, 14 Dec",
+     "https://www.thestatesman.com/cities/kolkata/dooars-rani-in-buxa-core-area-says-minister-another-tiger-planned-within-months-1503674501.html"
     ],
     [
-     "DD News (ANI), 14 Dec",
-     "https://ddnews.gov.in/en/pm-modi-proposes-deep-fair-fast-initiatives-at-g20-calls-for-growth-that-delivers-for-people/"
+     "UNI via Goa Chronicle, 15 Dec",
+     "https://goachronicle.com/west-bengal-minister-says-dooars-rani-is-in-buxa-another-tiger-planned-within-months/"
     ],
     [
-     "DD News (Reuters), 14 Dec",
-     "https://ddnews.gov.in/en/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit/"
+     "PIB, 2 Oct",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318110"
+    ],
+    [
+     "WWF, tiger page",
+     "https://www.worldwildlife.org/species/tiger"
     ]
    ],
    "where": {
-    "n": "Miami, United States",
-    "lat": 25.8,
-    "lon": -80.2
-   },
-   "olderOnly": true,
-   "sensitive": "politics"
+    "n": "Buxa Tiger Reserve, West Bengal",
+    "lat": 26.7,
+    "lon": 89.7
+   }
   },
   {
-   "id": "in-november-trade",
+   "id": "g-south-korea-ai-for-all",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🤖",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "South Korea opens free AI helpers to the public",
+    "b": [
+     "South Korea opened three free [[sk-ai|AI]] helpers on Tuesday 15 December. AI means computers doing things that usually need thinking.",
+     "People can reach them by phone call, text, chat app or some TVs. The helpers are called [[sk-ai-agent|AI agents]]. They can do jobs, not just answer questions. One can book a train ticket.",
+     "Some had problems at first, but these were fixed. Tests will check they are safe and fair."
+    ]
+   },
+   "o": {
+    "t": "South Korea launches three free AI agents for the public",
+    "b": [
+     "South Korea opened three free [[sk-ai|AI]] services, supported by the government, to everyone at 10 am on Tuesday 15 December. AI, or artificial intelligence, means computers doing tasks that usually need human thinking. The programme is called AI for All. Three companies, SK Telecom, KT and Kakao, lead the services. People can reach them by phone call, text, chat app and some televisions.",
+     "The services are [[sk-ai-agent|AI agents]]. A chatbot only replies with words, but an agent can also carry out tasks for someone. SK Telecom's agent can make calls and book train tickets, after the user approves. KT's has helpers for seven areas, including money and education.",
+     "Heavy use caused problems for some services soon after launch, but by the afternoon they were working normally. A trial runs until 30 December. It will check [[sk-accuracy|accuracy]], safety and [[sk-bias|bias]], which means unfairly favouring some people or ideas over others."
+    ]
+   },
+   "think": "Imagine a computer helper that can do jobs for a grown-up. Which jobs should it always ask permission for first, and why?",
+   "quiz": {
+    "q": "What can an AI agent do that a simple chatbot cannot?",
+    "a": [
+     "Answer with words",
+     "Carry out a task, such as booking a ticket",
+     "Work without any electricity",
+     "Never make a mistake"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "The Korea Times, 15 Dec",
+     "https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use"
+    ],
+    [
+     "The Next Web, 14 Dec",
+     "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
+    ],
+    [
+     "The Deep Dive, 15 Dec",
+     "https://thedeepdive.ca/south-korea-rolls-out-free-ai-agents-with-government-support-planned-through-2030/"
+    ],
+    [
+     "Special Times (in Korean), 15 Dec",
+     "https://www.specialtimes.co.kr/news/articleView.html?idxno=498648"
+    ],
+    [
+     "Singularity Hub, 4 Jan 2025",
+     "https://singularityhub.com/2025/01/04/what-is-an-ai-agent-a-computer-scientist-explains-the-next-wave-of-ai-tools/"
+    ]
+   ],
+   "where": {
+    "n": "South Korea",
+    "lat": 37.5,
+    "lon": 127.0
+   }
+  },
+  {
+   "id": "in-india-us-trade-talks",
    "scope": "IN",
    "cat": "business",
-   "emoji": "🚢",
+   "emoji": "🤝",
    "date": "2026-12-14",
    "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
    "x": {
-    "t": "India sold more abroad, but bought far more",
+    "t": "India and the US mostly finish their trade talks",
     "b": [
-     "Countries buy and sell things with each other. Things a country sells abroad are called [[exports|exports]]. Things it buys from abroad are called [[imports|imports]].",
-     "India's numbers for November came out on Monday 14 December. India's exports of goods went up. Its imports went up much more.",
-     "So the gap between buying and selling grew. This gap is called a [[trade-deficit|trade deficit]]."
+     "India and the United States have mostly finished talks on a [[ut-trade-deal|trade deal]]. That means rules for buying and selling between countries.",
+     "They shared the news on Monday 14 December. It was during a [[summit|summit]] near Miami. A summit is a meeting of leaders.",
+     "The deal has not started yet. Both countries still have steps to finish. India's government likes the deal. Many opposition parties do not."
     ]
    },
    "o": {
-    "t": "India's exports rose in November, but imports rose much more",
+    "t": "India and the US largely finish talks on a first trade deal",
     "b": [
-     "India sold more goods to other countries in November 2026 than a year earlier, official figures released on Monday 14 December show. Goods [[exports|exports]], the things a country sells abroad, were worth $42.08 billion in US dollars, up 11.2 per cent. Counting [[services-trade|services]] as well, total exports were $79.48 billion.",
-     "But [[imports|imports]], the things a country buys from abroad, rose much faster. India bought goods worth $91.71 billion. More gold, silver, oil and electronics came in.",
-     "When a country buys more than it sells, the gap is called a [[trade-deficit|trade deficit]]. In November the goods trade deficit was $49.63 billion, bigger than a year earlier. So the same figures tell two things at once: India is selling more abroad, and it is buying far more."
+     "India and the United States announced on Monday 14 December that they have largely finished talks on an interim [[ut-trade-deal|trade deal]]. Interim means a first version, for now. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement during the G20 [[summit|summit]], a leaders' meeting in Doral, near Miami.",
+     "The deal has not started. The final text must still be signed, and each country must finish its own steps. Trade deals can change [[tariff|tariffs]], which are taxes on goods from abroad.",
+     "Talks took nearly two years. Mr Goyal said India protected sensitive farm products such as dairy, poultry and cereals. The Associated Press reported that [[ut-opposition|opposition parties]], those not in government, have mostly criticised the deal, saying it favours the United States and would hurt farming. The joint statement calls this the first part of talks on a wider trade agreement."
     ]
    },
-   "think": "Look around your home. Can you find one thing that was made in India and one thing that came from another country? Why might a country buy some things from abroad?",
+   "think": "Think of a time you made a deal with a friend, such as a swap. What made it feel fair to both of you?",
    "quiz": {
-    "q": "What is a trade deficit?",
+    "q": "What is true about the trade deal between India and the United States?",
     "a": [
-     "The money a country saves in banks",
-     "The gap when a country buys more than it sells",
-     "A tax on things sold in shops",
-     "The number of ships in a port"
+     "It started on Monday",
+     "It has been cancelled",
+     "It has not started yet",
+     "It is only about sport"
     ],
-    "c": 1
+    "c": 2
    },
    "src": [
     [
-     "Business Standard, 14 Dec",
-     "https://www.business-standard.com/economy/news/india-s-imports-jump-45-to-91-7-bn-in-nov-driven-by-higher-oil-imports-126121401012_1.html"
+     "AP via News4JAX, 15 Dec",
+     "https://www.news4jax.com/business/2026/12/15/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs/"
     ],
     [
-     "Deccan Herald, 15 Dec",
-     "https://www.deccanherald.com/business/indias-trade-deficit-widens-to-record-496-billion-in-november-4254180"
+     "NewsDrum, 15 Dec",
+     "https://www.newsdrum.in/business/india-us-interim-trade-deal-signed-in-miami-what-india-gets-what-it-protects-12909844"
+    ],
+    [
+     "News On AIR, 15 Dec",
+     "https://newsonair.gov.in/india-us-conclude-negotiations-on-interim-trade-agreement-pm-modi-calls-it-a-new-chapter-in-bilateral-relations/"
+    ],
+    [
+     "Onmanorama, 15 Dec",
+     "https://www.onmanorama.com/news/india/2026/12/15/india-us-interim-trade-agreement-modi-trump-announce-trade-deal.html"
     ]
    ],
    "where": {
-    "n": "India",
-    "lat": 20.6,
-    "lon": 79.0
+    "n": "Doral, near Miami, United States",
+    "lat": 25.8,
+    "lon": -80.4
    }
   },
   {
-   "id": "g-venera-7-venus",
+   "id": "g-vividavenatrix-dinosaur",
    "scope": "global",
-   "cat": "history",
-   "emoji": "🪐",
-   "date": "2026-12-15",
-   "kind": "calendar",
-   "when": "Tuesday 15 December",
-   "x": {
-    "t": "A spacecraft's first news from the surface of Venus",
-    "b": [
-     "On 15 December 1970, a [[spacecraft|spacecraft]] landed on [[venus|Venus]]. Venus is another [[planet|planet]].",
-     "The spacecraft was called Venera 7. It sent signals back to Earth. No spacecraft had done that from another planet's ground before.",
-     "It found that Venus is very, very hot. That was 56 years ago today."
-    ]
-   },
-   "o": {
-    "t": "In 1970, Venera 7 sent the first data from the surface of Venus",
-    "b": [
-     "On 15 December 1970, a [[spacecraft|spacecraft]] called Venera 7 landed on [[venus|Venus]]. It became the first spacecraft to send data from the surface of another [[planet|planet]]. Data means measurements and other information. That was 56 years ago today.",
-     "Venera 7 was a Soviet probe, a spacecraft with no people on board. The [[soviet-union|Soviet Union]] was a large country at that time. The spacecraft was launched from Earth on 17 August 1970, so its trip took about four months. On the way down to Venus, its parachute failed.",
-     "In total, Venera 7 sent signals to Earth for 53 minutes. Its measurements showed that the surface of Venus is about 475 degrees Celsius."
-    ]
-   },
-   "think": "Venera 7 worked for less than an hour, yet people still remember it. Why can a short success matter so much?",
-   "quiz": {
-    "q": "Which planet did Venera 7 land on in 1970?",
-    "a": [
-     "Mars",
-     "Venus",
-     "Jupiter",
-     "Saturn"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Space.com",
-     "https://www.space.com/30276-venera-7-venus-lander-launch-45th-anniversary.html"
-    ],
-    [
-     "Astronomy.com",
-     "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-15-1970-venera-7-lands-on-venus/"
-    ],
-    [
-     "Wikipedia",
-     "https://en.wikipedia.org/wiki/Venera_7"
-    ]
-   ]
-  },
-  {
-   "id": "in-north-india-fog",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌫️",
+   "cat": "science",
+   "emoji": "🦖",
    "date": "2026-12-14",
    "kind": "news",
    "x": {
-    "t": "Thick fog is expected in north India",
+    "t": "Meet a new dinosaur the size of a small horse",
     "b": [
-     "The air in north India may look white and misty. India's weather office is called the [[imd|IMD]]. On Monday it said very thick [[fog|fog]] was expected.",
-     "The fog was forecast for Delhi, Punjab and Haryana on Monday. In Punjab and Haryana it was forecast for Tuesday too. Fog is a cloud that sits near the ground.",
-     "The weather office warned of cold days too. Families can check the forecast."
+     "Scientists have named a new dinosaur, Vividavenatrix pandonyx. It lived about 85 to 100 million years ago. It was about as big as a small horse, with short arms.",
+     "Its [[vv-fossil|fossil]] was found in [[vv-mongolia|Mongolia]] in 2002. It waited about 15 years in a plaster case. Cleaning it took three more years.",
+     "Nearly all the bones are there, but the [[vv-skull|skull]] is missing. The fossil will go back to Mongolia."
     ]
    },
    "o": {
-    "t": "Weather office forecasts dense fog and cold days in north India",
+    "t": "New horse-sized dinosaur with short arms named from Mongolia",
     "b": [
-     "Thick fog and cold days have been in the forecast for north India. The [[imd|India Meteorological Department]] (IMD), the country's weather office, said on Sunday 13 and Monday 14 December that dense to very dense [[fog|fog]], which means thick to very thick fog, was expected in places including Delhi, Punjab and Haryana. Dense fog was also forecast for Uttar Pradesh. For Punjab and Haryana, the fog warning covered Tuesday 15 December too.",
-     "Fog is a cloud that forms close to the ground. It is made of tiny drops of water hanging in the air, and it makes it hard to see far.",
-     "The IMD also warned of [[cold-day|cold day conditions]] in Punjab, Haryana and Chandigarh. That is the weather office's name for days that stay much colder than usual. Nights are expected to get colder as well. A forecast can change, so families can check the weather office's latest one."
+     "Scientists have named a new dinosaur, Vividavenatrix pandonyx, in a study reported on Monday 14 December. It was about the size of a small horse and lived roughly 85 to 100 million years ago. It was a [[vv-troodontid|troodontid]], one of a group of dinosaurs closely related to birds.",
+     "The [[vv-fossil|fossil]] was dug up in [[vv-mongolia|Mongolia]] in 2002. It spent about 15 years in a protective plaster jacket, and preparing it took about three more. The skeleton is nearly complete, but the skull is missing.",
+     "The team compared it with data from 247 dinosaurs. Its arms were unexpectedly short. Among troodontids, bigger animals tended to have shorter arms for their size. Scientist Matteo Fabbri said [[vv-evolution|evolution]], the way living things change over many generations, does not move in a straight line. The fossil has been copied digitally and will return to Mongolia."
     ]
    },
-   "think": "What does the air look and feel like on a foggy day? What would you want a weather forecast to tell you before you leave home?",
+   "think": "This fossil waited for years before scientists could study it closely. What would you most like to find out about this dinosaur?",
    "quiz": {
-    "q": "According to the story, what is fog?",
+    "q": "Which part of the dinosaur's skeleton is missing?",
     "a": [
-     "A cloud that forms close to the ground",
-     "Smoke from cooking fires",
-     "Dust blown in from the desert",
-     "Rain that has frozen"
+     "The tail",
+     "The arms",
+     "The skull",
+     "The claws"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Johns Hopkins Medicine via EurekAlert, 14 Dec",
+     "https://www.eurekalert.org/news-releases/1155108"
+    ],
+    [
+     "Sci.News, 14 Dec",
+     "https://www.sci.news/paleontology/vividavenatrix-pandonyx-15264.html"
+    ],
+    [
+     "Popular Science via Yahoo, 14 Dec",
+     "https://www.yahoo.com/news/science/articles/horse-sized-dinosaur-had-silly-200000182.html"
+    ]
+   ],
+   "where": {
+    "n": "Mongolia",
+    "lat": 46.9,
+    "lon": 103.8
+   }
+  },
+  {
+   "id": "in-music-academy-100th-season",
+   "scope": "IN",
+   "cat": "culture",
+   "emoji": "🎶",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "A big Chennai music festival is held for the 100th time",
+    "b": [
+     "A big music festival in Chennai is being held for the 100th time. It was due to open on Tuesday evening, 15 December. It is planned to go on until 1 January.",
+     "It is run by the [[ma-academy|Music Academy]]. Jayanthi Kumaresh will lead its morning sessions. She plays the [[ma-veena|veena]].",
+     "A veena is made of wood. It has seven strings. Players pluck the strings to make music."
+    ]
+   },
+   "o": {
+    "t": "Chennai's Music Academy reaches its 100th season of concerts",
+    "b": [
+     "The [[ma-academy|Music Academy]] in Chennai was due to open its 100th Annual Conference and Concerts on Tuesday evening, 15 December. The festival is planned to run until 1 January 2027. From 16 to 31 December, the first three concerts each day need no ticket.",
+     "Jayanthi Kumaresh, who plays the [[ma-veena|veena]], is due to lead the morning sessions. The veena is a wooden instrument whose strings are plucked. It has seven strings: four for the melody, or tune, and three for the rhythm. It is used in [[ma-carnatic|Carnatic music]], the classical music of South India.",
+     "The newspaper DT Next reported that she began learning at the age of three. On 1 January she is due to receive the [[ma-kalanidhi|Sangita Kalanidhi]], an award the Academy gives to a musician. She told the newspaper it has been 34 years since a veena player was last honoured."
+    ]
+   },
+   "think": "If you could learn any instrument, which would you choose? Who could you ask to teach you about it?",
+   "quiz": {
+    "q": "Which instrument does Jayanthi Kumaresh play?",
+    "a": [
+     "The flute",
+     "The violin",
+     "The drums",
+     "The veena"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "Music Academy Madras, 2026 programme",
+     "https://musicacademymadras.in/100th-annual-concerts-2026/"
+    ],
+    [
+     "DT Next, 15 Dec",
+     "https://www.dtnext.in/news/chennai/veena-artiste-jayanthi-kumaresh-on-tradition-technology-and-margazhis-changing-landscape"
+    ],
+    [
+     "India Art Review, Dec 2026",
+     "https://indiaartreview.com/stories/margazhi-2026-music-academy-hundredth-season/"
+    ],
+    [
+     "PTI via ThePrint, 15 Mar",
+     "https://theprint.in/india/veena-player-jayanthi-kumaresh-to-receive-music-academys-sangita-kalanidhi-award/2879705/"
+    ],
+    [
+     "National Music Museum, veena page",
+     "https://emuseum.nmmusd.org/objects/5837/saraswati-veena"
+    ]
+   ],
+   "where": {
+    "n": "Chennai, India",
+    "lat": 13.1,
+    "lon": 80.3
+   }
+  },
+  {
+   "id": "in-squash-last-16",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏆",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "India's women lose to Belgium at squash but still go through",
+    "b": [
+     "India's women played Belgium at [[sq-squash|squash]] on Tuesday 15 December. Belgium won by two matches to one. But India is still in the competition!",
+     "It is the world championship for teams, in South Korea. Teams play in small groups first. The top two in each group go on.",
+     "India came second in its group. So the team is in the [[sq-last-16|last 16]]. Anahat Singh won her match."
+    ]
+   },
+   "o": {
+    "t": "India's women lose to Belgium but reach the squash last 16",
+    "b": [
+     "India's women lost to Belgium by two matches to one at the World Squash Team Championships in [[sq-cheongju|Cheongju]], South Korea, on Tuesday 15 December. Yet they are through to the [[sq-last-16|last 16]]. The reason is the [[sq-group-stage|group stage]], the first part of the event.",
+     "In [[sq-squash|squash]], two players take turns to hit a small ball against a wall. The women's event began with 24 teams in eight groups of three. The top two in each group go through, which makes 16 teams. India beat China 3-0 on Monday and finished second in its group.",
+     "Against Belgium, Anahat Singh beat Tinne Gilis by three games to none. Akanksha Salunkhe lost her first two games and won the next two, but lost the fifth and last. The news agency IANS reported that India's men also reached the last 16 by beating Spain 3-0. The championships run until 19 December."
+    ]
+   },
+   "think": "Have you ever lost a game but still felt proud of how you or your team played? What made you feel that way?",
+   "quiz": {
+    "q": "Why did India's women go through even though they lost to Belgium?",
+    "a": [
+     "They came second in their group",
+     "Belgium left the competition",
+     "They played the match again",
+     "Every team goes through"
     ],
     "c": 0
    },
    "src": [
+    [
+     "RevSportz, 15 Dec",
+     "https://revsportz.in/world-squash-team-championships-belgium-edge-india-women-2-1-despite-anahat-singhs-winning-start/"
+    ],
+    [
+     "IANS via The Hawk, 15 Dec",
+     "https://www.thehawk.in/news/sports/india-women-through-to-world-squash-team-cships-knockouts"
+    ],
+    [
+     "Malay Mail, 14 Dec",
+     "https://www.malaymail.com/news/sports/2026/12/14/sivasangari-leads-malaysia-to-3-0-win-over-brazil-at-world-squash-team-championships/247200"
+    ],
     [
      "News On AIR, 14 Dec",
-     "https://newsonair.gov.in/dense-to-very-dense-fog-likely-in-north-india-imd-issues-orange-warning/"
+     "https://newsonair.gov.in/indias-mens-and-womens-teams-begin-world-squash-team-championships-with-wins-in-south-korea/"
     ],
     [
-     "UNI, 13 Dec",
-     "https://www.uniindia.com/north-india/weather-north-cold/275989"
-    ],
-    [
-     "UNI, 14 Dec",
-     "https://www.uniindia.com/north-india/weather-punjab-haryana-winter/276640"
+     "IANS via hi INDiA, 15 Dec",
+     "https://hiindia.com/indian-men-top-pool-e-to-qualify-for-world-squash-team-cships-knockouts"
     ]
    ],
    "where": {
-    "n": "Punjab, India",
-    "lat": 31.1,
-    "lon": 75.3
+    "n": "Cheongju, South Korea",
+    "lat": 36.6,
+    "lon": 127.5
    }
   },
   {
-   "id": "g-bepicolombo-sunshield",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "☀️",
-   "date": "2026-12-15",
-   "kind": "calendar",
-   "when": "Wednesday 16 December",
-   "x": {
-    "t": "A Mercury spacecraft is due to drop its sunshield",
-    "b": [
-     "Two spacecraft are flying around [[mercury|Mercury]]. Mercury is the [[planet|planet]] closest to the Sun.",
-     "They belong to a mission called BepiColombo. Space teams from Europe and Japan sent it together. The trip took eight years.",
-     "One spacecraft carries a sunshield. It is due to let the shield go on Wednesday 16 December."
-    ]
-   },
-   "o": {
-    "t": "Mercury orbiter is due to release its sunshield on Wednesday",
-    "b": [
-     "A European spacecraft at [[mercury|Mercury]] is due to release its sunshield on Wednesday 16 December 2026. The spacecraft is called the Mercury Planetary Orbiter. An [[orbiter|orbiter]] is a spacecraft that circles a planet. Mercury is the [[planet|planet]] closest to the Sun.",
-     "The orbiter is part of BepiColombo, a joint mission of the [[esa|European Space Agency]] and [[jaxa|Japan's space agency, JAXA]]. BepiColombo launched in October 2018 from Kourou, in French Guiana. After eight years of travel, it entered orbit around Mercury on 21 November 2026. It has two orbiters, and they separated on 9 December 2026.",
-     "The second orbiter is Japan's, and it is called Mio. The sunshield protected Mio during the journey to Mercury. Now Mio flies on its own, so that job is done. The release on Wednesday is a plan, so the date could still change. The mission's science work is due to begin in April 2027."
-    ]
-   },
-   "think": "A sunshield protected Mio on its long trip. What things protect you from the Sun on a hot day?",
-   "quiz": {
-    "q": "Which planet are the BepiColombo spacecraft flying around?",
-    "a": [
-     "Mars",
-     "Venus",
-     "Mercury",
-     "Saturn"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "European Space Agency, 10 Dec",
-     "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
-    ],
-    [
-     "CNN via AccuWeather, 10 Dec",
-     "https://www.accuweather.com/en/space-news/bepicolombo-orbiters-successfully-separate-and-share-first-image-after-bumpy-arrival-around-mercury/1972423"
-    ],
-    [
-     "EarthSky, 9 Dec",
-     "https://earthsky.org/space/bepicolombo-mission-mercury/?rand=772280"
-    ],
-    [
-     "German Aerospace Center (DLR), 10 Dec",
-     "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
-    ]
-   ]
-  },
-  {
-   "id": "in-u19-women-asia-cup",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-13",
-   "kind": "news",
-   "x": {
-    "t": "India's under-19 girls win by 99 runs in Dubai",
-    "b": [
-     "India's under-19 girls won a cricket match on Sunday 13 December. They beat Pakistan by 99 runs. The match was in Dubai.",
-     "India batted first and scored 188 runs. Pakistan then scored 89 runs. In cricket, the team with more runs wins.",
-     "The match was part of the Under-19 Women's [[t20|T20]] Asia Cup. A news report said India are now in the [[semi-final|semi-finals]]."
-    ]
-   },
-   "o": {
-    "t": "India beat Pakistan by 99 runs in Under-19 Women's Asia Cup",
-    "b": [
-     "India's under-19 women's cricket team beat Pakistan by 99 runs on Sunday 13 December. The match was played in Dubai, in the Under-19 Women's T20 Asia Cup. [[t20|T20]] is a short form of cricket in which each team bats for up to 20 [[over|overs]]. An over is a set of balls bowled by one bowler.",
-     "India batted first and scored 188 for 4 in 20 overs. That means 188 runs, with four [[wicket|wickets]] lost. Pakistan then needed 189 to win. They were [[all-out|all out]] for 89 in 19.2 overs, which means 19 overs and 2 balls. All out means a team's batting has ended because its batters are out.",
-     "News On AIR reported that the win took India into the [[semi-final|semi-finals]]. A semi-final is a match that decides who plays in the final."
-    ]
-   },
-   "think": "India batted first and set a big score for Pakistan to chase. Would you rather bat first and set a target, or bat second and know exactly how many runs you need? Why?",
-   "quiz": {
-    "q": "By how many runs did India beat Pakistan in Dubai on 13 December?",
-    "a": [
-     "89 runs",
-     "99 runs",
-     "188 runs",
-     "20 runs"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "News On AIR, 13 Dec",
-     "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/"
-    ],
-    [
-     "CricTracker scorecard, 13 Dec",
-     "https://www.crictracker.com/live-scores/ind-w-vs-pak-w-6th-match-woment20-acc-womens-u19-asia-cup-13-dec-2026/full-scorecard/"
-    ]
-   ],
-   "where": {
-    "n": "Dubai",
-    "lat": 25.2,
-    "lon": 55.3
-   }
-  },
-  {
-   "id": "g-tea-day",
+   "id": "g-prado-ivory-3d",
    "scope": "global",
    "cat": "culture",
-   "emoji": "🍵",
-   "date": "2026-12-15",
-   "kind": "calendar",
-   "when": "Tuesday 15 December",
+   "emoji": "🧩",
+   "date": "2026-12-14",
+   "kind": "news",
    "x": {
-    "t": "Why 15 December is a tea day in some countries",
+    "t": "A museum uses 3D printing to mend a very old carving",
     "b": [
-     "Today, 15 December, is International Tea Day in some countries. These countries grow [[tea|tea]].",
-     "The day was first held in [[new-delhi|New Delhi]], in India, in 2005. It is about tea growers and tea workers.",
-     "The [[united-nations|United Nations]] has a tea day too. That one is on 21 May. So tea has two days."
+     "The [[pd-prado|Prado Museum]] in Madrid, Spain, has mended a small carving. It shows children dancing around Pan, a god from old stories.",
+     "It has 33 pieces. It is made of [[pd-ivory|ivory]], from an elephant's tusk. It was carved almost 400 years ago.",
+     "The team made [[pd-3d-printing|3D-printed]] copies to work with. A machine built them layer by layer. An old photo showed what was missing. Five lost pieces were remade."
     ]
    },
    "o": {
-    "t": "International Tea Day: one name, two dates",
+    "t": "Prado Museum mends a 33-piece ivory carving with 3D copies",
     "b": [
-     "Today, 15 December, is International Tea Day in a number of tea-producing countries. Sri Lanka, Kenya and Bangladesh are among them. [[tea|Tea]] is the drink people have most in the world after water, says the FAO, a [[united-nations|United Nations]] agency for food and farming.",
-     "The idea for the day came from a meeting called the World Social Forum in 2004. The first International Tea Day was held in [[new-delhi|New Delhi]], in India, in 2005. The day draws attention to tea workers and growers, and to how the tea trade affects them.",
-     "There is a second date too. The United Nations General Assembly named 21 May as International Tea Day, and it asked the FAO to lead that day. So one name now has two dates. If you hear about a tea day in May, that is the United Nations one."
+     "The [[pd-prado|Prado Museum]] in Madrid, Spain, has restored a carving of children dancing around the god Pan, a figure from ancient myths. [[pd-restore|Restoring]] means carefully repairing something old. Lucas Faydherbé carved it between 1636 and 1640, when he was a pupil of the painter [[pd-rubens|Rubens]], who owned it.",
+     "The carving is made of old [[pd-ivory|ivory]], the hard material of an elephant's tusk. All of it came from one section of tusk. Today 33 of its pieces survive, and they are fragile.",
+     "So the team scanned each piece and [[pd-3d-printing|3D printed]] copies in resin, a kind of plastic. They could work on the copies without handling the originals. A photograph from the late 1800s showed what was missing, and five lost pieces were remade in resin. The carving is now on show in Room 78 of the museum."
     ]
    },
-   "think": "Many people help to make one cup of tea, from the farm to your kitchen. Who do you think they are?",
+   "think": "Some pieces of this carving were lost. If you were mending it, how would you work out what the missing pieces looked like?",
    "quiz": {
-    "q": "In which city was the first International Tea Day held, in 2005?",
+    "q": "What helped the team find out what was missing from the carving?",
     "a": [
-     "London",
-     "New Delhi",
-     "Tokyo",
-     "Nairobi"
+     "A song",
+     "A treasure map",
+     "A letter from a king",
+     "An old photograph"
     ],
-    "c": 1
+    "c": 3
    },
    "src": [
     [
-     "National Day Calendar",
-     "https://www.nationaldaycalendar.com/international/international-tea-day-december-15"
+     "ArtDaily, 15 Dec",
+     "https://artdaily.com/news/204087/Prado-restores-Flemish-Baroque-ivory-masterpiece-once-owned-by-Rubens"
     ],
     [
-     "WorldAtlas",
-     "https://www.worldatlas.com/articles/when-is-international-tea-day.html"
+     "The History Blog, 15 Dec",
+     "https://www.thehistoryblog.com/archives/77584"
     ],
     [
-     "FAO (United Nations)",
-     "https://www.fao.org/international-tea-day"
+     "Europa Press via Infobae (in Spanish), 14 Dec",
+     "https://www.infobae.com/america/agencias/2026/12/14/el-prado-recupera-con-escaneado-e-impresion-3d-la-danza-del-dios-pan-un-relieve-de-marfil-del-taller-de-rubens/"
+    ],
+    [
+     "EFE via Infobae (in Spanish), 14 Dec",
+     "https://www.infobae.com/espana/agencias/2026/12/14/el-prado-estrena-su-escaner-3d-para-restaurar-un-relieve-barroco-de-un-aprendiz-de-rubens/"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Madrid, Spain",
+    "lat": 40.4,
+    "lon": -3.7
+   }
   },
   {
-   "id": "in-ooty-tribal-food-festival",
+   "id": "g-ukraine-holiday-ceasefire",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🕊️",
+   "date": "2026-12-14",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "conflict",
+   "x": {
+    "t": "A Christmas pause in fighting is announced",
+    "b": [
+     "Russia and Ukraine are at war. Now a pause from 24 to 26 December has been announced. The United States President shared the news on Monday 14 December.",
+     "An agreed pause is called a [[ceasefire|ceasefire]]. It works when both sides keep to it. Two more pauses are planned after this one.",
+     "People are also preparing a [[prisoner-exchange|prisoner exchange]]. Captured people from each side would go home."
+    ]
+   },
+   "o": {
+    "t": "Christmas ceasefire announced for Russia and Ukraine",
+    "b": [
+     "Russia and Ukraine have agreed to pause fighting from 24 to 26 December, United States President Donald Trump announced on Monday 14 December. He was speaking at the G20 [[summit|summit]], a leaders' meeting near Miami. Russia's Defence Ministry also announced the pause, and Ukraine's President Volodymyr Zelenskyy said Ukraine was ready for it.",
+     "The war has gone on since Russia began its full-scale invasion of Ukraine in February 2022. A [[ceasefire|ceasefire]] is an agreed pause in fighting. It is not a peace agreement, and it works only if both sides keep to it. Two more pauses are planned: one around New Year, and one from 6 to 8 January, when many [[uc-orthodox-christians|Orthodox Christians]] celebrate Christmas.",
+     "A large [[prisoner-exchange|prisoner exchange]], in which each side lets captured people go home, is being prepared. Mr Zelenskyy urged both sides to use the pauses to work towards a lasting end to the fighting."
+    ]
+   },
+   "think": "A ceasefire depends on both sides keeping a promise. What helps people trust a promise after a long disagreement?",
+   "quiz": {
+    "q": "When is the newly announced pause in fighting planned?",
+    "a": [
+     "14 to 15 December",
+     "10 to 12 January",
+     "1 to 3 February",
+     "24 to 26 December"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "ABC News, 14 Dec",
+     "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+    ],
+    [
+     "CBS News, 14 Dec",
+     "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
+    ],
+    [
+     "Open magazine, 14 Dec",
+     "https://openthemagazine.com/world/trump-announces-third-russia-ukraine-ceasefire-for-christmas-at-miami-g20-summit"
+    ]
+   ],
+   "where": {
+    "n": "Ukraine",
+    "lat": 48.4,
+    "lon": 31.2
+   }
+  },
+  {
+   "id": "in-himalaya-cold-nights",
    "scope": "IN",
-   "cat": "culture",
-   "emoji": "🍲",
-   "date": "2026-12-13",
-   "kind": "news",
-   "x": {
-    "t": "Ooty hosts a festival of tribal food",
-    "b": [
-     "A food festival was held in [[ooty|Ooty]], Tamil Nadu. It ran on 12 and 13 December. It took place in a big garden.",
-     "[[tribal-community|Tribal communities]] have their own foods and recipes. Chefs and tribal cooks showed how to make them.",
-     "[[millets|Millets]] were part of the festival. Millets are small grains that people cook and eat. There was a quiz for school students too."
-    ]
-   },
-   "o": {
-    "t": "National Tribal Food Festival held in Ooty's Botanical Garden",
-    "b": [
-     "A two-day National Tribal Food Festival was held on 12 and 13 December at the Government Botanical Garden in [[ooty|Ooty]], in the Nilgiris district of Tamil Nadu. The [[ministry-tribal-affairs|Ministry of Tribal Affairs]] organised it. DD India reported that it was the first festival of its kind.",
-     "[[tribal-community|Tribal communities]] are groups of people with their own long-held customs, languages and foods. Tribal communities of the Nilgiris include the Toda, Kurumba and Irula. At the festival, professional chefs and tribal cooks showed traditional recipes in masterclasses, or expert lessons. [[millets|Millets]], which are small grains, were among the foods talked about.",
-     "Durgadas Uikey, the Minister of State for Tribal Affairs, opened the festival. A book called 'Nilgiris Served' was released, along with an online portal, the National Tribal Cuisine Repository Portal. Food historian Dr Pushpesh Pant led a discussion, and there was a quiz for school students."
-    ]
-   },
-   "think": "Is there a dish in your family that a grandparent or older relative knows how to make? How could you help make sure the recipe is not forgotten?",
-   "quiz": {
-    "q": "In which town was the National Tribal Food Festival held?",
-    "a": [
-     "Chennai",
-     "Ooty",
-     "Mysuru",
-     "Kochi"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "DD India, 12 Dec",
-     "https://ddindia.co.in/2026/12/first-ever-national-tribal-food-festival-begins-in-ooty-showcases-indias-indigenous-culinary-heritage/"
-    ],
-    [
-     "ANI via Asianet Newsable, 11 Dec",
-     "https://newsable.asianetnews.com/india/national-tribal-food-festival-to-showcase-culinary-heritage-in-ooty-articleshow-fataf97"
-    ],
-    [
-     "Deccan Chronicle, 13 Dec",
-     "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/chefs-tribal-gourmets-give-tips-on-culinary-practices-2013402"
-    ]
-   ],
-   "where": {
-    "n": "Ooty, Tamil Nadu",
-    "lat": 11.4,
-    "lon": 76.7
-   }
-  },
-  {
-   "id": "g-planets-this-week",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🔭",
+   "cat": "planet",
+   "emoji": "❄️",
    "date": "2026-12-15",
-   "kind": "calendar",
-   "when": "This week",
+   "kind": "news",
    "x": {
-    "t": "Planets to look for in the sky this week",
+    "t": "Srinagar has its coldest night of the season so far",
     "b": [
-     "You can look for [[planet|planets]] in the sky this week. Ask a grown-up to come outside with you.",
-     "After sunset, look toward the south for [[saturn|Saturn]]. On Thursday 17 December, the Moon will be near it.",
-     "Before sunrise, bright [[venus|Venus]] shines in the eastern sky. Which one will you spot first?"
+     "[[hc-srinagar|Srinagar]], in Kashmir, has had its coldest night of the season so far. It was [[hc-minus|minus 4.5 degrees]]. That is cold enough to freeze water.",
+     "Why so cold? The skies were clear. At night, the ground loses heat to the sky. Clouds send some heat back down. With no clouds, the ground gets colder.",
+     "To keep warm, people there wear a [[hc-pheran|pheran]]. It is a loose, warm garment."
     ]
    },
    "o": {
-    "t": "Saturn, Venus and Jupiter: planets to spot this week",
+    "t": "Clear skies help bring Srinagar's coldest night of the season so far",
     "b": [
-     "Sky guides list [[planet|planets]] you can look for this week. Here are three bright ones. Go out with a grown-up to find them. In the evening, after sunset, [[saturn|Saturn]] is in the sky toward the south. It looks like a bright point of light.",
-     "Thursday 17 December is a good evening to try. The Moon reaches [[first-quarter|First Quarter]] that day. That is a phase when we see about half of the Moon's face lit. The Moon will be near Saturn that evening, so the Moon can help you find it. It will still be near Saturn on Friday 18 December.",
-     "Later in the evening, [[jupiter|Jupiter]] rises in the east. Early risers can look for [[venus|Venus]], which is very bright in the eastern sky before sunrise. If clouds hide the sky, try again on another evening this week."
+     "[[hc-srinagar|Srinagar]] had its coldest night of the season so far, reports on Tuesday 15 December said. The temperature fell to [[hc-minus|minus 4.5 degrees Celsius]], below the point where water freezes. Gulmarg, in Kashmir, reached minus 9.2. [[hc-leh|Leh]], in Ladakh, was colder still at minus 17.9.",
+     "Officials said clear skies and dry weather led to the drop in Jammu and Kashmir. At night the ground gives off heat as [[hc-infrared|infrared]], a kind of energy we cannot see. Clouds send some infrared back down, which keeps the ground warmer. Without clouds, less comes back, so clear, calm nights are colder.",
+     "NationPress reported that people lit small fires around taps to thaw, or melt, the ice in frozen water pipes. The [[hc-pheran|pheran]], a loose tweed garment, is the most common choice against the cold, it said. It said Kashmir's hardest 40 days of winter, Chillai Kalan, begin on 21 December."
     ]
    },
-   "think": "People in every country can look up at the same planets. What would you most like to find out about them?",
+   "think": "What does your family do to stay comfortable when the weather is very cold or very hot?",
    "quiz": {
-    "q": "Which planet will the Moon be near on the evening of Thursday 17 December?",
+    "q": "Why are clear nights often colder than cloudy nights?",
     "a": [
-     "Venus",
-     "Jupiter",
-     "Saturn",
-     "Mercury"
+     "The Moon cools the air",
+     "The stars take in the heat",
+     "There are no clouds to send some heat back down",
+     "The ground stops losing heat"
     ],
     "c": 2
    },
    "src": [
     [
-     "EarthSky, 14 Dec",
-     "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn/"
+     "Kashmir Reader, 15 Dec",
+     "https://kashmirreader.com/2026/12/15/freezing-cold-tightens-grip-over-jk-srinagar-records-seasons-coldest-night-at-4-5c/"
     ],
     [
-     "Astronomy.com, 11 Dec",
-     "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026/"
+     "NationPress, 15 Dec",
+     "https://www.nationpress.com/national/srinagar-freezes-at-minus-45c-seasons-low"
     ],
     [
-     "The Planetary Society, 11 Dec",
-     "https://planetary.org/the-downlink/a-huge-week-for-space"
-    ]
-   ]
-  },
-  {
-   "id": "g-skijump-titisee",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🎿",
-   "date": "2026-12-12",
-   "kind": "news",
-   "x": {
-    "t": "Ski jumpers from Norway and Slovenia win in Germany",
-    "b": [
-     "In [[ski-jumping|ski jumping]], people slide down a big hill on skis. Then they fly through the air.",
-     "A World Cup contest was held in Titisee-Neustadt, Germany, on Saturday 12 December. Marius Lindvik of Norway won the men's contest.",
-     "Nika Prevc of Slovenia won the women's contest. How far do you think a ski jumper can fly?"
-    ]
-   },
-   "o": {
-    "t": "Lindvik and Prevc win ski jumping World Cup contests in Germany",
-    "b": [
-     "Two [[ski-jumping|ski jumping]] [[ski-world-cup|World Cup]] contests were held in Titisee-Neustadt, Germany, on Saturday 12 December. In ski jumping, athletes slide down a steep hill on skis, take off and fly as far as they can before landing. Jumpers are given points for their jumps.",
-     "Marius Lindvik of Norway won the men's contest. Ryoyu Kobayashi of Japan finished second and Stephan Embacher of Austria was third. The top three places in a contest are called the [[podium|podium]].",
-     "In the women's contest, Nika Prevc of Slovenia won. Ingvild Midtskogen of Norway was second and Yuki Ito of Japan was third. A World Cup is a series of contests, so the jumpers carry on to more events."
-    ]
-   },
-   "think": "A ski jumper has only a few seconds in the air and cannot try the same jump again. How do you think athletes prepare for a moment that is over so quickly?",
-   "quiz": {
-    "q": "Which country does Marius Lindvik, winner of the men's contest, come from?",
-    "a": [
-     "Japan",
-     "Austria",
-     "Norway",
-     "Slovenia"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "heidelberg24, 12 Dec",
-     "https://www.heidelberg24.de/sport/einzel-skispringen-der-herren-am-samstag-in-titisee-neustadt-zr-94635363.html"
+     "India TV, 15 Dec",
+     "https://www.indiatvnews.com/news/india/north-india-shivers-as-kashmir-freezes-below-zero-delhi-minimum-temperature-may-hit-6-degrees-2026-12-15-1061894"
     ],
     [
-     "Volksstimme (dpa), 12 Dec",
-     "https://www.volksstimme.de/panorama/olympiasieger-raimund-mit-lichtblick-bei-heim-weltcup-4373034"
+     "Aaj Tak (in Hindi), 15 Dec",
+     "https://www.aajtak.in/india/news/story/kashmir-weather-srinagar-coldest-night-leh-minus-17-9-himachal-roads-closed-ntc-pvzs-dskc-2722132-2026-12-15"
     ],
     [
-     "Sportschau results, 12 Dec",
-     "https://www.sportschau.de/live-und-ergebnisse/ma12107230/ergebnisse"
+     "Penn State University, weather course",
+     "https://courses.ems.psu.edu/meteo3/node/2263"
     ]
    ],
    "where": {
-    "n": "Titisee-Neustadt, Germany",
-    "lat": 47.9,
-    "lon": 8.2
-   }
-  },
-  {
-   "id": "g-euro-cross-belgrade",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏃",
-   "date": "2026-12-13",
-   "kind": "news",
-   "x": {
-    "t": "Two runners win big cross country races",
-    "b": [
-     "[[xc-cross-country|Cross country]] is a running race outdoors. Runners cross grass, mud and hills. There is no track.",
-     "On Sunday 13 December, the European championships were held in [[xc-belgrade|Belgrade]], Serbia. Nadia Battocletti won the senior women's race. It was her third win in a row.",
-     "Yann Schrub of France won the senior men's race. He beat Rodrigue Kwizera of Spain. The finish was very close."
-    ]
-   },
-   "o": {
-    "t": "Battocletti and Schrub win European cross country titles",
-    "b": [
-     "The European Cross Country Championships were held in [[xc-belgrade|Belgrade]], Serbia, on Sunday 13 December. [[xc-cross-country|Cross country]] is running away from the track. Runners race over open ground such as grass, mud and hills, so they need strength and balance as well as speed.",
-     "Nadia Battocletti won the senior women's race. Senior means the adult race, not one for younger age groups. She was the [[xc-defending-champion|defending champion]], which means she won last time too. This was her third senior title in a row, sometimes called a hat-trick.",
-     "In the senior men's race, Yann Schrub of France beat Rodrigue Kwizera of Spain in a [[xc-sprint-finish|sprint finish]], where runners dash for the line at the very end. It was very close. The win gave Schrub his second European cross country title. If you run at school, you could try a route on grass next time."
-    ]
-   },
-   "think": "A long race can be decided in the last few steps. Is it better to save energy for the end, or to run fast from the start? Why?",
-   "quiz": {
-    "q": "In which city were the European Cross Country Championships held?",
-    "a": [
-     "Belgrade",
-     "Paris",
-     "Madrid",
-     "Rome"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Watch Athletics, 14 Dec",
-     "https://www.watchathletics.com/article/13887/battocletti-and-schrub-claim-european-cross-country-titles-as-france-tops-medal-table"
-    ],
-    [
-     "European Athletics, 13 Dec",
-     "https://www.european-athletics.com/stories/battocletti-glides-to-a-hat-trick-of-senior-titles-in-belgrade"
-    ],
-    [
-     "European Athletics, 13 Dec",
-     "https://www.european-athletics.com/stories/yann-schrub-wins-second-european-cross-country-title-belgrade-2026"
-    ]
-   ],
-   "where": {
-    "n": "Belgrade, Serbia",
-    "lat": 44.8,
-    "lon": 20.5
+    "n": "Srinagar, India",
+    "lat": 34.1,
+    "lon": 74.8
    }
   }
  ],
  "glossary": {
-  "sim-card": [
-   "SIM card",
-   "tech",
-   "A tiny card inside a phone. It tells the phone network which phone number is yours.",
-   "A small card or chip in a mobile phone that links the phone to a mobile network and to one phone number."
-  ],
-  "sim-binding": [
-   "SIM binding",
-   "tech",
-   "When an app checks that the SIM for your phone number is inside the phone.",
-   "Tying an app account to a SIM: the app checks that the SIM for the mobile number registered to the account is present in the device."
-  ],
-  "dot-india": [
-   "Department of Telecommunications",
-   "civics",
-   "The part of India's government that looks after phone networks.",
-   "The department of the Government of India that makes rules for telephone and mobile networks. It is often called the DoT."
-  ],
-  "cybercriminal": [
-   "cybercriminal",
-   "words",
-   "A person who uses phones or computers to trick or cheat people.",
-   "A person who breaks the law using phones, computers or the internet, for example by tricking people online."
-  ],
-  "exports": [
-   "exports",
-   "words",
-   "Things a country sells to other countries.",
-   "Goods and services that a country sells to buyers in other countries."
-  ],
-  "imports": [
-   "imports",
-   "words",
-   "Things a country buys from other countries.",
-   "Goods and services that a country buys from sellers in other countries."
-  ],
-  "trade-deficit": [
-   "trade deficit",
-   "words",
-   "The gap when a country buys more from other countries than it sells to them.",
-   "The gap between imports and exports when a country buys more from abroad than it sells abroad."
-  ],
-  "services-trade": [
-   "services",
-   "words",
-   "Work that people do for others, such as teaching or fixing things. It is not a thing you can hold.",
-   "Work done for someone else rather than an object you can hold, such as writing software, banking or tourism. Goods are objects; services are work."
-  ],
-  "imd": [
-   "India Meteorological Department",
-   "civics",
-   "India's weather office. It tells people what the weather is likely to be.",
-   "The Government of India's weather office, known as the IMD. It studies the weather and gives forecasts and warnings."
-  ],
-  "fog": [
-   "fog",
-   "science",
-   "A cloud that sits near the ground. It makes it hard to see far.",
-   "A cloud that forms close to the ground, made of tiny drops of water hanging in the air. It makes it hard to see far."
-  ],
-  "cold-day": [
-   "cold day conditions",
-   "science",
-   "Days that stay much colder than usual.",
-   "A weather office term for days when the daytime stays much colder than is usual for that time of year."
-  ],
-  "ooty": [
-   "Ooty",
-   "places",
-   "A town in the hills of Tamil Nadu, a state in south India.",
-   "A hill town in the Nilgiris district of Tamil Nadu, in south India. Its full name is Udhagamandalam."
-  ],
-  "tribal-community": [
-   "tribal community",
-   "people",
-   "A group of people who have their own old ways, language and food.",
-   "A group of people who share long-held customs, a language and ways of living, often tied to a particular place."
-  ],
-  "millets": [
-   "millets",
-   "science",
-   "Small grains that people cook and eat. Ragi is one kind.",
-   "A group of small-seeded grains, such as ragi, also called finger millet, that are grown for food."
-  ],
-  "ministry-tribal-affairs": [
-   "Ministry of Tribal Affairs",
-   "civics",
-   "The part of India's government that works for tribal communities.",
-   "The ministry of the Government of India that is responsible for matters to do with the country's tribal communities."
-  ],
-  "t20": [
-   "T20",
-   "words",
-   "A short kind of cricket match. Each team bats for up to 20 overs.",
-   "A short form of cricket in which each team bats once, for up to 20 overs. The T stands for Twenty."
-  ],
-  "over": [
-   "over",
-   "words",
-   "A set of balls bowled by one bowler in cricket.",
-   "In cricket, a set of balls bowled one after another by the same bowler from one end of the pitch."
-  ],
-  "wicket": [
-   "wicket",
-   "words",
-   "When a batter is out in cricket, the team loses a wicket.",
-   "In cricket, a team loses a wicket each time one of its batters is out. The word is also used for the three wooden stumps the bowler aims at."
-  ],
-  "all-out": [
-   "all out",
-   "words",
-   "When a cricket team has no more batters left to bat.",
-   "In cricket, a team is all out when so many of its batters are out that its turn to bat is over."
-  ],
-  "semi-final": [
-   "semi-final",
-   "words",
-   "A match near the end of a contest. The winner goes to the final.",
-   "One of the matches that decide which teams or players go through to the final of a tournament."
-  ],
-  "ski-jumping": [
-   "ski jumping",
-   "words",
-   "A winter sport. People slide down a hill on skis and fly through the air.",
-   "A winter sport in which athletes slide down a steep ramp on skis, take off and try to fly as far as they can before landing."
-  ],
-  "ski-world-cup": [
-   "World Cup",
-   "words",
-   "In ski jumping, a set of contests held in different places.",
-   "In ski jumping, the World Cup is a series of contests held in different places, not one single tournament."
-  ],
-  "podium": [
-   "podium",
-   "words",
-   "The place where the first, second and third in a contest stand.",
-   "The raised stand for the athletes who finish first, second and third. Finishing on the podium means finishing in the top three."
-  ],
-  "summit": [
-   "summit",
-   "words",
-   "A meeting of government leaders.",
-   "A meeting between the leaders of two or more governments."
-  ],
-  "g20": [
-   "G20",
-   "civics",
-   "A group of big countries whose leaders meet to talk.",
-   "A group of countries with big economies, which means lots of money and business, whose leaders meet to talk."
-  ],
-  "credit-rating": [
-   "credit rating",
-   "words",
-   "A score that shows how safe it is to lend money to someone.",
-   "A score given to a country or a company that shows how likely it is to pay back money it borrows. A better score usually makes borrowing cheaper."
-  ],
-  "remittance": [
-   "remittance",
-   "words",
-   "Money that a person sends home to family in another country.",
-   "Money that a person working in one country sends to family or others in another country."
-  ],
-  "tariff": [
-   "tariff",
-   "civics",
-   "A tax on things that come in from another country.",
-   "A tax that a government puts on goods brought in from another country. It usually makes those goods cost more."
-  ],
   "planet": [
    "Planet",
    "science",
    "A big round world that goes around a star, like the Sun.",
    "A large, round world that travels around a star. Earth is a planet, and it travels around the Sun."
   ],
-  "spacecraft": [
-   "Spacecraft",
-   "tech",
-   "A machine built to travel in space.",
-   "A machine built to travel in space. Some carry people, and many carry only instruments."
-  ],
-  "venus": [
-   "Venus",
-   "science",
-   "A planet that goes around the Sun, like Earth does.",
-   "One of the planets that travel around the Sun. From Earth it can look like a very bright point of light in the sky."
-  ],
-  "soviet-union": [
-   "Soviet Union",
-   "places",
-   "A very large country of the past. It included Russia.",
-   "A very large country of the past that included Russia and its neighbours. It no longer exists as one country."
-  ],
-  "mercury": [
-   "Mercury",
-   "science",
-   "The planet closest to the Sun.",
-   "The planet that travels closest to the Sun."
-  ],
-  "orbiter": [
-   "Orbiter",
-   "tech",
-   "A spacecraft that goes round and round a planet.",
-   "A spacecraft that circles a planet or moon and studies it from above, without landing."
-  ],
-  "esa": [
-   "European Space Agency",
-   "science",
-   "A group of countries in Europe that work together in space.",
-   "An organisation through which European countries work together on rockets, satellites and space missions. It is known as ESA."
-  ],
-  "jaxa": [
-   "JAXA",
-   "science",
-   "Japan's space agency.",
-   "The Japan Aerospace Exploration Agency, the organisation that runs Japan's space missions."
-  ],
-  "saturn": [
-   "Saturn",
-   "science",
-   "A big planet with rings around it.",
-   "A giant planet with rings that travels around the Sun. From Earth it looks like a point of light."
-  ],
-  "jupiter": [
-   "Jupiter",
-   "science",
-   "A very big planet that goes around the Sun.",
-   "A giant planet in our solar system, which is the Sun and everything that travels around it."
-  ],
-  "first-quarter": [
-   "First Quarter Moon",
-   "science",
-   "When the Moon looks like half a circle.",
-   "A phase of the Moon when we see about half of its face lit. It comes about a week after the new Moon."
-  ],
-  "tea": [
-   "Tea",
+  "summit": [
+   "summit",
    "words",
-   "A drink made from the leaves of the tea plant and hot water.",
-   "A drink made by soaking the dried leaves of the tea plant in hot water."
-  ],
-  "new-delhi": [
-   "New Delhi",
-   "places",
-   "The capital city of India.",
-   "The capital of India, where the country's government sits."
-  ],
-  "united-nations": [
-   "United Nations",
-   "civics",
-   "A group where almost all countries meet and talk.",
-   "An organisation of almost every country in the world. Its members meet to talk and to work together on shared problems."
-  ],
-  "az-cloud": [
-   "the cloud",
-   "tech",
-   "Computers in big buildings far away. People and companies use them over the internet.",
-   "Computing power and storage that people and businesses use over the internet. The machines sit in another company's data centres, not in their own offices."
-  ],
-  "az-indigo": [
-   "IndiGo",
-   "words",
-   "An airline in India. An airline is a company that flies people in planes.",
-   "An Indian airline. An airline is a company that carries passengers on planes."
-  ],
-  "az-data-centre": [
-   "data centre",
-   "tech",
-   "A big building full of computers that store and send information.",
-   "A building filled with many powerful computers, called servers, that store information and run programs for people far away."
-  ],
-  "az-outage": [
-   "outage",
-   "words",
-   "A time when something stops working.",
-   "A period when a service, such as electricity or a computer system, stops working."
-  ],
-  "az-backup": [
-   "backup system",
-   "tech",
-   "A spare system that is ready if the main one stops.",
-   "A second system kept ready to take over when the main one fails."
+   "A meeting of government leaders.",
+   "A meeting between the leaders of two or more governments."
   ],
   "odi-cricket": [
    "one-day international (ODI)",
@@ -1004,350 +584,464 @@
    "The runs two batters make while batting together.",
    "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
   ],
-  "xc-cross-country": [
-   "cross country",
-   "words",
-   "A running race outdoors, over grass, mud and hills.",
-   "A running sport held on open ground such as grass, mud and hills, not on a track or a road."
-  ],
-  "xc-belgrade": [
-   "Belgrade",
+  "bx-buxa": [
+   "Buxa Tiger Reserve",
    "places",
-   "The capital city of Serbia, a country in Europe.",
-   "The capital city of Serbia, a country in south-east Europe."
+   "A forest in West Bengal where tigers are protected.",
+   "A protected forest in the Dooars region of West Bengal, near India's border with Bhutan. It was declared a tiger reserve in 1983."
   ],
-  "xc-defending-champion": [
-   "defending champion",
-   "words",
-   "The person who won last time and is trying to win again.",
-   "The winner of the last contest, who is now trying to keep the title."
+  "bx-core-area": [
+   "core area",
+   "places",
+   "The inner part of a tiger reserve.",
+   "The inner part of a tiger reserve, where wildlife gets the strongest protection."
   ],
-  "xc-sprint-finish": [
-   "sprint finish",
+  "bx-reintroduction": [
+   "reintroduction",
+   "science",
+   "Bringing an animal back to a place where it used to live.",
+   "Bringing a kind of animal or plant back to a place where it once lived but was lost, so that it can live and breed there again."
+  ],
+  "bx-prey": [
+   "prey",
+   "science",
+   "Animals that other animals hunt for food.",
+   "Animals that are hunted and eaten by other animals, which are called predators."
+  ],
+  "bx-chital": [
+   "chital",
+   "science",
+   "A kind of deer with spots.",
+   "Another name for the spotted deer, one of the kinds of deer that live at Buxa."
+  ],
+  "sk-ai": [
+   "AI",
+   "tech",
+   "Short for artificial intelligence. It means computers doing things that usually need thinking, like answering questions.",
+   "Short for artificial intelligence: computer systems that do tasks that usually need human thinking, such as understanding language. They can make mistakes."
+  ],
+  "sk-ai-agent": [
+   "AI agent",
+   "tech",
+   "A computer helper that can do a job for a person, not just talk.",
+   "An AI tool that can take actions for the person using it, such as making a booking. A chatbot only replies with text."
+  ],
+  "sk-accuracy": [
+   "accuracy",
    "words",
-   "When runners run as fast as they can at the very end of a race.",
-   "The end of a race when runners who are close together run flat out for the finish line."
+   "How correct something is.",
+   "How close an answer or a measurement is to being correct."
+  ],
+  "sk-bias": [
+   "bias",
+   "words",
+   "Being unfair by liking one side more than another.",
+   "A lean towards some people or ideas over others that can make a result unfair."
+  ],
+  "tariff": [
+   "tariff",
+   "civics",
+   "A tax on things that come in from another country.",
+   "A tax that a government puts on goods brought in from another country. It usually makes those goods cost more."
+  ],
+  "ut-trade-deal": [
+   "trade deal",
+   "civics",
+   "Rules two countries agree for buying and selling things with each other.",
+   "An agreement between countries about how they will buy from and sell to each other. It can cover taxes on goods and which products are included."
+  ],
+  "ut-opposition": [
+   "opposition parties",
+   "civics",
+   "Political groups that are not running the government.",
+   "Political parties that are not part of the government. They question the government's decisions and offer other ideas."
+  ],
+  "vv-fossil": [
+   "fossil",
+   "science",
+   "What is left of a plant or animal from very long ago, kept in the ground.",
+   "The preserved remains or traces of a living thing from very long ago, such as bones or footprints."
+  ],
+  "vv-mongolia": [
+   "Mongolia",
+   "places",
+   "A country in Asia.",
+   "A country in Asia. This dinosaur's fossil was found there in 2002."
+  ],
+  "vv-skull": [
+   "skull",
+   "science",
+   "The bones of the head.",
+   "The set of bones that forms the head and protects the brain."
+  ],
+  "vv-troodontid": [
+   "troodontid",
+   "science",
+   "A kind of dinosaur that was closely related to birds.",
+   "One of a group of predatory dinosaurs closely related to birds."
+  ],
+  "vv-evolution": [
+   "evolution",
+   "science",
+   "The way living things slowly change over a very long time.",
+   "The way living things change over many generations, as some features are passed on more than others."
+  ],
+  "ma-academy": [
+   "Music Academy",
+   "places",
+   "A place in Chennai that holds many concerts.",
+   "A music organisation on TTK Road in Chennai. It holds a yearly conference and concerts, and gives awards to musicians."
+  ],
+  "ma-veena": [
+   "veena",
+   "words",
+   "A wooden instrument from India. You pluck its strings.",
+   "A plucked string instrument used in South Indian music. This kind, the Saraswati veena, has seven strings and 24 frets, which are the brass bars under the strings. Its body is carved from jackwood."
+  ],
+  "ma-carnatic": [
+   "Carnatic music",
+   "words",
+   "A kind of classical music from South India.",
+   "The classical music of South India. The veena can play it alone, with other instruments such as the violin, or alongside a singer."
+  ],
+  "ma-kalanidhi": [
+   "Sangita Kalanidhi",
+   "words",
+   "A music award given in Chennai.",
+   "An award given to a musician by the Music Academy in Chennai. The next one is due to be presented on 1 January 2027."
+  ],
+  "sq-squash": [
+   "squash",
+   "words",
+   "A sport where players hit a small ball against a wall.",
+   "An indoor sport played with rackets. Players take turns to hit a small rubber ball against the front wall of a court."
+  ],
+  "sq-last-16": [
+   "last 16",
+   "words",
+   "The part of a competition when 16 teams are left.",
+   "The stage of a competition when 16 teams or players are left. It is also called the Round of 16."
+  ],
+  "sq-group-stage": [
+   "group stage",
+   "words",
+   "The first part of a competition, when teams play in small groups.",
+   "The first part of a competition. Teams play the others in their small group, also called a pool, and the best ones move on."
+  ],
+  "sq-cheongju": [
+   "Cheongju",
+   "places",
+   "A city in South Korea.",
+   "A city in South Korea. It is hosting the World Squash Team Championships in December 2026."
+  ],
+  "pd-prado": [
+   "Prado Museum",
+   "places",
+   "A big art museum in Madrid, Spain.",
+   "An art museum in Madrid, the capital of Spain."
+  ],
+  "pd-ivory": [
+   "ivory",
+   "words",
+   "The hard, pale material that an elephant's tusk is made of.",
+   "The hard, pale material that tusks are made of. This carving was cut from one section of an elephant's tusk almost 400 years ago."
+  ],
+  "pd-3d-printing": [
+   "3D printing",
+   "tech",
+   "Using a machine to build a solid object, layer by layer.",
+   "Making a solid object by having a machine build it up in thin layers from a computer model."
+  ],
+  "pd-restore": [
+   "restoring",
+   "words",
+   "Carefully mending something old.",
+   "Carefully repairing and cleaning something old so that it can be seen and kept safe."
+  ],
+  "pd-rubens": [
+   "Rubens",
+   "people",
+   "A painter who lived a long time ago.",
+   "Peter Paul Rubens, a painter who had a workshop in Antwerp in the 1600s. He owned this carving."
+  ],
+  "ceasefire": [
+   "ceasefire",
+   "civics",
+   "An agreed pause in fighting.",
+   "An agreement between the sides in a conflict to stop fighting, often for a set time. It is not the same as a peace agreement."
+  ],
+  "prisoner-exchange": [
+   "prisoner exchange",
+   "civics",
+   "When two sides each let captured people go home.",
+   "An agreement in which two sides in a conflict each release people they have captured, so that they can return home."
+  ],
+  "uc-orthodox-christians": [
+   "Orthodox Christians",
+   "people",
+   "People who belong to one of the big branches of Christianity.",
+   "Members of the Orthodox churches, one of the main branches of Christianity. Many of them celebrate Christmas in January."
+  ],
+  "hc-srinagar": [
+   "Srinagar",
+   "places",
+   "A city in Kashmir, in the north of India.",
+   "A city in the Kashmir Valley, in the north of India."
+  ],
+  "hc-leh": [
+   "Leh",
+   "places",
+   "A very cold town in Ladakh, in the north of India.",
+   "A town in Ladakh, in the north of India. It reached minus 17.9 degrees Celsius in the readings reported on 15 December 2026."
+  ],
+  "hc-minus": [
+   "minus degrees",
+   "science",
+   "Colder than zero, the point where water turns to ice.",
+   "Temperatures below zero. On the Celsius scale, water freezes at zero degrees, so minus 4.5 is 4.5 degrees colder than that."
+  ],
+  "hc-infrared": [
+   "infrared",
+   "science",
+   "A kind of energy that carries heat. We cannot see it.",
+   "A kind of energy, like light, that our eyes cannot see. The ground and the clouds both give it off, and it carries heat."
+  ],
+  "hc-pheran": [
+   "pheran",
+   "words",
+   "A loose, warm garment people wear in Kashmir.",
+   "A loose tweed garment worn over other clothes in Kashmir to keep out the cold."
   ]
  },
  "deep": {
-  "in-sim-binding": {
-   "ctx": "The Department of Telecommunications said on 12 December 2026 that messaging apps must create new accounts only with SIM binding from 1 January 2027. Accounts that exist on 31 December 2026 are to be verified automatically, with notices inside the app and time to comply before any account is logged out. The web version on a computer can still be used once it is linked to the SIM-bound phone.",
-   "ask": "Is it worth making chat apps check for a SIM so that cheating is harder, even if this is less convenient for people who use more than one phone or SIM, or who worry about their privacy?",
+  "in-buxa-tigress": {
+   "ctx": "Buxa was declared a tiger reserve in 1983, but it went a long time without a stable resident tiger population. India's government says the causes included damaged and broken-up habitat and fewer prey animals. Since 2018 a recovery project there has released more than 800 chital and restored or converted about 380 hectares of grassland.",
+   "ask": "When a forest has lost its tigers, is it better to bring some in from elsewhere, or to improve the forest and wait for tigers to come back by themselves?",
    "jobs": [
-    "Cybersecurity analyst",
-    "Telecom engineer",
-    "App developer"
+    "Wildlife biologist",
+    "Forest officer",
+    "Wildlife vet"
    ]
   },
-  "in-november-trade": {
-   "ctx": "Official figures released on Monday 14 December put India's goods exports for November 2026 at $42.08 billion, up 11.2 per cent on a year earlier, and goods imports at $91.71 billion. The goods trade deficit was $49.63 billion. Reports said more gold, silver, oil and electronics were imported.",
-   "ask": "Is a growing trade deficit a problem that a country should try to shrink, or can buying more from abroad also show that people and businesses are able to buy and build more?",
+  "g-south-korea-ai-for-all": {
+   "ctx": "The programme is run by South Korea's Ministry of Science and ICT, and it is presented as a home-grown alternative to foreign products such as ChatGPT. Basic functions are meant to stay free, while some specialised services could become paid. There is also a debate about fairness: the rail company Korail blocked another AI agent, called Pickle, from its booking system but gave the three government-backed ones access, which raised the question of whether that is fair. The ministry rejected the idea that it is unfair.",
+   "ask": "Should a government provide a free AI helper for everyone, or should it leave that to companies and set the rules instead?",
    "jobs": [
+    "AI safety tester",
+    "Software engineer",
+    "Public policy adviser"
+   ]
+  },
+  "in-india-us-trade-talks": {
+   "ctx": "The joint statement describes this as the first part of wider talks on a trade agreement between India and the United States. The two countries had agreed a framework, or outline, in February 2026. Prime Minister Narendra Modi said the deal would bring new opportunities for farmers, fishermen, workers, young people and startups. The Associated Press reported that opposition parties have mostly criticised it.",
+   "ask": "When two countries make a trade deal, should they open their markets as widely as possible, or keep some areas such as farming protected, even if that makes the deal smaller?",
+   "jobs": [
+    "Trade negotiator",
     "Economist",
-    "Export manager",
-    "Customs officer"
+    "Trade lawyer"
    ]
   },
-  "in-north-india-fog": {
-   "ctx": "The India Meteorological Department forecast dense to very dense fog in parts of north India on 13 and 14 December, including Delhi, Punjab and Haryana, and warned of cold day conditions in Punjab, Haryana and Chandigarh. It also expected minimum temperatures, the lowest of the night, to fall.",
-   "ask": "When thick fog is forecast, should schools and offices change their timings for everyone, or is it better for each family to decide how and when to travel?",
+  "g-vividavenatrix-dinosaur": {
+   "ctx": "The fossil was collected by a joint expedition of the American Museum of Natural History and the Mongolian Academy of Sciences. The study, in the journal PNAS, found that different groups of dinosaurs shortened different arm bones, which suggests they reached a similar shape by separate routes. The species is named in honour of Vivian Pan, a mentor and friend to many members of the research group.",
+   "ask": "When a fossil is found in one country and studied in another, should it always go back afterwards, or can it stay where it was studied if both countries agree?",
    "jobs": [
-    "Meteorologist",
-    "Climate scientist",
-    "Science journalist"
+    "Palaeontologist",
+    "Fossil preparator",
+    "Museum curator"
    ]
   },
-  "in-ooty-tribal-food-festival": {
-   "ctx": "The National Tribal Food Festival ran on 12 and 13 December 2026 at the Government Botanical Garden in Ooty. It was organised by the Ministry of Tribal Affairs with the Nilgiris District Administration and the Tribal Research Centre, Udhagamandalam. A book, 'Nilgiris Served', and the National Tribal Cuisine Repository Portal were launched there.",
-   "ask": "Are festivals and online collections the best way to keep traditional foods alive, or do recipes last only when families keep cooking them at home?",
+  "in-music-academy-100th-season": {
+   "ctx": "The Academy's yearly event is more than a set of concerts: there are also morning sessions with talks and demonstrations, which Jayanthi Kumaresh is due to lead. Her instrument, the veena, can be played alone, with other instruments such as the violin, or alongside a singer. It has 24 frets, which are brass bars under the strings, and its body is carved from jackwood.",
+   "ask": "Should a big music festival make all its concerts free so that anyone can come, or is it fairer to sell tickets for some of them to help pay the costs?",
    "jobs": [
-    "Food historian",
-    "Chef",
-    "Anthropologist"
+    "Musician",
+    "Concert organiser",
+    "Instrument maker"
    ]
   },
-  "in-u19-women-asia-cup": {
-   "ctx": "India scored 188 for 4 in 20 overs and Pakistan were all out for 89 in 19.2 overs in Dubai on Sunday 13 December, according to News On AIR and the CricTracker scorecard. News On AIR reported that the win took India into the semi-finals of the Under-19 Women's T20 Asia Cup.",
-   "ask": "Is playing in big international tournaments as a teenager the best way for young athletes to improve, or would more time to train and study away from the spotlight serve them better?",
+  "in-squash-last-16": {
+   "ctx": "South Korea is hosting the World Squash Team Championships for the first time. India's women and men both won their opening matches 3-0, the women against China and the men against Kuwait. The Malay Mail reported that the women's last 16 begins on 16 December.",
+   "ask": "Is it fairer for a competition to have a group stage, where a team can lose once and still go through, or a straight knockout, where every match decides who stays in?",
    "jobs": [
-    "Cricket coach",
-    "Match scorer or statistician",
-    "Sports psychologist"
+    "Squash coach",
+    "Sports referee",
+    "Sports journalist"
    ]
   },
-  "g-skijump-titisee": {
-   "ctx": "Men's and women's ski jumping World Cup contests were held in Titisee-Neustadt, Germany, on Saturday 12 December. Marius Lindvik of Norway won the men's contest, and Nika Prevc of Slovenia won the women's contest.",
-   "ask": "Ski jumpers are given points instead of being ranked by distance alone. Is a points system the fairest way to choose a winner, or should the longest jump simply win?",
+  "g-prado-ivory-3d": {
+   "ctx": "The dancing children follow a painting by Rubens called The Feast of Venus. In the past, glue and stiff fixings had helped to cause cracks in the ivory, so the new support does not use them. Restorer Elena Arias led the work, and the remade parts, including Pan's fingers and flute, are resin rather than ivory.",
+   "ask": "When parts of an old artwork are lost, should a museum remake them so visitors can see the whole scene, or leave the gaps so everyone can see what is truly old?",
    "jobs": [
-    "Ski jumping coach",
-    "Sports equipment engineer",
-    "Weather forecaster for sports events"
+    "Art restorer",
+    "3D scanning technician",
+    "Museum curator"
    ]
   },
-  "g-g20-miami": {
-   "ctx": "The two-day G20 summit near Miami is due to conclude on Tuesday 15 December. The United States is then scheduled to hand the G20 presidency, the job of leading the group's meetings, to the United Kingdom.",
-   "ask": "When many countries meet, should each leader mainly push ideas that help their own country, or ideas that help every country, and can one idea do both?",
+  "g-ukraine-holiday-ceasefire": {
+   "ctx": "Pauses around New Year and Orthodox Christmas were announced on Friday 11 December, and the 24 to 26 December dates were added on Monday 14 December. Mr Trump said he thinks both countries want to make a deal, but that deep hostility between their leaders makes one hard to reach.",
+   "ask": "Should leaders use a short ceasefire mainly to give people some rest and safety, or should they treat it as the moment to push for talks on ending the war?",
    "jobs": [
     "Diplomat",
-    "Economist",
+    "Ceasefire monitor",
     "Interpreter"
    ]
   },
-  "g-venera-7-venus": {
-   "ctx": "Venera 7 was a Soviet spacecraft, launched on 17 August 1970. Its parachute failed on the way down to Venus, but it still sent signals for 53 minutes in total. Its measurements showed a surface temperature of about 475 degrees Celsius.",
-   "ask": "Venera 7's parachute failed and its last signals were very weak, yet it is remembered as a first. Should a mission be judged by whether everything went to plan, or by what was learned?",
+  "in-himalaya-cold-nights": {
+   "ctx": "Other parts of Kashmir were also well below freezing: Sonamarg reached minus 12 degrees Celsius and Pahalgam minus 8. Jammu city was much milder, at 4.5 degrees above zero. NationPress reported that in Chillai Kalan, nights can drop to between minus 7 and minus 9 degrees, while daytime temperatures rarely rise above 10.",
+   "ask": "When winters are very cold, should a city spend first on protecting its water pipes from freezing, or on helping families keep their homes warm?",
    "jobs": [
-    "Planetary scientist",
-    "Spacecraft engineer",
-    "Radio astronomer"
-   ]
-  },
-  "g-bepicolombo-sunshield": {
-   "ctx": "BepiColombo is a joint mission of the European Space Agency and the Japan Aerospace Exploration Agency (JAXA). It launched in October 2018, entered orbit around Mercury on 21 November 2026, and its two orbiters separated on 9 December 2026. Science work is due to begin in April 2027.",
-   "ask": "BepiColombo travelled for eight years before its science work could begin. Is it better to spend many years on one big space mission, or to fly several smaller and quicker ones?",
-   "jobs": [
-    "Spacecraft operations engineer",
-    "Planetary scientist",
-    "Thermal engineer"
-   ]
-  },
-  "g-planets-this-week": {
-   "ctx": "Sky guides for mid December 2026 say Saturn is in the evening sky toward the south, Jupiter rises in the east late in the evening, and Venus is bright in the eastern sky before sunrise. The Moon reaches First Quarter on 17 December and is near Saturn that evening.",
-   "ask": "Some people learn the sky by going out and watching it, and others learn from books and apps. Which teaches you more: looking for yourself, or being told what is there?",
-   "jobs": [
-    "Astronomer",
-    "Planetarium educator",
-    "Science writer"
-   ]
-  },
-  "g-tea-day": {
-   "ctx": "International Tea Day on 15 December was created at the World Social Forum in 2004 and first celebrated in New Delhi in 2005. It draws attention to the effect of the tea trade on workers and growers. Separately, the United Nations General Assembly named 21 May as International Tea Day.",
-   "ask": "There are now two International Tea Days: one begun in tea-producing countries and one named by the United Nations. Is it better to have one shared date for everyone, or should each group keep the day it chose?",
-   "jobs": [
-    "Tea taster",
-    "Agricultural scientist",
-    "Fair trade officer"
-   ]
-  },
-  "g-azure-outage": {
-   "ctx": "IndiGo's reservation and check-in systems were disrupted by an outage at Microsoft Azure, a cloud platform that lets businesses and governments rent computing over the internet. India's Civil Aviation Ministry gave the figures: 287 of 2,253 scheduled flights cancelled and 51,264 passengers affected. Deccan Herald reported that Microsoft's investigation into the exact cause is still going on.",
-   "ask": "Should important services such as airlines rent computing from big cloud companies, or run more of their own computers as a backup, even if that costs more?",
-   "jobs": [
-    "Cloud engineer",
-    "Airline operations controller",
-    "Software reliability engineer"
-   ]
-  },
-  "g-euro-cross-belgrade": {
-   "ctx": "The European Cross Country Championships took place in Belgrade, Serbia, on Sunday 13 December 2026. Nadia Battocletti defended her senior women's title for a third win in a row. Yann Schrub won the senior men's title for the second time after a sprint finish against Rodrigue Kwizera.",
-   "ask": "Is cross country, with its changing ground and weather, a better test of a runner than a race on a flat track, or just a different one?",
-   "jobs": [
-    "Athletics coach",
-    "Sports physiotherapist",
-    "Sports journalist"
+    "Meteorologist",
+    "Plumber",
+    "Water engineer"
    ]
   }
  },
  "keys": {
-  "in-sim-binding": {
+  "in-buxa-tigress": {
    "type": "number",
-   "v": "1 January 2027",
-   "l": "New chat app accounts in India need SIM binding from this date"
+   "v": "800+",
+   "l": "Chital (spotted deer) released at Buxa to give tigers more prey"
   },
-  "in-november-trade": {
-   "type": "number",
-   "v": "$49.63 billion",
-   "l": "India's goods trade deficit in November 2026"
-  },
-  "in-ooty-tribal-food-festival": {
-   "type": "number",
-   "v": "2",
-   "l": "Days the festival ran in Ooty, 12 and 13 December"
-  },
-  "in-u19-women-asia-cup": {
-   "type": "number",
-   "v": "99",
-   "l": "Runs by which India beat Pakistan"
-  },
-  "g-g20-miami": {
+  "g-south-korea-ai-for-all": {
    "type": "number",
    "v": "3",
-   "l": "Ideas Mr Modi proposed: DEEP, FAIR and FAST"
+   "l": "Free, government-backed AI services opened to the public in South Korea"
   },
-  "g-venera-7-venus": {
+  "in-india-us-trade-talks": {
    "type": "number",
-   "v": "53",
-   "l": "Minutes of signal Venera 7 sent to Earth in total"
+   "v": "Nearly 2 years",
+   "l": "How long India and the United States had been holding the talks"
   },
-  "g-bepicolombo-sunshield": {
+  "g-vividavenatrix-dinosaur": {
    "type": "number",
-   "v": "8",
-   "l": "Years BepiColombo travelled before it reached Mercury"
+   "v": "247",
+   "l": "Dinosaurs whose data the team compared with the new one"
   },
-  "g-planets-this-week": {
+  "in-music-academy-100th-season": {
    "type": "number",
-   "v": "17",
-   "l": "The date in December when the Moon is near Saturn in the evening"
+   "v": "100th",
+   "l": "The number of this year's Music Academy conference and concerts in Chennai"
   },
-  "g-tea-day": {
+  "in-squash-last-16": {
    "type": "number",
-   "v": "2005",
-   "l": "Year the first International Tea Day was held, in New Delhi"
+   "v": "16",
+   "l": "Teams that go through from the women's group stage, two from each of eight groups"
   },
-  "g-azure-outage": {
+  "g-prado-ivory-3d": {
    "type": "number",
-   "v": "287",
-   "l": "IndiGo flights cancelled on Monday 14 December"
+   "v": "33",
+   "l": "Ivory pieces of the carving that survive today"
   },
-  "g-euro-cross-belgrade": {
+  "g-ukraine-holiday-ceasefire": {
    "type": "number",
    "v": "3",
-   "l": "Senior titles in a row for Nadia Battocletti"
+   "l": "Pauses in fighting planned over the holidays, the first from 24 December"
+  },
+  "in-himalaya-cold-nights": {
+   "type": "number",
+   "v": "Minus 4.5°C",
+   "l": "Srinagar's coldest night of the season so far, reported on 15 December"
   }
  },
  "xkeys": {
-  "in-sim-binding": {
+  "in-buxa-tigress": {
    "type": "check",
-   "q": "What must the app check is inside the phone?",
+   "q": "What is Dooars Rani?",
    "a": [
-    "The SIM",
-    "A photo"
+    "A tigress",
+    "An elephant"
    ],
    "c": 0,
-   "right": "Right! The app must check that the SIM for the number is in the phone.",
-   "wrong": "Not quite. The app must check that the SIM for the number is in the phone."
+   "right": "Right! Dooars Rani is a tigress who lives in Buxa.",
+   "wrong": "Not quite. Dooars Rani is a tigress who lives in Buxa."
   },
-  "in-november-trade": {
+  "g-south-korea-ai-for-all": {
    "type": "check",
-   "q": "What do we call things a country sells abroad?",
+   "q": "How can people reach the new helpers?",
    "a": [
-    "Imports",
-    "Exports"
+    "By phone call or text",
+    "Only by letter"
+   ],
+   "c": 0,
+   "right": "Right! People can reach them by phone call, text, chat app or some TVs.",
+   "wrong": "Not quite. People can reach them by phone call, text, chat app or some TVs."
+  },
+  "in-india-us-trade-talks": {
+   "type": "check",
+   "q": "Has the trade deal started yet?",
+   "a": [
+    "No, there are still steps to finish",
+    "Yes, it started on Monday"
+   ],
+   "c": 0,
+   "right": "Right! Both countries still have steps to finish first.",
+   "wrong": "Not quite. Both countries still have steps to finish before the deal can start."
+  },
+  "g-vividavenatrix-dinosaur": {
+   "type": "check",
+   "q": "How big was this dinosaur?",
+   "a": [
+    "As big as a small horse",
+    "As big as a mouse"
+   ],
+   "c": 0,
+   "right": "Right! It was about as big as a small horse.",
+   "wrong": "Not quite. It was about as big as a small horse."
+  },
+  "in-music-academy-100th-season": {
+   "type": "check",
+   "q": "How do you play a veena?",
+   "a": [
+    "You pluck its strings",
+    "You blow into it"
+   ],
+   "c": 0,
+   "right": "Right! Players pluck the strings of a veena.",
+   "wrong": "Not quite. Players pluck the strings of a veena."
+  },
+  "in-squash-last-16": {
+   "type": "check",
+   "q": "How many teams go on from each group?",
+   "a": [
+    "Only one",
+    "The top two"
    ],
    "c": 1,
-   "right": "Right! Things a country sells abroad are called exports.",
-   "wrong": "Not quite. Things a country sells abroad are called exports."
+   "right": "Right! The top two teams in each group go on.",
+   "wrong": "Not quite. The top two teams in each group go on."
   },
-  "in-north-india-fog": {
+  "g-prado-ivory-3d": {
    "type": "check",
-   "q": "What is fog?",
+   "q": "How many lost pieces were made again?",
    "a": [
-    "A cloud near the ground",
-    "Smoke from a fire"
+    "Five",
+    "One hundred"
    ],
    "c": 0,
-   "right": "Right! Fog is a cloud that sits near the ground.",
-   "wrong": "Not quite. Fog is a cloud that sits near the ground."
+   "right": "Right! Five lost pieces were made again.",
+   "wrong": "Not quite. Five lost pieces were made again."
   },
-  "in-ooty-tribal-food-festival": {
+  "g-ukraine-holiday-ceasefire": {
    "type": "check",
-   "q": "What are millets?",
+   "q": "What helps a ceasefire work?",
    "a": [
-    "A kind of fish",
-    "Small grains"
+    "Only one side stops",
+    "Both sides keep to it"
    ],
    "c": 1,
-   "right": "Right! Millets are small grains that people cook and eat.",
-   "wrong": "Not quite. Millets are small grains that people cook and eat."
+   "right": "Right! A ceasefire works when both sides keep to it.",
+   "wrong": "Not quite. A ceasefire works when both sides keep to it."
   },
-  "in-u19-women-asia-cup": {
+  "in-himalaya-cold-nights": {
    "type": "check",
-   "q": "Which team batted first?",
+   "q": "What can send some heat back down at night?",
    "a": [
-    "Pakistan",
-    "India"
-   ],
-   "c": 1,
-   "right": "Right! India batted first and scored 188 runs.",
-   "wrong": "Not quite. India batted first and scored 188 runs."
-  },
-  "g-skijump-titisee": {
-   "type": "check",
-   "q": "Who won the women's contest?",
-   "a": [
-    "Nika Prevc",
-    "Marius Lindvik"
+    "Clouds",
+    "Stars"
    ],
    "c": 0,
-   "right": "Right! Nika Prevc of Slovenia won the women's contest.",
-   "wrong": "Not quite. Nika Prevc of Slovenia won the women's contest."
-  },
-  "g-g20-miami": {
-   "type": "check",
-   "q": "How many ideas did Mr Modi share?",
-   "a": [
-    "Three",
-    "Ten"
-   ],
-   "c": 0,
-   "right": "Right! He shared three ideas called DEEP, FAIR and FAST.",
-   "wrong": "Not quite. He shared three ideas called DEEP, FAIR and FAST."
-  },
-  "g-venera-7-venus": {
-   "type": "check",
-   "q": "What did Venera 7 find out about Venus?",
-   "a": [
-    "It is very hot",
-    "It is very cold"
-   ],
-   "c": 0,
-   "right": "Right! Venera 7 found that Venus is very, very hot.",
-   "wrong": "Not quite. Venera 7 found that Venus is very, very hot."
-  },
-  "g-bepicolombo-sunshield": {
-   "type": "check",
-   "q": "Which planet is closest to the Sun?",
-   "a": [
-    "Earth",
-    "Mercury"
-   ],
-   "c": 1,
-   "right": "Right! Mercury is the planet closest to the Sun.",
-   "wrong": "Not quite. Mercury is the planet closest to the Sun."
-  },
-  "g-planets-this-week": {
-   "type": "check",
-   "q": "When can you look for bright Venus this week?",
-   "a": [
-    "Before sunrise",
-    "At lunchtime"
-   ],
-   "c": 0,
-   "right": "Right! Venus shines in the eastern sky before sunrise.",
-   "wrong": "Not quite. Venus shines in the eastern sky before sunrise."
-  },
-  "g-tea-day": {
-   "type": "check",
-   "q": "On which date is the United Nations tea day?",
-   "a": [
-    "21 May",
-    "15 December"
-   ],
-   "c": 0,
-   "right": "Right! The United Nations tea day is on 21 May.",
-   "wrong": "Not quite. The United Nations tea day is on 21 May."
-  },
-  "g-azure-outage": {
-   "type": "check",
-   "q": "What did many passengers get after their flight was cancelled?",
-   "a": [
-    "A seat on another flight",
-    "A new computer"
-   ],
-   "c": 0,
-   "right": "Right! Many passengers got seats on other flights, and others got their money back.",
-   "wrong": "Not quite. Many passengers got seats on other flights, and others got their money back."
-  },
-  "g-euro-cross-belgrade": {
-   "type": "check",
-   "q": "Where do cross country runners race?",
-   "a": [
-    "On a track",
-    "Over grass, mud and hills"
-   ],
-   "c": 1,
-   "right": "Right! Cross country runners race over grass, mud and hills.",
-   "wrong": "Not quite. Cross country runners race over grass, mud and hills, not on a track."
+   "right": "Right! Clouds send some heat back down to the ground.",
+   "wrong": "Not quite. Clouds send some heat back down to the ground."
   }
  },
  "today": {
@@ -1433,6 +1127,95 @@
   "o": "On 15 December 1965, two NASA spacecraft met in space for the first time. This is called a rendezvous, which means meeting up in orbit and flying close together. Gemini VII, with Frank Borman and James Lovell on board, had launched on 4 December. Gemini VI-A, with Walter Schirra and Thomas Stafford, launched on 15 December and caught up with Gemini VII in orbit. A NASA photo from that day shows them about 43 feet apart. They flew side by side.",
   "x": "On this day in 1965, two spacecraft met in space for the first time. Each one carried two astronauts. Gemini VI-A launched that day and caught up with Gemini VII. They flew side by side. Meeting up in space is called a rendezvous.",
   "why": "Meeting up in orbit was a skill NASA needed for the Moon landings, where two spacecraft had to find each other around the Moon."
+ },
+ "bigStory": {
+  "week": "2026-12-14",
+  "story": "in-sl-chase-341",
+  "cat": "sports",
+  "t": "Can India fight back in the one-day series?",
+  "sub": "Sri Lanka chased 341 to win the first match in Visakhapatnam and lead the three-match series 1-0",
+  "x": {
+   "why": "India and Sri Lanka are playing three one-day cricket matches. Sri Lanka won the first one on Sunday. India made a big score, but Sri Lanka passed it. Two matches are left."
+  },
+  "o": {
+   "why": "India and Sri Lanka are playing a series of three one-day internationals, or ODIs. An ODI is a one-day cricket match in which each side bats for up to 50 overs. On Sunday 13 December, Sri Lanka chased 341 at Visakhapatnam to win the first match by six wickets. They lead the series 1-0, with matches to come in Bengaluru and Ahmedabad."
+  },
+  "facts": [
+   [
+    "341",
+    "runs Sri Lanka needed to win"
+   ],
+   [
+    "4",
+    "hundreds scored in the match"
+   ],
+   [
+    "243",
+    "runs Mendis and Rathnayake added together"
+   ],
+   [
+    "1-0",
+    "Sri Lanka's lead in the three-match series"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-14",
+    "h": "The big chase",
+    "o": "India and Sri Lanka played the first one-day international, or ODI, at Visakhapatnam on Sunday 13 December. In an ODI each side bats for up to 50 overs, and an over is six balls. India batted first and were all out for 340 in 49.5 overs, which means 49 overs and five balls. Virat Kohli made 136 and Rohit Sharma made 116. A score of 100 runs or more by one batter is called a century, or a hundred. Sri Lanka's Asitha Fernando took four wickets. Sri Lanka then had to chase, which means batting second and trying to pass the other side's score. They needed 341. Kusal Mendis made 123 and Pavan Rathnayake made 119, and the two added 243 runs together for the third wicket. The runs two batters make while batting together are called a partnership. Sri Lanka reached 345 for 4 in 42.1 overs. They had lost only four of their ten wickets, so they won by six wickets. Sri Lanka lead the three-match series 1-0. The second ODI is on Wednesday 16 December in Bengaluru, and the third is on Saturday 19 December in Ahmedabad.",
+    "x": "India played Sri Lanka at cricket on Sunday. The match was in Visakhapatnam. India batted first and made 340 runs. Virat Kohli made 136. Rohit Sharma made 116. Then Sri Lanka had to chase. That means they needed more runs than India. Kusal Mendis made 123. Pavan Rathnayake made 119. Sri Lanka reached 345 and won. They lead the series 1-0. The next match is on Wednesday in Bengaluru."
+   },
+   {
+    "d": "2026-12-15",
+    "h": "How does a run chase work?",
+    "o": "In a one-day international, or ODI, each side bats once for up to 50 overs. The side that bats second must score more runs than the first side to win. The number it needs is called the target, and trying to reach it is called a run chase. On Sunday India were all out for 340, so Sri Lanka needed 341. The run rate is the average number of runs a side scores in each over. The required run rate is the number of runs still needed, divided by the number of overs left. A chase can fail in two ways: the side can be all out, which means it has lost 10 wickets, or its overs can run out. If both sides have batted and the scores are equal, the result is a tie. When the side batting last wins, the result is given as the number of wickets it still had left. Sri Lanka had lost only four of their ten wickets, so they won by six wickets. When the side that batted first wins, the result is given in runs. Sri Lanka lead the series 1-0, and the second ODI is on Wednesday 16 December in Bengaluru.",
+    "x": "In cricket, the side batting second must score more runs to win. The number of runs it needs is called the target. Trying to reach it is called a chase. On Sunday India made 340. So Sri Lanka needed 341. A chase can fail in two ways. The side can lose all its wickets. Or its overs can run out. If the scores are equal, it is a tie. The next match is on Wednesday in Bengaluru."
+   },
+   {
+    "d": "2026-12-16",
+    "h": "Match day in Bengaluru",
+    "lock": "Wednesday: match day. The second one-day match is planned for today in Bengaluru."
+   },
+   {
+    "d": "2026-12-17",
+    "h": "What happened in the second match?",
+    "lock": "Thursday: what happened in the second match, and where that leaves the series."
+   },
+   {
+    "d": "2026-12-18",
+    "h": "The series so far, and Saturday's match",
+    "lock": "Friday: the series so far, and a look ahead to the third match on Saturday 19 December in Ahmedabad."
+   }
+  ],
+  "words": [
+   "odi-cricket",
+   "cricket-target",
+   "run-chase",
+   "cricket-century",
+   "batting-partnership"
+  ],
+  "poll": {
+   "q": "What matters most when a team chases a big score?",
+   "a": [
+    [
+     "Staying calm",
+     "A calm mind can make it easier to choose the next shot."
+    ],
+    [
+     "Batting together",
+     "Two batters who stay in together can add many runs."
+    ],
+    [
+     "A fast start",
+     "Early runs can make the target feel smaller."
+    ],
+    [
+     "Not giving up",
+     "A big target can look far away at first."
+    ]
+   ]
+  },
+  "talk": "Think of a job that looked too big at first, like a long project or a tough match. How did you, or how could you, break it into smaller steps?"
  },
  "puzzles": {
   "week": "2026-12-14",
@@ -1864,94 +1647,5 @@
    "Ask a grown-up to name one way your family or class already saves energy. Check it with a second person, and leave names and addresses out of your report."
   ],
   "sample": []
- },
- "bigStory": {
-  "week": "2026-12-14",
-  "story": "in-sl-chase-341",
-  "cat": "sports",
-  "t": "Can India fight back in the one-day series?",
-  "sub": "Sri Lanka chased 341 to win the first match in Visakhapatnam and lead the three-match series 1-0",
-  "x": {
-   "why": "India and Sri Lanka are playing three one-day cricket matches. Sri Lanka won the first one on Sunday. India made a big score, but Sri Lanka passed it. Two matches are left."
-  },
-  "o": {
-   "why": "India and Sri Lanka are playing a series of three one-day internationals, or ODIs. An ODI is a one-day cricket match in which each side bats for up to 50 overs. On Sunday 13 December, Sri Lanka chased 341 at Visakhapatnam to win the first match by six wickets. They lead the series 1-0, with matches to come in Bengaluru and Ahmedabad."
-  },
-  "facts": [
-   [
-    "341",
-    "runs Sri Lanka needed to win"
-   ],
-   [
-    "4",
-    "hundreds scored in the match"
-   ],
-   [
-    "243",
-    "runs Mendis and Rathnayake added together"
-   ],
-   [
-    "1-0",
-    "Sri Lanka's lead in the three-match series"
-   ]
-  ],
-  "days": [
-   {
-    "d": "2026-12-14",
-    "h": "The big chase",
-    "o": "India and Sri Lanka played the first one-day international, or ODI, at Visakhapatnam on Sunday 13 December. In an ODI each side bats for up to 50 overs, and an over is six balls. India batted first and were all out for 340 in 49.5 overs, which means 49 overs and five balls. Virat Kohli made 136 and Rohit Sharma made 116. A score of 100 runs or more by one batter is called a century, or a hundred. Sri Lanka's Asitha Fernando took four wickets. Sri Lanka then had to chase, which means batting second and trying to pass the other side's score. They needed 341. Kusal Mendis made 123 and Pavan Rathnayake made 119, and the two added 243 runs together for the third wicket. The runs two batters make while batting together are called a partnership. Sri Lanka reached 345 for 4 in 42.1 overs. They had lost only four of their ten wickets, so they won by six wickets. Sri Lanka lead the three-match series 1-0. The second ODI is on Wednesday 16 December in Bengaluru, and the third is on Saturday 19 December in Ahmedabad.",
-    "x": "India played Sri Lanka at cricket on Sunday. The match was in Visakhapatnam. India batted first and made 340 runs. Virat Kohli made 136. Rohit Sharma made 116. Then Sri Lanka had to chase. That means they needed more runs than India. Kusal Mendis made 123. Pavan Rathnayake made 119. Sri Lanka reached 345 and won. They lead the series 1-0. The next match is on Wednesday in Bengaluru."
-   },
-   {
-    "d": "2026-12-15",
-    "h": "How does a run chase work?",
-    "o": "In a one-day international, or ODI, each side bats once for up to 50 overs. The side that bats second must score more runs than the first side to win. The number it needs is called the target, and trying to reach it is called a run chase. On Sunday India were all out for 340, so Sri Lanka needed 341. The run rate is the average number of runs a side scores in each over. The required run rate is the number of runs still needed, divided by the number of overs left. A chase can fail in two ways: the side can be all out, which means it has lost 10 wickets, or its overs can run out. If both sides have batted and the scores are equal, the result is a tie. When the side batting last wins, the result is given as the number of wickets it still had left. Sri Lanka had lost only four of their ten wickets, so they won by six wickets. When the side that batted first wins, the result is given in runs. Sri Lanka lead the series 1-0, and the second ODI is on Wednesday 16 December in Bengaluru.",
-    "x": "In cricket, the side batting second must score more runs to win. The number of runs it needs is called the target. Trying to reach it is called a chase. On Sunday India made 340. So Sri Lanka needed 341. A chase can fail in two ways. The side can lose all its wickets. Or its overs can run out. If the scores are equal, it is a tie. The next match is on Wednesday in Bengaluru."
-   },
-   {
-    "d": "2026-12-16",
-    "h": "Match day in Bengaluru",
-    "lock": "Wednesday: match day. The second one-day match is planned for today in Bengaluru."
-   },
-   {
-    "d": "2026-12-17",
-    "h": "What happened in the second match?",
-    "lock": "Thursday: what happened in the second match, and where that leaves the series."
-   },
-   {
-    "d": "2026-12-18",
-    "h": "The series so far, and Saturday's match",
-    "lock": "Friday: the series so far, and a look ahead to the third match on Saturday 19 December in Ahmedabad."
-   }
-  ],
-  "words": [
-   "odi-cricket",
-   "cricket-target",
-   "run-chase",
-   "cricket-century",
-   "batting-partnership"
-  ],
-  "poll": {
-   "q": "What matters most when a team chases a big score?",
-   "a": [
-    [
-     "Staying calm",
-     "A calm mind can make it easier to choose the next shot."
-    ],
-    [
-     "Batting together",
-     "Two batters who stay in together can add many runs."
-    ],
-    [
-     "A fast start",
-     "Early runs can make the target feel smaller."
-    ],
-    [
-     "Not giving up",
-     "A big target can look far away at first."
-    ]
-   ]
-  },
-  "talk": "Think of a job that looked too big at first, like a long project or a tough match. How did you, or how could you, break it into smaller steps?"
  }
 }

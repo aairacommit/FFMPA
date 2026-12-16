@@ -1,237 +1,160 @@
 {
  "schema": 1,
- "date": "2026-12-16",
- "edition": "pm",
+ "date": "2026-12-17",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-gaganyaan-two-stage-parachute",
+   "id": "in-eu-india-trade-pact",
    "scope": "IN",
-   "cat": "space",
-   "emoji": "🪂",
-   "date": "2026-12-15",
+   "cat": "business",
+   "emoji": "🤝",
+   "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "India tests a gentler way to open big parachutes",
+    "t": "India and Europe sign a big trade deal",
     "b": [
-     "India's space agency is called [[gp-isro|ISRO]]. It is testing parachutes for a [[gp-crew|crew module]] that will carry astronauts.",
-     "On Tuesday, a plane dropped a heavy test load in [[gp-sheopur|Sheopur]]. First, a smaller parachute slowed it down.",
-     "Then the main parachutes opened in two steps, not all at once. That makes a softer tug. The load landed safely."
+     "India signed a trade deal on Wednesday. It is with the [[eu-union|European Union]], a group of European countries. They signed it in [[eu-brussels|Brussels]].",
+     "A [[eu-tariff|tariff]] is a tax on goods from another country. The deal will cut or remove tariffs on most goods.",
+     "The talks began in 2007. The deal has not started yet. It must be approved first."
     ]
    },
    "o": {
-    "t": "ISRO tests two-stage parachutes for Gaganyaan",
+    "t": "India and the EU sign a trade agreement after long talks",
     "b": [
-     "India's space agency, [[gp-isro|ISRO]], has tested a new main parachute design for [[gp-gaganyaan|Gaganyaan]], the country's first human spaceflight programme. The test was on Tuesday 15 December at Sheopur in Madhya Pradesh. An Indian Air Force aircraft dropped a test platform of about 5.25 tonnes from 2.5 km up.",
-     "A smaller [[gp-drogue|drogue parachute]] opened first to steady and slow it. At about 1 km up, the main parachutes opened in two stages instead of one. This is called two-stage [[gp-reefing|reefing]]. It lowers the sudden load, or jerk, on the parachutes and the [[gp-crew|crew module]], the part that will carry astronauts.",
-     "The platform landed safely. ISRO says it is the first time this set-up has been tested in India. Business Upturn reports that more tests are needed before Gaganyaan can use it. A flight with nobody on board will come before astronauts fly."
+     "Yesterday we said India and the [[eu-union|European Union]] (EU), a group of European countries, were due to sign a [[eu-fta|free trade agreement]], a deal to make trade easier. Now it is signed. India's Commerce and Industry Minister Piyush Goyal and the EU's trade commissioner Maros Sefcovic signed it in [[eu-brussels|Brussels]] on Wednesday 16 December. Prime Minister Narendra Modi and European Commission President Ursula von der Leyen were present.",
+     "A [[eu-tariff|tariff]] is a tax on goods that come in from abroad. This agreement will cut or remove tariffs on most goods. Together, India and the EU are a market of about two billion people. The talks began in 2007.",
+     "Signing is not the last step. The agreement must now be [[eu-ratify|ratified]], or formally approved, including by the European Parliament. It is expected to take effect around the middle of 2027."
     ]
    },
-   "think": "Can you think of something else that feels gentler when you do it in small steps instead of all at once?",
+   "think": "Look at something at home that was made in another country. How do you think it reached you?",
    "quiz": {
-    "q": "In how many steps, or stages, did the main parachutes open?",
+    "q": "In which year did the talks on this trade agreement begin?",
     "a": [
-     "One",
-     "Two",
-     "Five",
-     "Ten"
+     "2013",
+     "2007",
+     "2022",
+     "2027"
     ],
     "c": 1
    },
    "src": [
     [
-     "The Week, 16 Dec",
-     "https://www.theweek.in/news/sci-tech/2026/12/16/gaganyaan-two-stage-parachute-test.html"
+     "PTI via The Pioneer, 16 Dec",
+     "https://dailypioneer.com/world/india-european-union-ink-mother-of-all-trade-deals-in-brussels"
     ],
     [
-     "Business Upturn, 15 Dec",
-     "https://businessupturn.com/nation/isro-successfully-tests-new-two-stage-main-parachute-for-gaganyaan-mission/"
+     "Outlook India, 16 Dec",
+     "https://www.outlookindia.com/international/mother-of-all-deals-india-eu-fta-signed-two-billion-market-trade-deal-tariff-cuts"
     ],
     [
-     "NewsBytes, 16 Dec",
-     "https://www.newsbytesapp.com/news/science/isro-tests-two-stage-parachute-for-gaganyaan-mission/story"
+     "ANI via The Tribune, 17 Dec",
+     "https://www.tribuneindia.com/news/eu-fta/pm-modi-holds-delegation-level-talks-with-eu-leaders-costa-von-der-leyen-as-india-eu-seal-landmark-fta"
     ],
     [
-     "The Tribune, 11 Nov 2025 (background)",
-     "https://www.tribuneindia.com/news/science-technology/gaganyaan-mission-isro-conducts-important-test-on-main-parachutes/"
+     "European Commission, 16 Dec",
+     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
     ]
    ],
    "where": {
-    "n": "Sheopur, Madhya Pradesh",
-    "lat": 25.7,
-    "lon": 76.7
+    "n": "Brussels, Belgium",
+    "lat": 50.8,
+    "lon": 4.4
    }
   },
   {
-   "id": "g-prisoner-exchange",
+   "id": "g-naked-mole-rat-skin",
    "scope": "global",
-   "cat": "world",
-   "emoji": "🤝",
-   "date": "2026-12-15",
+   "cat": "nature",
+   "emoji": "🐀",
+   "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "Russia and Ukraine let people go home",
+    "t": "Naked mole-rats breathe a little through their skin",
     "b": [
-     "Russia and Ukraine are at [[px-war|war]]. Each side has captured some of the other side's soldiers.",
-     "On 15 December, both sides let many of them go home. It took place in a country called [[px-belarus|Belarus]]. Other countries helped them agree.",
-     "The war has not ended. But the two sides agreed on this one thing."
+     "[[mr-molerat|Naked mole-rats]] are small animals with almost no hair. Scientists in Canada found something new about them.",
+     "They take in a little [[mr-oxygen|oxygen]] through their bare skin. Oxygen is the part of air that bodies need.",
+     "A thin rubber sheet round the neck kept head air and body air apart. Then the scientists measured each one. The animals still breathe mainly with their [[mr-lungs|lungs]]."
     ]
    },
    "o": {
-    "t": "Russia and Ukraine each free 500 prisoners of war",
+    "t": "Study finds naked mole-rats breathe a little through skin",
     "b": [
-     "On Tuesday 15 December, Russia and Ukraine each sent home 500 [[px-pow|prisoners of war]], soldiers captured by the other side. The exchange took place in the Homel region of [[px-belarus|Belarus]], a country that borders both.",
-     "The United States and the United Arab Emirates were the [[px-mediator|mediators]], which means they helped the two sides agree. It followed talks in Abu Dhabi in November. US President Donald Trump said 3,404 people would go home in all, half from each side. That is expected to be the war's largest exchange.",
-     "This is not a peace deal. The fighting has not stopped, and talks to end the war have stalled, or got stuck. A second day of the exchange began on 16 December. Russia is planning further exchanges, the news agency TASS reported. Ukraine's President, [[px-zelenskyy|Volodymyr Zelenskyy]], said: \"The next stages must continue in the near future.\""
+     "[[mr-molerat|Naked mole-rats]] do a little of their breathing through their skin, says a study reported on Wednesday 16 December. It was published in the journal Proceedings of the Royal Society B by a team from three universities in Canada.",
+     "To test the idea, they used a [[mr-respirometer|respirometer]], a device that measures the gases an animal breathes. A thin rubber sheet fitted snugly round the animal's neck kept the air round the head apart from the air round the body, so each could be measured separately.",
+     "One newborn pup took in 23.7 percent of its [[mr-oxygen|oxygen]] through its skin, almost a quarter. The effect fades with age. The skin also lets out a little [[mr-co2|carbon dioxide]], a waste gas. The animals still breathe mainly with their [[mr-lungs|lungs]]. The University of Ottawa says their hairless skin and slow use of energy may help."
     ]
    },
-   "think": "Have you ever agreed on one thing with someone while you still disagreed about something else? What helped?",
+   "think": "If you wanted to find out how an animal breathes, what would you measure, and how would you do it gently?",
    "quiz": {
-    "q": "Where did the exchange take place?",
+    "q": "What kept the air round the animal's head apart from the air round its body?",
     "a": [
-     "France",
-     "India",
-     "Belarus",
-     "Australia"
+     "A glass wall",
+     "A tiny mask",
+     "A thin rubber sheet",
+     "A tank of water"
     ],
     "c": 2
    },
    "src": [
     [
-     "Al Jazeera with AP, 15 Dec",
-     "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+     "University of Ottawa via Brightsurf, 16 Dec",
+     "https://www.brightsurf.com/news/8J45JOWL/naked-mole-rats-breathe-through-their-skin-study-finds.html"
     ],
     [
-     "AP via ABC News, 15 Dec",
-     "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195"
-    ],
-    [
-     "The Moscow Times, 15 Dec",
-     "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524"
-    ],
-    [
-     "IBTimes UK, 16 Dec",
-     "https://www.ibtimes.co.uk/ukraine-russia-largest-prisoner-exchange-since-2022-1839039"
-    ],
-    [
-     "Yahoo News UK, 16 Dec",
-     "https://uk.news.yahoo.com/us-envoys-arrive-belarus-second-085742366.html"
+     "ScienceAlert, 16 Dec",
+     "https://www.sciencealert.com/just-when-you-thought-they-couldnt-get-weirder-naked-mole-rats-can-breathe-through-their-skin-scientists-find"
     ]
-   ],
-   "where": {
-    "n": "Homel, Belarus",
-    "lat": 52.4,
-    "lon": 31.0
-   },
-   "olderOnly": true,
-   "sensitive": "conflict"
+   ]
   },
   {
-   "id": "g-taiwan-saltwater-croc",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🐊",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "Old piece of jaw is a crocodile clue",
-    "b": [
-     "Fossil detectives have a new clue: a piece of jaw. It was found in [[tc-tainan|Tainan]], Taiwan.",
-     "Scientists scanned the [[tc-fossil|fossil]] in 3D. Then they compared it with other crocodiles. They think it came from a [[tc-salty|saltwater crocodile]].",
-     "The jaw is at least 400,000 years old. It may be the oldest saltwater crocodile fossil ever found. More bones are needed to be sure."
-    ]
-   },
-   "o": {
-    "t": "Jaw from Taiwan may be oldest saltwater croc fossil",
-    "b": [
-     "A piece of lower jaw found in [[tc-tainan|Tainan]], in south-west Taiwan, may be the oldest known [[tc-fossil|fossil]] of a [[tc-salty|saltwater crocodile]]. A private collector found it and gave it to a local fossil park. A National Taiwan University team described it in the science journal Royal Society Open Science.",
-     "The scientists scanned the jaw in 3D and compared it with living and [[tc-extinct|extinct]] crocodiles, meaning kinds that have died out. They say it is 400,000 to 800,000 years old. The previous oldest, from Australia, is dated to 40,000 to 47,000 years ago.",
-     "It is not certain yet. Jorgo Ristevski, a scientist who was not part of the study, told Australia's ABC that more complete fossils are needed for a firm answer. Taiwan has no wild crocodiles today. Why they disappeared is still unknown, says Cheng-Hsiu Tsai, one of the study's authors."
-    ]
-   },
-   "think": "If you found one piece of a puzzle, how would you work out what the whole picture might be?",
-   "quiz": {
-    "q": "What piece of the crocodile was found in Taiwan?",
-    "a": [
-     "A claw",
-     "An egg",
-     "Part of a tail",
-     "Part of a jaw"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "ABC News Australia, 16 Dec",
-     "https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034"
-    ],
-    [
-     "Focus Taiwan, 16 Dec",
-     "https://focustaiwan.tw/sci-tech/202612160007"
-    ],
-    [
-     "Scimex, 16 Dec",
-     "https://www.scimex.org/newsfeed/taiwanese-salty-croc-fossil-is-new-worlds-oldest-beating-aussie-record"
-    ]
-   ],
-   "where": {
-    "n": "Tainan, Taiwan",
-    "lat": 23.0,
-    "lon": 120.2
-   }
-  },
-  {
-   "id": "in-rohit-179-bengaluru",
+   "id": "in-india-sl-odi-series-level",
    "scope": "IN",
    "cat": "sports",
    "emoji": "🏏",
    "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "Rohit Sharma makes 179 runs in Bengaluru",
+    "t": "India beat Sri Lanka to level the series",
     "b": [
-     "[[rs-rohit|Rohit Sharma]] made 179 runs for India on Wednesday. He hit 11 [[rs-six|sixes]] against Sri Lanka in Bengaluru.",
-     "One big score does not decide a match. The other team gets a turn to bat too.",
-     "On Sunday, India made 340 runs in the first match. Sri Lanka made even more and won. On Wednesday at about 5 pm, India were still batting."
+     "India beat Sri Lanka by 96 runs on Wednesday. The match was in [[sl2-bengaluru|Bengaluru]].",
+     "India made 397 runs. [[sl2-rohit|Rohit Sharma]] made 179 of them. Sri Lanka fought back. [[sl2-wellalage|Dunith Wellalage]] made 94 runs. That is six short of a [[sl2-century|century]], which means 100 runs.",
+     "Each team has now won one match. The last match is on Saturday in Ahmedabad."
     ]
    },
    "o": {
-    "t": "Rohit Sharma hits 179 against Sri Lanka in second ODI",
+    "t": "India win by 96 runs, and the series goes to a decider",
     "b": [
-     "On Wednesday 16 December, [[rs-rohit|Rohit Sharma]] made 179 runs from 122 balls for India against Sri Lanka in Bengaluru. He hit 16 fours and 11 sixes, worth four runs and six runs each, before he was caught. The match is the second [[odi-cricket|one-day international]], or ODI, in a series of three.",
-     "It was his 37th ODI [[cricket-century|century]], a score of 100 or more by one batter. The Daily Jagran reported that, at 39, he is the oldest player to reach 150 in an ODI.",
-     "But one huge [[rs-innings|innings]], or turn at batting, does not decide a match. On Sunday, Rohit made 116 and India made 340, yet Sri Lanka passed that total and won. That put them 1-0 up. At about 5 pm on Wednesday, India were still batting and Sri Lanka's batters were waiting for their turn."
+     "India beat Sri Lanka by 96 runs on Wednesday 16 December in [[sl2-bengaluru|Bengaluru]]. It was the second [[sl2-odi|one-day international]] (ODI), a one-day match between two national teams, in a series of three. Sri Lanka won the toss, a coin flip before the match, and chose to bowl, so India batted first.",
+     "India made 397 for 8, which means 397 runs with eight batters out. [[sl2-rohit|Rohit Sharma]] made 179 from 122 balls, with 11 sixes, hits worth six runs each. Shubman Gill made 52 and Ishan Kishan made 64.",
+     "Sri Lanka fought back. [[sl2-wellalage|Dunith Wellalage]] made 94 from 65 balls and was the last man out, six short of a [[sl2-century|century]], a score of 100. Sri Lanka were all out for 301. They had won the first match, so the series is level at 1-1. The third and deciding ODI is on Saturday 19 December in Ahmedabad."
     ]
    },
-   "think": "When one person in a team does something amazing, what can the rest of the team do to help?",
+   "think": "Sri Lanka kept trying even when the target was very big. Why does it matter to keep going when you are behind?",
    "quiz": {
-    "q": "How many runs did Rohit Sharma make on Wednesday?",
+    "q": "How many runs did Dunith Wellalage make for Sri Lanka?",
     "a": [
-     "79",
-     "122",
-     "179",
-     "340"
+     "64",
+     "100",
+     "94",
+     "179"
     ],
     "c": 2
    },
    "src": [
     [
-     "The Daily Jagran, 16 Dec",
-     "https://www.thedailyjagran.com/cricket/news/rohit-sharma-ind-vs-sl-2nd-odi-creates-multiple-records-with-37th-odi-century-against-sri-lanka-joins-sachin-and-kohli-in-elite-list-10340154"
+     "PTI via Deccan Herald, 17 Dec",
+     "https://www.deccanherald.com/sports/cricket/rohit-sharmas-majestic-179-helps-india-level-odi-series-with-96-run-win-over-sri-lanka-4257101"
     ],
     [
-     "CricTracker, 16 Dec",
-     "https://www.crictracker.com/cricket-news/rohit-sharma-blazes-179-in-bengaluru-but-falls-short-of-fourth-odi-double-ton-9381/"
+     "Pratidin Time, 16 Dec",
+     "https://www.pratidintime.com/sports/india-sri-lanka-second-odi-rohit-sharma-12916496"
     ],
     [
-     "UC Cricket, 16 Dec",
-     "https://uccricket.live/cricket/rohit-sharma-scores-179-against-sri-lanka-in-2nd-odi-hits-back-to-back-centuries-94846/"
-    ],
-    [
-     "ICC, 13 Dec",
-     "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
+     "CricketAddictor scorecard, 16 Dec",
+     "https://cricketaddictor.com/livescore/india-vs-sri-lanka-2nd-odi-ind-vs-sl-2026/"
     ]
    ],
    "where": {
@@ -241,291 +164,370 @@
    }
   },
   {
-   "id": "in-chinakuri-mine-rescue",
-   "scope": "IN",
+   "id": "g-un-chief-straw-poll",
+   "scope": "global",
    "cat": "civics",
-   "emoji": "⛑️",
+   "emoji": "🗳️",
    "date": "2026-12-16",
    "kind": "news",
-   "olderOnly": true,
    "x": {
-    "t": "The Army joins the helpers at a coal mine",
+    "t": "Who will lead the United Nations next?",
     "b": [
-     "The Indian Army has joined the helpers at a [[coal-mine|coal mine]] in [[west-bengal|West Bengal]]. The Army team has engineers and a doctor.",
-     "Bad gases can make the air unsafe. So the helpers bring in fresh air and test it. They clear the path and take turns.",
-     "Sadly, some of the workers have died. On Wednesday, the helpers were still working to reach the others."
+     "At the [[un-un|United Nations]], countries meet to talk and work together. Its leader is called the [[un-sg|Secretary-General]].",
+     "The leader's time ends on 31 December. On Wednesday 16 December, 15 countries held a secret vote about who comes next.",
+     "They did not agree yet. They will meet again on Friday 18 December."
     ]
    },
    "o": {
-    "t": "Army joins rescue teams at West Bengal coal mine",
+    "t": "UN's 11th secret vote does not settle who leads next",
     "b": [
-     "The Indian Army has joined the rescue at the Chinakuri No. 3 coal mine in Kulti, [[west-bengal|West Bengal]], where workers have been trapped since a blast on Sunday evening. The Army's team includes engineers and a doctor. It joins the [[ndrf|National Disaster Response Force]], state disaster teams, police, fire services and coal company rescuers.",
-     "Harmful gases and [[debris|debris]] mean the teams must work carefully. They have set up a [[cm-fresh-air-base|fresh air base]], a place underground with clean air to work from. They test the air, clear the path and strengthen wooden supports. By Tuesday, 31 teams had gone in, working in shifts.",
-     "Sadly, officials say many more workers have died. As of Wednesday morning, others were still trapped inside, and none had been reported brought out alive. Professor Arnold Dix, an Australian tunnel expert, was expected at the mine on Wednesday afternoon. He said human life was the top priority."
+     "On Wednesday 16 December, the [[un-council|United Nations (UN) Security Council]], a group of 15 countries, held its 11th [[un-straw|straw poll]]. A straw poll is an informal, secret vote. This one was on who should be the next [[un-sg|Secretary-General]], the UN's leader. It is not settled.",
+     "A candidate needs at least nine votes and no [[un-veto|veto]], or block, from any of the five permanent members: Britain, China, France, Russia and the United States. The [[un-ga|General Assembly]], where all member countries meet, then appoints the person. The results are not published. Diplomats, who represent their countries, said Rebeca Grynspan of Costa Rica led with 10 supporting votes. No candidate has the support of all five permanent members.",
+     "Seven candidates remain. Antonio Guterres's term ends on 31 December. He said that without agreement, a caretaker, or temporary leader, is very likely. The Council meets on Friday 18 December to decide next steps."
     ]
    },
-   "think": "The helpers test the air and clear the path as they go. When have you seen people slow down to keep everyone safe?",
+   "think": "When a group cannot agree on a leader, what are fair ways to keep things running while they keep talking?",
    "quiz": {
-    "q": "Who has joined the rescue teams at the coal mine?",
+    "q": "How many votes, at least, does a candidate need in the Security Council?",
     "a": [
-     "The Indian Navy",
-     "A school team",
-     "The Indian Army",
-     "A film crew"
+     "Five",
+     "Seven",
+     "Nine",
+     "Fifteen"
     ],
     "c": 2
    },
    "src": [
     [
-     "PTI via ThePrint, 16 Dec",
-     "https://theprint.in/india/bengal-mine-blast-toll-mounts-to-18-nearly-40-workers-still-trapped-multi-agency-rescue-ops-on/3127945/"
+     "AP via WPXI, 16 Dec",
+     "https://www.wpxi.com/news/world/with-time-running/26MZBKDI74ZKTDI5WZJVXHXEGA/"
     ],
     [
-     "The Statesman, 16 Dec",
-     "https://www.thestatesman.com/cities/kolkata/australian-tunnelling-expert-arnold-dix-to-join-chinakuri-mine-rescue-1503675080.html"
+     "The National, 16 Dec",
+     "https://www.thenationalnews.com/news/2026/12/16/race-to-succeed-antonio-guterres-remains-deadlocked-amid-security-council-divisions/"
     ],
     [
-     "ANI via Asianet Newsable, 16 Dec",
-     "https://newsable.asianetnews.com/india/seven-miners-die-in-asansol-colliery-blast-army-joins-rescue-effort-articleshow-pvhbmv2"
-    ],
-    [
-     "Asianet Newsable, 15 Dec",
-     "https://newsable.asianetnews.com/gallery/india/west-bengal-coal-mine-blast-update-death-toll-rises-many-trapped-army-australian-experts-to-join-chinakuri-mine-rescue-vpfvom4"
+     "Security Council Report, 15 Dec",
+     "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
     ]
    ],
-   "where": {
-    "n": "Kulti, West Bengal",
-    "lat": 23.7,
-    "lon": 86.8
-   }
+   "olderOnly": true,
+   "sensitive": "politics"
   },
   {
-   "id": "g-oscars-shortlists-2027",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🎬",
-   "date": "2026-12-15",
+   "id": "in-jk-third-vande-bharat",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "🚆",
+   "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "Short film from India makes an Oscars list",
+    "t": "Third Vande Bharat train due between Jammu and Srinagar",
     "b": [
-     "Three men have retired, or stopped working. They feel left out in a fast-changing world. So they pretend to be machines used at home!",
-     "That is the story of We Were Here, an 11-minute film from [[os-india|India]]. Pranav Bhasin wrote and directed it.",
-     "On 15 December, it made a [[os-shortlist|shortlist]] of 15 short films for the [[os-oscars|Oscars]]. These are film awards. An even shorter list comes in January."
+     "A new [[vb-vande|Vande Bharat]] train is due to start today, Thursday. It is to run between [[vb-jammu|Jammu]] and [[vb-srinagar|Srinagar]].",
+     "Two pairs of these trains already run there. A pair means one train each way.",
+     "Many people wanted seats. So the railway moved to make those trains longer, from 16 coaches to 20. Now a third pair is due to join them."
     ]
    },
    "o": {
-    "t": "Indian film about men posing as appliances makes Oscars shortlist",
+    "t": "A third Vande Bharat pair is due on the Jammu to Srinagar line",
     "b": [
-     "An 11-minute Indian film called We Were Here is on a [[os-shortlist|shortlist]] for the [[os-oscars|Oscars]], the film awards given by the [[os-academy|Academy of Motion Picture Arts and Sciences]]. The Academy announced the list on 15 December. In the live action short category, for short films with real actors, 230 films qualified and 15 are left.",
-     "Written and directed by Pranav Bhasin, it follows three retired men who believe machines are taking over human jobs. They disguise themselves as household appliances, the machines used at home.",
-     "A shortlist is only one step. Academy members vote from 11 to 15 January, and for this award they must watch all 15 films first. The five [[os-nominee|nominees]], the finalists, will be announced on 21 January. The ceremony is on 14 March 2027 in [[os-hollywood|Hollywood, Los Angeles]]."
+     "A third pair of [[vb-vande|Vande Bharat Express]] trains between [[vb-jammu|Jammu]] and [[vb-srinagar|Srinagar]] is due to be [[vb-flag|flagged off]] today, Thursday 17 December. To flag off a train is to wave a flag as the signal for its first journey. Railway Minister Ashwini Vaishnaw is to flag it off from Srinagar. When we wrote this, it had not yet happened.",
+     "The new trains, numbered 26407 and 26408, are to run between Jammu Tawi station and Srinagar via Udhampur. A pair means one train in each direction.",
+     "Two pairs of Vande Bharat trains already run on this route. So many people wanted to travel that the railway moved to raise the number of [[vb-coach|coaches]], the carriages passengers sit in, from 16 to 20. Making trains longer is one way a railway meets high demand. Adding trains is another, and that is expected to happen today."
     ]
    },
-   "local": {
-    "IN": "Two more films on the same list of 15 have Indian links: The Dragon Letter, by Ladakhi filmmaker Stanzin Jigmet, and the Hindi-language Getar Hero."
-   },
-   "think": "If you made an 11-minute film about machines and people, what would happen in it?",
+   "think": "If your school bus was full every morning, what could the school do to help?",
    "quiz": {
-    "q": "What do the three men in the film pretend to be?",
+    "q": "The railway moved to make the existing trains longer. How many coaches would each one have?",
     "a": [
-     "Famous singers",
-     "Wild animals",
-     "Space explorers",
-     "Machines used at home"
+     "8",
+     "12",
+     "16",
+     "20"
     ],
     "c": 3
    },
    "src": [
     [
-     "The Academy, 15 Dec",
-     "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+     "PTI via ThePrint, 14 Dec",
+     "https://theprint.in/india/3rd-vande-bharat-train-to-augment-jammu-srinagar-services-flag-off-likely-on-december-17/3126103/"
     ],
     [
-     "The Siasat Daily, 16 Dec",
-     "https://www.siasat.com/oscars-2027-shortlists-3-indian-films-in-list-ramayana-out-3602281/"
+     "Greater Kashmir, 14 Dec",
+     "https://www.greaterkashmir.com/jammu-kashmir/third-vande-bharat-train-between-jammu-and-srinagar-likely-to-be-flagged-off-on-december-17-12907043/amp"
     ],
     [
-     "The Daily Jagran, 16 Dec",
-     "https://www.thedailyjagran.com/entertainment/news/oscars-2027-shortlists-announced-india-oscar-dream-is-not-over-thanks-to-this-priyanka-chopra-backed-short-film-10340086"
+     "The Pioneer, 15 Dec",
+     "https://dailypioneer.com/india/third-pair-of-vande-bharat-express-on-jammu-srinagar-route-on-december-17"
     ],
     [
-     "Asianet Newsable, 16 Dec",
-     "https://newsable.asianetnews.com/entertainment/oscars-2027-indian-films-make-mark-with-3-shortlist-entries-ramayana-fails-to-qualify-read-on-articleshow-ll50ax8"
+     "The News Now, 17 Dec",
+     "https://www.thenewsnow.co.in/jammu-srinagar-to-get-third-vande-bharat-today/"
     ]
    ],
    "where": {
-    "n": "Hollywood, Los Angeles",
+    "n": "Srinagar, India",
     "lat": 34.1,
-    "lon": -118.3
+    "lon": 74.8
    }
   },
   {
-   "id": "in-delhi-turtles-rescued",
-   "scope": "IN",
-   "cat": "nature",
-   "emoji": "🐢",
-   "date": "2026-12-15",
-   "kind": "news",
-   "x": {
-    "t": "78 turtles rescued in Delhi",
-    "b": [
-     "Officers in [[dt-delhi|Delhi]] have rescued 78 turtles. The officers work for the [[dt-cbi|CBI]], which looks into crimes. Someone had given them useful information.",
-     "There were 72 [[dt-flapshell|flapshell turtles]] and 6 softshell turtles. A strong law protects both kinds. Sadly, not all the turtles there were saved.",
-     "The 78 turtles were handed to Delhi's [[dt-forest|Forest Department]]. The CBI wants to find out where the turtles came from."
-    ]
-   },
-   "o": {
-    "t": "78 protected turtles rescued in Delhi",
-    "b": [
-     "India's [[dt-cbi|Central Bureau of Investigation]] (CBI), which looks into crimes, has rescued 78 live turtles in [[dt-delhi|Delhi]]. The rescue was announced on Tuesday 15 December. The CBI said officers searched Madanpur Khadar, in the south-east of the city, after a tip-off, meaning useful information passed to them.",
-     "There were 72 Indian [[dt-flapshell|flapshell turtles]] and 6 Indian softshell turtles. Wildlife experts checked which kinds they were. Both are listed in [[dt-schedule|Schedule I]] of India's Wildlife (Protection) Act, which gives them the highest level of legal protection. The law restricts hunting, trading or keeping them.",
-     "Sadly, not all the turtles found had survived. The 78 live ones were handed to the Delhi government's [[dt-forest|Forest Department]] for further action. One person was arrested. ETV Bharat reported that the CBI is now trying to find out where the turtles came from and who else was involved."
-    ]
-   },
-   "think": "If you saw a wild animal that seemed to need help, which grown-ups could you tell?",
-   "quiz": {
-    "q": "Who were the 78 live turtles handed to?",
-    "a": [
-     "The Forest Department",
-     "A school",
-     "A pet shop",
-     "A film studio"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "ETV Bharat, 15 Dec",
-     "https://www.etvbharat.com/en/state/cbi-rescues-78-endangered-turtles-from-delhi-one-arrested-enn26121506607"
-    ],
-    [
-     "Millennium Post, 16 Dec",
-     "https://www.millenniumpost.in/delhi/78-endangered-turtles-rescued-eight-shells-recovered-in-cbi-raid-687067"
-    ],
-    [
-     "IANS via Punjab Kesari, 15 Dec",
-     "https://english.punjabkesari.com/india/cbi-rescues-78-turtles-in-delhi-one-held/"
-    ]
-   ],
-   "where": {
-    "n": "Delhi, India",
-    "lat": 28.6,
-    "lon": 77.2
-   }
-  },
-  {
-   "id": "g-starship-flight-16",
+   "id": "g-wright-brothers-first-flight",
    "scope": "global",
-   "cat": "tech",
-   "emoji": "🚀",
-   "date": "2026-12-14",
-   "kind": "news",
+   "cat": "history",
+   "emoji": "🛩️",
+   "date": "2026-12-17",
+   "kind": "calendar",
+   "when": "Thursday 17 December",
    "x": {
-    "t": "SpaceX will try to catch both parts of a giant rocket",
+    "t": "On this day: the Wright brothers flew",
     "b": [
-     "[[ss-spacex|SpaceX]] plans to launch its giant [[ss-starship|Starship]] rocket from Texas. The earliest day is 20 December.",
-     "The rocket has two parts. SpaceX hopes both will fly back after launch. Arms on [[ss-tower|launch towers]] will try to catch them. That has not been done in one flight yet.",
-     "In November, SpaceX caught the top part for the first time. The launch date could still change."
+     "On this day in 1903, two brothers made the first aeroplane flights with an engine.",
+     "They were [[wb-wrights|Orville and Wilbur Wright]]. Their aeroplane was called the [[wb-flyer|Wright Flyer]].",
+     "The first flight lasted only 12 seconds. They flew four times that day near [[wb-kittyhawk|Kitty Hawk]] in the United States. The longest flight lasted 59 seconds."
     ]
    },
    "o": {
-    "t": "SpaceX plans to try catching both parts of Starship",
+    "t": "On this day in 1903: the Wright brothers' first flights",
     "b": [
-     "The US company [[ss-spacex|SpaceX]] plans to launch its giant [[ss-starship|Starship]] rocket from Starbase, its site in Texas, on 20 December at the earliest, Texas time. It would be Starship's 16th flight. SpaceX said the date depended on approval from regulators, the officials who check the rules.",
-     "Starship has two parts: a [[ss-booster|booster]] at the bottom and an upper stage on top. SpaceX will try to catch both with arms on its [[ss-tower|launch towers]]. That has not been done in one flight. In November it caught the upper stage for the first time, but the booster ran low on fuel, could not return and was lost at sea.",
-     "This time, more fuel will be saved for the booster's return. The rocket is also due to carry 24 Starlink [[satellite|satellites]], machines that circle the Earth. Spaceflight Now reports that SpaceX wants to refuel and relaunch Starship like an airliner."
+     "On 17 December 1903, 123 years ago today, brothers [[wb-wrights|Orville and Wilbur Wright]] made the first powered aeroplane flights near [[wb-kittyhawk|Kitty Hawk]], North Carolina, in the United States. Powered means the aircraft had an engine. It was called the [[wb-flyer|Wright Flyer]].",
+     "Orville flew first, covering 120 feet, about 37 metres, in 12 seconds. The brothers took turns and made four flights that day. The longest was the fourth, flown by Wilbur. The US National Park Service gives it as 852 feet, about 260 metres, in 59 seconds.",
+     "To control the aircraft, the pilot lay flat and twisted, or warped, the wing tips with cables. This made the aircraft roll, which means tilt to one side. The method is called [[wb-warping|wing warping]]. After the fourth flight, a gust of wind tipped the Flyer over and damaged it. It never flew again."
     ]
    },
-   "think": "What is something you use once and throw away that you wish could be used again and again?",
+   "think": "The first flight lasted 12 seconds. What small first try have you made that later grew into something bigger?",
    "quiz": {
-    "q": "What will try to catch the two parts of the rocket?",
+    "q": "How long did the first flight last?",
     "a": [
-     "A giant net",
-     "A ship at sea",
-     "Arms on launch towers",
-     "A huge balloon"
+     "59 seconds",
+     "12 minutes",
+     "12 seconds",
+     "One hour"
     ],
     "c": 2
    },
    "src": [
     [
-     "Spaceflight Now, 14 Dec",
-     "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+     "US National Park Service",
+     "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
     ],
     [
-     "Starlust, 14 Dec",
-     "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027"
+     "NASA History",
+     "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/?rand=772114"
     ],
     [
-     "Drive Tesla Canada, 14 Dec",
-     "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/"
+     "NASA, wing warping",
+     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wing-warping/"
+    ],
+    [
+     "National Geographic",
+     "https://www.nationalgeographic.com/history/article/wright-brothers-first-airplane"
     ]
    ],
    "where": {
-    "n": "Starbase, Texas",
-    "lat": 26.0,
-    "lon": -97.2
+    "n": "Kitty Hawk, United States",
+    "lat": 36.1,
+    "lon": -75.7
+   }
+  },
+  {
+   "id": "g-eu-2035-cars-vote",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🚗",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "Europe may change its rule on new cars",
+    "b": [
+     "Cars that burn petrol or diesel give off a gas called [[car-co2|CO2]]. It warms the Earth.",
+     "A European rule says new cars must stop giving it off by 2035. On Tuesday 15 December, [[car-parliament|lawmakers]] voted to make that rule a little easier.",
+     "Some say it gives car makers more freedom. Others say it weakens plans to protect the planet. It is not a law yet."
+    ]
+   },
+   "o": {
+    "t": "European Parliament votes to ease 2035 target for new cars",
+    "b": [
+     "On Tuesday 15 December, in [[car-strasbourg|Strasbourg]], the [[car-parliament|European Parliament]] voted to change a rule on new cars. Its members, called MEPs, are lawmakers for the European Union (EU), a group of countries. They voted 363 in favour and 189 against, with 102 [[car-abstain|abstentions]], members who did not vote either way.",
+     "The rule covers [[car-co2|carbon dioxide]], or CO2, a gas that warms the planet. Cars that burn petrol or diesel release it. Such releases are called [[car-emissions|emissions]]. The current EU rule says new cars must cut CO2 emissions by 100% from 2035. In practice, that means no new petrol or diesel cars. Parliament voted for a 95% cut instead.",
+     "Supporters say the change gives carmakers more freedom to innovate and compete while still cutting emissions. Critics say the change weakens climate goals. It is not law yet. Parliament will now negotiate the final law with EU governments."
+    ]
+   },
+   "think": "Think of a rule at home or at school that was changed. Who had a say, and how could it be fair to everyone?",
+   "quiz": {
+    "q": "What cut in CO2 from new cars by 2035 did the European Parliament vote for?",
+    "a": [
+     "50%",
+     "75%",
+     "95%",
+     "100%"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "European Parliament, 15 Dec",
+     "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars"
+    ],
+    [
+     "Brussels Signal, 15 Dec",
+     "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/"
+    ]
+   ],
+   "where": {
+    "n": "Strasbourg, France",
+    "lat": 48.6,
+    "lon": 7.8
+   },
+   "olderOnly": true,
+   "sensitive": "politics"
+  },
+  {
+   "id": "g-word-of-year-agency",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "📖",
+   "date": "2026-12-14",
+   "kind": "news",
+   "x": {
+    "t": "The word of the year is 'agency'",
+    "b": [
+     "A [[woy-dictionary|dictionary]] tells you what words mean. A dictionary maker called [[woy-mw|Merriam-Webster]] has picked its word of the year.",
+     "On Monday 14 December, it said the word is [[woy-agency|agency]].",
+     "Agency means the power to make your own choices. You use it when you choose which book to read."
+    ]
+   },
+   "o": {
+    "t": "'Agency' is Merriam-Webster's word of the year for 2026",
+    "b": [
+     "[[woy-mw|Merriam-Webster]], an American [[woy-dictionary|dictionary]] publisher, has chosen 'agency' as its word of the year for 2026. It announced the choice on Monday 14 December.",
+     "The dictionary defines [[woy-agency|agency]] as \"the ability and freedom to exert one's own will\". In plain words, it is the power to make your own choices and act on them. The choice reflects people's worry about humans losing control to [[woy-ai|artificial intelligence]], or AI, and a wish to take back control. AI means computer systems that do tasks which usually need human thinking.",
+     "Other words in the top 10 include Odyssey, the title of a summer film, and Artemis, after the Artemis II flight around the Moon. There is also Prompt, the instruction you give an AI tool, and Maxxing, short for maximizing."
+    ]
+   },
+   "think": "Where in your day do you have agency, the power to choose for yourself? Where would you like more of it?",
+   "quiz": {
+    "q": "What does the word 'agency' mean in this story?",
+    "a": [
+     "A very long journey",
+     "An instruction you give an AI tool",
+     "The power to make your own choices",
+     "A book that explains words"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "AP via KPTV, 14 Dec",
+     "https://www.kptv.com/2026/12/14/agency-is-merriam-websters-2026-word-year-ai-played-role/?outputType=amp"
+    ],
+    [
+     "Cox Media Group via WSOC-TV, 14 Dec",
+     "https://www.wsoctv.com/news/trending/merriam-webster-selects-agency-2026-word-year/O6KQOKH57VDRBJPNLHQMK227WE/"
+    ],
+    [
+     "FOX 9, 14 Dec",
+     "https://www.fox9.com/news/merriam-webster-top-10-words-2026"
+    ]
+   ]
+  },
+  {
+   "id": "g-priapulid-worm-genomes",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🪱",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Sea worms keep very old instructions safe",
+    "b": [
+     "[[pw-worm|Priapulid worms]] live on the sea floor. Scientists studied two kinds from Sweden.",
+     "They read each worm's [[pw-genome|genome]]. A genome is the full set of instructions inside a living thing.",
+     "The instructions sit in packages called [[pw-chromosome|chromosomes]]. The two kinds have changed separately for about 450 million years. Eight packages still match in both worms. One scientist called the worms a \"genetic vault\", a safe store for instructions."
+    ]
+   },
+   "o": {
+    "t": "Sea-floor worms are a \"genetic vault\", study says",
+    "b": [
+     "Scientists have read the [[pw-genome|genomes]] of two kinds of [[pw-worm|priapulid worms]], sea-floor animals from Sweden. A genome is a living thing's full set of DNA instructions. The study appeared in the journal Nature on Wednesday 16 December.",
+     "One kind came from off Sweden's east coast, the other from the [[pw-gullmar|Gullmar Fjord]] on the west coast. DNA is packed into thread-like packages called [[pw-chromosome|chromosomes]]. The two kinds have evolved, or slowly changed, separately for about 450 million years. Yet eight of their chromosomes still match one to one.",
+     "Priapulids first appeared about 540 million years ago, in the early [[pw-cambrian|Cambrian]], a period of Earth's history. Researcher Alexandre de Mendoza called them a \"genetic vault\", meaning a safe store. Queen Mary University of London compared them to the giant sandworms of the Dune stories. The largest priapulids are 39 centimetres long."
+    ]
+   },
+   "think": "What is the oldest thing your family has kept safe, and why did you keep it?",
+   "quiz": {
+    "q": "How many chromosomes still match in the two kinds of priapulid worm?",
+    "a": [
+     "Two",
+     "Eight",
+     "Twenty",
+     "Forty"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Queen Mary University of London via EurekAlert, 16 Dec",
+     "https://www.eurekalert.org/news-releases/1156268"
+    ],
+    [
+     "Popular Science, 16 Dec",
+     "https://www.popsci.com/environment/penis-worms-genetics-dune/"
+    ]
+   ],
+   "where": {
+    "n": "Gullmar Fjord, Sweden",
+    "lat": 58.3,
+    "lon": 11.5
    }
   },
   {
    "id": "in-ipl-auction-2027",
    "scope": "IN",
    "cat": "sports",
-   "emoji": "🏏",
+   "emoji": "💰",
    "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "Cricket teams choose players on a budget",
+    "t": "IPL auction ends: 68 players and a pay rule",
     "b": [
-     "Ten cricket teams met in [[ip-goa|Goa]] on Wednesday. They were at the [[ip-ipl|IPL]] player [[ip-auction|auction]].",
-     "In an auction, teams offer more and more. The highest offer wins. But each team has a [[ip-purse|purse]], and cannot spend more.",
-     "Mumbai Indians offered 28 [[ip-crore|crore]] rupees for bowler Matheesha Pathirana. That broke the IPL auction record. It used up most of the money they had left."
+     "The [[ipl2-ipl|IPL]] player [[ipl2-auction|auction]] ended in Goa on Wednesday. Teams bought 68 players.",
+     "Mumbai Indians bid 28 [[ipl2-crore|crore]] rupees for bowler Matheesha Pathirana. One crore is 10 million. No IPL auction price has been higher.",
+     "But a rule limits his pay. A player from another country gets 18 crore at most. The rest goes to a fund that helps players."
     ]
    },
    "o": {
-    "t": "IPL auction: a record bid and a fixed budget",
+    "t": "IPL auction ends: a record bid, and a cap on pay",
     "b": [
-     "The [[ip-ipl|Indian Premier League]] (IPL) held its 2027 player auction in [[ip-goa|Goa]] on Wednesday 16 December. Ten teams competed to fill the empty places in their squads.",
-     "Bidding for each player begins at a [[ip-base|base price]], and the highest bid wins. Every team has a [[ip-purse|purse]], a fixed budget of 130 crore rupees for its whole squad. One [[ip-crore|crore]] is 10 million. A squad needs 18 to 25 players.",
-     "Mumbai Indians began the day with 30.25 crore left. They bid 28 crore for Sri Lankan bowler Matheesha Pathirana, passing the IPL auction record of 27 crore for Rishabh Pant. That left 2.25 crore. At that point they had 17 players, so they still needed at least one more. Later in the day they bought others at much lower prices."
+     "The Indian Premier League ([[ipl2-ipl|IPL]]) finished its 2027 player [[ipl2-auction|auction]] in Goa on Wednesday 16 December. At an auction, the highest offer, called a bid, wins. Teams bought 68 players, 21 of them from overseas, for about Rs 223 [[ipl2-crore|crore]]. Rs means rupees, and one crore is 10 million.",
+     "The top bid, a record for an IPL auction, was Rs 28 crore. Mumbai Indians made it for Sri Lankan fast bowler Matheesha Pathirana. But a [[ipl2-cap|pay cap]], or top limit, means an overseas player receives at most Rs 18 crore. The other Rs 10 crore goes to a players' welfare fund.",
+     "Siddharth Joon, 20, went to Lucknow Super Giants for Rs 19.75 crore. That is a record for an [[ipl2-uncapped|uncapped]] player, one who has not played for India. The teams now have their new players for IPL 2027."
     ]
    },
-   "think": "Think of a time you had to choose because you could not have everything. How did you decide?",
+   "think": "If you won more money than a rule let you keep, where would you want the rest to go?",
    "quiz": {
-    "q": "What stops a team from buying every player it wants?",
+    "q": "What is the most an overseas player can be paid from an IPL auction bid?",
     "a": [
-     "It can only bid before lunch",
-     "It must wait for rain to stop",
-     "Its purse, a limit on spending",
-     "It may only choose bowlers"
+     "Rs 10 crore",
+     "Rs 18 crore",
+     "Rs 27 crore",
+     "Rs 28 crore"
     ],
-    "c": 2
+    "c": 1
    },
    "src": [
     [
-     "Outlook India, 16 Dec",
-     "https://www.outlookindia.com/sports/cricket/matheesha-pathirana-becomes-most-expensive-player-in-ipl-auction-history-sold-to-mumbai-indians-for-28-crore"
+     "IANS via The Hawk, 16 Dec",
+     "https://www.thehawk.in/news/sports/cricket/ipl-2027-auction-pathirana-baker-joon-headline-record-breaking-day-as-franchises-splurge-on-pace-and-uncapped-talent"
     ],
     [
-     "Business Upturn, 16 Dec",
-     "https://businessupturn.com/sports/cricket/ipl/ipl-2027-auction-lunch-break-20-players-sold-91-crore-full-summary/"
+     "myKhel, 16 Dec",
+     "https://www.mykhel.com/cricket/ipl-2027-auction-8-biggest-talking-points-records-and-surprise-buys-462119.html"
     ],
     [
-     "Business Standard, 16 Dec",
-     "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-sold-unsold-players-list-big-buys-live-streaming-126121600285_1.html"
-    ],
-    [
-     "The Cricket News via Yahoo Sports, 21 Nov",
-     "https://sports.yahoo.com/articles/ipl-2027-auction-rules-explained-090001718.html"
-    ],
-    [
-     "Wisden, Dec 2026",
-     "https://wisden.com/series/ipl-2027/cricket-news/ipl-2027-auction-which-team-biggest-purse"
-    ],
-    [
-     "Sportsdunia, 16 Dec",
-     "https://www.sportsdunia.com/ipl/auction/mumbai-indians-live-updates"
+     "The Pioneer, 16 Dec",
+     "https://dailypioneer.com/sports/ipl-2027-auction-who-fetched-the-highest-bids-and-which-big-names-missed-out"
     ]
    ],
    "where": {
@@ -535,394 +537,465 @@
    }
   },
   {
-   "id": "g-france-under15-social-media",
+   "id": "g-humphry-davy-birthday",
    "scope": "global",
-   "cat": "tech",
-   "emoji": "📱",
-   "date": "2026-12-14",
-   "kind": "news",
+   "cat": "history",
+   "emoji": "🔦",
+   "date": "2026-12-17",
+   "kind": "calendar",
+   "when": "Thursday 17 December",
    "x": {
-    "t": "France plans social media limits for under-15s",
+    "t": "A chemist born on this day made a safer lamp for miners",
     "b": [
-     "[[fr-france|France]] wants new limits on [[fr-social|social media]] for children under 15. Children under 13 would be banned from some apps.",
-     "On 14 December, the [[fr-eu|European Union]] said France may go ahead. But this is not a law yet. France's [[fr-parliament|parliament]] must vote first.",
-     "Some people say limits would protect children online. Others said an earlier plan would be hard to enforce. That means making sure everyone follows it."
+     "[[hd-davy|Humphry Davy]] was born on 17 December 1778. That is 248 years ago today.",
+     "He was a [[hd-chemist|chemist]]. A chemist studies what things are made of.",
+     "He made the [[hd-lamp|Davy lamp]]. It was a safety lamp for coal miners. Miners work under the ground. Science can make hard jobs safer."
     ]
    },
    "o": {
-    "t": "EU says France may go ahead with under-15 social media plan",
+    "t": "Humphry Davy, maker of the miners' safety lamp, born on this day",
     "b": [
-     "The [[fr-commission|European Commission]] checks some planned laws in European Union countries. On Monday 14 December, it said France may go ahead with a plan to limit [[fr-social|social media]] for under-15s. The Connexion reported that under-13s would be banned from some apps, and those aged 13 and 14 would need a parent's permission. People would have to prove their age.",
-     "Supporters say limits could reduce bullying and protect children online. Critics in France said an earlier version would be impossible to enforce, or apply, and would end [[fr-anonymity|anonymity]], which means going online without giving your name.",
-     "This is not a law. In August, France's [[fr-council|Constitutional Council]], which watches over rights and freedoms, struck down, or cancelled, the first version. It pointed to privacy and the right to share ideas. The new text must go through [[fr-parliament|parliament]]. It is due there on 18 January, Le Parisien newspaper reported."
+     "The chemist Sir [[hd-davy|Humphry Davy]] was born on 17 December 1778, 248 years ago today, in [[hd-penzance|Penzance]], Cornwall, in the United Kingdom. A [[hd-chemist|chemist]] studies what substances are made of.",
+     "Davy used electricity to isolate potassium and sodium. To isolate means to separate from everything else. Both are chemical [[hd-element|elements]]: pure substances that cannot be broken down into simpler ones.",
+     "He also made the [[hd-lamp|Davy lamp]], a safety lamp for coal miners. He made it after studying how to prevent accidents in coal mines. His lamp shows how science can make hard jobs safer."
     ]
    },
-   "think": "If you were writing the rules for children on social media, what would you put in, and who would you ask first?",
+   "think": "Which jobs today are hard or risky, and what invention might make them safer?",
    "quiz": {
-    "q": "What must happen before France's plan can become a law?",
+    "q": "Who was the Davy lamp made for?",
     "a": [
-     "Schools must close",
-     "Parliament must vote",
-     "Every child must sign it",
-     "Phones must be changed"
+     "Sailors",
+     "Coal miners",
+     "Train drivers",
+     "Farmers"
     ],
     "c": 1
    },
    "src": [
     [
-     "Al Jazeera with AP, 15 Dec",
-     "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children"
+     "Science Museum Group",
+     "https://collection.sciencemuseumgroup.org.uk/people/ap24471/davy-humphry"
     ],
     [
-     "The Connexion, 14 Dec",
-     "https://www.connexionfrance.com/news/european-commission-will-not-block-french-plans-for-social-media-ban-for-under-15s/835221"
+     "Linda Hall Library",
+     "https://www.lindahall.org/about/news/scientist-of-the-day/humphry-davy/"
     ],
     [
-     "Euronews via AOL, 14 Dec",
-     "https://www.aol.co.uk/articles/eu-gives-france-greenlight-ban-133337000.html"
-    ],
-    [
-     "Latin Times, 15 Dec",
-     "https://www.latintimes.com/eu-clears-france-under-15-social-media-ban-602814"
+     "Today in Science History",
+     "https://www.todayinsci.com/12/12_17.htm"
     ]
    ],
    "where": {
-    "n": "France",
-    "lat": 46.2,
-    "lon": 2.2
+    "n": "Penzance, United Kingdom",
+    "lat": 50.1,
+    "lon": -5.5
+   }
+  },
+  {
+   "id": "g-atrociraptor-skull",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🦖",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Skull bones likely from a dinosaur named in 2004",
+    "b": [
+     "[[at-raptor|Atrociraptor]] was a meat-eating dinosaur. It lived about 70 million years ago.",
+     "It was named in 2004 from just three jaw bones. No more of its bones were known.",
+     "Now scientists have described bones from the top of a [[at-skull|skull]]. They say the bones likely belong to Atrociraptor. The skull is the bone inside the head. The bones were found near [[at-drumheller|Drumheller]] in Canada."
+    ]
+   },
+   "o": {
+    "t": "New skull bones likely belong to a raptor named in 2004",
+    "b": [
+     "A dinosaur known from only three jaw bones may now have more of its [[at-skull|skull]]. On Wednesday 16 December, scientists described new bones that they say likely belong to [[at-raptor|Atrociraptor marshalli]], in the Canadian Journal of Earth Sciences. Atrociraptor was a raptor, a kind of meat-eating dinosaur that lived about 70 million years ago.",
+     "It was named in 2004. No more of its bones were identified until now. The new bones come from the top of the skull, above the eyes. They come from the [[at-horseshoe|Horseshoe Canyon Formation]], a set of rock layers near [[at-drumheller|Drumheller]] in Alberta, Canada.",
+     "Dr Darla Zelenitsky of the University of Calgary led the work. She compared the animal to a pit bull among raptors. A pit bull is a sturdy kind of dog. The new [[at-fossil|fossils]], remains from long ago, add to the picture."
+    ]
+   },
+   "think": "If you had only three pieces of a jigsaw, what could you tell about the picture, and what would you still be guessing?",
+   "quiz": {
+    "q": "In which year was Atrociraptor named?",
+    "a": [
+     "1994",
+     "2004",
+     "2014",
+     "2024"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "University of Calgary via EurekAlert, 16 Dec",
+     "https://www.eurekalert.org/news-releases/1156185"
+    ],
+    [
+     "Live Science via Yahoo News, 16 Dec",
+     "https://www.yahoo.com/news/science/articles/velociraptor-cousin-bigger-beefier-70-150000387.html"
+    ]
+   ],
+   "where": {
+    "n": "Drumheller, Canada",
+    "lat": 51.5,
+    "lon": -112.7
    }
   }
  ],
  "glossary": {
-  "gp-isro": [
-   "ISRO",
-   "science",
-   "India's space agency. It builds and tests rockets and spacecraft.",
-   "The Indian Space Research Organisation, India's national space agency."
+  "eu-union": [
+   "European Union (EU)",
+   "civics",
+   "A group of countries in Europe that work together.",
+   "A group of European countries that share many rules and make trade agreements together."
   ],
-  "gp-crew": [
-   "Crew module",
-   "tech",
-   "The part of a spacecraft where astronauts sit.",
-   "The part of a spacecraft that carries the astronauts. Parachutes slow it down before it lands."
-  ],
-  "gp-sheopur": [
-   "Sheopur",
+  "eu-brussels": [
+   "Brussels",
    "places",
-   "A place in Madhya Pradesh, a state in India.",
-   "A place in the Indian state of Madhya Pradesh, where this parachute test was held."
+   "A city in Belgium, a country in Europe.",
+   "A city in Belgium, in western Europe. India and the EU signed their trade agreement there."
   ],
-  "gp-gaganyaan": [
-   "Gaganyaan",
-   "science",
-   "India's plan to send people into space.",
-   "India's first human spaceflight programme. It aims to send a crew of three into space for three days and bring them back safely."
-  ],
-  "gp-drogue": [
-   "Drogue parachute",
-   "tech",
-   "A smaller parachute that opens first to slow things down.",
-   "A smaller parachute that opens before the main ones, to steady and slow whatever is falling."
-  ],
-  "gp-reefing": [
-   "Reefing",
-   "tech",
-   "Letting a parachute open only partly at first.",
-   "Holding a parachute partly closed at first, so that it opens in steps and not all at once."
-  ],
-  "px-war": [
-   "War",
+  "eu-tariff": [
+   "Tariff",
    "words",
-   "When countries or groups fight each other with armies.",
-   "A long armed fight between countries or groups."
+   "A tax on goods that come from another country.",
+   "A tax a country charges on goods brought in from abroad. It makes those goods cost more."
   ],
-  "px-belarus": [
-   "Belarus",
-   "places",
-   "A country next to both Russia and Ukraine.",
-   "A country that borders both Russia and Ukraine. The exchange took place in its Homel region."
-  ],
-  "px-pow": [
-   "Prisoner of war",
+  "eu-fta": [
+   "Free trade agreement",
    "civics",
-   "A soldier who is captured by the other side in a war.",
-   "A soldier who is captured and held by the other side during a war."
+   "A deal that makes buying and selling between countries easier.",
+   "A deal between countries to cut or remove tariffs and other limits on what they sell to each other."
   ],
-  "px-mediator": [
-   "Mediator",
+  "eu-ratify": [
+   "Ratify",
    "civics",
-   "Someone who helps two sides agree.",
-   "A person or country that helps two sides in a disagreement talk and reach an agreement."
+   "To say a final, official yes to a deal.",
+   "To approve an agreement formally, so that it can take effect."
   ],
-  "px-zelenskyy": [
-   "Volodymyr Zelenskyy",
-   "people",
-   "The President of Ukraine.",
-   "The President of Ukraine. He said the first stage of the exchange was complete."
-  ],
-  "tc-tainan": [
-   "Tainan",
+  "sl2-bengaluru": [
+   "Bengaluru",
    "places",
-   "A city in the south-west of Taiwan.",
-   "A city in south-west Taiwan. The jaw was given to its Zuojhen Fossil Park."
+   "A big city in the south of India.",
+   "A city in southern India. The second ODI was played there at the M. Chinnaswamy Stadium."
   ],
-  "tc-fossil": [
-   "Fossil",
-   "science",
-   "What is left of a plant or animal from very long ago.",
-   "The remains or traces of a living thing from long ago, often preserved in rock."
-  ],
-  "tc-salty": [
-   "Saltwater crocodile",
-   "science",
-   "The largest reptile alive today.",
-   "The largest living reptile. Its scientific name is Crocodylus porosus, and it is a strong swimmer."
-  ],
-  "tc-extinct": [
-   "Extinct",
-   "science",
-   "When every one of a kind of living thing has died out.",
-   "No longer existing. A species is extinct when none of its kind is left alive."
-  ],
-  "rs-rohit": [
+  "sl2-rohit": [
    "Rohit Sharma",
    "people",
    "A cricketer who bats for India.",
-   "An Indian batter who opens the innings for India in ODI cricket."
+   "An Indian batter. He made 179 from 122 balls in the second ODI against Sri Lanka."
   ],
-  "rs-six": [
-   "Six",
+  "sl2-wellalage": [
+   "Dunith Wellalage",
+   "people",
+   "A cricketer who plays for Sri Lanka.",
+   "A Sri Lankan cricketer. He made 94 from 65 balls in the second ODI against India."
+  ],
+  "sl2-century": [
+   "Century",
    "words",
-   "A hit that flies over the edge of the field. It is worth six runs.",
-   "A hit that goes over the boundary without touching the ground. It is worth six runs."
+   "In cricket, 100 runs or more made by one batter.",
+   "In cricket, a score of 100 runs or more by one batter in a single innings, or turn at batting."
   ],
-  "rs-innings": [
-   "Innings",
+  "sl2-odi": [
+   "One-day international (ODI)",
    "words",
-   "A turn at batting.",
-   "A turn at batting, for one player or for a whole team."
+   "A cricket match between two countries that is played in one day.",
+   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
   ],
-  "coal-mine": [
-   "Coal mine",
-   "words",
-   "A place where people dig coal out of the ground.",
-   "A place where coal is dug out of the ground, often through tunnels far below the surface."
-  ],
-  "west-bengal": [
-   "West Bengal",
-   "places",
-   "A state in the east of India.",
-   "A state in eastern India. Its capital is Kolkata."
-  ],
-  "ndrf": [
-   "NDRF",
-   "civics",
-   "India's national team of trained rescue helpers.",
-   "The National Disaster Response Force, India's national force of trained rescue teams."
-  ],
-  "debris": [
-   "Debris",
-   "words",
-   "Broken bits and pieces left lying around after something breaks.",
-   "Broken pieces, such as rock and rubble, left behind after something has been damaged."
-  ],
-  "cm-fresh-air-base": [
-   "Fresh air base",
-   "science",
-   "A place inside a mine with clean air, where helpers can work from.",
-   "A place set up inside a mine where the air is clean, so that rescue teams can work from it."
-  ],
-  "os-india": [
-   "India",
-   "places",
-   "A country in South Asia.",
-   "A country in South Asia."
-  ],
-  "os-shortlist": [
-   "Shortlist",
-   "words",
-   "A small list picked from a much bigger one.",
-   "A smaller list picked from a longer one. For the Oscars, it comes before the finalists are chosen."
-  ],
-  "os-oscars": [
-   "Oscars",
-   "words",
-   "Famous awards for films. Their full name is the Academy Awards.",
-   "Awards for films, also called the Academy Awards. The 2027 ceremony is the 99th."
-  ],
-  "os-academy": [
-   "The Academy",
-   "civics",
-   "The film group that gives out the Oscars.",
-   "The Academy of Motion Picture Arts and Sciences, the film organisation whose members vote for the Oscars."
-  ],
-  "os-nominee": [
-   "Nominee",
-   "words",
-   "A person or film picked as a finalist for a prize.",
-   "A person or film officially chosen as a finalist for an award."
-  ],
-  "os-hollywood": [
-   "Hollywood",
-   "places",
-   "A part of Los Angeles, a city in the United States.",
-   "A part of Los Angeles in the United States. The Dolby Theatre, where the Oscars are held, is there."
-  ],
-  "dt-delhi": [
-   "Delhi",
-   "places",
-   "A very big city in the north of India.",
-   "A large city and territory in northern India. It includes New Delhi, the national capital."
-  ],
-  "dt-cbi": [
-   "CBI",
-   "civics",
-   "A team in India that looks into crimes. Its full name is the Central Bureau of Investigation.",
-   "The Central Bureau of Investigation, an Indian government agency that looks into crimes."
-  ],
-  "dt-flapshell": [
-   "Flapshell turtle",
-   "science",
-   "A kind of turtle. The law in India protects it.",
-   "A kind of turtle, named in full as the Indian flapshell turtle. It is protected under India's Wildlife (Protection) Act."
-  ],
-  "dt-forest": [
-   "Forest Department",
-   "civics",
-   "The part of Delhi's government that was given the turtles.",
-   "The part of the Delhi government that received the rescued turtles for further action."
-  ],
-  "dt-schedule": [
-   "Schedule I",
-   "civics",
-   "A list in a law. Animals on it get the strongest protection.",
-   "A list in India's Wildlife (Protection) Act. Animals on it get the highest level of legal protection."
-  ],
-  "ss-spacex": [
-   "SpaceX",
-   "tech",
-   "A company in the United States that builds and launches rockets.",
-   "A US company that builds and launches rockets, including Starship."
-  ],
-  "ss-starship": [
-   "Starship",
-   "tech",
-   "A giant rocket made of two parts.",
-   "SpaceX's giant rocket. It has a booster at the bottom and an upper stage on top."
-  ],
-  "ss-tower": [
-   "Launch tower",
-   "tech",
-   "A tall tower at a rocket launch site. Some have arms for catching.",
-   "A tall tower at the launch site. SpaceX's launch towers have arms designed to catch returning rocket parts, so they do not need to land on legs."
-  ],
-  "ss-booster": [
-   "Booster",
-   "tech",
-   "The bottom part of a rocket, which gives it a big push.",
-   "The bottom part of a rocket, which pushes it off the ground. Starship's booster is called Super Heavy and has 33 engines."
-  ],
-  "ip-ipl": [
+  "ipl2-ipl": [
    "Indian Premier League (IPL)",
    "words",
-   "A cricket competition in India with ten teams.",
-   "A cricket competition in India. Ten teams took part in its auction for the 2027 season."
+   "A cricket competition in India.",
+   "A cricket competition in India. Its teams buy players at an auction."
   ],
-  "ip-goa": [
-   "Goa",
-   "places",
-   "A state on the west coast of India.",
-   "A state on the west coast of India, beside the Arabian Sea."
-  ],
-  "ip-auction": [
+  "ipl2-auction": [
    "Auction",
    "words",
    "A sale where people offer more and more. The highest offer wins.",
    "A sale where buyers make higher and higher offers, called bids. The highest bid wins."
   ],
-  "ip-purse": [
-   "Purse",
-   "words",
-   "All the money a team is allowed to spend.",
-   "In the IPL, the fixed amount of money a team may spend on its whole squad."
-  ],
-  "ip-base": [
-   "Base price",
-   "words",
-   "The price where the offers start.",
-   "The starting price for a player. Bids begin there and go up if more than one team is interested."
-  ],
-  "ip-crore": [
+  "ipl2-crore": [
    "Crore",
    "words",
    "A number used in India. One crore is 10 million.",
-   "A number used in India and nearby countries. One crore is 10 million, or 100 lakh."
+   "A number used in India. One crore is 10 million, or 100 lakh."
   ],
-  "fr-france": [
-   "France",
-   "places",
-   "A country in Europe.",
-   "A country in Europe and a member of the European Union."
+  "ipl2-cap": [
+   "Pay cap",
+   "words",
+   "A rule that sets the most someone can be paid.",
+   "A rule that sets a top limit on pay. Money above the limit goes somewhere else."
   ],
-  "fr-social": [
-   "Social media",
+  "ipl2-uncapped": [
+   "Uncapped",
+   "words",
+   "A player who has not yet played for their country.",
+   "In cricket, a player who has not yet played for their national team."
+  ],
+  "vb-vande": [
+   "Vande Bharat Express",
    "tech",
-   "Apps and websites where people share posts, pictures and videos.",
-   "Apps and websites where people share posts, pictures and videos and reply to each other."
+   "The name of a kind of passenger train in India.",
+   "The name of a kind of express passenger train run by the railways in India."
   ],
-  "fr-eu": [
-   "European Union",
-   "civics",
-   "A group of countries in Europe that make some rules together.",
-   "A group of European countries that make some laws and decisions together."
+  "vb-jammu": [
+   "Jammu",
+   "places",
+   "A city in the north of India.",
+   "A city in Jammu and Kashmir, in the north of India. Its main railway station is Jammu Tawi."
   ],
-  "fr-commission": [
-   "European Commission",
-   "civics",
-   "A team that checks some planned laws for the European Union.",
-   "A main body of the European Union. EU countries must tell it about some planned laws so it can check they fit EU rules."
+  "vb-srinagar": [
+   "Srinagar",
+   "places",
+   "A city in the north of India.",
+   "A city in Jammu and Kashmir, in the north of India."
   ],
-  "fr-parliament": [
-   "Parliament",
-   "civics",
-   "A group of people chosen to talk about laws and vote on them.",
-   "The group of lawmakers who debate and vote on a country's laws."
-  ],
-  "fr-anonymity": [
-   "Anonymity",
+  "vb-flag": [
+   "Flag off",
    "words",
-   "When nobody knows your name.",
-   "Doing something without other people knowing who you are."
+   "To wave a flag to start a journey.",
+   "To wave a flag as the signal for a train, race or journey to begin."
   ],
-  "fr-council": [
-   "Constitutional Council",
+  "vb-coach": [
+   "Coach",
+   "words",
+   "One of the long cars of a train, where passengers sit.",
+   "A railway carriage for passengers. A train with more coaches can carry more people."
+  ],
+  "un-un": [
+   "United Nations",
    "civics",
-   "A group in France that checks if new laws are fair to people's rights.",
-   "The body in France that oversees rights and freedoms. It can strike down a law that parliament has passed."
+   "A group where the world's countries meet to talk and work together.",
+   "An organisation where the world's countries meet to discuss problems and work together. It is often called the UN."
   ],
-  "run-chase": [
-   "Chase",
-   "words",
-   "When the team batting second tries to reach the target.",
-   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+  "un-sg": [
+   "Secretary-General",
+   "civics",
+   "The leader of the United Nations.",
+   "The person who leads the United Nations."
   ],
-  "batting-partnership": [
-   "Partnership",
-   "words",
-   "The runs two batters make while batting together.",
-   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
+  "un-council": [
+   "UN Security Council",
+   "civics",
+   "A group of 15 countries at the United Nations.",
+   "A group of 15 countries at the United Nations. Five of them are permanent members: Britain, China, France, Russia and the United States."
   ],
-  "cricket-target": [
-   "Target",
-   "words",
-   "The number of runs the second team needs to win.",
-   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  "un-straw": [
+   "Straw poll",
+   "civics",
+   "A practice vote to see what people think.",
+   "An informal vote taken to see how much support each choice has before a final decision."
   ],
-  "satellite": [
-   "Satellite",
+  "un-veto": [
+   "Veto",
+   "civics",
+   "The power to say no and stop a decision.",
+   "The power to block a decision, even when most others agree with it."
+  ],
+  "un-ga": [
+   "General Assembly",
+   "civics",
+   "The big meeting of all the countries in the United Nations.",
+   "The part of the United Nations where all member countries meet. It appoints the Secretary-General."
+  ],
+  "car-co2": [
+   "Carbon dioxide (CO2)",
    "science",
-   "A machine that flies around the Earth, high up in space.",
-   "An object that travels around a planet. Machines sent up to circle the Earth are called satellites, and they do jobs such as watching the weather and carrying signals."
+   "A gas that comes out when petrol or diesel burns. It warms the Earth.",
+   "A gas released when fuels such as petrol and diesel burn. In the air it traps heat and warms the planet."
+  ],
+  "car-parliament": [
+   "European Parliament",
+   "civics",
+   "A group of people chosen to vote on rules for many countries in Europe.",
+   "The elected body of lawmakers for the European Union. Its members are called MEPs."
+  ],
+  "car-strasbourg": [
+   "Strasbourg",
+   "places",
+   "A city in France where the European Parliament meets.",
+   "A city in France where the European Parliament meets and votes."
+  ],
+  "car-abstain": [
+   "Abstention",
+   "civics",
+   "When someone chooses not to vote yes or no.",
+   "A choice not to vote either for or against something."
+  ],
+  "car-emissions": [
+   "Emissions",
+   "science",
+   "Gases that come out of things like cars.",
+   "Gases released into the air, for example from car engines."
+  ],
+  "woy-dictionary": [
+   "Dictionary",
+   "words",
+   "A book or website that tells you what words mean.",
+   "A book or website that lists words and explains their meanings."
+  ],
+  "woy-mw": [
+   "Merriam-Webster",
+   "words",
+   "An American company that makes dictionaries.",
+   "An American dictionary publisher. It chooses a word of the year."
+  ],
+  "woy-agency": [
+   "Agency",
+   "words",
+   "The power to make your own choices.",
+   "The ability and freedom to make your own choices and act on them."
+  ],
+  "woy-ai": [
+   "Artificial intelligence (AI)",
+   "tech",
+   "Computer tools that can do some tasks that usually need a person's thinking.",
+   "Computer systems that can do tasks which usually need human thinking, such as answering questions."
+  ],
+  "wb-wrights": [
+   "Orville and Wilbur Wright",
+   "people",
+   "Two brothers who flew an aeroplane with an engine in 1903.",
+   "Two brothers who made the first powered aeroplane flights on 17 December 1903. They are known as the Wright brothers."
+  ],
+  "wb-flyer": [
+   "Wright Flyer",
+   "tech",
+   "The aeroplane the Wright brothers flew in 1903.",
+   "The aircraft the Wright brothers flew on 17 December 1903."
+  ],
+  "wb-kittyhawk": [
+   "Kitty Hawk",
+   "places",
+   "A town in the United States.",
+   "A town in North Carolina, in the United States. The Wright brothers flew near it."
+  ],
+  "wb-warping": [
+   "Wing warping",
+   "tech",
+   "Twisting the tips of the wings to tilt an aeroplane.",
+   "A way to control an aircraft by twisting the wing tips with cables so that it rolls."
+  ],
+  "mr-molerat": [
+   "Naked mole-rat",
+   "science",
+   "A small animal with almost no hair. It lives in burrows under the ground.",
+   "A small, nearly hairless rodent that lives in burrows under the ground."
+  ],
+  "mr-oxygen": [
+   "Oxygen",
+   "science",
+   "A gas in the air. Animals need it to live.",
+   "A gas in the air that animals need to stay alive. Bodies take it in when they breathe."
+  ],
+  "mr-lungs": [
+   "Lungs",
+   "science",
+   "The parts inside the chest that you breathe with.",
+   "The organs in the chest that take oxygen from the air and let carbon dioxide out."
+  ],
+  "mr-respirometer": [
+   "Respirometer",
+   "science",
+   "A device that measures breathing.",
+   "A device that measures the gases a living thing takes in and gives out."
+  ],
+  "mr-co2": [
+   "Carbon dioxide",
+   "science",
+   "A gas that bodies breathe out.",
+   "A gas that animals make as waste and breathe out."
+  ],
+  "pw-worm": [
+   "Priapulid worms",
+   "science",
+   "Worms that live on the sea floor.",
+   "A group of sea-floor worms that first appeared about 540 million years ago. The largest are 39 centimetres long."
+  ],
+  "pw-genome": [
+   "Genome",
+   "science",
+   "The full set of instructions inside a living thing.",
+   "The full set of a living thing's DNA instructions."
+  ],
+  "pw-chromosome": [
+   "Chromosome",
+   "science",
+   "A tiny package of instructions inside a living thing.",
+   "A thread-like package of DNA inside cells."
+  ],
+  "pw-cambrian": [
+   "Cambrian",
+   "science",
+   "A time very long ago in Earth's history.",
+   "A period of Earth's history. Its early part was about 540 million years ago."
+  ],
+  "pw-gullmar": [
+   "Gullmar Fjord",
+   "places",
+   "A long, narrow arm of the sea in Sweden.",
+   "A fjord, which is a long and narrow arm of the sea, on the west coast of Sweden."
+  ],
+  "at-raptor": [
+   "Atrociraptor",
+   "science",
+   "A meat-eating dinosaur that lived about 70 million years ago.",
+   "Atrociraptor marshalli, a raptor dinosaur that lived about 70 million years ago. It was named in 2004."
+  ],
+  "at-skull": [
+   "Skull",
+   "science",
+   "The bone inside the head.",
+   "The bony frame of the head, which protects the brain."
+  ],
+  "at-drumheller": [
+   "Drumheller",
+   "places",
+   "A place in Canada. The bones were found near it.",
+   "A place in Alberta, Canada. The new bones were found near it."
+  ],
+  "at-horseshoe": [
+   "Horseshoe Canyon Formation",
+   "places",
+   "Layers of rock in Canada where the bones were found.",
+   "A set of rock layers near Drumheller in Alberta, Canada."
+  ],
+  "at-fossil": [
+   "Fossil",
+   "science",
+   "What is left of a plant or animal from very long ago.",
+   "The remains or traces of a living thing from long ago, often preserved in rock."
+  ],
+  "hd-davy": [
+   "Humphry Davy",
+   "people",
+   "A chemist born on 17 December 1778. He made a safety lamp for coal miners.",
+   "A chemist born in Penzance, Cornwall, on 17 December 1778. He used electricity to isolate potassium and sodium, and he made the Davy lamp."
+  ],
+  "hd-chemist": [
+   "Chemist",
+   "science",
+   "A scientist who studies what things are made of.",
+   "A scientist who studies substances: what they are made of and how they change."
+  ],
+  "hd-lamp": [
+   "Davy lamp",
+   "tech",
+   "A safety lamp made for coal miners.",
+   "A safety lamp that Humphry Davy made for coal miners."
+  ],
+  "hd-element": [
+   "Element",
+   "science",
+   "A pure substance that cannot be split into simpler ones.",
+   "A pure substance, such as potassium or sodium, that cannot be broken down into simpler substances."
+  ],
+  "hd-penzance": [
+   "Penzance",
+   "places",
+   "A place in Cornwall, in the United Kingdom.",
+   "A place in Cornwall, in the United Kingdom, where Humphry Davy was born."
   ],
   "odi-cricket": [
    "One-day international (ODI)",
@@ -930,349 +1003,409 @@
    "A cricket match between two countries that is played in one day.",
    "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
   ],
+  "cricket-target": [
+   "Target",
+   "words",
+   "The number of runs the second team needs to win.",
+   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  ],
+  "run-chase": [
+   "Chase",
+   "words",
+   "When the team batting second tries to reach the target.",
+   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+  ],
   "cricket-century": [
    "Century",
    "words",
    "In cricket, 100 runs or more made by one batter.",
    "In cricket, a score of 100 runs or more by one batter in a single innings."
+  ],
+  "batting-partnership": [
+   "Partnership",
+   "words",
+   "The runs two batters make while batting together.",
+   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
   ]
  },
  "deep": {
-  "in-gaganyaan-two-stage-parachute": {
-   "ctx": "Gaganyaan aims to carry a crew of three on a three-day flight and bring them home safely. Its landing system has 10 parachutes of four types, and any two of the three main parachutes are enough for a safe landing. The Week reports that a drop test in July 2026 showed the main parachutes could handle the heaviest loads expected on the first uncrewed flight.",
-   "ask": "When a design has already passed tests, should a space agency keep improving it even if that takes more time, or settle on it and move ahead?",
+  "in-eu-india-trade-pact": {
+   "ctx": "The end of the negotiations was announced in January 2026, and the signing followed on 16 December. Together India and the EU make up about a quarter of the world's GDP, the total value of what economies produce, and the EU says its exporters could save about 4 billion euros a year in duties. Three other agreements were signed at the same meeting, on research and innovation, climate and maritime security.",
+   "ask": "Lower tariffs can make goods cheaper for shoppers, but they also bring more competition for local producers. How should a country weigh the two?",
    "jobs": [
-    "Aerospace engineer",
-    "Parachute rigger",
-    "Flight test engineer"
+    "Trade negotiator",
+    "Customs officer",
+    "Economist"
    ]
   },
-  "g-prisoner-exchange": {
-   "ctx": "Russia began its full-scale invasion of Ukraine in February 2022, and the two sides have carried out several prisoner exchanges since then. Ukrainian officials count this one as the 78th. Moscow has also announced three 48-hour pauses in fighting over Christmas and New Year, and Zelenskyy said such pauses \"can give people a real opportunity to feel that diplomacy and leadership do work\".",
-   "ask": "When two countries are at war, do small agreements like this one build trust that can lead to peace, or can they go on for years without bringing peace any closer?",
+  "g-naked-mole-rat-skin": {
+   "ctx": "The study, published in Proceedings of the Royal Society B, measured the air round a naked mole-rat's head and the air round its body separately, using a two-chamber respirometer and a thin rubber sheet round the neck. One newborn pup took in 23.7 percent of its oxygen through its skin, but the effect fades with age and the animals still breathe mainly with their lungs. Fish, amphibians and reptiles can also exchange gases through their skin, to varying degrees.",
+   "ask": "The biggest result came from one newborn pup. How much should one striking measurement change what we believe about an animal before other scientists have repeated the test?",
+   "jobs": [
+    "Zoologist",
+    "Animal physiologist",
+    "Laboratory technician"
+   ]
+  },
+  "in-india-sl-odi-series-level": {
+   "ctx": "Sri Lanka won the first ODI by six wickets, so a second defeat would have cost India the three-match series. In Bengaluru, Wanindu Hasaranga also made 58 from 39 balls for Sri Lanka, while Mohammed Siraj took three wickets and Jasprit Bumrah took two for India. Sri Lanka were all out in 39.4 overs.",
+   "ask": "Sri Lanka won the toss and chose to bowl first. Is it better to bat first and set a target, or to bat second and know exactly what you need?",
+   "jobs": [
+    "Cricket scorer",
+    "Sports journalist",
+    "Team physiotherapist"
+   ]
+  },
+  "g-un-chief-straw-poll": {
+   "ctx": "A straw poll is informal: members mark \"encourage\", \"discourage\" or \"no opinion\" for each candidate, and the results are not published. Diplomats said Rebeca Grynspan, a former vice president of Costa Rica who leads the UN's trade and development agency, received 10 \"encourage\" votes, but two permanent members voted \"discourage\". Lana Nusseibeh, a diplomat from the United Arab Emirates, received 8 \"encourage\" votes, and one permanent member discouraged her.",
+   "ask": "Five countries can each block the choice of the UN's leader. Does the veto help by making sure the five permanent members accept the result, or does it give a few countries too much say over all the others?",
    "jobs": [
     "Diplomat",
     "Interpreter",
-    "Humanitarian aid worker"
+    "International lawyer"
    ]
   },
-  "g-taiwan-saltwater-croc": {
-   "ctx": "Saltwater crocodiles are the largest living reptiles, but few of their fossils have been found, so little is known about their early history. Tsai says the find raises the possibility that the species began in Taiwan, though he stresses that more fossils are needed to test the idea. Chang Chun-hsiang of Taiwan's National Museum of Natural Science cautions that the place where the oldest fossil is found is not necessarily where a species started.",
-   "ask": "When scientists have only one piece of evidence, should they share an exciting idea straight away so others can test it, or wait until they have found more?",
+  "in-jk-third-vande-bharat": {
+   "ctx": "The existing Vande Bharat service was extended to Jammu Tawi in April 2026. Because of high demand, the railway moved to raise the coaches on the two existing pairs from 16 to 20. The third pair is to run via Udhampur, with a halt at Martyr Captain Tushar Mahajan railway station.",
+   "ask": "When a route is crowded, is it better to add coaches to the trains that already run, or to run extra trains at new times?",
    "jobs": [
-    "Palaeontologist",
-    "3D scanning technician",
-    "Museum curator"
+    "Locomotive pilot",
+    "Railway timetable planner",
+    "Station master"
    ]
   },
-  "in-rohit-179-bengaluru": {
-   "ctx": "The Daily Jagran reported that this was the 100th time Rohit Sharma had made 50 or more in an ODI, and that only two other Indians, Sachin Tendulkar and Virat Kohli, have done that. In the first match, on 13 December in Visakhapatnam, Kohli made 136 for India. The International Cricket Council said Sri Lanka's reply there was their second-highest successful chase in ODIs.",
-   "ask": "In a team sport, should the player of the match award go to one person, or be shared among the teammates who helped?",
+  "g-wright-brothers-first-flight": {
+   "ctx": "The first flight on 17 December 1903 covered 120 feet in 12 seconds, and the fourth and longest covered 852 feet in 59 seconds, according to the US National Park Service. The pilot controlled the Flyer by wing warping, twisting the wing tips with cables to roll the aircraft. NASA says pieces of the Flyer later went to the Moon on Apollo 11 in 1969 and to Mars on the Ingenuity helicopter.",
+   "ask": "The Wright brothers worked as a pair and took turns as pilot. Do big inventions come mostly from a few determined people, or from many people building on each other's ideas over time?",
    "jobs": [
-    "Cricket statistician",
-    "Sports commentator",
-    "Cricket pitch curator"
-   ]
-  },
-  "in-chinakuri-mine-rescue": {
-   "ctx": "Sunday's blast damaged the system that moves fresh air through the mine, so part of the rescue is bringing that airflow back. By late Tuesday, teams were putting up temporary walls of metal sheet to help restore it.",
-   "ask": "When many teams and experts work on one rescue, should a single leader make every decision, or should each expert team decide for its own part? What are the reasons on each side?",
-   "jobs": [
-    "Army engineer",
-    "Mine ventilation engineer",
-    "Rescue doctor"
-   ]
-  },
-  "g-oscars-shortlists-2027": {
-   "ctx": "The Academy says every round of Oscars voting is done by secret online ballot. Its members belong to 19 branches, and for the live action short shortlist, members from all branches could vote if they had watched a minimum number of the films. In the next round, only members who watch all 15 shortlisted films can vote for this award.",
-   "ask": "As machines learn to do more kinds of work, should people try to protect the jobs that exist now, or welcome the machines and learn new skills?",
-   "jobs": [
-    "Film director",
-    "Screenwriter",
-    "Costume designer"
-   ]
-  },
-  "in-delhi-turtles-rescued": {
-   "ctx": "The Wildlife (Protection) Act dates from 1972 and protects wild animals, birds and plants. The news agency IANS reports that in an earlier, separate case, the CBI and another agency rescued 53 protected animals and birds in Maharashtra and West Bengal, including 28 star tortoises.",
-   "ask": "If there is only enough money for one, should a country spend it on stopping the illegal trade in wild animals, or on looking after the places where those animals live?",
-   "jobs": [
-    "Forest officer",
-    "Wildlife vet",
-    "Investigator"
-   ]
-  },
-  "g-starship-flight-16": {
-   "ctx": "Spaceflight Now reports that Starship stands about 407 feet (about 124 metres) tall when its two parts are stacked, and that SpaceX first caught a booster in October 2024. Flight 16 is also due to carry 24 Starlink V3 satellites. Three of them have cameras to look at the upper stage's heat shield in orbit.",
-   "ask": "Is it better to test two very difficult things on the same flight and learn faster, or to get one right before trying the other?",
-   "jobs": [
+    "Pilot",
     "Aerospace engineer",
-    "Flight controller",
-    "Materials scientist"
+    "Aircraft maintenance engineer"
+   ]
+  },
+  "g-eu-2035-cars-vote": {
+   "ctx": "The vote sets Parliament's position for talks with EU governments, and the lead MEP was Massimiliano Salini of Italy. Under that position, vans would have to cut CO2 emissions by 80% by 2035 instead of 100%, and up to 7.5 percentage points of the car target could be met with credits for low-carbon steel made in the EU. Small electric cars made in the EU, up to 4.2 metres long, would count extra: one would count as 1.4 vehicles.",
+   "ask": "When a climate target is hard for an industry to meet, is it better to keep the target and push harder, or to give companies more freedom in how they meet it?",
+   "jobs": [
+    "Automotive engineer",
+    "Environmental scientist",
+    "Policy adviser"
+   ]
+  },
+  "g-word-of-year-agency": {
+   "ctx": "Merriam-Webster's choice reflects people's worry about humans losing control to artificial intelligence, and a wish to take back control. Two other words in its top 10 are also linked to AI: Prompt, the instruction you give an AI tool, and Verity, a fictional Minecraft AI assistant that became a meme.",
+   "ask": "As AI tools do more tasks for people, do they give us more agency by saving time and effort, or less agency because we make fewer choices ourselves?",
+   "jobs": [
+    "Lexicographer (dictionary editor)",
+    "Linguist",
+    "AI researcher"
+   ]
+  },
+  "g-priapulid-worm-genomes": {
+   "ctx": "Priapulids first appeared in the early Cambrian, about 540 million years ago. The study in Nature read the genomes of two species, Priapulus caudatus with 14 chromosomes and Halicryptus spinulosus with 13. Although the two have evolved separately for about 450 million years, eight of their chromosomes still match one to one.",
+   "ask": "Should research money go first to living things that help people directly, such as crops and farm animals, or is it just as valuable to study little-known sea creatures that may teach us about the history of life?",
+   "jobs": [
+    "Evolutionary biologist",
+    "Marine biologist",
+    "Geneticist"
    ]
   },
   "in-ipl-auction-2027": {
-   "ctx": "The purse covers the players a team keeps as well as the ones it buys, so teams came to Goa with very different amounts left. A squad can include up to 8 overseas players. At this auction, teams had no special card to match another team's bid for a former player, so to get him back they had to outbid everyone else.",
-   "ask": "With a fixed budget, is it wiser for a team to spend most of it on one player it really wants, or to share it among several players?",
+   "ctx": "Siddharth Joon, a wicketkeeper-batter from Delhi, had a base price of Rs 30 lakh, the amount where bidding for him began, and the old record for an uncapped player was Rs 14.20 crore. England fast bowler Sonny Baker went to Delhi Capitals for Rs 24 crore, and Ben Stokes went to Kolkata Knight Riders for Rs 14 crore. A lakh is 100,000, so 100 lakh make one crore.",
+   "ask": "Is it fair to cap what an overseas player can receive and send the rest to a welfare fund, or should a player get the full amount a team bids?",
    "jobs": [
-    "Auctioneer",
-    "Sports data analyst",
-    "Team finance manager"
+    "Talent scout",
+    "Sports lawyer",
+    "Team accountant"
    ]
   },
-  "g-france-under15-social-media": {
-   "ctx": "Other places are working on similar rules. In September the European Commission proposed EU-wide limits: no social media under 13, and only limited, supervised access until 15. Australia became the first country to ban under-16s from social media in December 2025, but The Connexion reports that experts say most children there have got round the ban.",
-   "ask": "Should one age limit for social media apply to every child in a country, or should families decide for themselves when a child is ready?",
+  "g-humphry-davy-birthday": {
+   "ctx": "Humphry Davy was a chemist, born in Penzance, Cornwall, on 17 December 1778. He used electricity to isolate the elements potassium and sodium. He also made the Davy lamp, a safety lamp for coal miners.",
+   "ask": "When a job is dangerous, who should do the most to make it safer: the scientists and inventors who can design new tools, the employers who run the workplace, or the governments that write the rules?",
    "jobs": [
-    "Lawyer",
-    "Online safety adviser",
-    "Privacy engineer"
+    "Chemist",
+    "Mine safety engineer",
+    "Chemical engineer"
+   ]
+  },
+  "g-atrociraptor-skull": {
+   "ctx": "Atrociraptor marshalli was named in 2004 from three jaw bones, and no more of its bones were identified until now. The newly described bones, which the scientists say likely belong to it, are from the top of the skull above the eyes and come from the Horseshoe Canyon Formation near Drumheller in Alberta, Canada. The work was led by Dr Darla Zelenitsky of the University of Calgary and published in the Canadian Journal of Earth Sciences.",
+   "ask": "Is it right to name a new species from only a few bones, so that others can study and discuss it, or should scientists wait until they have found more of the animal?",
+   "jobs": [
+    "Palaeontologist",
+    "Fossil preparator",
+    "Museum curator"
    ]
   }
  },
  "keys": {
-  "in-gaganyaan-two-stage-parachute": {
+  "in-eu-india-trade-pact": {
    "type": "number",
-   "v": "5.25 tonnes",
-   "l": "Approximate weight of the platform dropped in the parachute test"
+   "v": "About 2 billion",
+   "l": "People in India and the EU together"
   },
-  "g-prisoner-exchange": {
+  "g-naked-mole-rat-skin": {
    "type": "number",
-   "v": "500",
-   "l": "Prisoners of war from each side who were exchanged on 15 December"
+   "v": "23.7%",
+   "l": "Share of its oxygen that one newborn pup took in through its skin, almost a quarter"
   },
-  "g-taiwan-saltwater-croc": {
+  "in-india-sl-odi-series-level": {
    "type": "number",
-   "v": "400,000",
-   "l": "Youngest age in years that scientists give for the jaw. It could be up to 800,000"
+   "v": "96",
+   "l": "Runs India won by"
   },
-  "in-rohit-179-bengaluru": {
+  "g-un-chief-straw-poll": {
    "type": "number",
-   "v": "179",
-   "l": "Runs Rohit Sharma made from 122 balls"
+   "v": "11",
+   "l": "Straw polls the Security Council has now held on who should be the next UN Secretary-General"
   },
-  "in-chinakuri-mine-rescue": {
+  "in-jk-third-vande-bharat": {
    "type": "number",
-   "v": "31",
-   "l": "Rescue teams that had gone into the mine by Tuesday, working in shifts"
+   "v": "20",
+   "l": "Coaches the railway moved to give each existing train, up from 16"
   },
-  "g-oscars-shortlists-2027": {
+  "g-wright-brothers-first-flight": {
    "type": "number",
-   "v": "15",
-   "l": "Live action short films on the list, out of 230 that qualified"
+   "v": "12",
+   "l": "Seconds the first powered aeroplane flight lasted on 17 December 1903"
   },
-  "in-delhi-turtles-rescued": {
+  "g-eu-2035-cars-vote": {
    "type": "number",
-   "v": "78",
-   "l": "Live turtles rescued in Delhi, according to the CBI"
+   "v": "95%",
+   "l": "The cut in CO2 from new cars by 2035 that the European Parliament voted for, instead of 100%"
   },
-  "g-starship-flight-16": {
+  "g-word-of-year-agency": {
    "type": "number",
-   "v": "2",
-   "l": "Parts of Starship that SpaceX hopes to catch in one flight"
+   "v": "10",
+   "l": "Words in Merriam-Webster's top list for 2026, with 'agency' as the word of the year"
+  },
+  "g-priapulid-worm-genomes": {
+   "type": "number",
+   "v": "8",
+   "l": "Chromosomes that still match one to one in the two worm species"
   },
   "in-ipl-auction-2027": {
    "type": "number",
-   "v": "130 crore",
-   "l": "Rupees each team may spend on its whole squad"
+   "v": "Rs 28 crore",
+   "l": "Record bid, by Mumbai Indians for Matheesha Pathirana"
   },
-  "g-france-under15-social-media": {
+  "g-humphry-davy-birthday": {
    "type": "number",
-   "v": "15",
-   "l": "Children younger than this age would have limits under France's plan"
+   "v": "1778",
+   "l": "Year Humphry Davy was born, on 17 December"
+  },
+  "g-atrociraptor-skull": {
+   "type": "number",
+   "v": "70 million",
+   "l": "About how many years ago Atrociraptor lived"
   }
  },
  "xkeys": {
-  "in-gaganyaan-two-stage-parachute": {
+  "in-eu-india-trade-pact": {
    "type": "check",
-   "q": "What opened first to slow the load?",
+   "q": "What is a tariff?",
    "a": [
-    "All the main parachutes",
-    "A smaller parachute"
-   ],
-   "c": 1,
-   "right": "Right! A smaller parachute slowed the load first.",
-   "wrong": "Not quite. A smaller parachute slowed the load first."
-  },
-  "g-prisoner-exchange": {
-   "type": "check",
-   "q": "What did both sides let many people do?",
-   "a": [
-    "Go to the Moon",
-    "Go home"
-   ],
-   "c": 1,
-   "right": "Right! Both sides let many people go home.",
-   "wrong": "Not quite. Both sides let many people go home."
-  },
-  "g-taiwan-saltwater-croc": {
-   "type": "check",
-   "q": "Are scientists completely sure about the jaw?",
-   "a": [
-    "Yes, completely sure",
-    "No, they need more bones"
-   ],
-   "c": 1,
-   "right": "Right! More bones are needed to be sure.",
-   "wrong": "Not quite. More bones are needed to be sure."
-  },
-  "in-rohit-179-bengaluru": {
-   "type": "check",
-   "q": "After one team bats, what does the other team get?",
-   "a": [
-    "A turn to bat",
-    "A free win"
+    "A tax on goods from another country",
+    "A kind of cargo ship"
    ],
    "c": 0,
-   "right": "Right! The other team gets a turn to bat too.",
-   "wrong": "Not quite. The other team gets a turn to bat too."
+   "right": "Right! A tariff is a tax on goods from another country.",
+   "wrong": "Not quite. A tariff is a tax on goods from another country."
   },
-  "in-chinakuri-mine-rescue": {
+  "g-naked-mole-rat-skin": {
    "type": "check",
-   "q": "What do the helpers test in the mine?",
+   "q": "How do naked mole-rats mainly breathe?",
    "a": [
-    "The music",
-    "The air"
-   ],
-   "c": 1,
-   "right": "Right! The helpers bring in fresh air and test it.",
-   "wrong": "Not quite. The helpers bring in fresh air and test it."
-  },
-  "g-oscars-shortlists-2027": {
-   "type": "check",
-   "q": "How long is the film We Were Here?",
-   "a": [
-    "3 hours",
-    "11 minutes"
-   ],
-   "c": 1,
-   "right": "Right! We Were Here is 11 minutes long.",
-   "wrong": "Not quite. We Were Here is 11 minutes long."
-  },
-  "in-delhi-turtles-rescued": {
-   "type": "check",
-   "q": "What protects these turtles?",
-   "a": [
-    "A strong law",
-    "A tall wall"
+    "With their lungs",
+    "Through their skin"
    ],
    "c": 0,
-   "right": "Right! A strong law protects both kinds of turtle.",
-   "wrong": "Not quite. A strong law protects both kinds of turtle."
+   "right": "Right! They still breathe mainly with their lungs.",
+   "wrong": "Not quite. They still breathe mainly with their lungs."
   },
-  "g-starship-flight-16": {
+  "in-india-sl-odi-series-level": {
    "type": "check",
-   "q": "How many parts does the rocket have?",
+   "q": "Who won the match on Wednesday?",
    "a": [
-    "Ten",
-    "Two"
+    "Sri Lanka",
+    "India"
    ],
    "c": 1,
-   "right": "Right! The rocket has two parts.",
-   "wrong": "Not quite. The rocket has two parts."
+   "right": "Right! India beat Sri Lanka by 96 runs.",
+   "wrong": "Not quite. India beat Sri Lanka by 96 runs."
   },
-  "in-ipl-auction-2027": {
+  "g-un-chief-straw-poll": {
    "type": "check",
-   "q": "Who wins a player in an auction?",
+   "q": "Did the countries agree on a new leader?",
    "a": [
-    "The team with the lowest offer",
-    "The team with the highest offer"
+    "Yes, they did",
+    "No, not yet"
    ],
    "c": 1,
-   "right": "Right! The highest offer wins.",
-   "wrong": "Not quite. The highest offer wins."
+   "right": "Right! They did not agree yet. They will meet again on Friday 18 December.",
+   "wrong": "Not quite. They did not agree yet. They will meet again on Friday 18 December."
   },
-  "g-france-under15-social-media": {
+  "in-jk-third-vande-bharat": {
    "type": "check",
-   "q": "Is France's plan a law yet?",
+   "q": "How many coaches are the longer trains to have?",
+   "a": [
+    "16",
+    "20"
+   ],
+   "c": 1,
+   "right": "Right! The railway moved to raise them from 16 coaches to 20.",
+   "wrong": "Not quite. The railway moved to raise them from 16 coaches to 20."
+  },
+  "g-wright-brothers-first-flight": {
+   "type": "check",
+   "q": "How many times did the brothers fly that day?",
+   "a": [
+    "Four times",
+    "Forty times"
+   ],
+   "c": 0,
+   "right": "Right! They flew four times that day.",
+   "wrong": "Not quite. They flew four times that day."
+  },
+  "g-eu-2035-cars-vote": {
+   "type": "check",
+   "q": "Is the change to the car rule a law yet?",
    "a": [
     "No, not yet",
     "Yes, it is"
    ],
    "c": 0,
-   "right": "Right! France's parliament must vote first.",
-   "wrong": "Not quite. It is not a law yet. France's parliament must vote first."
+   "right": "Right! Lawmakers voted, but it is not a law yet.",
+   "wrong": "Not quite. Lawmakers voted, but it is not a law yet."
+  },
+  "g-word-of-year-agency": {
+   "type": "check",
+   "q": "What does agency mean?",
+   "a": [
+    "A very tall building",
+    "The power to make your own choices"
+   ],
+   "c": 1,
+   "right": "Right! Agency means the power to make your own choices.",
+   "wrong": "Not quite. Agency means the power to make your own choices."
+  },
+  "g-priapulid-worm-genomes": {
+   "type": "check",
+   "q": "What is a genome?",
+   "a": [
+    "A kind of sea shell",
+    "The full set of instructions inside a living thing"
+   ],
+   "c": 1,
+   "right": "Right! A genome is the full set of instructions inside a living thing.",
+   "wrong": "Not quite. A genome is the full set of instructions inside a living thing."
+  },
+  "in-ipl-auction-2027": {
+   "type": "check",
+   "q": "Where does the money above 18 crore go?",
+   "a": [
+    "To a fund that helps players",
+    "To the team that lost the bidding"
+   ],
+   "c": 0,
+   "right": "Right! The rest goes to a fund that helps players.",
+   "wrong": "Not quite. The rest goes to a fund that helps players."
+  },
+  "g-humphry-davy-birthday": {
+   "type": "check",
+   "q": "What kind of scientist was Humphry Davy?",
+   "a": [
+    "A chemist",
+    "An astronomer"
+   ],
+   "c": 0,
+   "right": "Right! He was a chemist.",
+   "wrong": "Not quite. He was a chemist."
+  },
+  "g-atrociraptor-skull": {
+   "type": "check",
+   "q": "How many jaw bones was the dinosaur named from in 2004?",
+   "a": [
+    "Three",
+    "Thirty"
+   ],
+   "c": 0,
+   "right": "Right! It was named from just three jaw bones.",
+   "wrong": "Not quite. It was named from just three jaw bones."
   }
  },
  "today": {
   "days": [
    {
-    "name": "Vijay Diwas",
-    "what": "India marks Vijay Diwas on 16 December. The day remembers the soldiers who served in the 1971 war. In recent years India's Defence Minister has laid a wreath at the National War Memorial in New Delhi on this day.",
+    "name": "Wright Brothers Day",
+    "what": "In the United States, 17 December is Wright Brothers Day. It marks the first powered aeroplane flights by the brothers Orville and Wilbur Wright on 17 December 1903, near Kitty Hawk in North Carolina. It has been a day in United States law since 1963."
+   }
+  ],
+  "born": [
+   {
+    "name": "Syed Mushtaq Ali",
+    "year": 1914,
+    "what": "An Indian cricketer, born in Indore. In 1936 he made 112 against England at Old Trafford. That made him the first Indian to score a Test century outside India.",
     "where": [
      "IN"
     ]
    },
    {
-    "name": "Victory Day in Bangladesh",
-    "what": "16 December is Victory Day, a public holiday in Bangladesh. It marks the day in 1971 when the war ended."
-   },
-   {
-    "name": "Independence Day in Kazakhstan",
-    "what": "16 December is Independence Day, a public holiday in Kazakhstan. Kazakhstan declared its independence on 16 December 1991."
-   }
-  ],
-  "born": [
-   {
-    "name": "Jane Austen",
-    "year": 1775,
-    "what": "An English writer, born in a country village in Hampshire, where her father was a clergyman. Her novels include Pride and Prejudice and Emma."
-   },
-   {
-    "name": "Arthur C. Clarke",
-    "year": 1917,
-    "what": "An English science fiction writer, born in Minehead. He moved to Sri Lanka in 1956."
+    "name": "Willard Libby",
+    "year": 1908,
+    "what": "An American chemist, born in Grand Valley, Colorado. He won the Nobel Prize in Chemistry in 1960 for his method of using carbon-14 to work out the age of very old things."
    }
   ]
  },
  "learn": {
   "subject": "Science",
-  "cat": "planet",
-  "link": "December and January often bring morning fog to north India",
+  "cat": "tech",
+  "link": "The Wright brothers made the first powered aeroplane flights on 17 December 1903",
   "x": {
-   "t": "Why are winter mornings foggy?",
+   "t": "How does an aeroplane stay up?",
    "b": [
-    "Fog is a cloud that sits on the ground. It is made of lots of tiny drops of water. The drops hang in the air.",
-    "On clear, calm winter nights, the ground loses its heat. The ground cools the air just above it. Cool air cannot hold as much water. So some of the water turns into tiny drops. That is fog.",
-    "This kind of fog often clears soon after sunrise, when the ground warms up again. In north India, December and January often bring foggy mornings."
+    "Four forces act on an aeroplane when it flies. A force is a push or a pull. The four forces are lift, weight, thrust and drag.",
+    "Weight pulls the aeroplane down towards the Earth. Lift pushes it up. Most of the lift comes from the wings. As the aeroplane moves, its wings turn the air downwards. The air pushes the wings up.",
+    "Thrust comes from the engines. It pushes the aeroplane forward. Drag is the air holding the aeroplane back. With no movement there is no lift. So an aeroplane must keep moving to fly."
    ],
-   "remember": "Fog is a cloud at ground level, made of tiny drops of water.",
-   "q": "What is fog made of?",
+   "remember": "Four forces act on a flying aeroplane: lift, weight, thrust and drag.",
+   "q": "Which force pushes an aeroplane up?",
    "a": [
-    "Smoke",
-    "Tiny drops of water",
-    "Dust"
+    "Drag",
+    "Lift",
+    "Weight"
    ],
    "c": 1
   },
   "o": {
-   "t": "How does winter fog form over north India?",
+   "t": "The four forces of flight",
    "b": [
-    "Fog is essentially a cloud at ground level, made of lots of tiny water droplets hanging in the air. The Met Office, the United Kingdom's weather service, calls it fog when you cannot see 1,000 metres ahead. If there are fewer droplets and you can see further than that, it is called mist.",
-    "Fog needs moisture in the air, light winds and air that has cooled. One kind that usually forms in winter is called radiation fog. On clear, calm nights the ground loses heat and cools the air just above it. Cooler air holds less moisture, so the water condenses, which means it turns into tiny liquid droplets. Radiation fog usually clears soon after sunrise, as the ground warms.",
-    "December and January often bring morning fog to the Indo-Gangetic Plain, a large plain that includes north India, NASA's Earth Observatory says. On 15 January 2024 a NASA satellite called Terra saw dense fog stretching from Islamabad in Pakistan to Dhaka in Bangladesh. The Met Office says tiny pollution particles help droplets form and grow, so fog in polluted air can become very thick. Fog can delay flights and trains."
+    "Four forces act on an aeroplane in flight: lift, weight, thrust and drag, NASA's Glenn Research Center explains. Weight is a force that always points towards the centre of the Earth. Lift is the force that overcomes weight, and most of it is made by the wings.",
+    "How does a wing make lift? NASA says lift occurs when a moving flow of gas is turned by a solid object. The wing turns the air one way, and the air pushes the wing the opposite way. This follows Newton's third law of motion, which says that every action has an equal and opposite reaction. Lift needs both air and movement. NASA puts it this way: no fluid, no lift, and no motion, no lift. Air is a fluid, which means it can flow.",
+    "Thrust comes from the engines and overcomes drag, which is the air resisting the aeroplane's motion. If the four forces are balanced, the aircraft cruises at a constant velocity, which means a steady speed in a steady direction. On the Wright brothers' 1903 Flyer, thrust came from a pair of propellers turned by a small motor. The brothers controlled roll, or tilting to one side, by wing warping: twisting the wing tips with cables. Modern aeroplanes use moving parts called ailerons or spoilers instead."
    ],
-   "remember": "Radiation fog forms on clear, calm nights, when the ground cools the air above it and water condenses into tiny droplets.",
-   "q": "What do weather experts call it when you can still see further than 1,000 metres?",
+   "remember": "A wing makes lift by turning the moving air: the wing pushes the air one way and the air pushes the wing the other way.",
+   "q": "According to NASA, which two things does lift need?",
    "a": [
-    "Fog",
-    "Mist",
-    "Radiation"
+    "Air and movement",
+    "Engines and wheels",
+    "Heat and light"
    ],
-   "c": 1
+   "c": 0
   }
  },
  "hiddenWords": [
   {
-   "k": "satellite",
-   "o": "Satellite comes from the Latin word satelles, which means an attendant or bodyguard. The astronomer Johannes Kepler used the Latin word for the moons of Jupiter in the 1610s."
+   "k": "eu-tariff",
+   "o": "Tariff comes from the Italian word tariffa, which came from the Arabic word ta'rif, meaning a notification or a making known. It came into English from Italian in the 1590s."
   }
  ],
  "backThen": {
-  "y": 1965,
-  "t": "Pioneer 6 sets off to watch the Sun's weather",
-  "o": "On 16 December 1965, NASA launched a small spacecraft called Pioneer 6 from Cape Canaveral in Florida, on a Delta rocket. It weighed about 62 kilograms and went into orbit around the Sun, a little closer to the Sun than Earth is. Its job was to study the space between the planets. With Pioneers 7, 8 and 9 it formed a ring of solar weather stations spaced along Earth's orbit, NASA says. Pioneer 6 was planned to last six months. NASA last made contact with it on 8 December 2000, in its 35th year.",
-  "x": "On this day in 1965, NASA, America's space agency, launched a small spacecraft called Pioneer 6. It went around the Sun. Its job was to study space between the planets. It was planned to work for six months. NASA last made contact with it in December 2000. That was almost 35 years later.",
-  "why": "Pioneer 6 and three later Pioneers sent data that was used to predict solar storms for about 1,000 users, including airlines and power and communication companies, NASA says. Watching the Sun's weather from space began with spacecraft like these."
+  "y": 1907,
+  "t": "Bhutan gets its first king",
+  "o": "On 17 December 1907, Ugyen Wangchuck became the first Druk Gyalpo of Bhutan, a country that is a neighbour of India. Druk Gyalpo means Dragon King, and it is the title of Bhutan's king. He was the country's first hereditary king. Hereditary means the title passes down through a family.",
+  "x": "On this day in 1907, Bhutan got its first king. His name was Ugyen Wangchuck. His title was Druk Gyalpo. That means Dragon King. Bhutan is a neighbour of India.",
+  "why": "Bhutan still marks 17 December every year as its National Day. A date from more than a hundred years ago is how the country remembers its first king."
  },
  "puzzles": {
   "week": "2026-12-14",
@@ -1710,29 +1843,29 @@
   "story": "in-sl-chase-341",
   "cat": "sports",
   "t": "Can India fight back in the one-day series?",
-  "sub": "Sri Lanka chased 341 to win the first match in Visakhapatnam and lead the three-match series 1-0",
+  "sub": "India won the second match by 96 runs in Bengaluru, so the three-match series is level at 1-1",
   "x": {
-   "why": "India and Sri Lanka are playing three one-day cricket matches. Sri Lanka won the first one on Sunday. India made a big score, but Sri Lanka passed it. Two matches are left."
+   "why": "India and Sri Lanka are playing three one-day cricket matches. Sri Lanka won the first one on Sunday. India won the second one on Wednesday. So it is 1-1. One match is left."
   },
   "o": {
-   "why": "India and Sri Lanka are playing a series of three one-day internationals, or ODIs. An ODI is a one-day cricket match in which each side bats for up to 50 overs. On Sunday 13 December, Sri Lanka chased 341 at Visakhapatnam to win the first match by six wickets. They lead the series 1-0, with matches to come in Bengaluru and Ahmedabad."
+   "why": "India and Sri Lanka are playing a series of three one-day internationals, or ODIs. An ODI is a one-day cricket match in which each side bats for up to 50 overs. On Sunday 13 December, Sri Lanka chased 341 at Visakhapatnam to win the first match by six wickets. On Wednesday 16 December, India won the second match in Bengaluru by 96 runs. The series is level at 1-1, and the deciding match is on Saturday 19 December in Ahmedabad."
   },
   "facts": [
    [
     "341",
-    "runs Sri Lanka needed to win"
+    "runs Sri Lanka needed to win the first match"
    ],
    [
     "4",
-    "hundreds scored in the match"
+    "hundreds scored in the first match"
    ],
    [
-    "243",
-    "runs Mendis and Rathnayake added together"
+    "96",
+    "runs India won the second match by"
    ],
    [
-    "1-0",
-    "Sri Lanka's lead in the three-match series"
+    "1-1",
+    "the series score after two matches"
    ]
   ],
   "days": [
@@ -1757,7 +1890,8 @@
    {
     "d": "2026-12-17",
     "h": "What happened in the second match?",
-    "lock": "Thursday: what happened in the second match, and where that leaves the series."
+    "o": "India won the second one-day international, or ODI, by 96 runs in Bengaluru on Wednesday 16 December, so the three-match series is level at 1-1. Sri Lanka won the toss and chose to bowl. The toss is a coin flip before the match, and the captain who wins it chooses whether to bat or bowl first. India batted first and made 397 for 8, which means 397 runs with eight batters out. Rohit Sharma made 179 from 122 balls and hit 11 sixes. A six is a hit that goes over the edge of the field without bouncing, and it scores six runs. Shubman Gill made 52 and Ishan Kishan made 64. Sri Lanka needed 398 to win. Dunith Wellalage made 94 from 65 balls and Wanindu Hasaranga made 58 from 39, but Wellalage was the last man out, six short of a century. Sri Lanka were all out for 301 in 39.4 overs, which means 39 overs and four balls. Mohammed Siraj took three wickets for India and Jasprit Bumrah took two. Because India batted first and won, the result is given in runs: 397 minus 301 is 96. On Tuesday we explained that a chase can fail when a side is all out, and that is what happened here. Each side has now won one match. The third and deciding ODI is on Saturday 19 December in Ahmedabad.",
+    "x": "India won the second match on Wednesday. It was in Bengaluru. India batted first and made 397 runs. Rohit Sharma made 179. He hit 11 sixes. Then Sri Lanka had to chase. Dunith Wellalage made 94 for Sri Lanka. But Sri Lanka were all out for 301. India won by 96 runs. Now each side has won one match. It is 1-1. The last match is on Saturday in Ahmedabad."
    },
    {
     "d": "2026-12-18",

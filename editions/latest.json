@@ -1,441 +1,296 @@
 {
  "schema": 1,
  "date": "2026-12-16",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-eu-india-trade-pact",
+   "id": "in-gaganyaan-two-stage-parachute",
    "scope": "IN",
-   "cat": "business",
+   "cat": "space",
+   "emoji": "🪂",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "India tests a gentler way to open big parachutes",
+    "b": [
+     "India's space agency is called [[gp-isro|ISRO]]. It is testing parachutes for a [[gp-crew|crew module]] that will carry astronauts.",
+     "On Tuesday, a plane dropped a heavy test load in [[gp-sheopur|Sheopur]]. First, a smaller parachute slowed it down.",
+     "Then the main parachutes opened in two steps, not all at once. That makes a softer tug. The load landed safely."
+    ]
+   },
+   "o": {
+    "t": "ISRO tests two-stage parachutes for Gaganyaan",
+    "b": [
+     "India's space agency, [[gp-isro|ISRO]], has tested a new main parachute design for [[gp-gaganyaan|Gaganyaan]], the country's first human spaceflight programme. The test was on Tuesday 15 December at Sheopur in Madhya Pradesh. An Indian Air Force aircraft dropped a test platform of about 5.25 tonnes from 2.5 km up.",
+     "A smaller [[gp-drogue|drogue parachute]] opened first to steady and slow it. At about 1 km up, the main parachutes opened in two stages instead of one. This is called two-stage [[gp-reefing|reefing]]. It lowers the sudden load, or jerk, on the parachutes and the [[gp-crew|crew module]], the part that will carry astronauts.",
+     "The platform landed safely. ISRO says it is the first time this set-up has been tested in India. Business Upturn reports that more tests are needed before Gaganyaan can use it. A flight with nobody on board will come before astronauts fly."
+    ]
+   },
+   "think": "Can you think of something else that feels gentler when you do it in small steps instead of all at once?",
+   "quiz": {
+    "q": "In how many steps, or stages, did the main parachutes open?",
+    "a": [
+     "One",
+     "Two",
+     "Five",
+     "Ten"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "The Week, 16 Dec",
+     "https://www.theweek.in/news/sci-tech/2026/12/16/gaganyaan-two-stage-parachute-test.html"
+    ],
+    [
+     "Business Upturn, 15 Dec",
+     "https://businessupturn.com/nation/isro-successfully-tests-new-two-stage-main-parachute-for-gaganyaan-mission/"
+    ],
+    [
+     "NewsBytes, 16 Dec",
+     "https://www.newsbytesapp.com/news/science/isro-tests-two-stage-parachute-for-gaganyaan-mission/story"
+    ],
+    [
+     "The Tribune, 11 Nov 2025 (background)",
+     "https://www.tribuneindia.com/news/science-technology/gaganyaan-mission-isro-conducts-important-test-on-main-parachutes/"
+    ]
+   ],
+   "where": {
+    "n": "Sheopur, Madhya Pradesh",
+    "lat": 25.7,
+    "lon": 76.7
+   }
+  },
+  {
+   "id": "g-prisoner-exchange",
+   "scope": "global",
+   "cat": "world",
    "emoji": "🤝",
    "date": "2026-12-15",
    "kind": "news",
    "x": {
-    "t": "India and Europe are due to sign a big trade deal",
+    "t": "Russia and Ukraine let people go home",
     "b": [
-     "India and the [[european-union|European Union]] are due to sign a big deal today. The signing is planned in [[brussels|Brussels]], Belgium.",
-     "A [[tariff|tariff]] is a tax on goods that cross a border. The deal lowers many of these taxes.",
-     "So sending goods to each other should cost less. The deal still needs more approval steps."
+     "Russia and Ukraine are at [[px-war|war]]. Each side has captured some of the other side's soldiers.",
+     "On 15 December, both sides let many of them go home. It took place in a country called [[px-belarus|Belarus]]. Other countries helped them agree.",
+     "The war has not ended. But the two sides agreed on this one thing."
     ]
    },
    "o": {
-    "t": "India and the EU are due to sign a free trade agreement today",
+    "t": "Russia and Ukraine each free 500 prisoners of war",
     "b": [
-     "Indian and [[european-union|European Union]] (EU) leaders are due to sign a [[free-trade-agreement|free trade agreement]] today, Wednesday 16 December, in [[brussels|Brussels]], Belgium, during Prime Minister Narendra Modi's visit. Talks were concluded on 27 January 2026 in New Delhi.",
-     "A [[tariff|tariff]] is a tax on goods that cross a border. India will fully remove tariffs on 93% of the EU goods it imports, measured by value. Counting partial cuts, the total is 96.6%. The EU will remove or cut tariffs on almost 99% of its imports from India. Some tariffs fall in steps over three, five or seven years.",
-     "Signing is not the last step. The [[european-parliament|European Parliament]] must agree to it. Then the Council of the EU, the governments of the EU's member countries, makes a final decision. The agreement starts to apply once both sides tell each other their own procedures are complete. No start date is fixed."
+     "On Tuesday 15 December, Russia and Ukraine each sent home 500 [[px-pow|prisoners of war]], soldiers captured by the other side. The exchange took place in the Homel region of [[px-belarus|Belarus]], a country that borders both.",
+     "The United States and the United Arab Emirates were the [[px-mediator|mediators]], which means they helped the two sides agree. It followed talks in Abu Dhabi in November. US President Donald Trump said 3,404 people would go home in all, half from each side. That is expected to be the war's largest exchange.",
+     "This is not a peace deal. The fighting has not stopped, and talks to end the war have stalled, or got stuck. A second day of the exchange began on 16 December. Russia is planning further exchanges, the news agency TASS reported. Ukraine's President, [[px-zelenskyy|Volodymyr Zelenskyy]], said: \"The next stages must continue in the near future.\""
     ]
    },
-   "think": "Think of something at home that came from another country. If the tax on it at the border went down, who might be pleased and who might be worried?",
+   "think": "Have you ever agreed on one thing with someone while you still disagreed about something else? What helped?",
    "quiz": {
-    "q": "In which city are India and the European Union due to sign the agreement?",
+    "q": "Where did the exchange take place?",
     "a": [
-     "London",
-     "Brussels",
-     "Paris",
-     "Mumbai"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "The Brussels Times, 10 Dec",
-     "https://www.brusselstimes.com/2444678/eu-council-greenlights-singing-of-e180-billion-trade-pact-with-india"
-    ],
-    [
-     "Business Today, 10 Dec",
-     "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
-    ],
-    [
-     "The Tribune (ANI), 15 Dec",
-     "https://www.tribuneindia.com/news/world/history-is-to-be-made-eu-ambassador-on-india-eu-fta-signing-ahead-of-pm-modis-brussels-visit"
-    ],
-    [
-     "Council of the EU document, 11 Sep",
-     "https://data.consilium.europa.eu/doc/document/ST-13066-2026-INIT/en/pdf"
-    ]
-   ],
-   "where": {
-    "n": "Brussels, Belgium",
-    "lat": 50.8,
-    "lon": 4.4
-   }
-  },
-  {
-   "id": "g-colorado-new-shrew",
-   "scope": "global",
-   "cat": "nature",
-   "emoji": "🐭",
-   "date": "2026-12-15",
-   "kind": "news",
-   "x": {
-    "t": "A tiny new animal is found in the mountains",
-    "b": [
-     "Scientists have found a new kind of [[sh-shrew|shrew]]. A shrew is a very small animal with a long pointed nose.",
-     "It lives in the [[sh-san-juan|San Juan Mountains]] in Colorado, USA. It is called the Miipuvuchi shrew. The name comes from the [[sh-ute|Ute]] word for \"tiny\".",
-     "A scientist noticed its tiny skull. Tests of its [[sh-dna|DNA]] showed it was new."
-    ]
-   },
-   "o": {
-    "t": "New shrew species found in Colorado's San Juan Mountains",
-    "b": [
-     "Scientists at the University of Colorado Boulder have described a new [[sh-species|species]] of [[sh-shrew|shrew]], a very small mammal with a long pointed nose. It comes from the [[sh-san-juan|San Juan Mountains]] in south-western Colorado, USA. The university says it is the first new land mammal species found in the United States in more than 80 years.",
-     "It is called the Miipuvuchi shrew, or Sorex miipuvuchi, after the [[sh-ute|Ute]] word for \"tiny\". The Ute are a Native American people of the region. The shrew is known only from heights between 7,600 and 8,500 feet, about 2,300 to 2,600 metres.",
-     "In 2012 Professor Christy McCain noticed a tiny skull among specimens from the area. Specimens are examples kept for study. The team scanned the skull and tested its [[sh-dna|DNA]] to confirm it was a new species. The university says only nine have been found so far."
-    ]
-   },
-   "think": "New animals can still be found today. Where near your home might small creatures be hiding that people rarely notice?",
-   "quiz": {
-    "q": "The shrew is named after a Ute word. What does that word mean?",
-    "a": [
-     "Tiny",
-     "Fast",
-     "Mountain",
-     "Hidden"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "University of Colorado Boulder, 15 Dec",
-     "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-eight-decades"
-    ],
-    [
-     "KOAA News 5, 15 Dec",
-     "https://www.koaa.com/news/local-news/scientists-at-cu-discover-new-species-of-shrew-first-new-us-land-mammal-discovery-in-more-than-80-years"
-    ]
-   ],
-   "where": {
-    "n": "San Juan Mountains, Colorado",
-    "lat": 37.8,
-    "lon": -107.6
-   }
-  },
-  {
-   "id": "in-khelo-india-dipa-coach",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🤸",
-   "date": "2026-12-15",
-   "kind": "news",
-   "x": {
-    "t": "Dipa Karmakar's student wins a gold medal",
-    "b": [
-     "Dipa Karmakar was a gymnast who took part in the [[olympics|Olympics]]. Now she is a [[coach|coach]].",
-     "She trains a gymnast from [[tripura|Tripura]]. That gymnast won the all-around gold at the [[khelo-india|Khelo India]] Youth Games. It was Dipa's first time as a coach.",
-     "All-around means competing on every kind of gymnastics equipment. Dipa said, \"10 Dipas should become Olympic champions.\" She means ten gymnasts like her."
-    ]
-   },
-   "o": {
-    "t": "Dipa Karmakar's first event as coach brings all-around gold",
-    "b": [
-     "A gymnast from [[tripura|Tripura]] won the [[all-around|all-around]] gold in [[artistic-gymnastics|artistic gymnastics]] at the [[khelo-india|Khelo India]] Youth Games in Telangana. The win was reported on Tuesday 15 December. She is trained by Dipa Karmakar, an Olympian, an athlete who has competed at the Olympics. It was Karmakar's first time as a coach.",
-     "In the all-around, a gymnast competes on every apparatus, the equipment used in gymnastics. The same gymnast finished the Games with three golds and two silvers, Telangana Today reported. Karmakar, 33, finished fourth at the 2016 Rio Olympics, missing a medal by 0.150 points. Her wish, in her words: \"10 Dipas should become Olympic champions.\"",
-     "After day five, Maharashtra lead the medal table with 38 gold medals. Haryana are second with 14 gold, after winning six rowing golds on Hussain Sagar Lake in Hyderabad. Tripura has two gymnastics training centres, and a third is being developed."
-    ]
-   },
-   "think": "Dipa Karmakar now teaches younger gymnasts what she has learned. What is something you have learned that you could teach someone else?",
-   "quiz": {
-    "q": "What is Dipa Karmakar's new role at the Khelo India Youth Games?",
-    "a": [
-     "Coach",
-     "Judge",
-     "Team doctor",
-     "Commentator"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "PTI via ThePrint, 15 Dec",
-     "https://theprint.in/sport/dipa-karmakar-makes-winning-debut-as-gymnastics-coach-at-khelo-india-youth-games-2026/3127361/"
-    ],
-    [
-     "The Daily Jagran, 15 Dec",
-     "https://www.thedailyjagran.com/sports/news/dipa-karmakar-coaching-debut-khelo-india-youth-games-2026-10340035"
-    ],
-    [
-     "Telangana Today, 15 Dec",
-     "https://telanganatoday.com/telangana-remain-11th-after-fifth-day-of-khelo-india-youth-games"
-    ],
-    [
-     "MyKhel, 15 Dec",
-     "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-    ]
-   ],
-   "where": {
-    "n": "Hyderabad, Telangana",
-    "lat": 17.4,
-    "lon": 78.5
-   }
-  },
-  {
-   "id": "g-g20-doral-ends",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🌐",
-   "date": "2026-12-15",
-   "kind": "news",
-   "olderOnly": true,
-   "sensitive": "politics",
-   "x": {
-    "t": "A big meeting of world leaders has ended",
-    "b": [
-     "Leaders from many countries met at [[doral|Doral]], near Miami, in the USA. Their meeting ended on Tuesday.",
-     "The group is called the [[g20|G20]]. The leaders agreed on a [[declaration|written statement]]. Reports say not every country backed it.",
-     "Each year a different country leads the group. Next year it is the United Kingdom's turn."
-    ]
-   },
-   "o": {
-    "t": "G20 summit ends with the Doral Declaration and a handover to the UK",
-    "b": [
-     "The summit, or leaders' meeting, of the [[g20|G20]], a group of large economies, ended on Tuesday 15 December 2026 at [[doral|Doral]], near Miami, Florida. A summit usually ends with a written statement. This one is called the Doral [[declaration|Declaration]].",
-     "It calls for stronger economic growth and safe passage for ships. It asks for a faster, more predictable way to rearrange what countries in debt owe. It says each country has the right to choose its own mix of energy. Not everyone backed it. The South China Morning Post reported that Brazil's name was missing from the list of countries backing it after disagreements over wording on trade and energy.",
-     "The [[g20-presidency|G20 presidency]], the job of leading the group, lasts one year. It now passes from the United States to the United Kingdom for 2027. The next summit is due in Manchester, England, on 27 and 28 November 2027."
-    ]
-   },
-   "think": "When a big group cannot agree on everything, is it better to write down the parts most people accept, or to keep talking until everyone agrees? What happens in your class or family?",
-   "quiz": {
-    "q": "Which country takes over the leadership of the G20 for 2027?",
-    "a": [
-     "Brazil",
-     "The United States",
-     "The United Kingdom",
-     "South Africa"
+     "France",
+     "India",
+     "Belarus",
+     "Australia"
     ],
     "c": 2
    },
    "src": [
     [
-     "South China Morning Post, 16 Dec",
-     "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight"
+     "Al Jazeera with AP, 15 Dec",
+     "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
     ],
     [
-     "GOV.UK, 23 Sep",
-     "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit"
+     "AP via ABC News, 15 Dec",
+     "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195"
     ],
     [
-     "EconoTimes, 15 Dec",
-     "https://econotimes.com/White-House-Publishes-Doral-Declaration-on-G20-Economic-Priorities-1787054"
+     "The Moscow Times, 15 Dec",
+     "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524"
     ],
     [
-     "GSM Global News, 15 Dec",
-     "https://gsmglobalnews.com/article/d20261215-rt1145-doral1.html"
+     "IBTimes UK, 16 Dec",
+     "https://www.ibtimes.co.uk/ukraine-russia-largest-prisoner-exchange-since-2022-1839039"
     ],
     [
-     "NationPress, 16 Dec",
-     "https://www.nationpress.com/international/g20-backs-national-energy-choices"
+     "Yahoo News UK, 16 Dec",
+     "https://uk.news.yahoo.com/us-envoys-arrive-belarus-second-085742366.html"
     ]
    ],
    "where": {
-    "n": "Doral, Florida, USA",
-    "lat": 25.8,
-    "lon": -80.4
-   }
+    "n": "Homel, Belarus",
+    "lat": 52.4,
+    "lon": 31.0
+   },
+   "olderOnly": true,
+   "sensitive": "conflict"
   },
   {
-   "id": "g-fossil-teeth-seasons",
+   "id": "g-taiwan-saltwater-croc",
    "scope": "global",
    "cat": "science",
-   "emoji": "🦷",
-   "date": "2026-12-14",
+   "emoji": "🐊",
+   "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "Old teeth show what early human relatives ate",
+    "t": "Old piece of jaw is a crocodile clue",
     "b": [
-     "Teeth can work like a food diary. Scientists studied very old [[ft-fossil|fossil]] teeth from [[ft-kenya|Kenya]].",
-     "The oldest teeth are 4.1 million years old. They belonged to early relatives of humans. A [[ft-laser|laser]] tested tiny spots on each tooth.",
-     "The spots show which plants were eaten. One group ate grassy plants in some seasons only. Another ate them all year."
+     "Fossil detectives have a new clue: a piece of jaw. It was found in [[tc-tainan|Tainan]], Taiwan.",
+     "Scientists scanned the [[tc-fossil|fossil]] in 3D. Then they compared it with other crocodiles. They think it came from a [[tc-salty|saltwater crocodile]].",
+     "The jaw is at least 400,000 years old. It may be the oldest saltwater crocodile fossil ever found. More bones are needed to be sure."
     ]
    },
    "o": {
-    "t": "Lasers read fossil teeth like a food diary",
+    "t": "Jaw from Taiwan may be oldest saltwater croc fossil",
     "b": [
-     "A study published on 14 December in the journal Proceedings of the National Academy of Sciences looked at fossil teeth from [[ft-kenya|Kenya]]. They came from five species of [[ft-hominin|hominins]], which are early human relatives. The teeth are 4.1 million to 1.5 million years old.",
-     "The team used a [[ft-laser|laser]] to sample tiny spots, about half a millimetre wide, along the [[ft-enamel|enamel]], the hard outer layer of a tooth. They measured forms of carbon called [[ft-isotope|carbon isotopes]]. These show what kinds of plants were eaten.",
-     "Australopithecus anamensis ate grasses and sedges, which are grass-like plants, in some seasons but not in others. Paranthropus boisei ate them all year round. Later species of Homo, the group that includes modern humans, also varied their diets. \"Our new data show different species eating different foods at different times,\" said lead author Scott Blumenthal of the University of Oregon."
+     "A piece of lower jaw found in [[tc-tainan|Tainan]], in south-west Taiwan, may be the oldest known [[tc-fossil|fossil]] of a [[tc-salty|saltwater crocodile]]. A private collector found it and gave it to a local fossil park. A National Taiwan University team described it in the science journal Royal Society Open Science.",
+     "The scientists scanned the jaw in 3D and compared it with living and [[tc-extinct|extinct]] crocodiles, meaning kinds that have died out. They say it is 400,000 to 800,000 years old. The previous oldest, from Australia, is dated to 40,000 to 47,000 years ago.",
+     "It is not certain yet. Jorgo Ristevski, a scientist who was not part of the study, told Australia's ABC that more complete fossils are needed for a firm answer. Taiwan has no wild crocodiles today. Why they disappeared is still unknown, says Cheng-Hsiu Tsai, one of the study's authors."
     ]
    },
-   "think": "If someone could read your teeth like a diary, what would they learn about the foods you eat through the year?",
+   "think": "If you found one piece of a puzzle, how would you work out what the whole picture might be?",
    "quiz": {
-    "q": "What did the scientists use to sample tiny spots on the teeth?",
+    "q": "What piece of the crocodile was found in Taiwan?",
     "a": [
-     "A hammer",
-     "A laser",
-     "A magnet",
-     "A paintbrush"
+     "A claw",
+     "An egg",
+     "Part of a tail",
+     "Part of a jaw"
     ],
-    "c": 1
+    "c": 3
    },
    "src": [
     [
-     "University of Oregon via EurekAlert, 14 Dec",
-     "https://www.eurekalert.org/news-releases/1155486"
+     "ABC News Australia, 16 Dec",
+     "https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034"
     ],
     [
-     "Discover Magazine, 14 Dec",
-     "https://www.discovermagazine.com/4-million-year-old-teeth-show-early-human-relatives-may-have-changed-their-diet-with-the-seasons-50117"
+     "Focus Taiwan, 16 Dec",
+     "https://focustaiwan.tw/sci-tech/202612160007"
+    ],
+    [
+     "Scimex, 16 Dec",
+     "https://www.scimex.org/newsfeed/taiwanese-salty-croc-fossil-is-new-worlds-oldest-beating-aussie-record"
     ]
    ],
    "where": {
-    "n": "Kenya",
-    "lat": 0.0,
-    "lon": 38.0
+    "n": "Tainan, Taiwan",
+    "lat": 23.0,
+    "lon": 120.2
    }
   },
   {
-   "id": "in-u19-women-beat-thailand",
+   "id": "in-rohit-179-bengaluru",
    "scope": "IN",
    "cat": "sports",
    "emoji": "🏏",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "India's under-19 girls beat Thailand by 104 runs",
+    "t": "Rohit Sharma makes 179 runs in Bengaluru",
     "b": [
-     "India's under-19 girls won a cricket match on Tuesday 15 December. They beat [[thailand|Thailand]] by 104 runs in [[dubai|Dubai]].",
-     "India batted first and scored 182 runs. Thailand then scored 78 runs. The team with more runs wins.",
-     "It was a [[t20|T20]] match, a short kind of cricket. The news agency IANS said India are now in the [[semi-final|semi-finals]]."
+     "[[rs-rohit|Rohit Sharma]] made 179 runs for India on Wednesday. He hit 11 [[rs-six|sixes]] against Sri Lanka in Bengaluru.",
+     "One big score does not decide a match. The other team gets a turn to bat too.",
+     "On Sunday, India made 340 runs in the first match. Sri Lanka made even more and won. On Wednesday at about 5 pm, India were still batting."
     ]
    },
    "o": {
-    "t": "India beat Thailand by 104 runs in Under-19 Women's Asia Cup",
+    "t": "Rohit Sharma hits 179 against Sri Lanka in second ODI",
     "b": [
-     "India's Under-19 women's cricket team beat Thailand by 104 runs on Tuesday 15 December in [[dubai|Dubai]], in the Under-19 Women's T20 Asia Cup. [[t20|T20]] is a short form of cricket in which each team bats for up to 20 [[over|overs]]. An over is a set of balls bowled by one bowler.",
-     "India batted first and scored 182 for 4 in 20 overs. The \"for 4\" means four [[wicket|wickets]] were lost. Two India batters scored half-centuries, with 57 not out and 56. A half-century is 50 runs or more. Thailand made 78 for 8 in their 20 overs. One India bowler took 3 wickets for 9 runs.",
-     "The news agency IANS reported that India finished the group stage, the first part of the tournament, without losing a match, and now go on to the [[semi-final|semi-finals]], the matches that decide who plays in the final."
+     "On Wednesday 16 December, [[rs-rohit|Rohit Sharma]] made 179 runs from 122 balls for India against Sri Lanka in Bengaluru. He hit 16 fours and 11 sixes, worth four runs and six runs each, before he was caught. The match is the second [[odi-cricket|one-day international]], or ODI, in a series of three.",
+     "It was his 37th ODI [[cricket-century|century]], a score of 100 or more by one batter. The Daily Jagran reported that, at 39, he is the oldest player to reach 150 in an ODI.",
+     "But one huge [[rs-innings|innings]], or turn at batting, does not decide a match. On Sunday, Rohit made 116 and India made 340, yet Sri Lanka passed that total and won. That put them 1-0 up. At about 5 pm on Wednesday, India were still batting and Sri Lanka's batters were waiting for their turn."
     ]
    },
-   "think": "Batters and bowlers both helped India win this match. In a team game, is it fair to pick one best player? Why or why not?",
+   "think": "When one person in a team does something amazing, what can the rest of the team do to help?",
    "quiz": {
-    "q": "By how many runs did India beat Thailand in Dubai on 15 December?",
+    "q": "How many runs did Rohit Sharma make on Wednesday?",
     "a": [
-     "78 runs",
-     "20 runs",
-     "104 runs",
-     "182 runs"
+     "79",
+     "122",
+     "179",
+     "340"
     ],
     "c": 2
    },
    "src": [
     [
-     "IANS via Telangana Today, 15 Dec",
-     "https://telanganatoday.com/india-u19-women-maintain-unbeaten-run-with-104-run-win-over-thailand"
+     "The Daily Jagran, 16 Dec",
+     "https://www.thedailyjagran.com/cricket/news/rohit-sharma-ind-vs-sl-2nd-odi-creates-multiple-records-with-37th-odi-century-against-sri-lanka-joins-sachin-and-kohli-in-elite-list-10340154"
     ],
     [
-     "RevSportz, 15 Dec",
-     "https://revsportz.in/india-u19-pakistan-u19-register-comfortable-wins-in-u19-womens-asia-cup/"
+     "CricTracker, 16 Dec",
+     "https://www.crictracker.com/cricket-news/rohit-sharma-blazes-179-in-bengaluru-but-falls-short-of-fourth-odi-double-ton-9381/"
+    ],
+    [
+     "UC Cricket, 16 Dec",
+     "https://uccricket.live/cricket/rohit-sharma-scores-179-against-sri-lanka-in-2nd-odi-hits-back-to-back-centuries-94846/"
+    ],
+    [
+     "ICC, 13 Dec",
+     "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
     ]
    ],
    "where": {
-    "n": "Dubai",
-    "lat": 25.2,
-    "lon": 55.3
+    "n": "Bengaluru, India",
+    "lat": 13.0,
+    "lon": 77.6
    }
-  },
-  {
-   "id": "g-skydive-voice-computer",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🖥️",
-   "date": "2026-12-14",
-   "kind": "news",
-   "x": {
-    "t": "A new tool lets people tell a computer what to do",
-    "b": [
-     "A company called [[openai|OpenAI]] has made a new [[ai|AI]] helper for computers. It is called Skydive.",
-     "You speak or type what you want. Then the [[ai-agent|helper]] clicks and types for you.",
-     "This can help people who find a mouse and keyboard hard to use. One report says it must ask before it sends a message. It is a paid tool for Mac computers."
-    ]
-   },
-   "o": {
-    "t": "New AI tool controls a computer by voice, with safety checks",
-    "b": [
-     "On Monday 14 December the company [[openai|OpenAI]] launched Skydive, a feature in its ChatGPT [[desktop-app|desktop app]], a program that runs on a computer. It lets a person control a computer by speaking or typing instructions. It is an [[ai-agent|AI agent]]: [[ai|artificial intelligence]] software that carries out tasks for you. It sees the screen and can click, type and move between apps.",
-     "On a standard test, tasks took about 2 minutes. OpenAI's older system took about 11 minutes. TechCrunch reported that one of the people who built it has severe pain in his hands, which is why he works on making computers easier to use.",
-     "Safety systems check its actions and can block unsafe ones. Interesting Engineering reported that sending messages and permanently deleting files need the person's [[confirmation|confirmation]], which means saying yes first. For now it is for paying users on Mac computers."
-    ]
-   },
-   "think": "Which jobs on a computer would you be happy to let a helper do for you, and which would you always want to check yourself first?",
-   "quiz": {
-    "q": "How does a person tell Skydive what to do?",
-    "a": [
-     "By speaking or typing instructions",
-     "By drawing pictures on paper",
-     "By shaking the computer",
-     "By sending a letter"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "TechCrunch, 14 Dec",
-     "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-    ],
-    [
-     "Interesting Engineering, 14 Dec",
-     "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control"
-    ],
-    [
-     "Quartz, 15 Dec",
-     "https://qz.com/how-chatgpt-went-from-text-chatbot-to-skydive-desktop-control"
-    ]
-   ]
   },
   {
    "id": "in-chinakuri-mine-rescue",
    "scope": "IN",
    "cat": "civics",
    "emoji": "⛑️",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "kind": "news",
    "olderOnly": true,
    "x": {
-    "t": "Many helpers work to reach workers in a coal mine",
+    "t": "The Army joins the helpers at a coal mine",
     "b": [
-     "Many helpers are working at a [[coal-mine|coal mine]] in Kulti, in [[west-bengal|West Bengal]]. Some workers have been stuck inside since Sunday evening.",
-     "Bad gases and fallen [[debris|debris]] make the work slow. On Tuesday, the helpers began trying a new way in.",
-     "Sadly, not everyone has been found safe. By late Tuesday night, the workers inside had not been brought out. More helpers are on their way."
+     "The Indian Army has joined the helpers at a [[coal-mine|coal mine]] in [[west-bengal|West Bengal]]. The Army team has engineers and a doctor.",
+     "Bad gases can make the air unsafe. So the helpers bring in fresh air and test it. They clear the path and take turns.",
+     "Sadly, some of the workers have died. On Wednesday, the helpers were still working to reach the others."
     ]
    },
    "o": {
-    "t": "Rescue teams try a new route in West Bengal coal mine",
+    "t": "Army joins rescue teams at West Bengal coal mine",
     "b": [
-     "Rescue teams are working to reach workers trapped in the Chinakuri No. 3 [[colliery|Colliery]], a coal mine at Kulti in [[west-bengal|West Bengal]], since a blast on Sunday evening. Teams from the [[ndrf|National Disaster Response Force]] are working inside the mine. Several coal companies have sent rescue teams.",
-     "Rescuers had gone about 1,190 metres into the mine. Dangerous gases, including [[methane|methane]] and [[carbon-monoxide|carbon monoxide]], and fallen debris slow the work. On Tuesday, gas made some rescuers ill, and they were taken out for treatment. That afternoon, after officials and experts met, teams left the blocked direct route and began working on another.",
-     "Sadly, officials say some workers have died. As of late Tuesday night, no trapped worker had been brought out. West Bengal's Chief Minister said the Indian Army would join on Tuesday night. A rescue team with gas-testing kits and Australian mining experts were expected on Wednesday."
+     "The Indian Army has joined the rescue at the Chinakuri No. 3 coal mine in Kulti, [[west-bengal|West Bengal]], where workers have been trapped since a blast on Sunday evening. The Army's team includes engineers and a doctor. It joins the [[ndrf|National Disaster Response Force]], state disaster teams, police, fire services and coal company rescuers.",
+     "Harmful gases and [[debris|debris]] mean the teams must work carefully. They have set up a [[cm-fresh-air-base|fresh air base]], a place underground with clean air to work from. They test the air, clear the path and strengthen wooden supports. By Tuesday, 31 teams had gone in, working in shifts.",
+     "Sadly, officials say many more workers have died. As of Wednesday morning, others were still trapped inside, and none had been reported brought out alive. Professor Arnold Dix, an Australian tunnel expert, was expected at the mine on Wednesday afternoon. He said human life was the top priority."
     ]
    },
-   "think": "Rescue teams and mining experts are working on this rescue, and the Army has been asked to help. Why do you think a big rescue needs so many different kinds of helpers?",
+   "think": "The helpers test the air and clear the path as they go. When have you seen people slow down to keep everyone safe?",
    "quiz": {
-    "q": "About how far into the mine had rescuers gone?",
+    "q": "Who has joined the rescue teams at the coal mine?",
     "a": [
-     "About 19 metres",
-     "About 1,190 metres",
-     "About 119 metres",
-     "About 11,900 metres"
+     "The Indian Navy",
+     "A school team",
+     "The Indian Army",
+     "A film crew"
     ],
-    "c": 1
+    "c": 2
    },
    "src": [
     [
-     "The Statesman, 15 Dec",
-     "https://www.thestatesman.com/cities/kolkata/chinakuri-blast-rescue-teams-pivot-to-alternative-tunnel-route-to-reach-54-trapped-miners-1503674729.html"
+     "PTI via ThePrint, 16 Dec",
+     "https://theprint.in/india/bengal-mine-blast-toll-mounts-to-18-nearly-40-workers-still-trapped-multi-agency-rescue-ops-on/3127945/"
     ],
     [
-     "The Week, 15 Dec",
-     "https://www.theweek.in/news/india/2026/12/15/asansol-mine-rescue-alternative-route-kulti.html"
+     "The Statesman, 16 Dec",
+     "https://www.thestatesman.com/cities/kolkata/australian-tunnelling-expert-arnold-dix-to-join-chinakuri-mine-rescue-1503675080.html"
     ],
     [
-     "PTI via ThePrint, 15 Dec",
-     "https://theprint.in/india/four-bodies-found-inside-blast-hit-bengal-mine-army-australian-experts-to-join-rescue-ops/3127694/"
+     "ANI via Asianet Newsable, 16 Dec",
+     "https://newsable.asianetnews.com/india/seven-miners-die-in-asansol-colliery-blast-army-joins-rescue-effort-articleshow-pvhbmv2"
     ],
     [
-     "Deccan Herald, 16 Dec",
-     "https://www.deccanherald.com/world/west-asia/wont-leave-till-i-see-him-a-father-keeps-vigil-as-hope-ebbs-in-bengals-black-diamond-belt-4255764"
+     "Asianet Newsable, 15 Dec",
+     "https://newsable.asianetnews.com/gallery/india/west-bengal-coal-mine-blast-update-death-toll-rises-many-trapped-army-australian-experts-to-join-chinakuri-mine-rescue-vpfvom4"
     ]
    ],
    "where": {
@@ -445,298 +300,407 @@
    }
   },
   {
-   "id": "g-metop-sgb1-launch",
+   "id": "g-oscars-shortlists-2027",
    "scope": "global",
-   "cat": "space",
-   "emoji": "🚀",
-   "date": "2026-12-16",
-   "kind": "calendar",
-   "when": "Friday 18 December",
-   "x": {
-    "t": "A rocket is due to carry a weather satellite to space",
-    "b": [
-     "A rocket called [[ariane-6|Ariane 6]] is planned to lift off soon. It is due to leave from [[kourou|Kourou]], in French Guiana, in South America.",
-     "The rocket is due to carry a weather [[satellite|satellite]] called Metop-SGB1. Weather forecasts use satellites.",
-     "The planned time is 6:06 am in India on Friday 18 December. Launches can be delayed, so the time may change."
-    ]
-   },
-   "o": {
-    "t": "Ariane 6 is due to launch a European weather satellite",
-    "b": [
-     "An [[ariane-6|Ariane 6]] rocket is planned to lift off from the Guiana Space Centre at [[kourou|Kourou]], in French Guiana, in South America. The planned time is 6:06 am in India on Friday 18 December.",
-     "The rocket is due to carry Metop-SGB1, a European weather [[satellite|satellite]]. A satellite is a machine that circles the Earth. This one is for [[eumetsat|EUMETSAT]], Europe's weather satellite organisation. Weather forecasts use satellites. The rocket is the two-booster version of Ariane 6, called Ariane 62. A booster is an extra rocket that gives more push at liftoff.",
-     "The French space agency CNES says the satellite carries five instruments, which are measuring tools. It is planned to fly in a [[polar-orbit|polar orbit]] about 800 km up, CNES says. That is a path around the Earth that passes over the poles. Launches can be delayed, so the date could still change."
-    ]
-   },
-   "think": "Weather forecasts use satellites high above us. How does knowing tomorrow's weather help you and your family?",
-   "quiz": {
-    "q": "What kind of satellite is Metop-SGB1?",
-    "a": [
-     "A television satellite",
-     "A weather satellite",
-     "A space telescope",
-     "A Moon lander"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "CNES",
-     "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
-    ],
-    [
-     "Astronomy.com, 7 Dec",
-     "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal/"
-    ]
-   ],
-   "where": {
-    "n": "Kourou, French Guiana",
-    "lat": 5.2,
-    "lon": -52.8
-   }
-  },
-  {
-   "id": "g-badminton-tour-finals",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏸",
-   "date": "2026-12-13",
+   "cat": "culture",
+   "emoji": "🎬",
+   "date": "2026-12-15",
    "kind": "news",
    "x": {
-    "t": "Badminton's best players of the year met in China",
+    "t": "Short film from India makes an Oscars list",
     "b": [
-     "The last [[badminton|badminton]] contest of the season ended on Sunday 13 December. It was held in [[hangzhou|Hangzhou]], in China.",
-     "Only the top eight players or pairs in each event take part.",
-     "[[anders-antonsen|Anders Antonsen]] of Denmark won the men's singles. He also takes the [[world-number-one|world No. 1]] spot. That is the top place on the world list. Wang Zhiyi of China won the women's singles."
+     "Three men have retired, or stopped working. They feel left out in a fast-changing world. So they pretend to be machines used at home!",
+     "That is the story of We Were Here, an 11-minute film from [[os-india|India]]. Pranav Bhasin wrote and directed it.",
+     "On 15 December, it made a [[os-shortlist|shortlist]] of 15 short films for the [[os-oscars|Oscars]]. These are film awards. An even shorter list comes in January."
     ]
    },
    "o": {
-    "t": "Antonsen wins the Tour Finals and takes world No. 1",
+    "t": "Indian film about men posing as appliances makes Oscars shortlist",
     "b": [
-     "The BWF World Tour Finals ended on Sunday 13 December in [[hangzhou|Hangzhou]], China. It is the season-ending tournament in [[badminton|badminton]]. It brings together the top eight players or pairs in each event, the Yonhap news agency reported.",
-     "Denmark's [[anders-antonsen|Anders Antonsen]] won the men's [[singles|singles]] title. In singles, one player faces one other player. He also takes the [[world-number-one|world No. 1]] ranking, the top place on the list of the world's players. China's Wang Zhiyi won the women's singles title. On the way she beat the top-ranked player, An Se-young of South Korea.",
-     "In the men's doubles, where two players form a team, South Korea's Seo Seung-jae and Kim Won-ho defended their title, Yonhap reported. That means they won it again. With this tournament, badminton's season comes to a close."
+     "An 11-minute Indian film called We Were Here is on a [[os-shortlist|shortlist]] for the [[os-oscars|Oscars]], the film awards given by the [[os-academy|Academy of Motion Picture Arts and Sciences]]. The Academy announced the list on 15 December. In the live action short category, for short films with real actors, 230 films qualified and 15 are left.",
+     "Written and directed by Pranav Bhasin, it follows three retired men who believe machines are taking over human jobs. They disguise themselves as household appliances, the machines used at home.",
+     "A shortlist is only one step. Academy members vote from 11 to 15 January, and for this award they must watch all 15 films first. The five [[os-nominee|nominees]], the finalists, will be announced on 21 January. The ceremony is on 14 March 2027 in [[os-hollywood|Hollywood, Los Angeles]]."
     ]
    },
    "local": {
-    "IN": "Flashscore reported that Antonsen lost group matches, including one to India's Lakshya Sen, and still went on to win the title."
+    "IN": "Two more films on the same list of 15 have Indian links: The Dragon Letter, by Ladakhi filmmaker Stanzin Jigmet, and the Hindi-language Getar Hero."
    },
-   "think": "Players must do well for many months to reach this tournament. What is something you have worked at for a long time?",
+   "think": "If you made an 11-minute film about machines and people, what would happen in it?",
    "quiz": {
-    "q": "In which city was the season-ending badminton tournament held?",
+    "q": "What do the three men in the film pretend to be?",
     "a": [
-     "Tokyo",
-     "Copenhagen",
-     "Hangzhou",
-     "Seoul"
+     "Famous singers",
+     "Wild animals",
+     "Space explorers",
+     "Machines used at home"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "The Academy, 15 Dec",
+     "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+    ],
+    [
+     "The Siasat Daily, 16 Dec",
+     "https://www.siasat.com/oscars-2027-shortlists-3-indian-films-in-list-ramayana-out-3602281/"
+    ],
+    [
+     "The Daily Jagran, 16 Dec",
+     "https://www.thedailyjagran.com/entertainment/news/oscars-2027-shortlists-announced-india-oscar-dream-is-not-over-thanks-to-this-priyanka-chopra-backed-short-film-10340086"
+    ],
+    [
+     "Asianet Newsable, 16 Dec",
+     "https://newsable.asianetnews.com/entertainment/oscars-2027-indian-films-make-mark-with-3-shortlist-entries-ramayana-fails-to-qualify-read-on-articleshow-ll50ax8"
+    ]
+   ],
+   "where": {
+    "n": "Hollywood, Los Angeles",
+    "lat": 34.1,
+    "lon": -118.3
+   }
+  },
+  {
+   "id": "in-delhi-turtles-rescued",
+   "scope": "IN",
+   "cat": "nature",
+   "emoji": "🐢",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "78 turtles rescued in Delhi",
+    "b": [
+     "Officers in [[dt-delhi|Delhi]] have rescued 78 turtles. The officers work for the [[dt-cbi|CBI]], which looks into crimes. Someone had given them useful information.",
+     "There were 72 [[dt-flapshell|flapshell turtles]] and 6 softshell turtles. A strong law protects both kinds. Sadly, not all the turtles there were saved.",
+     "The 78 turtles were handed to Delhi's [[dt-forest|Forest Department]]. The CBI wants to find out where the turtles came from."
+    ]
+   },
+   "o": {
+    "t": "78 protected turtles rescued in Delhi",
+    "b": [
+     "India's [[dt-cbi|Central Bureau of Investigation]] (CBI), which looks into crimes, has rescued 78 live turtles in [[dt-delhi|Delhi]]. The rescue was announced on Tuesday 15 December. The CBI said officers searched Madanpur Khadar, in the south-east of the city, after a tip-off, meaning useful information passed to them.",
+     "There were 72 Indian [[dt-flapshell|flapshell turtles]] and 6 Indian softshell turtles. Wildlife experts checked which kinds they were. Both are listed in [[dt-schedule|Schedule I]] of India's Wildlife (Protection) Act, which gives them the highest level of legal protection. The law restricts hunting, trading or keeping them.",
+     "Sadly, not all the turtles found had survived. The 78 live ones were handed to the Delhi government's [[dt-forest|Forest Department]] for further action. One person was arrested. ETV Bharat reported that the CBI is now trying to find out where the turtles came from and who else was involved."
+    ]
+   },
+   "think": "If you saw a wild animal that seemed to need help, which grown-ups could you tell?",
+   "quiz": {
+    "q": "Who were the 78 live turtles handed to?",
+    "a": [
+     "The Forest Department",
+     "A school",
+     "A pet shop",
+     "A film studio"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ETV Bharat, 15 Dec",
+     "https://www.etvbharat.com/en/state/cbi-rescues-78-endangered-turtles-from-delhi-one-arrested-enn26121506607"
+    ],
+    [
+     "Millennium Post, 16 Dec",
+     "https://www.millenniumpost.in/delhi/78-endangered-turtles-rescued-eight-shells-recovered-in-cbi-raid-687067"
+    ],
+    [
+     "IANS via Punjab Kesari, 15 Dec",
+     "https://english.punjabkesari.com/india/cbi-rescues-78-turtles-in-delhi-one-held/"
+    ]
+   ],
+   "where": {
+    "n": "Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   }
+  },
+  {
+   "id": "g-starship-flight-16",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🚀",
+   "date": "2026-12-14",
+   "kind": "news",
+   "x": {
+    "t": "SpaceX will try to catch both parts of a giant rocket",
+    "b": [
+     "[[ss-spacex|SpaceX]] plans to launch its giant [[ss-starship|Starship]] rocket from Texas. The earliest day is 20 December.",
+     "The rocket has two parts. SpaceX hopes both will fly back after launch. Arms on [[ss-tower|launch towers]] will try to catch them. That has not been done in one flight yet.",
+     "In November, SpaceX caught the top part for the first time. The launch date could still change."
+    ]
+   },
+   "o": {
+    "t": "SpaceX plans to try catching both parts of Starship",
+    "b": [
+     "The US company [[ss-spacex|SpaceX]] plans to launch its giant [[ss-starship|Starship]] rocket from Starbase, its site in Texas, on 20 December at the earliest, Texas time. It would be Starship's 16th flight. SpaceX said the date depended on approval from regulators, the officials who check the rules.",
+     "Starship has two parts: a [[ss-booster|booster]] at the bottom and an upper stage on top. SpaceX will try to catch both with arms on its [[ss-tower|launch towers]]. That has not been done in one flight. In November it caught the upper stage for the first time, but the booster ran low on fuel, could not return and was lost at sea.",
+     "This time, more fuel will be saved for the booster's return. The rocket is also due to carry 24 Starlink [[satellite|satellites]], machines that circle the Earth. Spaceflight Now reports that SpaceX wants to refuel and relaunch Starship like an airliner."
+    ]
+   },
+   "think": "What is something you use once and throw away that you wish could be used again and again?",
+   "quiz": {
+    "q": "What will try to catch the two parts of the rocket?",
+    "a": [
+     "A giant net",
+     "A ship at sea",
+     "Arms on launch towers",
+     "A huge balloon"
     ],
     "c": 2
    },
    "src": [
     [
-     "Flashscore, 13 Dec",
-     "https://www.flashscore.com/news/badminton-bwf-world-tour-men-new-world-no-1-antonsen-humiliates-rising-indonesian-star-to-win-bwf-world-tour-finals/db6kqCSh/"
+     "Spaceflight Now, 14 Dec",
+     "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
     ],
     [
-     "UNI, 13 Dec",
-     "https://www.uniindia.com/sports/sports-badminton-bwf-world-tour-finals-13spd38/276364"
+     "Starlust, 14 Dec",
+     "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027"
     ],
     [
-     "Yonhap via The Korea Times, 13 Dec",
-     "https://www.koreatimes.co.kr/sports/20261213/seo-seung-jae-kim-won-ho-defend-mens-doubles-title-at-season-ending-badminton-tournament"
+     "Drive Tesla Canada, 14 Dec",
+     "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/"
     ]
    ],
    "where": {
-    "n": "Hangzhou, China",
-    "lat": 30.3,
-    "lon": 120.2
+    "n": "Starbase, Texas",
+    "lat": 26.0,
+    "lon": -97.2
    }
   },
   {
-   "id": "g-boston-tea-party",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🫖",
+   "id": "in-ipl-auction-2027",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
    "date": "2026-12-16",
-   "kind": "calendar",
-   "when": "Wednesday 16 December",
+   "kind": "news",
    "x": {
-    "t": "On this day: tea was thrown into Boston Harbor",
+    "t": "Cricket teams choose players on a budget",
     "b": [
-     "Long ago, [[boston|Boston]] was in a British [[colony|colony]]. A colony is a land ruled by another country.",
-     "People there had to pay a [[tax|tax]] on tea. A tax is money paid to a government. But they had no say in Britain's government.",
-     "On 16 December 1773, some of them climbed onto three ships. They threw 342 chests of tea into the harbour."
+     "Ten cricket teams met in [[ip-goa|Goa]] on Wednesday. They were at the [[ip-ipl|IPL]] player [[ip-auction|auction]].",
+     "In an auction, teams offer more and more. The highest offer wins. But each team has a [[ip-purse|purse]], and cannot spend more.",
+     "Mumbai Indians offered 28 [[ip-crore|crore]] rupees for bowler Matheesha Pathirana. That broke the IPL auction record. It used up most of the money they had left."
     ]
    },
    "o": {
-    "t": "On this day in 1773: the Boston Tea Party",
+    "t": "IPL auction: a record bid and a fixed budget",
     "b": [
-     "On the night of 16 December 1773, 253 years ago today, people in [[boston|Boston]] boarded three ships, the Dartmouth, the Eleanor and the Beaver. They threw 342 chests of tea into Boston Harbor. This is known as the Boston Tea Party.",
-     "Boston was then in Britain's American colonies. A [[colony|colony]] is a land ruled by another country. The tea belonged to the [[east-india-company|East India Company]]. The Tea Act, a law passed by Britain's Parliament in 1773, gave the Company a near [[monopoly|monopoly]]: almost no one else could sell tea in the colonies. Many colonists objected to being [[tax|taxed]], which means made to pay money, by a government in which they had no say.",
-     "The US National Park Service says the work took about three hours and nobody on the ships' crews resisted. Like the tariffs in today's trade story, taxes on goods have caused disputes before."
+     "The [[ip-ipl|Indian Premier League]] (IPL) held its 2027 player auction in [[ip-goa|Goa]] on Wednesday 16 December. Ten teams competed to fill the empty places in their squads.",
+     "Bidding for each player begins at a [[ip-base|base price]], and the highest bid wins. Every team has a [[ip-purse|purse]], a fixed budget of 130 crore rupees for its whole squad. One [[ip-crore|crore]] is 10 million. A squad needs 18 to 25 players.",
+     "Mumbai Indians began the day with 30.25 crore left. They bid 28 crore for Sri Lankan bowler Matheesha Pathirana, passing the IPL auction record of 27 crore for Rishabh Pant. That left 2.25 crore. At that point they had 17 players, so they still needed at least one more. Later in the day they bought others at much lower prices."
     ]
    },
-   "think": "Have you ever had to follow a rule you had no say in making? How did it feel, and what would be a fair way to ask for the rule to change?",
+   "think": "Think of a time you had to choose because you could not have everything. How did you decide?",
    "quiz": {
-    "q": "How many chests of tea were thrown into Boston Harbor?",
+    "q": "What stops a team from buying every player it wants?",
     "a": [
-     "34",
-     "3,420",
-     "42",
-     "342"
+     "It can only bid before lunch",
+     "It must wait for rain to stop",
+     "Its purse, a limit on spending",
+     "It may only choose bowlers"
     ],
-    "c": 3
+    "c": 2
    },
    "src": [
     [
-     "US National Park Service",
-     "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm"
+     "Outlook India, 16 Dec",
+     "https://www.outlookindia.com/sports/cricket/matheesha-pathirana-becomes-most-expensive-player-in-ipl-auction-history-sold-to-mumbai-indians-for-28-crore"
     ],
     [
-     "History.com",
-     "https://www.history.com/this-day-in-history/December-16/the-boston-tea-party"
+     "Business Upturn, 16 Dec",
+     "https://businessupturn.com/sports/cricket/ipl/ipl-2027-auction-lunch-break-20-players-sold-91-crore-full-summary/"
+    ],
+    [
+     "Business Standard, 16 Dec",
+     "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-sold-unsold-players-list-big-buys-live-streaming-126121600285_1.html"
+    ],
+    [
+     "The Cricket News via Yahoo Sports, 21 Nov",
+     "https://sports.yahoo.com/articles/ipl-2027-auction-rules-explained-090001718.html"
+    ],
+    [
+     "Wisden, Dec 2026",
+     "https://wisden.com/series/ipl-2027/cricket-news/ipl-2027-auction-which-team-biggest-purse"
+    ],
+    [
+     "Sportsdunia, 16 Dec",
+     "https://www.sportsdunia.com/ipl/auction/mumbai-indians-live-updates"
     ]
    ],
    "where": {
-    "n": "Boston, USA",
-    "lat": 42.4,
-    "lon": -71.1
+    "n": "Goa, India",
+    "lat": 15.5,
+    "lon": 73.8
    }
   },
   {
-   "id": "g-arthur-c-clarke",
+   "id": "g-france-under15-social-media",
    "scope": "global",
    "cat": "tech",
-   "emoji": "✍️",
-   "date": "2026-12-16",
-   "kind": "calendar",
-   "when": "Wednesday 16 December",
+   "emoji": "📱",
+   "date": "2026-12-14",
+   "kind": "news",
    "x": {
-    "t": "A writer born today wrote about satellites long ago",
+    "t": "France plans social media limits for under-15s",
     "b": [
-     "[[arthur-c-clarke|Arthur C. Clarke]] was born in Minehead, England, on 16 December 1917. That is 109 years ago today.",
-     "He wrote [[science-fiction|science fiction]]. These are stories about science and the future.",
-     "In 1945 he wrote about [[satellite|satellites]]. He said they could send radio and television signals around the world. Today, satellites do that job."
+     "[[fr-france|France]] wants new limits on [[fr-social|social media]] for children under 15. Children under 13 would be banned from some apps.",
+     "On 14 December, the [[fr-eu|European Union]] said France may go ahead. But this is not a law yet. France's [[fr-parliament|parliament]] must vote first.",
+     "Some people say limits would protect children online. Others said an earlier plan would be hard to enforce. That means making sure everyone follows it."
     ]
    },
    "o": {
-    "t": "Arthur C. Clarke, who wrote about satellites, was born today",
+    "t": "EU says France may go ahead with under-15 social media plan",
     "b": [
-     "[[arthur-c-clarke|Arthur C. Clarke]] was born on 16 December 1917, 109 years ago today, in [[minehead|Minehead]], a coastal town in south-west England. He became a writer of [[science-fiction|science fiction]], which means stories that imagine science and the future.",
-     "In 1945 he wrote an article in the magazine Wireless World. It described how [[satellite|satellites]] in geostationary orbit could send radio and television signals around the world. A satellite is a machine that circles the Earth, and its path is called an orbit. Geostationary orbit is a high orbit used by many communication satellites. The Linda Hall Library says he made the idea widely known but did not invent it.",
-     "He co-wrote the 1968 film 2001: A Space Odyssey with the director Stanley Kubrick. He moved to [[sri-lanka|Sri Lanka]] in 1956 and lived there for the rest of his life. This week, a European weather satellite is planned to lift off."
+     "The [[fr-commission|European Commission]] checks some planned laws in European Union countries. On Monday 14 December, it said France may go ahead with a plan to limit [[fr-social|social media]] for under-15s. The Connexion reported that under-13s would be banned from some apps, and those aged 13 and 14 would need a parent's permission. People would have to prove their age.",
+     "Supporters say limits could reduce bullying and protect children online. Critics in France said an earlier version would be impossible to enforce, or apply, and would end [[fr-anonymity|anonymity]], which means going online without giving your name.",
+     "This is not a law. In August, France's [[fr-council|Constitutional Council]], which watches over rights and freedoms, struck down, or cancelled, the first version. It pointed to privacy and the right to share ideas. The new text must go through [[fr-parliament|parliament]]. It is due there on 18 January, Le Parisien newspaper reported."
     ]
    },
-   "think": "Arthur C. Clarke wrote about an idea long before it came true. What do you imagine people might use in the future?",
+   "think": "If you were writing the rules for children on social media, what would you put in, and who would you ask first?",
    "quiz": {
-    "q": "In which year did Arthur C. Clarke write about satellites sending signals around the world?",
+    "q": "What must happen before France's plan can become a law?",
     "a": [
-     "1917",
-     "1956",
-     "1968",
-     "1945"
+     "Schools must close",
+     "Parliament must vote",
+     "Every child must sign it",
+     "Phones must be changed"
     ],
-    "c": 3
+    "c": 1
    },
    "src": [
     [
-     "Biography.com",
-     "https://www.biography.com/writer/arthur-c-clarke"
+     "Al Jazeera with AP, 15 Dec",
+     "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children"
     ],
     [
-     "Linda Hall Library",
-     "https://www.lindahall.org/about/news/scientist-of-the-day/arthur-c-clarke/"
+     "The Connexion, 14 Dec",
+     "https://www.connexionfrance.com/news/european-commission-will-not-block-french-plans-for-social-media-ban-for-under-15s/835221"
     ],
     [
-     "Legacy.com",
-     "https://www.legacy.com/news/culture-and-history/born-december-16"
+     "Euronews via AOL, 14 Dec",
+     "https://www.aol.co.uk/articles/eu-gives-france-greenlight-ban-133337000.html"
+    ],
+    [
+     "Latin Times, 15 Dec",
+     "https://www.latintimes.com/eu-clears-france-under-15-social-media-ban-602814"
     ]
    ],
    "where": {
-    "n": "Minehead, England",
-    "lat": 51.2,
-    "lon": -3.5
+    "n": "France",
+    "lat": 46.2,
+    "lon": 2.2
    }
   }
  ],
  "glossary": {
-  "ai": [
-   "Artificial intelligence (AI)",
-   "tech",
-   "Computer programs that can do some jobs that usually need human thinking.",
-   "Computer systems that can do tasks that usually need human thinking, such as understanding language or recognising pictures."
-  ],
-  "ai-agent": [
-   "AI agent",
-   "tech",
-   "A computer helper that can do jobs for you, like clicking and typing.",
-   "Software that uses artificial intelligence to carry out tasks step by step for a person, not just answer questions."
-  ],
-  "all-around": [
-   "All-around",
-   "words",
-   "A gymnastics contest where each gymnast competes on every kind of equipment.",
-   "A gymnastics event in which each gymnast competes on every apparatus and the scores are added together."
-  ],
-  "anders-antonsen": [
-   "Anders Antonsen",
-   "people",
-   "A badminton player from Denmark.",
-   "A badminton player from Denmark. He won the men's singles title at the BWF World Tour Finals in December 2026."
-  ],
-  "ariane-6": [
-   "Ariane 6",
-   "tech",
-   "A rocket that carries things into space.",
-   "A rocket that carries satellites into space. It lifts off from the Guiana Space Centre at Kourou, in French Guiana."
-  ],
-  "arthur-c-clarke": [
-   "Arthur C. Clarke",
-   "people",
-   "A writer from England. He wrote stories about science and the future.",
-   "An English science fiction writer, born on 16 December 1917. He co-wrote the 1968 film 2001: A Space Odyssey."
-  ],
-  "artistic-gymnastics": [
-   "Artistic gymnastics",
-   "words",
-   "A sport of jumps, swings, balances and flips on mats and equipment.",
-   "The kind of gymnastics in which gymnasts perform routines on apparatus such as the vault, the balance beam and the floor."
-  ],
-  "badminton": [
-   "Badminton",
-   "words",
-   "A sport where players hit a shuttlecock over a net with rackets.",
-   "A racket sport in which players hit a shuttlecock over a high net. It is played one against one or two against two."
-  ],
-  "batting-partnership": [
-   "Partnership",
-   "words",
-   "The runs two batters make while batting together.",
-   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
-  ],
-  "boston": [
-   "Boston",
-   "places",
-   "A city by the sea in the USA.",
-   "A city on the east coast of the United States, in the state of Massachusetts."
-  ],
-  "brussels": [
-   "Brussels",
-   "places",
-   "The capital city of Belgium, a country in Europe.",
-   "The capital of Belgium. Many European Union bodies have their main offices there."
-  ],
-  "carbon-monoxide": [
-   "Carbon monoxide",
+  "gp-isro": [
+   "ISRO",
    "science",
-   "A gas you cannot see or smell. It is harmful to breathe.",
-   "A gas with no colour or smell that is harmful to breathe."
+   "India's space agency. It builds and tests rockets and spacecraft.",
+   "The Indian Space Research Organisation, India's national space agency."
   ],
-  "coach": [
-   "Coach",
+  "gp-crew": [
+   "Crew module",
+   "tech",
+   "The part of a spacecraft where astronauts sit.",
+   "The part of a spacecraft that carries the astronauts. Parachutes slow it down before it lands."
+  ],
+  "gp-sheopur": [
+   "Sheopur",
+   "places",
+   "A place in Madhya Pradesh, a state in India.",
+   "A place in the Indian state of Madhya Pradesh, where this parachute test was held."
+  ],
+  "gp-gaganyaan": [
+   "Gaganyaan",
+   "science",
+   "India's plan to send people into space.",
+   "India's first human spaceflight programme. It aims to send a crew of three into space for three days and bring them back safely."
+  ],
+  "gp-drogue": [
+   "Drogue parachute",
+   "tech",
+   "A smaller parachute that opens first to slow things down.",
+   "A smaller parachute that opens before the main ones, to steady and slow whatever is falling."
+  ],
+  "gp-reefing": [
+   "Reefing",
+   "tech",
+   "Letting a parachute open only partly at first.",
+   "Holding a parachute partly closed at first, so that it opens in steps and not all at once."
+  ],
+  "px-war": [
+   "War",
+   "words",
+   "When countries or groups fight each other with armies.",
+   "A long armed fight between countries or groups."
+  ],
+  "px-belarus": [
+   "Belarus",
+   "places",
+   "A country next to both Russia and Ukraine.",
+   "A country that borders both Russia and Ukraine. The exchange took place in its Homel region."
+  ],
+  "px-pow": [
+   "Prisoner of war",
+   "civics",
+   "A soldier who is captured by the other side in a war.",
+   "A soldier who is captured and held by the other side during a war."
+  ],
+  "px-mediator": [
+   "Mediator",
+   "civics",
+   "Someone who helps two sides agree.",
+   "A person or country that helps two sides in a disagreement talk and reach an agreement."
+  ],
+  "px-zelenskyy": [
+   "Volodymyr Zelenskyy",
    "people",
-   "A person who teaches and trains people in a sport.",
-   "A person who trains athletes or a sports team and helps them improve."
+   "The President of Ukraine.",
+   "The President of Ukraine. He said the first stage of the exchange was complete."
+  ],
+  "tc-tainan": [
+   "Tainan",
+   "places",
+   "A city in the south-west of Taiwan.",
+   "A city in south-west Taiwan. The jaw was given to its Zuojhen Fossil Park."
+  ],
+  "tc-fossil": [
+   "Fossil",
+   "science",
+   "What is left of a plant or animal from very long ago.",
+   "The remains or traces of a living thing from long ago, often preserved in rock."
+  ],
+  "tc-salty": [
+   "Saltwater crocodile",
+   "science",
+   "The largest reptile alive today.",
+   "The largest living reptile. Its scientific name is Crocodylus porosus, and it is a strong swimmer."
+  ],
+  "tc-extinct": [
+   "Extinct",
+   "science",
+   "When every one of a kind of living thing has died out.",
+   "No longer existing. A species is extinct when none of its kind is left alive."
+  ],
+  "rs-rohit": [
+   "Rohit Sharma",
+   "people",
+   "A cricketer who bats for India.",
+   "An Indian batter who opens the innings for India in ODI cricket."
+  ],
+  "rs-six": [
+   "Six",
+   "words",
+   "A hit that flies over the edge of the field. It is worth six runs.",
+   "A hit that goes over the boundary without touching the ground. It is worth six runs."
+  ],
+  "rs-innings": [
+   "Innings",
+   "words",
+   "A turn at batting.",
+   "A turn at batting, for one player or for a whole team."
   ],
   "coal-mine": [
    "Coal mine",
@@ -744,179 +708,11 @@
    "A place where people dig coal out of the ground.",
    "A place where coal is dug out of the ground, often through tunnels far below the surface."
   ],
-  "colliery": [
-   "Colliery",
-   "words",
-   "Another word for a coal mine.",
-   "A coal mine, together with its buildings and equipment."
-  ],
-  "colony": [
-   "Colony",
-   "civics",
-   "A land ruled by another country.",
-   "A place that is ruled by another country, often one that is far away."
-  ],
-  "confirmation": [
-   "Confirmation",
-   "words",
-   "Saying yes before something happens.",
-   "Saying yes to an action before it goes ahead."
-  ],
-  "cricket-century": [
-   "Century",
-   "words",
-   "In cricket, 100 runs or more made by one batter.",
-   "In cricket, a score of 100 runs or more by one batter in a single innings."
-  ],
-  "cricket-target": [
-   "Target",
-   "words",
-   "The number of runs the second team needs to win.",
-   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
-  ],
-  "debris": [
-   "Debris",
-   "words",
-   "Broken bits and pieces left lying around after something breaks.",
-   "Broken pieces, such as rock and rubble, left behind after something has been damaged."
-  ],
-  "declaration": [
-   "Declaration",
-   "words",
-   "A written statement that says what a group agrees on.",
-   "A formal written statement. At a summit, it sets out what the leaders agree on."
-  ],
-  "desktop-app": [
-   "Desktop app",
-   "tech",
-   "A program that runs on a computer.",
-   "A program installed on a desktop or laptop computer, rather than on a phone."
-  ],
-  "doral": [
-   "Doral",
+  "west-bengal": [
+   "West Bengal",
    "places",
-   "A city near Miami in Florida, USA.",
-   "A city near Miami, in the US state of Florida."
-  ],
-  "dubai": [
-   "Dubai",
-   "places",
-   "A big city in the United Arab Emirates, a country in the Middle East.",
-   "A large city in the United Arab Emirates, a country on the Arabian Peninsula in the Middle East."
-  ],
-  "east-india-company": [
-   "East India Company",
-   "civics",
-   "A big British company that sold tea and other goods long ago.",
-   "A British trading company that bought and sold goods such as tea. The tea thrown into Boston Harbor belonged to it."
-  ],
-  "eumetsat": [
-   "EUMETSAT",
-   "science",
-   "A group in Europe that looks after weather satellites.",
-   "Europe's weather satellite organisation."
-  ],
-  "european-parliament": [
-   "European Parliament",
-   "civics",
-   "A group of elected people who help make rules for the European Union.",
-   "The European Union's parliament. Its members are elected by voters in EU countries."
-  ],
-  "european-union": [
-   "European Union",
-   "civics",
-   "A group of countries in Europe that work together and share many rules.",
-   "A group of European countries that share many laws and trade rules and make some decisions together. It is often called the EU."
-  ],
-  "free-trade-agreement": [
-   "Free trade agreement",
-   "civics",
-   "A deal between countries to make buying and selling with each other easier.",
-   "A deal in which countries agree to lower or remove tariffs and other barriers to trade with each other."
-  ],
-  "ft-enamel": [
-   "Enamel",
-   "science",
-   "The hard outside layer of a tooth.",
-   "The hard outer layer of a tooth."
-  ],
-  "ft-fossil": [
-   "Fossil",
-   "science",
-   "What is left of a plant or animal from very long ago, kept in rock.",
-   "The remains or traces of a living thing from long ago, preserved in rock."
-  ],
-  "ft-hominin": [
-   "Hominin",
-   "science",
-   "A human or an early relative of humans.",
-   "A member of the group that includes modern humans and their early relatives. In this story it means early human relatives."
-  ],
-  "ft-isotope": [
-   "Carbon isotopes",
-   "science",
-   "Different forms of carbon, which is found in all living things.",
-   "Different forms of the element carbon, with atoms of slightly different weights. Measuring them in tooth enamel shows what kinds of plants were eaten."
-  ],
-  "ft-kenya": [
-   "Kenya",
-   "places",
-   "A country in East Africa.",
-   "A country in East Africa. Its capital is Nairobi."
-  ],
-  "ft-laser": [
-   "Laser",
-   "tech",
-   "A tool that makes a very thin, strong beam of light.",
-   "A device that makes a narrow, powerful beam of light. Scientists can use it to take very small samples."
-  ],
-  "g20": [
-   "G20",
-   "civics",
-   "A group of big countries whose leaders meet to talk.",
-   "A group of countries with big economies, which means lots of money and business, whose leaders meet to talk."
-  ],
-  "g20-presidency": [
-   "G20 presidency",
-   "civics",
-   "The job of leading the G20 group for one year.",
-   "The job of leading the G20 and hosting its summit. It lasts one year and then passes to another member."
-  ],
-  "hangzhou": [
-   "Hangzhou",
-   "places",
-   "A city in China.",
-   "A city in China. The season-ending badminton tournament in this story was held there."
-  ],
-  "khelo-india": [
-   "Khelo India",
-   "civics",
-   "A plan in India to get more young people playing sport. The name means \"Play India\".",
-   "A national programme in India that encourages sport. Its name means \"Play India\" in Hindi, and its Youth Games are a multi-sport event for young athletes."
-  ],
-  "kourou": [
-   "Kourou",
-   "places",
-   "A place in French Guiana, in South America. Rockets lift off from there.",
-   "A place in French Guiana, in South America. The Guiana Space Centre, where rockets lift off, is there."
-  ],
-  "methane": [
-   "Methane",
-   "science",
-   "A gas you cannot see. It can be dangerous in a mine.",
-   "A gas with no colour that burns easily. It can collect in coal mines, where it is dangerous."
-  ],
-  "minehead": [
-   "Minehead",
-   "places",
-   "A town by the sea in England.",
-   "A coastal town in south-west England."
-  ],
-  "monopoly": [
-   "Monopoly",
-   "words",
-   "When only one seller is allowed to sell something.",
-   "When one company is the only seller of something, so buyers have no other choice."
+   "A state in the east of India.",
+   "A state in eastern India. Its capital is Kolkata."
   ],
   "ndrf": [
    "NDRF",
@@ -924,35 +720,185 @@
    "India's national team of trained rescue helpers.",
    "The National Disaster Response Force, India's national force of trained rescue teams."
   ],
-  "odi-cricket": [
-   "One-day international (ODI)",
+  "debris": [
+   "Debris",
    "words",
-   "A cricket match between two countries that is played in one day.",
-   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
+   "Broken bits and pieces left lying around after something breaks.",
+   "Broken pieces, such as rock and rubble, left behind after something has been damaged."
   ],
-  "olympics": [
-   "Olympics",
-   "words",
-   "A very big sports event. Athletes from many countries take part.",
-   "The Olympic Games, a very large international sports event in which athletes from countries around the world compete."
-  ],
-  "openai": [
-   "OpenAI",
-   "tech",
-   "A company that makes AI tools, such as ChatGPT.",
-   "A technology company that makes artificial intelligence tools, including ChatGPT."
-  ],
-  "over": [
-   "Over",
-   "words",
-   "A set of balls bowled by one bowler in cricket.",
-   "In cricket, a set of balls bowled one after another by the same bowler from one end of the pitch."
-  ],
-  "polar-orbit": [
-   "Polar orbit",
+  "cm-fresh-air-base": [
+   "Fresh air base",
    "science",
-   "A path around the Earth that goes over the top and the bottom of the planet.",
-   "A path around the Earth that passes over or near the North Pole and the South Pole."
+   "A place inside a mine with clean air, where helpers can work from.",
+   "A place set up inside a mine where the air is clean, so that rescue teams can work from it."
+  ],
+  "os-india": [
+   "India",
+   "places",
+   "A country in South Asia.",
+   "A country in South Asia."
+  ],
+  "os-shortlist": [
+   "Shortlist",
+   "words",
+   "A small list picked from a much bigger one.",
+   "A smaller list picked from a longer one. For the Oscars, it comes before the finalists are chosen."
+  ],
+  "os-oscars": [
+   "Oscars",
+   "words",
+   "Famous awards for films. Their full name is the Academy Awards.",
+   "Awards for films, also called the Academy Awards. The 2027 ceremony is the 99th."
+  ],
+  "os-academy": [
+   "The Academy",
+   "civics",
+   "The film group that gives out the Oscars.",
+   "The Academy of Motion Picture Arts and Sciences, the film organisation whose members vote for the Oscars."
+  ],
+  "os-nominee": [
+   "Nominee",
+   "words",
+   "A person or film picked as a finalist for a prize.",
+   "A person or film officially chosen as a finalist for an award."
+  ],
+  "os-hollywood": [
+   "Hollywood",
+   "places",
+   "A part of Los Angeles, a city in the United States.",
+   "A part of Los Angeles in the United States. The Dolby Theatre, where the Oscars are held, is there."
+  ],
+  "dt-delhi": [
+   "Delhi",
+   "places",
+   "A very big city in the north of India.",
+   "A large city and territory in northern India. It includes New Delhi, the national capital."
+  ],
+  "dt-cbi": [
+   "CBI",
+   "civics",
+   "A team in India that looks into crimes. Its full name is the Central Bureau of Investigation.",
+   "The Central Bureau of Investigation, an Indian government agency that looks into crimes."
+  ],
+  "dt-flapshell": [
+   "Flapshell turtle",
+   "science",
+   "A kind of turtle. The law in India protects it.",
+   "A kind of turtle, named in full as the Indian flapshell turtle. It is protected under India's Wildlife (Protection) Act."
+  ],
+  "dt-forest": [
+   "Forest Department",
+   "civics",
+   "The part of Delhi's government that was given the turtles.",
+   "The part of the Delhi government that received the rescued turtles for further action."
+  ],
+  "dt-schedule": [
+   "Schedule I",
+   "civics",
+   "A list in a law. Animals on it get the strongest protection.",
+   "A list in India's Wildlife (Protection) Act. Animals on it get the highest level of legal protection."
+  ],
+  "ss-spacex": [
+   "SpaceX",
+   "tech",
+   "A company in the United States that builds and launches rockets.",
+   "A US company that builds and launches rockets, including Starship."
+  ],
+  "ss-starship": [
+   "Starship",
+   "tech",
+   "A giant rocket made of two parts.",
+   "SpaceX's giant rocket. It has a booster at the bottom and an upper stage on top."
+  ],
+  "ss-tower": [
+   "Launch tower",
+   "tech",
+   "A tall tower at a rocket launch site. Some have arms for catching.",
+   "A tall tower at the launch site. SpaceX's launch towers have arms designed to catch returning rocket parts, so they do not need to land on legs."
+  ],
+  "ss-booster": [
+   "Booster",
+   "tech",
+   "The bottom part of a rocket, which gives it a big push.",
+   "The bottom part of a rocket, which pushes it off the ground. Starship's booster is called Super Heavy and has 33 engines."
+  ],
+  "ip-ipl": [
+   "Indian Premier League (IPL)",
+   "words",
+   "A cricket competition in India with ten teams.",
+   "A cricket competition in India. Ten teams took part in its auction for the 2027 season."
+  ],
+  "ip-goa": [
+   "Goa",
+   "places",
+   "A state on the west coast of India.",
+   "A state on the west coast of India, beside the Arabian Sea."
+  ],
+  "ip-auction": [
+   "Auction",
+   "words",
+   "A sale where people offer more and more. The highest offer wins.",
+   "A sale where buyers make higher and higher offers, called bids. The highest bid wins."
+  ],
+  "ip-purse": [
+   "Purse",
+   "words",
+   "All the money a team is allowed to spend.",
+   "In the IPL, the fixed amount of money a team may spend on its whole squad."
+  ],
+  "ip-base": [
+   "Base price",
+   "words",
+   "The price where the offers start.",
+   "The starting price for a player. Bids begin there and go up if more than one team is interested."
+  ],
+  "ip-crore": [
+   "Crore",
+   "words",
+   "A number used in India. One crore is 10 million.",
+   "A number used in India and nearby countries. One crore is 10 million, or 100 lakh."
+  ],
+  "fr-france": [
+   "France",
+   "places",
+   "A country in Europe.",
+   "A country in Europe and a member of the European Union."
+  ],
+  "fr-social": [
+   "Social media",
+   "tech",
+   "Apps and websites where people share posts, pictures and videos.",
+   "Apps and websites where people share posts, pictures and videos and reply to each other."
+  ],
+  "fr-eu": [
+   "European Union",
+   "civics",
+   "A group of countries in Europe that make some rules together.",
+   "A group of European countries that make some laws and decisions together."
+  ],
+  "fr-commission": [
+   "European Commission",
+   "civics",
+   "A team that checks some planned laws for the European Union.",
+   "A main body of the European Union. EU countries must tell it about some planned laws so it can check they fit EU rules."
+  ],
+  "fr-parliament": [
+   "Parliament",
+   "civics",
+   "A group of people chosen to talk about laws and vote on them.",
+   "The group of lawmakers who debate and vote on a country's laws."
+  ],
+  "fr-anonymity": [
+   "Anonymity",
+   "words",
+   "When nobody knows your name.",
+   "Doing something without other people knowing who you are."
+  ],
+  "fr-council": [
+   "Constitutional Council",
+   "civics",
+   "A group in France that checks if new laws are fair to people's rights.",
+   "The body in France that oversees rights and freedoms. It can strike down a law that parliament has passed."
   ],
   "run-chase": [
    "Chase",
@@ -960,419 +906,291 @@
    "When the team batting second tries to reach the target.",
    "In cricket, the second team's attempt to reach the target set by the team that batted first."
   ],
+  "batting-partnership": [
+   "Partnership",
+   "words",
+   "The runs two batters make while batting together.",
+   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
+  ],
+  "cricket-target": [
+   "Target",
+   "words",
+   "The number of runs the second team needs to win.",
+   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  ],
   "satellite": [
    "Satellite",
    "science",
    "A machine that flies around the Earth, high up in space.",
    "An object that travels around a planet. Machines sent up to circle the Earth are called satellites, and they do jobs such as watching the weather and carrying signals."
   ],
-  "science-fiction": [
-   "Science fiction",
+  "odi-cricket": [
+   "One-day international (ODI)",
    "words",
-   "Stories that imagine science and the future.",
-   "Stories that imagine how science and new inventions might change life, often set in the future or in space."
+   "A cricket match between two countries that is played in one day.",
+   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
   ],
-  "semi-final": [
-   "Semi-final",
+  "cricket-century": [
+   "Century",
    "words",
-   "A match near the end of a contest. The winner goes to the final.",
-   "One of the matches that decide which teams or players go through to the final of a tournament."
-  ],
-  "sh-dna": [
-   "DNA",
-   "science",
-   "Tiny instructions inside every living thing that make it what it is.",
-   "The chemical code inside the cells of living things. It carries the instructions for how they grow and work."
-  ],
-  "sh-san-juan": [
-   "San Juan Mountains",
-   "places",
-   "Mountains in Colorado, in the USA.",
-   "A group of mountains in south-western Colorado, in the USA."
-  ],
-  "sh-shrew": [
-   "Shrew",
-   "science",
-   "A very small animal with a long pointed nose.",
-   "A very small mammal with a long pointed nose."
-  ],
-  "sh-species": [
-   "Species",
-   "science",
-   "One kind of animal or plant.",
-   "A group of living things of the same kind that can have young together."
-  ],
-  "sh-ute": [
-   "Ute",
-   "people",
-   "A Native American people of the Colorado region.",
-   "A Native American people of the region around Colorado."
-  ],
-  "singles": [
-   "Singles",
-   "words",
-   "A match with one player on each side.",
-   "A form of a racket sport in which one player faces one other player. In doubles, two players form a team."
-  ],
-  "sri-lanka": [
-   "Sri Lanka",
-   "places",
-   "An island country near India.",
-   "An island country in South Asia, to the south of India."
-  ],
-  "t20": [
-   "T20",
-   "words",
-   "A short kind of cricket match. Each team bats for up to 20 overs.",
-   "A short form of cricket in which each team bats once, for up to 20 overs. The T stands for Twenty."
-  ],
-  "tariff": [
-   "Tariff",
-   "civics",
-   "A tax on goods that cross a border.",
-   "A tax that a government charges on goods when they cross its border."
-  ],
-  "tax": [
-   "Tax",
-   "civics",
-   "Money people must pay to a government.",
-   "Money that people and businesses must pay to a government, which uses it to pay for public services."
-  ],
-  "thailand": [
-   "Thailand",
-   "places",
-   "A country in South-East Asia.",
-   "A country in South-East Asia. Its capital is Bangkok."
-  ],
-  "tripura": [
-   "Tripura",
-   "places",
-   "A state in the north-east of India.",
-   "A small state in north-eastern India. Its capital is Agartala."
-  ],
-  "west-bengal": [
-   "West Bengal",
-   "places",
-   "A state in the east of India.",
-   "A state in eastern India. Its capital is Kolkata."
-  ],
-  "wicket": [
-   "Wicket",
-   "words",
-   "When a batter is out in cricket, the team loses a wicket.",
-   "In cricket, a team loses a wicket each time one of its batters is out. The word is also used for the three wooden stumps the bowler aims at."
-  ],
-  "world-number-one": [
-   "World No. 1",
-   "words",
-   "The player at the very top of the world list.",
-   "The player in first place in the world rankings, a list that puts players in order by their results."
+   "In cricket, 100 runs or more made by one batter.",
+   "In cricket, a score of 100 runs or more by one batter in a single innings."
   ]
  },
  "deep": {
-  "in-eu-india-trade-pact": {
-   "ctx": "Talks on the agreement were concluded on 27 January 2026 at the India-EU Summit in New Delhi, and the Council of the EU approved the signing on 9 December 2026. In 2025 the two sides traded goods worth 118 billion euros and services worth 67 billion euros. EU exporters are expected to save about 4 billion euros a year in duties.",
-   "ask": "Lower tariffs can make imported goods cheaper for buyers, but they can also mean more competition for producers at home. How should a country weigh these two things when it agrees a trade deal?",
+  "in-gaganyaan-two-stage-parachute": {
+   "ctx": "Gaganyaan aims to carry a crew of three on a three-day flight and bring them home safely. Its landing system has 10 parachutes of four types, and any two of the three main parachutes are enough for a safe landing. The Week reports that a drop test in July 2026 showed the main parachutes could handle the heaviest loads expected on the first uncrewed flight.",
+   "ask": "When a design has already passed tests, should a space agency keep improving it even if that takes more time, or settle on it and move ahead?",
    "jobs": [
-    "Trade negotiator",
-    "Customs officer",
-    "Economist"
+    "Aerospace engineer",
+    "Parachute rigger",
+    "Flight test engineer"
    ]
   },
-  "g-colorado-new-shrew": {
-   "ctx": "The university says the shrew's body is about 3 inches long and that it weighs less than a nickel, a small US coin. It also says Professor McCain went back in 2024 and caught only two. The study is in the Journal of Mammalogy, the university says.",
-   "ask": "When a rare animal is newly found, should scientists collect more specimens to learn about it, or leave the few known animals alone?",
-   "jobs": [
-    "Mammalogist",
-    "Geneticist",
-    "Wildlife ecologist"
-   ]
-  },
-  "in-khelo-india-dipa-coach": {
-   "ctx": "Dipa Karmakar, 33, finished fourth at the 2016 Rio Olympics, missing a medal by 0.150 points. She made her debut as a coach at the Khelo India Youth Games 2026 in Telangana, where the gymnast she trains won the artistic gymnastics all-around gold. Tripura has two gymnastics training centres and a third is being developed.",
-   "ask": "Do top athletes make the best coaches because they have competed at the highest level themselves, or is teaching a separate skill that someone who never reached the top could be just as good at?",
-   "jobs": [
-    "Gymnastics coach",
-    "Sports physiotherapist",
-    "Gymnastics judge"
-   ]
-  },
-  "g-g20-doral-ends": {
-   "ctx": "The Doral Declaration also says technology such as AI should be used securely, with each country setting its own rules, and it welcomes more than 2.5 billion dollars pledged to fight Ebola. The South China Morning Post reported that South Africa was excluded from the summit. The United Kingdom last hosted a G20 summit in 2009.",
-   "ask": "Is a joint statement still worth making when not every member backs it, or does it only carry weight when everyone agrees?",
+  "g-prisoner-exchange": {
+   "ctx": "Russia began its full-scale invasion of Ukraine in February 2022, and the two sides have carried out several prisoner exchanges since then. Ukrainian officials count this one as the 78th. Moscow has also announced three 48-hour pauses in fighting over Christmas and New Year, and Zelenskyy said such pauses \"can give people a real opportunity to feel that diplomacy and leadership do work\".",
+   "ask": "When two countries are at war, do small agreements like this one build trust that can lead to peace, or can they go on for years without bringing peace any closer?",
    "jobs": [
     "Diplomat",
-    "Economist",
-    "Interpreter"
+    "Interpreter",
+    "Humanitarian aid worker"
    ]
   },
-  "g-fossil-teeth-seasons": {
-   "ctx": "The study is titled \"Intraannual dietary variability in early hominins\". Measuring carbon isotopes in tooth enamel is a method that has been used for about 30 years, and here the laser went less deep than the thickness of a sheet of paper. Discover Magazine reports that the scientists suggest depending on one kind of food may have contributed to the extinction of Paranthropus boisei.",
-   "ask": "Is it right to make even tiny marks on rare fossils in order to learn new things, or should they be left untouched until methods exist that leave no mark at all?",
+  "g-taiwan-saltwater-croc": {
+   "ctx": "Saltwater crocodiles are the largest living reptiles, but few of their fossils have been found, so little is known about their early history. Tsai says the find raises the possibility that the species began in Taiwan, though he stresses that more fossils are needed to test the idea. Chang Chun-hsiang of Taiwan's National Museum of Natural Science cautions that the place where the oldest fossil is found is not necessarily where a species started.",
+   "ask": "When scientists have only one piece of evidence, should they share an exciting idea straight away so others can test it, or wait until they have found more?",
    "jobs": [
-    "Palaeoanthropologist",
-    "Geochemist",
-    "Museum collections manager"
+    "Palaeontologist",
+    "3D scanning technician",
+    "Museum curator"
    ]
   },
-  "in-u19-women-beat-thailand": {
-   "ctx": "India scored 182 for 4 in 20 overs and Thailand made 78 for 8 in their 20 overs in Dubai on Tuesday 15 December. Two India batters scored half-centuries and one bowler took 3 wickets for 9 runs. The news agency IANS reported that India finished the group stage unbeaten and go on to the semi-finals of the Under-19 Women's T20 Asia Cup.",
-   "ask": "When one team wins by a very large margin, is that good for a sport because it shows how high the standard can be, or would closer matches between more evenly matched teams help everyone improve more?",
+  "in-rohit-179-bengaluru": {
+   "ctx": "The Daily Jagran reported that this was the 100th time Rohit Sharma had made 50 or more in an ODI, and that only two other Indians, Sachin Tendulkar and Virat Kohli, have done that. In the first match, on 13 December in Visakhapatnam, Kohli made 136 for India. The International Cricket Council said Sri Lanka's reply there was their second-highest successful chase in ODIs.",
+   "ask": "In a team sport, should the player of the match award go to one person, or be shared among the teammates who helped?",
    "jobs": [
-    "Cricket umpire",
-    "Sports journalist",
-    "Strength and conditioning coach"
-   ]
-  },
-  "g-skydive-voice-computer": {
-   "ctx": "Skydive watches the screen as live video, not as a series of still pictures. For now it works only on Mac computers and is for some paying users; a Windows version is planned, with no date given. TechCrunch reported that it takes quite a lot of computing power to run, so users get a limited number of hours a week.",
-   "ask": "Should an AI agent ask permission before every action, which is safer but slower, or only before actions that cannot be undone?",
-   "jobs": [
-    "Software engineer",
-    "AI safety researcher",
-    "Accessibility designer"
+    "Cricket statistician",
+    "Sports commentator",
+    "Cricket pitch curator"
    ]
   },
   "in-chinakuri-mine-rescue": {
-   "ctx": "The mine is in the area of Eastern Coalfields Limited (ECL). On Tuesday afternoon the District Magistrate, coal ministry representatives and mining experts met, and afterwards teams left the blocked direct route and began working on an alternative one. As of about midnight on Tuesday night, the workers still inside had not been brought out, and officials say some workers have died.",
-   "ask": "When dangerous gas puts the rescuers themselves at risk, how should the people in charge balance moving fast to reach trapped workers against keeping the rescue teams safe? What are the reasons on each side?",
+   "ctx": "Sunday's blast damaged the system that moves fresh air through the mine, so part of the rescue is bringing that airflow back. By late Tuesday, teams were putting up temporary walls of metal sheet to help restore it.",
+   "ask": "When many teams and experts work on one rescue, should a single leader make every decision, or should each expert team decide for its own part? What are the reasons on each side?",
    "jobs": [
-    "Mine rescue worker",
-    "Mining engineer",
-    "Disaster response officer"
+    "Army engineer",
+    "Mine ventilation engineer",
+    "Rescue doctor"
    ]
   },
-  "g-metop-sgb1-launch": {
-   "ctx": "Metop-SGB1 is a European weather satellite for EUMETSAT, Europe's weather satellite organisation. The French space agency CNES says the first satellite of this series, Metop-SGA1, was launched by Ariane 6 in August 2025. CNES says the new satellite carries five instruments and is planned to fly in a polar orbit about 800 km up.",
-   "ask": "Europe has its own weather satellites. Should regions of the world share one set of weather satellites, or is it better for each region to have its own?",
+  "g-oscars-shortlists-2027": {
+   "ctx": "The Academy says every round of Oscars voting is done by secret online ballot. Its members belong to 19 branches, and for the live action short shortlist, members from all branches could vote if they had watched a minimum number of the films. In the next round, only members who watch all 15 shortlisted films can vote for this award.",
+   "ask": "As machines learn to do more kinds of work, should people try to protect the jobs that exist now, or welcome the machines and learn new skills?",
    "jobs": [
-    "Meteorologist",
+    "Film director",
+    "Screenwriter",
+    "Costume designer"
+   ]
+  },
+  "in-delhi-turtles-rescued": {
+   "ctx": "The Wildlife (Protection) Act dates from 1972 and protects wild animals, birds and plants. The news agency IANS reports that in an earlier, separate case, the CBI and another agency rescued 53 protected animals and birds in Maharashtra and West Bengal, including 28 star tortoises.",
+   "ask": "If there is only enough money for one, should a country spend it on stopping the illegal trade in wild animals, or on looking after the places where those animals live?",
+   "jobs": [
+    "Forest officer",
+    "Wildlife vet",
+    "Investigator"
+   ]
+  },
+  "g-starship-flight-16": {
+   "ctx": "Spaceflight Now reports that Starship stands about 407 feet (about 124 metres) tall when its two parts are stacked, and that SpaceX first caught a booster in October 2024. Flight 16 is also due to carry 24 Starlink V3 satellites. Three of them have cameras to look at the upper stage's heat shield in orbit.",
+   "ask": "Is it better to test two very difficult things on the same flight and learn faster, or to get one right before trying the other?",
+   "jobs": [
     "Aerospace engineer",
-    "Satellite operations engineer"
+    "Flight controller",
+    "Materials scientist"
    ]
   },
-  "g-badminton-tour-finals": {
-   "ctx": "The BWF World Tour Finals is badminton's season-ending tournament, and it was held in Hangzhou, China. It brings together the top eight players or pairs in each event, the Yonhap news agency reported. Denmark's Anders Antonsen won the men's singles title and takes the world No. 1 ranking.",
-   "ask": "Only the top eight in each event play in this tournament. Is it fairer to reward players who do well all season, or should a big final be open to anyone who is in great form at the time?",
+  "in-ipl-auction-2027": {
+   "ctx": "The purse covers the players a team keeps as well as the ones it buys, so teams came to Goa with very different amounts left. A squad can include up to 8 overseas players. At this auction, teams had no special card to match another team's bid for a former player, so to get him back they had to outbid everyone else.",
+   "ask": "With a fixed budget, is it wiser for a team to spend most of it on one player it really wants, or to share it among several players?",
    "jobs": [
-    "Sports coach",
-    "Sports journalist",
-    "Physiotherapist"
+    "Auctioneer",
+    "Sports data analyst",
+    "Team finance manager"
    ]
   },
-  "g-boston-tea-party": {
-   "ctx": "The tea belonged to the East India Company, and the Tea Act of 1773 gave the Company a near monopoly on selling tea in the colonies. History.com says that in 1774 Britain passed laws that closed Boston's port, and the colonists called the first Continental Congress. The US National Park Service says one lock was broken by accident and the group planned to replace it.",
-   "ask": "The colonists destroyed tea that belonged to a company in order to protest against being taxed with no say. Is damaging property ever a fair way to protest, or should people who feel unheard always find other ways?",
+  "g-france-under15-social-media": {
+   "ctx": "Other places are working on similar rules. In September the European Commission proposed EU-wide limits: no social media under 13, and only limited, supervised access until 15. Australia became the first country to ban under-16s from social media in December 2025, but The Connexion reports that experts say most children there have got round the ban.",
+   "ask": "Should one age limit for social media apply to every child in a country, or should families decide for themselves when a child is ready?",
    "jobs": [
-    "Historian",
-    "Museum curator",
-    "Archivist"
-   ]
-  },
-  "g-arthur-c-clarke": {
-   "ctx": "Arthur C. Clarke was an English science fiction writer, born in Minehead on 16 December 1917. In 1945 he wrote an article in the magazine Wireless World on how satellites in geostationary orbit could send radio and television signals around the world. The Linda Hall Library says he made the idea widely known but did not invent it.",
-   "ask": "Clarke made the idea of communication satellites widely known but did not invent it. Who deserves more credit for a big idea: the person who first thinks of it, or the person who explains it so well that the world takes notice?",
-   "jobs": [
-    "Science fiction author",
-    "Satellite communications engineer",
-    "Science journalist"
+    "Lawyer",
+    "Online safety adviser",
+    "Privacy engineer"
    ]
   }
  },
  "keys": {
-  "in-eu-india-trade-pact": {
+  "in-gaganyaan-two-stage-parachute": {
    "type": "number",
-   "v": "96.6%",
-   "l": "of the EU goods India imports, by value, will have tariffs removed or cut"
+   "v": "5.25 tonnes",
+   "l": "Approximate weight of the platform dropped in the parachute test"
   },
-  "g-colorado-new-shrew": {
+  "g-prisoner-exchange": {
    "type": "number",
-   "v": "80",
-   "l": "More than this many years since a new land mammal species was last found in the US, the university says"
+   "v": "500",
+   "l": "Prisoners of war from each side who were exchanged on 15 December"
   },
-  "in-khelo-india-dipa-coach": {
+  "g-taiwan-saltwater-croc": {
    "type": "number",
-   "v": "38",
-   "l": "Gold medals for Maharashtra after day five"
+   "v": "400,000",
+   "l": "Youngest age in years that scientists give for the jaw. It could be up to 800,000"
   },
-  "g-g20-doral-ends": {
+  "in-rohit-179-bengaluru": {
    "type": "number",
-   "v": "2027",
-   "l": "the year the United Kingdom holds the G20 presidency"
-  },
-  "g-fossil-teeth-seasons": {
-   "type": "number",
-   "v": "4.1 million",
-   "l": "Age in years of the oldest teeth in the study"
-  },
-  "in-u19-women-beat-thailand": {
-   "type": "number",
-   "v": "104",
-   "l": "Runs by which India beat Thailand"
-  },
-  "g-skydive-voice-computer": {
-   "type": "number",
-   "v": "about 2 minutes",
-   "l": "time tasks took on a standard test, compared with about 11 minutes for the older system"
+   "v": "179",
+   "l": "Runs Rohit Sharma made from 122 balls"
   },
   "in-chinakuri-mine-rescue": {
    "type": "number",
-   "v": "1,190",
-   "l": "Metres, about, that rescuers had gone into the mine"
+   "v": "31",
+   "l": "Rescue teams that had gone into the mine by Tuesday, working in shifts"
   },
-  "g-metop-sgb1-launch": {
+  "g-oscars-shortlists-2027": {
    "type": "number",
-   "v": "6:06",
-   "l": "Planned liftoff time in India, in the morning of Friday 18 December"
+   "v": "15",
+   "l": "Live action short films on the list, out of 230 that qualified"
   },
-  "g-badminton-tour-finals": {
+  "in-delhi-turtles-rescued": {
    "type": "number",
-   "v": "1",
-   "l": "World ranking Anders Antonsen takes, along with the men's singles title"
+   "v": "78",
+   "l": "Live turtles rescued in Delhi, according to the CBI"
   },
-  "g-boston-tea-party": {
+  "g-starship-flight-16": {
    "type": "number",
-   "v": "342",
-   "l": "chests of tea thrown into Boston Harbor on 16 December 1773"
+   "v": "2",
+   "l": "Parts of Starship that SpaceX hopes to catch in one flight"
   },
-  "g-arthur-c-clarke": {
+  "in-ipl-auction-2027": {
    "type": "number",
-   "v": "1945",
-   "l": "Year Arthur C. Clarke wrote his article about satellites sending signals"
+   "v": "130 crore",
+   "l": "Rupees each team may spend on its whole squad"
+  },
+  "g-france-under15-social-media": {
+   "type": "number",
+   "v": "15",
+   "l": "Children younger than this age would have limits under France's plan"
   }
  },
  "xkeys": {
-  "in-eu-india-trade-pact": {
+  "in-gaganyaan-two-stage-parachute": {
    "type": "check",
-   "q": "What is a tariff?",
+   "q": "What opened first to slow the load?",
    "a": [
-    "A tax on goods that cross a border",
-    "A kind of ship"
-   ],
-   "c": 0,
-   "right": "Right! A tariff is a tax on goods that cross a border.",
-   "wrong": "Not quite. A tariff is a tax on goods that cross a border."
-  },
-  "g-colorado-new-shrew": {
-   "type": "check",
-   "q": "Where does the new shrew live?",
-   "a": [
-    "In the sea",
-    "In the mountains"
+    "All the main parachutes",
+    "A smaller parachute"
    ],
    "c": 1,
-   "right": "Right! It lives in the San Juan Mountains in Colorado.",
-   "wrong": "Not quite. It lives in the San Juan Mountains in Colorado."
+   "right": "Right! A smaller parachute slowed the load first.",
+   "wrong": "Not quite. A smaller parachute slowed the load first."
   },
-  "in-khelo-india-dipa-coach": {
+  "g-prisoner-exchange": {
    "type": "check",
-   "q": "What is Dipa Karmakar's new job?",
+   "q": "What did both sides let many people do?",
    "a": [
-    "Coach",
-    "Referee"
-   ],
-   "c": 0,
-   "right": "Right! Dipa Karmakar is now a coach.",
-   "wrong": "Not quite. Dipa Karmakar is now a coach."
-  },
-  "g-g20-doral-ends": {
-   "type": "check",
-   "q": "Which country leads the G20 next year?",
-   "a": [
-    "The USA",
-    "The United Kingdom"
+    "Go to the Moon",
+    "Go home"
    ],
    "c": 1,
-   "right": "Right! Next year it is the United Kingdom's turn to lead the group.",
-   "wrong": "Not quite. Next year it is the United Kingdom's turn to lead the group."
+   "right": "Right! Both sides let many people go home.",
+   "wrong": "Not quite. Both sides let many people go home."
   },
-  "g-fossil-teeth-seasons": {
+  "g-taiwan-saltwater-croc": {
    "type": "check",
-   "q": "What tested tiny spots on the old teeth?",
+   "q": "Are scientists completely sure about the jaw?",
    "a": [
-    "A laser",
-    "A spoon"
-   ],
-   "c": 0,
-   "right": "Right! A laser tested tiny spots on each tooth.",
-   "wrong": "Not quite. A laser tested tiny spots on each tooth."
-  },
-  "in-u19-women-beat-thailand": {
-   "type": "check",
-   "q": "Which team scored more runs?",
-   "a": [
-    "Thailand",
-    "India"
+    "Yes, completely sure",
+    "No, they need more bones"
    ],
    "c": 1,
-   "right": "Right! India scored 182 runs and Thailand scored 78.",
-   "wrong": "Not quite. India scored 182 runs and Thailand scored 78."
+   "right": "Right! More bones are needed to be sure.",
+   "wrong": "Not quite. More bones are needed to be sure."
   },
-  "g-skydive-voice-computer": {
+  "in-rohit-179-bengaluru": {
    "type": "check",
-   "q": "How do you tell the helper what you want?",
+   "q": "After one team bats, what does the other team get?",
    "a": [
-    "You speak or type",
-    "You draw a picture"
+    "A turn to bat",
+    "A free win"
    ],
    "c": 0,
-   "right": "Right! You speak or type, and the helper clicks and types for you.",
-   "wrong": "Not quite. You speak or type, and the helper clicks and types for you."
+   "right": "Right! The other team gets a turn to bat too.",
+   "wrong": "Not quite. The other team gets a turn to bat too."
   },
   "in-chinakuri-mine-rescue": {
    "type": "check",
-   "q": "What did the helpers begin trying on Tuesday?",
+   "q": "What do the helpers test in the mine?",
    "a": [
-    "A new way in",
-    "A new mine"
-   ],
-   "c": 0,
-   "right": "Right! On Tuesday, the helpers began trying a new way in.",
-   "wrong": "Not quite. On Tuesday, the helpers began trying a new way in."
-  },
-  "g-metop-sgb1-launch": {
-   "type": "check",
-   "q": "What is the rocket due to carry?",
-   "a": [
-    "A space telescope",
-    "A weather satellite"
+    "The music",
+    "The air"
    ],
    "c": 1,
-   "right": "Right! The rocket is due to carry a weather satellite.",
-   "wrong": "Not quite. The rocket is due to carry a weather satellite."
+   "right": "Right! The helpers bring in fresh air and test it.",
+   "wrong": "Not quite. The helpers bring in fresh air and test it."
   },
-  "g-badminton-tour-finals": {
+  "g-oscars-shortlists-2027": {
    "type": "check",
-   "q": "Which country is Anders Antonsen from?",
+   "q": "How long is the film We Were Here?",
    "a": [
-    "Denmark",
-    "China"
-   ],
-   "c": 0,
-   "right": "Right! Anders Antonsen is from Denmark.",
-   "wrong": "Not quite. Anders Antonsen is from Denmark."
-  },
-  "g-boston-tea-party": {
-   "type": "check",
-   "q": "What was thrown into the harbour?",
-   "a": [
-    "Coins",
-    "Tea"
+    "3 hours",
+    "11 minutes"
    ],
    "c": 1,
-   "right": "Right! They threw 342 chests of tea into the harbour.",
-   "wrong": "Not quite. They threw 342 chests of tea into the harbour."
+   "right": "Right! We Were Here is 11 minutes long.",
+   "wrong": "Not quite. We Were Here is 11 minutes long."
   },
-  "g-arthur-c-clarke": {
+  "in-delhi-turtles-rescued": {
    "type": "check",
-   "q": "What did Arthur C. Clarke write about in 1945?",
+   "q": "What protects these turtles?",
    "a": [
-    "Satellites",
-    "Submarines"
+    "A strong law",
+    "A tall wall"
    ],
    "c": 0,
-   "right": "Right! In 1945 he wrote about satellites.",
-   "wrong": "Not quite. In 1945 he wrote about satellites."
+   "right": "Right! A strong law protects both kinds of turtle.",
+   "wrong": "Not quite. A strong law protects both kinds of turtle."
+  },
+  "g-starship-flight-16": {
+   "type": "check",
+   "q": "How many parts does the rocket have?",
+   "a": [
+    "Ten",
+    "Two"
+   ],
+   "c": 1,
+   "right": "Right! The rocket has two parts.",
+   "wrong": "Not quite. The rocket has two parts."
+  },
+  "in-ipl-auction-2027": {
+   "type": "check",
+   "q": "Who wins a player in an auction?",
+   "a": [
+    "The team with the lowest offer",
+    "The team with the highest offer"
+   ],
+   "c": 1,
+   "right": "Right! The highest offer wins.",
+   "wrong": "Not quite. The highest offer wins."
+  },
+  "g-france-under15-social-media": {
+   "type": "check",
+   "q": "Is France's plan a law yet?",
+   "a": [
+    "No, not yet",
+    "Yes, it is"
+   ],
+   "c": 0,
+   "right": "Right! France's parliament must vote first.",
+   "wrong": "Not quite. It is not a law yet. France's parliament must vote first."
   }
  },
  "today": {
@@ -1402,7 +1220,7 @@
    {
     "name": "Arthur C. Clarke",
     "year": 1917,
-    "what": "An English science fiction writer, born in Minehead. He moved to Sri Lanka in 1956. One of today's stories is about him."
+    "what": "An English science fiction writer, born in Minehead. He moved to Sri Lanka in 1956."
    }
   ]
  },
@@ -1933,8 +1751,8 @@
    {
     "d": "2026-12-16",
     "h": "Match day in Bengaluru",
-    "o": "Today, Wednesday 16 December, India and Sri Lanka meet in the second one-day international, or ODI, at the M. Chinnaswamy Stadium in Bengaluru. The match is due to start at 2:00 pm. Sri Lanka lead the three-match series 1-0 after chasing 341 at Visakhapatnam on Sunday. A series is a set of matches between the same two sides, and the side that wins more matches wins the series. So today matters a great deal. If Sri Lanka win, they will lead 2-0 and take the series with a match to spare. If India win, the series will be level at 1-1 and the third match will decide it. Shubman Gill captains India and Kusal Mendis captains Sri Lanka. Mendis is also their wicketkeeper. Both sides named squads of 15 players before the series. Reports describe the Bengaluru pitch as friendly to batters, with a fast outfield and short boundaries. That means the ball runs quickly across the grass and the edge of the field is not far away, so both sides may score heavily again. The third and last ODI is on Saturday 19 December in Ahmedabad.",
-    "x": "Today is match day. India play Sri Lanka in Bengaluru. The match is due to start at 2 pm. Sri Lanka won the first match. So they lead 1-0. There are three matches in all. If Sri Lanka win today, they win the series. If India win, it will be 1-1. Then the last match on Saturday will decide it. Shubman Gill is India's captain. Kusal Mendis is Sri Lanka's captain."
+    "o": "Today, Wednesday 16 December, India and Sri Lanka meet in the second one-day international, or ODI, at the M. Chinnaswamy Stadium in Bengaluru. The match was due to start at 2:00 pm. Sri Lanka lead the three-match series 1-0 after chasing 341 at Visakhapatnam on Sunday. A series is a set of matches between the same two sides, and the side that wins more matches wins the series. So today matters a great deal. If Sri Lanka win, they will lead 2-0 and take the series with a match to spare. If India win, the series will be level at 1-1 and the third match will decide it. Shubman Gill captains India and Kusal Mendis captains Sri Lanka. Mendis is also their wicketkeeper. Both sides named squads of 15 players before the series. Reports describe the Bengaluru pitch as friendly to batters, with a fast outfield and short boundaries. That means the ball runs quickly across the grass and the edge of the field is not far away, so both sides may score heavily again. The third and last ODI is on Saturday 19 December in Ahmedabad. Update at about 5 pm: India batted first, and Rohit Sharma made 179 runs.",
+    "x": "Today is match day. India play Sri Lanka in Bengaluru. The match was due to start at 2 pm. Sri Lanka won the first match. So they lead 1-0. There are three matches in all. If Sri Lanka win today, they win the series. If India win, it will be 1-1. Then the last match on Saturday will decide it. Shubman Gill is India's captain. Kusal Mendis is Sri Lanka's captain."
    },
    {
     "d": "2026-12-17",

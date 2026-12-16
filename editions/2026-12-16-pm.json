@@ -1,0 +1,1660 @@
+{
+ "schema": 1,
+ "date": "2026-12-16",
+ "edition": "pm",
+ "countries": [
+  "IN"
+ ],
+ "stories": [
+  {
+   "id": "in-gaganyaan-two-stage-parachute",
+   "scope": "IN",
+   "cat": "space",
+   "emoji": "🪂",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "India tests a gentler way to open big parachutes",
+    "b": [
+     "India's space agency is called [[gp-isro|ISRO]]. It is testing parachutes for a [[gp-crew|crew module]] that will carry astronauts.",
+     "On Tuesday, a plane dropped a heavy test load in [[gp-sheopur|Sheopur]]. First, a smaller parachute slowed it down.",
+     "Then the main parachutes opened in two steps, not all at once. That makes a softer tug. The load landed safely."
+    ]
+   },
+   "o": {
+    "t": "ISRO tests two-stage parachutes for Gaganyaan",
+    "b": [
+     "India's space agency, [[gp-isro|ISRO]], has tested a new main parachute design for [[gp-gaganyaan|Gaganyaan]], the country's first human spaceflight programme. The test was on Tuesday 15 December at Sheopur in Madhya Pradesh. An Indian Air Force aircraft dropped a test platform of about 5.25 tonnes from 2.5 km up.",
+     "A smaller [[gp-drogue|drogue parachute]] opened first to steady and slow it. At about 1 km up, the main parachutes opened in two stages instead of one. This is called two-stage [[gp-reefing|reefing]]. It lowers the sudden load, or jerk, on the parachutes and the [[gp-crew|crew module]], the part that will carry astronauts.",
+     "The platform landed safely. ISRO says it is the first time this set-up has been tested in India. Business Upturn reports that more tests are needed before Gaganyaan can use it. A flight with nobody on board will come before astronauts fly."
+    ]
+   },
+   "think": "Can you think of something else that feels gentler when you do it in small steps instead of all at once?",
+   "quiz": {
+    "q": "In how many steps, or stages, did the main parachutes open?",
+    "a": [
+     "One",
+     "Two",
+     "Five",
+     "Ten"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "The Week, 16 Dec",
+     "https://www.theweek.in/news/sci-tech/2026/12/16/gaganyaan-two-stage-parachute-test.html"
+    ],
+    [
+     "Business Upturn, 15 Dec",
+     "https://businessupturn.com/nation/isro-successfully-tests-new-two-stage-main-parachute-for-gaganyaan-mission/"
+    ],
+    [
+     "NewsBytes, 16 Dec",
+     "https://www.newsbytesapp.com/news/science/isro-tests-two-stage-parachute-for-gaganyaan-mission/story"
+    ],
+    [
+     "The Tribune, 11 Nov 2025 (background)",
+     "https://www.tribuneindia.com/news/science-technology/gaganyaan-mission-isro-conducts-important-test-on-main-parachutes/"
+    ]
+   ],
+   "where": {
+    "n": "Sheopur, Madhya Pradesh",
+    "lat": 25.7,
+    "lon": 76.7
+   }
+  },
+  {
+   "id": "g-prisoner-exchange",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🤝",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "Russia and Ukraine let people go home",
+    "b": [
+     "Russia and Ukraine are at [[px-war|war]]. Each side has captured some of the other side's soldiers.",
+     "On 15 December, both sides let many of them go home. It took place in a country called [[px-belarus|Belarus]]. Other countries helped them agree.",
+     "The war has not ended. But the two sides agreed on this one thing."
+    ]
+   },
+   "o": {
+    "t": "Russia and Ukraine each free 500 prisoners of war",
+    "b": [
+     "On Tuesday 15 December, Russia and Ukraine each sent home 500 [[px-pow|prisoners of war]], soldiers captured by the other side. The exchange took place in the Homel region of [[px-belarus|Belarus]], a country that borders both.",
+     "The United States and the United Arab Emirates were the [[px-mediator|mediators]], which means they helped the two sides agree. It followed talks in Abu Dhabi in November. US President Donald Trump said 3,404 people would go home in all, half from each side. That is expected to be the war's largest exchange.",
+     "This is not a peace deal. The fighting has not stopped, and talks to end the war have stalled, or got stuck. More people were expected to go home on 16 December. Russia is planning further exchanges, the news agency TASS reported. Ukraine's President, [[px-zelenskyy|Volodymyr Zelenskyy]], said: \"The next stages must continue in the near future.\""
+    ]
+   },
+   "think": "Have you ever agreed on one thing with someone while you still disagreed about something else? What helped?",
+   "quiz": {
+    "q": "Where did the exchange take place?",
+    "a": [
+     "France",
+     "India",
+     "Belarus",
+     "Australia"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Al Jazeera with AP, 15 Dec",
+     "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    ],
+    [
+     "AP via ABC News, 15 Dec",
+     "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195"
+    ],
+    [
+     "The Moscow Times, 15 Dec",
+     "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524"
+    ],
+    [
+     "IBTimes UK, 16 Dec",
+     "https://www.ibtimes.co.uk/ukraine-russia-largest-prisoner-exchange-since-2022-1839039"
+    ]
+   ],
+   "where": {
+    "n": "Homel, Belarus",
+    "lat": 52.4,
+    "lon": 31.0
+   },
+   "olderOnly": true,
+   "sensitive": "conflict"
+  },
+  {
+   "id": "g-taiwan-saltwater-croc",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🐊",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Old piece of jaw is a crocodile clue",
+    "b": [
+     "Fossil detectives have a new clue: a piece of jaw. It was found in [[tc-tainan|Tainan]], Taiwan.",
+     "Scientists scanned the [[tc-fossil|fossil]] in 3D. Then they compared it with other crocodiles. They think it came from a [[tc-salty|saltwater crocodile]].",
+     "The jaw is at least 400,000 years old. It may be the oldest saltwater crocodile fossil found. More bones are needed to be sure."
+    ]
+   },
+   "o": {
+    "t": "Jaw from Taiwan may be oldest saltwater croc fossil",
+    "b": [
+     "A piece of lower jaw found in [[tc-tainan|Tainan]], in south-west Taiwan, may be the oldest known [[tc-fossil|fossil]] of a [[tc-salty|saltwater crocodile]]. A private collector found it and gave it to a local fossil park. A National Taiwan University team described it in the journal Royal Society Open Science.",
+     "Like detectives matching a clue, the scientists scanned the jaw in 3D. They compared it with living and [[tc-extinct|extinct]] crocodiles, meaning kinds that have died out. They say it is 400,000 to 800,000 years old. The previous oldest, from Australia, is dated to 40,000 to 47,000 years ago.",
+     "Not everyone is certain. Jorgo Ristevski, a scientist who was not part of the study, told Australia's ABC that more complete fossils are needed for a firm answer. Taiwan has no wild crocodiles today. Why they disappeared is still unknown, says senior author Cheng-Hsiu Tsai."
+    ]
+   },
+   "think": "If you found one piece of a puzzle, how would you work out what the whole picture might be?",
+   "quiz": {
+    "q": "What piece of the crocodile was found in Taiwan?",
+    "a": [
+     "A claw",
+     "An egg",
+     "Part of a tail",
+     "Part of a jaw"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "ABC News Australia, 16 Dec",
+     "https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034"
+    ],
+    [
+     "Focus Taiwan, 16 Dec",
+     "https://focustaiwan.tw/sci-tech/202612160007"
+    ],
+    [
+     "Scimex, 16 Dec",
+     "https://www.scimex.org/newsfeed/taiwanese-salty-croc-fossil-is-new-worlds-oldest-beating-aussie-record"
+    ]
+   ],
+   "where": {
+    "n": "Tainan, Taiwan",
+    "lat": 23.0,
+    "lon": 120.2
+   }
+  },
+  {
+   "id": "in-rohit-179-bengaluru",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Rohit Sharma makes 179 runs in Bengaluru",
+    "b": [
+     "[[rs-rohit|Rohit Sharma]] made 179 runs for India on Wednesday. He hit 11 [[rs-six|sixes]] against Sri Lanka in Bengaluru.",
+     "One big score does not decide a match. The other team gets a turn to bat too.",
+     "On Sunday, India made 340 runs in the first match. Sri Lanka made even more and won. On Wednesday at about 5 pm, India were still batting."
+    ]
+   },
+   "o": {
+    "t": "Rohit Sharma hits 179 against Sri Lanka in second ODI",
+    "b": [
+     "By about 5 pm on Wednesday 16 December, with India still batting, [[rs-rohit|Rohit Sharma]] had made 179 runs from 122 balls. He hit 16 fours and 11 sixes, worth four and six runs each, against Sri Lanka in Bengaluru before he was caught. The match was the second [[odi-cricket|One Day International]], or ODI, in a series of three.",
+     "It was his 37th ODI [[cricket-century|century]], a score of 100 or more by one batter. The Daily Jagran reported that, at 39, he is the oldest player to reach 150 in an ODI.",
+     "But one huge [[rs-innings|innings]], or turn at batting, does not decide a match. On Sunday, Rohit made 116 and India made 340, yet Sri Lanka passed that total and won. That put them 1-0 up. At about 5 pm on Wednesday, Sri Lanka's batters were still waiting for their turn."
+    ]
+   },
+   "think": "When one person in a team does something amazing, what can the rest of the team do to help?",
+   "quiz": {
+    "q": "How many runs did Rohit Sharma make on Wednesday?",
+    "a": [
+     "79",
+     "122",
+     "179",
+     "340"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "The Daily Jagran, 16 Dec",
+     "https://www.thedailyjagran.com/cricket/news/rohit-sharma-ind-vs-sl-2nd-odi-creates-multiple-records-with-37th-odi-century-against-sri-lanka-joins-sachin-and-kohli-in-elite-list-10340154"
+    ],
+    [
+     "CricTracker, 16 Dec",
+     "https://www.crictracker.com/cricket-news/rohit-sharma-blazes-179-in-bengaluru-but-falls-short-of-fourth-odi-double-ton-9381/"
+    ],
+    [
+     "UC Cricket, 16 Dec",
+     "https://uccricket.live/cricket/rohit-sharma-scores-179-against-sri-lanka-in-2nd-odi-hits-back-to-back-centuries-94846/"
+    ],
+    [
+     "ICC, 13 Dec",
+     "https://www.icc-cricket.com/news/sri-lanka-seal-record-chase-against-india-in-first-odi"
+    ]
+   ],
+   "where": {
+    "n": "Bengaluru, India",
+    "lat": 13.0,
+    "lon": 77.6
+   }
+  },
+  {
+   "id": "g-france-under15-social-media",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "📱",
+   "date": "2026-12-14",
+   "kind": "news",
+   "x": {
+    "t": "France plans social media limits for under-15s",
+    "b": [
+     "[[fr-france|France]] wants new limits on [[fr-social|social media]] for children under 15. The youngest would have the strictest rules.",
+     "On 14 December, the [[fr-eu|European Union]] said France may go ahead. But this is not a law yet. France's [[fr-parliament|parliament]] must vote first.",
+     "Some people say limits would protect children online. Others say the rules would be very hard to enforce. That means making sure everyone follows them."
+    ]
+   },
+   "o": {
+    "t": "EU says France may go ahead with under-15 social media plan",
+    "b": [
+     "On Monday 14 December, the [[fr-commission|European Commission]], which checks some planned laws in European Union countries, said France may go ahead with a plan for [[fr-social|social media]]. It would set limits for under-15s, with the strictest rules for the youngest. People would have to prove their age.",
+     "Supporters say limits could reduce bullying and help protect children online. Critics in France said an earlier version would be impossible to enforce, or make people follow, and would end [[fr-anonymity|anonymity]], which means going online without giving your name.",
+     "The plan is not a law. In August, France's [[fr-council|Constitutional Council]], which watches over rights and freedoms, struck down the first version. It pointed to freedom of expression, the right to share ideas, and to privacy. The new text must go through [[fr-parliament|parliament]]. It is due there on 18 January, the newspaper Le Parisien reported."
+    ]
+   },
+   "think": "If you were writing the rules for children on social media, what would you put in, and who would you ask first?",
+   "quiz": {
+    "q": "What must happen before France's plan can become a law?",
+    "a": [
+     "Schools must close",
+     "Parliament must vote",
+     "Every child must sign it",
+     "Phones must be changed"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Al Jazeera with AP, 15 Dec",
+     "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children"
+    ],
+    [
+     "The Connexion, 14 Dec",
+     "https://www.connexionfrance.com/news/european-commission-will-not-block-french-plans-for-social-media-ban-for-under-15s/835221"
+    ],
+    [
+     "Euronews via AOL, 14 Dec",
+     "https://www.aol.co.uk/articles/eu-gives-france-greenlight-ban-133337000.html"
+    ],
+    [
+     "Latin Times, 15 Dec",
+     "https://www.latintimes.com/eu-clears-france-under-15-social-media-ban-602814"
+    ]
+   ],
+   "where": {
+    "n": "France",
+    "lat": 46.2,
+    "lon": 2.2
+   }
+  },
+  {
+   "id": "g-oscars-shortlists-2027",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎬",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "Short film from India makes an Oscars list",
+    "b": [
+     "Three retired men feel left out in a fast-changing world. So they pretend to be machines used at home!",
+     "That is the story of We Were Here, an 11-minute film from [[os-india|India]]. Pranav Bhasin wrote and directed it.",
+     "On 15 December, it made a [[os-shortlist|shortlist]] of 15 short films for the [[os-oscars|Oscars]]. An even shorter list comes in January."
+    ]
+   },
+   "o": {
+    "t": "Indian film about men posing as appliances on Oscars shortlist",
+    "b": [
+     "An 11-minute Indian film called We Were Here is on a [[os-shortlist|shortlist]] for the [[os-oscars|Oscars]], the film awards given by the [[os-academy|Academy of Motion Picture Arts and Sciences]]. The Academy announced the list on 15 December. In the live action short category, for short films with real actors, 230 films qualified and 15 are left.",
+     "Written and directed by Pranav Bhasin, it follows three retired men who believe machines are taking over human jobs. They disguise themselves as household appliances, the machines used at home.",
+     "A shortlist is only one step. Academy members vote from 11 to 15 January, and for this award they must watch all 15 films first. The five [[os-nominee|nominees]], the finalists, will be announced on 21 January. The ceremony is on 14 March 2027 in [[os-hollywood|Hollywood, Los Angeles]]."
+    ]
+   },
+   "local": {
+    "IN": "Two more films on the same list of 15 have Indian links: The Dragon Letter, by Ladakhi filmmaker Stanzin Jigmet, and the Hindi-language Getar Hero."
+   },
+   "think": "If you made an 11-minute film about machines and people, what would happen in it?",
+   "quiz": {
+    "q": "What do the three men in the film pretend to be?",
+    "a": [
+     "Famous singers",
+     "Wild animals",
+     "Space explorers",
+     "Machines used at home"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "The Academy, 15 Dec",
+     "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+    ],
+    [
+     "The Siasat Daily, 16 Dec",
+     "https://www.siasat.com/oscars-2027-shortlists-3-indian-films-in-list-ramayana-out-3602281/"
+    ],
+    [
+     "The Daily Jagran, 16 Dec",
+     "https://www.thedailyjagran.com/entertainment/news/oscars-2027-shortlists-announced-india-oscar-dream-is-not-over-thanks-to-this-priyanka-chopra-backed-short-film-10340086"
+    ],
+    [
+     "Asianet Newsable, 16 Dec",
+     "https://newsable.asianetnews.com/entertainment/oscars-2027-indian-films-make-mark-with-3-shortlist-entries-ramayana-fails-to-qualify-read-on-articleshow-ll50ax8"
+    ]
+   ],
+   "where": {
+    "n": "Hollywood, Los Angeles",
+    "lat": 34.1,
+    "lon": -118.3
+   }
+  },
+  {
+   "id": "in-delhi-turtles-rescued",
+   "scope": "IN",
+   "cat": "nature",
+   "emoji": "🐢",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "78 turtles rescued in Delhi",
+    "b": [
+     "Officers in [[dt-delhi|Delhi]] have rescued 78 turtles. The officers work for the [[dt-cbi|CBI]], which looks into crimes. Someone gave them a tip.",
+     "There were 72 [[dt-flapshell|flapshell turtles]] and 6 softshell turtles. A strong law protects both kinds. Sadly, not all the turtles there were saved.",
+     "The 78 turtles were handed to Delhi's [[dt-forest|Forest Department]]. The CBI is still looking for answers."
+    ]
+   },
+   "o": {
+    "t": "78 protected turtles rescued in Delhi",
+    "b": [
+     "India's [[dt-cbi|Central Bureau of Investigation]] (CBI), which looks into crimes, has rescued 78 live turtles in [[dt-delhi|Delhi]]. The rescue was announced on Tuesday 15 December. The CBI said officers searched Madanpur Khadar, in the south-east of the city, after a tip-off, meaning useful information passed to them.",
+     "There were 72 Indian [[dt-flapshell|flapshell turtles]] and 6 Indian softshell turtles. Wildlife experts checked which kinds they were. Both are listed in [[dt-schedule|Schedule I]] of India's Wildlife (Protection) Act, which gives them the highest level of legal protection. The law restricts hunting, trading or keeping them.",
+     "Sadly, not all the turtles found had survived. The 78 live ones were handed to the Delhi government's [[dt-forest|Forest Department]] for further action. One person was arrested. ETV Bharat reported that the CBI is now trying to find out where the turtles came from and who else was involved."
+    ]
+   },
+   "think": "If you saw a wild animal that seemed to need help, which grown-ups could you tell?",
+   "quiz": {
+    "q": "Who were the 78 live turtles handed to?",
+    "a": [
+     "The Forest Department",
+     "A school",
+     "A pet shop",
+     "A film studio"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ETV Bharat, 15 Dec",
+     "https://www.etvbharat.com/en/state/cbi-rescues-78-endangered-turtles-from-delhi-one-arrested-enn26121506607"
+    ],
+    [
+     "Millennium Post, 16 Dec",
+     "https://www.millenniumpost.in/delhi/78-endangered-turtles-rescued-eight-shells-recovered-in-cbi-raid-687067"
+    ],
+    [
+     "IANS via Punjab Kesari, 15 Dec",
+     "https://english.punjabkesari.com/india/cbi-rescues-78-turtles-in-delhi-one-held/"
+    ]
+   ],
+   "where": {
+    "n": "Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   }
+  },
+  {
+   "id": "g-starship-flight-16",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🚀",
+   "date": "2026-12-14",
+   "kind": "news",
+   "x": {
+    "t": "A giant rocket will try a double catch",
+    "b": [
+     "[[ss-spacex|SpaceX]] plans to launch its giant [[ss-starship|Starship]] rocket from Texas. The earliest day is 20 December.",
+     "The rocket has two parts. SpaceX hopes both will fly back after launch. Arms on the [[ss-tower|launch tower]] will try to catch them. That has not been done in one flight yet.",
+     "In November, SpaceX caught the top part for the first time. The launch date could still change."
+    ]
+   },
+   "o": {
+    "t": "SpaceX plans to try catching both halves of Starship",
+    "b": [
+     "The US company [[ss-spacex|SpaceX]] plans to launch its giant [[ss-starship|Starship]] rocket from Starbase, its site in Texas, on 20 December at the earliest, Texas time. It would be Starship's 16th flight. SpaceX said the date depended on approval from regulators, the officials who check the rules.",
+     "Starship has two parts: a [[ss-booster|booster]] at the bottom and an upper stage on top. SpaceX will try to catch both with arms on its [[ss-tower|launch tower]]. That has not been done in one flight. In November it caught the upper stage for the first time, but the booster ran low on fuel and came down offshore.",
+     "This time, more fuel will be saved for the booster's return. The rocket is also due to carry 24 Starlink [[satellite|satellites]], machines that circle the Earth. Spaceflight Now reports that SpaceX wants to refuel and relaunch Starship like an airliner. Backup days are 21 and 22 December."
+    ]
+   },
+   "think": "What is something you use once and throw away that you wish could be used again and again?",
+   "quiz": {
+    "q": "What will try to catch the two parts of the rocket?",
+    "a": [
+     "A giant net",
+     "A ship at sea",
+     "Arms on the launch tower",
+     "A huge balloon"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Spaceflight Now, 14 Dec",
+     "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+    ],
+    [
+     "Starlust, 14 Dec",
+     "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027"
+    ],
+    [
+     "Drive Tesla Canada, 14 Dec",
+     "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/"
+    ]
+   ],
+   "where": {
+    "n": "Starbase, Texas",
+    "lat": 26.0,
+    "lon": -97.2
+   }
+  },
+  {
+   "id": "in-sensex-asia-markets",
+   "scope": "IN",
+   "cat": "business",
+   "emoji": "📊",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Share prices dip in India and in other countries",
+    "b": [
+     "If you buy a [[sx-share|share]], you own a small part of a company.",
+     "The [[sx-sensex|Sensex]] is a number that follows shares in 30 big Indian companies. On Wednesday, it went down by about 1 part in every 100.",
+     "Share prices fell in Japan and Australia too. News in one country can change prices in another."
+    ]
+   },
+   "o": {
+    "t": "Sensex falls 1.1% as other Asian share markets dip too",
+    "b": [
+     "The [[sx-sensex|Sensex]] closed 1.10% lower on Wednesday 16 December, at about 83,531 points. That is a fall of roughly 1 part in every 100. It follows 30 large companies on the Bombay Stock Exchange, a market where shares are bought and sold.",
+     "A [[sx-share|share]] is a small part of a company. An [[sx-index|index]], like the Sensex, follows a chosen group of shares to show how part of the market is moving. If more people want to sell a share than buy it, its price goes down.",
+     "Share markets in Japan, South Korea and Australia fell during the day too. Reports gave one shared reason: concern that [[sx-interest|interest rates]], the cost of borrowing money, may rise further in the United States. Central banks, which help set these rates, are due to make decisions in Japan, Britain and Europe this week."
+    ]
+   },
+   "think": "Can you think of a time when news from far away changed something near you?",
+   "quiz": {
+    "q": "How many big companies does the Sensex follow?",
+    "a": [
+     "3",
+     "12",
+     "300",
+     "30"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "Trading Economics, 16 Dec",
+     "https://tradingeconomics.com/india/stock-market"
+    ],
+    [
+     "Trade Brains, 16 Dec",
+     "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
+    ],
+    [
+     "Bloomberg via Longbridge, 16 Dec",
+     "https://longbridge.com/en/news/308878732"
+    ],
+    [
+     "INDmoney explainer (background)",
+     "https://www.indmoney.com/learn/indian-stocks/what-is-stock-market-india"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
+   }
+  }
+ ],
+ "glossary": {
+  "gp-isro": [
+   "ISRO",
+   "science",
+   "India's space agency. It builds and tests rockets and spacecraft.",
+   "The Indian Space Research Organisation, India's national space agency."
+  ],
+  "gp-crew": [
+   "Crew module",
+   "tech",
+   "The part of a spacecraft where astronauts sit.",
+   "The part of a spacecraft that carries the astronauts. Parachutes slow it down before it lands."
+  ],
+  "gp-sheopur": [
+   "Sheopur",
+   "places",
+   "A place in Madhya Pradesh, a state in India.",
+   "A place in the Indian state of Madhya Pradesh, where this parachute test was held."
+  ],
+  "gp-gaganyaan": [
+   "Gaganyaan",
+   "science",
+   "India's plan to send people into space.",
+   "India's first human spaceflight programme. It aims to send a crew of three into space for three days and bring them back safely."
+  ],
+  "gp-drogue": [
+   "Drogue parachute",
+   "tech",
+   "A smaller parachute that opens first to slow things down.",
+   "A smaller parachute that opens before the main ones, to steady and slow whatever is falling."
+  ],
+  "gp-reefing": [
+   "Reefing",
+   "tech",
+   "Letting a parachute open only partly at first.",
+   "Holding a parachute partly closed at first, so that it opens in steps and not all at once."
+  ],
+  "px-war": [
+   "War",
+   "words",
+   "When countries or groups fight each other with armies.",
+   "A long armed fight between countries or groups."
+  ],
+  "px-belarus": [
+   "Belarus",
+   "places",
+   "A country next to both Russia and Ukraine.",
+   "A country that borders both Russia and Ukraine. The exchange took place in its Homel region."
+  ],
+  "px-pow": [
+   "Prisoner of war",
+   "civics",
+   "A soldier who is captured by the other side in a war.",
+   "A soldier who is captured and held by the other side during a war."
+  ],
+  "px-mediator": [
+   "Mediator",
+   "civics",
+   "Someone who helps two sides agree.",
+   "A person or country that helps two sides in a disagreement talk and reach an agreement."
+  ],
+  "px-zelenskyy": [
+   "Volodymyr Zelenskyy",
+   "people",
+   "The President of Ukraine.",
+   "The President of Ukraine. He said the first stage of the exchange was complete."
+  ],
+  "tc-tainan": [
+   "Tainan",
+   "places",
+   "A city in the south-west of Taiwan.",
+   "A city in south-west Taiwan. The jaw was given to its Zuojhen Fossil Park."
+  ],
+  "tc-fossil": [
+   "Fossil",
+   "science",
+   "What is left of a plant or animal from very long ago.",
+   "The remains or traces of a living thing from long ago, often preserved in rock."
+  ],
+  "tc-salty": [
+   "Saltwater crocodile",
+   "science",
+   "The largest reptile alive today.",
+   "The largest living reptile. Its scientific name is Crocodylus porosus, and it is a strong swimmer."
+  ],
+  "tc-extinct": [
+   "Extinct",
+   "science",
+   "When every one of a kind of living thing has died out.",
+   "No longer existing. A species is extinct when none of its kind is left alive."
+  ],
+  "rs-rohit": [
+   "Rohit Sharma",
+   "people",
+   "A cricketer who bats for India.",
+   "An Indian batter who opens the innings for India in ODI cricket."
+  ],
+  "rs-six": [
+   "Six",
+   "words",
+   "A hit that flies over the edge of the field. It is worth six runs.",
+   "A hit that goes over the boundary without touching the ground. It is worth six runs."
+  ],
+  "rs-innings": [
+   "Innings",
+   "words",
+   "A turn at batting.",
+   "A turn at batting, for one player or for a whole team."
+  ],
+  "fr-france": [
+   "France",
+   "places",
+   "A country in Europe.",
+   "A country in Europe and a member of the European Union."
+  ],
+  "fr-social": [
+   "Social media",
+   "tech",
+   "Apps and websites where people share posts, pictures and videos.",
+   "Apps and websites where people share posts, pictures and videos and reply to each other."
+  ],
+  "fr-eu": [
+   "European Union",
+   "civics",
+   "A group of countries in Europe that make some rules together.",
+   "A group of European countries that make some laws and decisions together."
+  ],
+  "fr-commission": [
+   "European Commission",
+   "civics",
+   "A team that checks some planned laws for the European Union.",
+   "A main body of the European Union. EU countries must tell it about some planned laws so it can check they fit EU rules."
+  ],
+  "fr-parliament": [
+   "Parliament",
+   "civics",
+   "A group of people chosen to talk about laws and vote on them.",
+   "The group of lawmakers who debate and vote on a country's laws."
+  ],
+  "fr-anonymity": [
+   "Anonymity",
+   "words",
+   "When nobody knows your name.",
+   "Doing something without other people knowing who you are."
+  ],
+  "fr-council": [
+   "Constitutional Council",
+   "civics",
+   "A group in France that checks if new laws are fair to people's rights.",
+   "The body in France that oversees rights and freedoms. It can strike down a law that parliament has passed."
+  ],
+  "os-india": [
+   "India",
+   "places",
+   "A country in South Asia.",
+   "A country in South Asia."
+  ],
+  "os-shortlist": [
+   "Shortlist",
+   "words",
+   "A small list picked from a much bigger one.",
+   "A smaller list picked from a longer one. For the Oscars, it comes before the finalists are chosen."
+  ],
+  "os-oscars": [
+   "Oscars",
+   "words",
+   "Famous awards for films. Their full name is the Academy Awards.",
+   "Awards for films, also called the Academy Awards. The 2027 ceremony is the 99th."
+  ],
+  "os-academy": [
+   "The Academy",
+   "civics",
+   "The film group that gives out the Oscars.",
+   "The Academy of Motion Picture Arts and Sciences, the film organisation whose members vote for the Oscars."
+  ],
+  "os-nominee": [
+   "Nominee",
+   "words",
+   "A person or film picked as a finalist for a prize.",
+   "A person or film officially chosen as a finalist for an award."
+  ],
+  "os-hollywood": [
+   "Hollywood",
+   "places",
+   "A part of Los Angeles, a city in the United States.",
+   "A part of Los Angeles in the United States. The Dolby Theatre, where the Oscars are held, is there."
+  ],
+  "dt-delhi": [
+   "Delhi",
+   "places",
+   "A very big city in the north of India.",
+   "A large city and territory in northern India. It includes New Delhi, the national capital."
+  ],
+  "dt-cbi": [
+   "CBI",
+   "civics",
+   "A team in India that looks into crimes. Its full name is the Central Bureau of Investigation.",
+   "The Central Bureau of Investigation, an Indian government agency that looks into crimes."
+  ],
+  "dt-flapshell": [
+   "Flapshell turtle",
+   "science",
+   "A kind of turtle. The law in India protects it.",
+   "A kind of turtle, named in full as the Indian flapshell turtle. It is protected under India's Wildlife (Protection) Act."
+  ],
+  "dt-forest": [
+   "Forest Department",
+   "civics",
+   "The part of Delhi's government that was given the turtles.",
+   "The part of the Delhi government that received the rescued turtles for further action."
+  ],
+  "dt-schedule": [
+   "Schedule I",
+   "civics",
+   "A list in a law. Animals on it get the strongest protection.",
+   "A list in India's Wildlife (Protection) Act. Animals on it get the highest level of legal protection."
+  ],
+  "ss-spacex": [
+   "SpaceX",
+   "tech",
+   "A company in the United States that builds and launches rockets.",
+   "A US company that builds and launches rockets, including Starship."
+  ],
+  "ss-starship": [
+   "Starship",
+   "tech",
+   "A giant rocket made of two parts.",
+   "SpaceX's giant rocket. It has a booster at the bottom and an upper stage on top."
+  ],
+  "ss-tower": [
+   "Launch tower",
+   "tech",
+   "A tall tower beside a rocket. This one has arms for catching.",
+   "A tall tower at the launch site. SpaceX's tower has arms designed to catch returning rocket parts, so they do not need to land on legs."
+  ],
+  "ss-booster": [
+   "Booster",
+   "tech",
+   "The bottom part of a rocket, which gives it a big push.",
+   "The bottom part of a rocket, which pushes it off the ground. Starship's booster is called Super Heavy and has 33 engines."
+  ],
+  "sx-share": [
+   "Share",
+   "words",
+   "A small part of a company that a person can own.",
+   "A small part of a company that people can buy and sell. A person who owns one is called a shareholder."
+  ],
+  "sx-sensex": [
+   "Sensex",
+   "words",
+   "A number that shows how share prices of 30 big Indian companies are moving.",
+   "A share index that follows 30 large companies listed on the Bombay Stock Exchange."
+  ],
+  "sx-index": [
+   "Index",
+   "words",
+   "One number that shows how a group of prices is moving.",
+   "A number that follows a chosen group of shares, to show how part of the market is moving."
+  ],
+  "sx-interest": [
+   "Interest rate",
+   "words",
+   "The extra money you pay back when you borrow money.",
+   "The extra amount paid for borrowing money, shown as a percentage. Central banks help to set it."
+  ],
+  "odi-cricket": [
+   "One-day international (ODI)",
+   "words",
+   "A cricket match between two countries that is played in one day.",
+   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
+  ],
+  "cricket-century": [
+   "Century",
+   "words",
+   "In cricket, 100 runs or more made by one batter.",
+   "In cricket, a score of 100 runs or more by one batter in a single innings."
+  ],
+  "batting-partnership": [
+   "Partnership",
+   "words",
+   "The runs two batters make while batting together.",
+   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
+  ],
+  "cricket-target": [
+   "Target",
+   "words",
+   "The number of runs the second team needs to win.",
+   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  ],
+  "run-chase": [
+   "Chase",
+   "words",
+   "When the team batting second tries to reach the target.",
+   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+  ],
+  "satellite": [
+   "Satellite",
+   "science",
+   "A machine that flies around the Earth, high up in space.",
+   "An object that travels around a planet. Machines sent up to circle the Earth are called satellites, and they do jobs such as watching the weather and carrying signals."
+  ]
+ },
+ "deep": {
+  "in-gaganyaan-two-stage-parachute": {
+   "ctx": "Gaganyaan aims to carry a crew of three on a three-day flight and bring them home safely. Its landing system has 10 parachutes of four types, and any two of the three main parachutes are enough for a safe landing. The Week reports that a drop test in July 2026 showed the main parachutes could handle the heaviest loads expected on the first uncrewed flight.",
+   "ask": "When a design has already passed tests, should a space agency keep improving it even if that takes more time, or settle on it and move ahead?",
+   "jobs": [
+    "Aerospace engineer",
+    "Parachute rigger",
+    "Flight test engineer"
+   ]
+  },
+  "g-prisoner-exchange": {
+   "ctx": "Russia began its full-scale invasion of Ukraine in February 2022, and the two sides have carried out several prisoner exchanges since then. Ukrainian officials count this one as the 78th. Moscow has also announced three 48-hour pauses in fighting over Christmas and New Year, and Zelenskyy said such pauses \"can give people a real opportunity to feel that diplomacy and leadership do work\".",
+   "ask": "When two countries are at war, do small agreements like this one build trust that can lead to peace, or can they go on for years without bringing peace any closer?",
+   "jobs": [
+    "Diplomat",
+    "Interpreter",
+    "Humanitarian aid worker"
+   ]
+  },
+  "g-taiwan-saltwater-croc": {
+   "ctx": "Saltwater crocodiles are the largest living reptiles, but few of their fossils have been found, so little is known about their early history. Tsai says the find raises the possibility that the species began in Taiwan, though he stresses that more fossils are needed to test the idea. Chang Chun-hsiang of Taiwan's National Museum of Natural Science cautions that the place where the oldest fossil is found is not necessarily where a species started.",
+   "ask": "When scientists have only one piece of evidence, should they share an exciting idea straight away so others can test it, or wait until they have found more?",
+   "jobs": [
+    "Palaeontologist",
+    "3D scanning technician",
+    "Museum curator"
+   ]
+  },
+  "in-rohit-179-bengaluru": {
+   "ctx": "The Daily Jagran reported that this was the 100th time Rohit Sharma had made 50 or more in an ODI, and that only two other Indians, Sachin Tendulkar and Virat Kohli, have done that. In the first match, on 13 December in Visakhapatnam, Kohli made 136 for India. The International Cricket Council said Sri Lanka's reply there was their second-highest successful chase in ODIs.",
+   "ask": "In a team sport, should the player of the match award go to one person, or be shared among the teammates who helped?",
+   "jobs": [
+    "Cricket statistician",
+    "Sports commentator",
+    "Cricket pitch curator"
+   ]
+  },
+  "g-france-under15-social-media": {
+   "ctx": "Other places are working on similar rules. In September the European Commission proposed EU-wide limits: no social media under 13, and only limited, supervised access until 15. Australia became the first country to ban under-16s from social media in December 2025, but The Connexion reports that experts say most children there have got round the ban.",
+   "ask": "Should one age limit for social media apply to every child in a country, or should families decide for themselves when a child is ready?",
+   "jobs": [
+    "Lawyer",
+    "Online safety adviser",
+    "Privacy engineer"
+   ]
+  },
+  "g-oscars-shortlists-2027": {
+   "ctx": "The Academy says every round of Oscars voting is done by secret online ballot. Its members belong to 19 branches, and for the live action short shortlist, members from all branches could vote if they had watched a minimum number of the films. In the next round, only members who watch all 15 shortlisted films can vote for this award.",
+   "ask": "As machines learn to do more kinds of work, should people try to protect the jobs that exist now, or welcome the machines and learn new skills?",
+   "jobs": [
+    "Film director",
+    "Screenwriter",
+    "Costume designer"
+   ]
+  },
+  "in-delhi-turtles-rescued": {
+   "ctx": "The Wildlife (Protection) Act dates from 1972 and protects wild animals, birds and plants. The news agency IANS reports that in an earlier, separate case, the CBI and another agency in Mumbai rescued 53 protected animals and birds, including 28 star tortoises.",
+   "ask": "If there is only enough money for one, should a country spend it on stopping the illegal trade in wild animals, or on looking after the places where those animals live?",
+   "jobs": [
+    "Forest officer",
+    "Wildlife vet",
+    "Investigator"
+   ]
+  },
+  "g-starship-flight-16": {
+   "ctx": "Spaceflight Now reports that Starship stands about 407 feet tall when its two parts are stacked, and that SpaceX first caught a booster in October 2024. Flight 16 is also due to carry 24 Starlink V3 satellites. Three of them have cameras to look at the upper stage's heat shield in orbit.",
+   "ask": "Is it better to test two very difficult things on the same flight and learn faster, or to get one right before trying the other?",
+   "jobs": [
+    "Aerospace engineer",
+    "Flight controller",
+    "Materials scientist"
+   ]
+  },
+  "in-sensex-asia-markets": {
+   "ctx": "Bloomberg reported that the S&P 500, a share index in the United States, had fallen 1.3% in its session before. It also described doubts about whether the boom in artificial intelligence can pay for itself. Trading Economics said softer oil prices and buying by foreign investors gave Indian shares some support.",
+   "ask": "Is it better for countries' share markets to be closely linked, so that they share good days and bad days, or to stand more apart?",
+   "jobs": [
+    "Economist",
+    "Financial journalist",
+    "Data analyst"
+   ]
+  }
+ },
+ "keys": {
+  "in-gaganyaan-two-stage-parachute": {
+   "type": "number",
+   "v": "5.25 tonnes",
+   "l": "Approximate weight of the platform dropped in the parachute test"
+  },
+  "g-prisoner-exchange": {
+   "type": "number",
+   "v": "500",
+   "l": "Prisoners of war from each side who were exchanged on 15 December"
+  },
+  "g-taiwan-saltwater-croc": {
+   "type": "number",
+   "v": "400,000",
+   "l": "Youngest age in years that scientists give for the jaw. It could be up to 800,000"
+  },
+  "in-rohit-179-bengaluru": {
+   "type": "number",
+   "v": "179",
+   "l": "Runs Rohit Sharma made from 122 balls"
+  },
+  "g-france-under15-social-media": {
+   "type": "number",
+   "v": "15",
+   "l": "Children younger than this age would have limits under France's plan"
+  },
+  "g-oscars-shortlists-2027": {
+   "type": "number",
+   "v": "15",
+   "l": "Live action short films on the list, out of 230 that qualified"
+  },
+  "in-delhi-turtles-rescued": {
+   "type": "number",
+   "v": "78",
+   "l": "Live turtles rescued in Delhi, according to the CBI"
+  },
+  "g-starship-flight-16": {
+   "type": "number",
+   "v": "2",
+   "l": "Parts of Starship that SpaceX hopes to catch in one flight"
+  },
+  "in-sensex-asia-markets": {
+   "type": "number",
+   "v": "1.10%",
+   "l": "How much the Sensex fell on Wednesday 16 December"
+  }
+ },
+ "xkeys": {
+  "in-gaganyaan-two-stage-parachute": {
+   "type": "check",
+   "q": "What opened first to slow the load?",
+   "a": [
+    "All the main parachutes",
+    "A smaller parachute"
+   ],
+   "c": 1,
+   "right": "Right! A smaller parachute slowed the load first.",
+   "wrong": "Not quite. A smaller parachute slowed the load first."
+  },
+  "g-prisoner-exchange": {
+   "type": "check",
+   "q": "What did both sides let many people do?",
+   "a": [
+    "Go to the Moon",
+    "Go home"
+   ],
+   "c": 1,
+   "right": "Right! Both sides let many people go home.",
+   "wrong": "Not quite. Both sides let many people go home."
+  },
+  "g-taiwan-saltwater-croc": {
+   "type": "check",
+   "q": "Are scientists completely sure about the jaw?",
+   "a": [
+    "Yes, completely sure",
+    "No, they need more bones"
+   ],
+   "c": 1,
+   "right": "Right! More bones are needed to be sure.",
+   "wrong": "Not quite. More bones are needed to be sure."
+  },
+  "in-rohit-179-bengaluru": {
+   "type": "check",
+   "q": "After one team bats, what does the other team get?",
+   "a": [
+    "A turn to bat",
+    "A free win"
+   ],
+   "c": 0,
+   "right": "Right! The other team gets a turn to bat too.",
+   "wrong": "Not quite. The other team gets a turn to bat too."
+  },
+  "g-france-under15-social-media": {
+   "type": "check",
+   "q": "Is France's plan a law yet?",
+   "a": [
+    "No, not yet",
+    "Yes, it is"
+   ],
+   "c": 0,
+   "right": "Right! France's parliament must vote first.",
+   "wrong": "Not quite. It is not a law yet. France's parliament must vote first."
+  },
+  "g-oscars-shortlists-2027": {
+   "type": "check",
+   "q": "How long is the film We Were Here?",
+   "a": [
+    "3 hours",
+    "11 minutes"
+   ],
+   "c": 1,
+   "right": "Right! We Were Here is 11 minutes long.",
+   "wrong": "Not quite. We Were Here is 11 minutes long."
+  },
+  "in-delhi-turtles-rescued": {
+   "type": "check",
+   "q": "What protects these turtles?",
+   "a": [
+    "A strong law",
+    "A tall wall"
+   ],
+   "c": 0,
+   "right": "Right! A strong law protects both kinds of turtle.",
+   "wrong": "Not quite. A strong law protects both kinds of turtle."
+  },
+  "g-starship-flight-16": {
+   "type": "check",
+   "q": "How many parts does the rocket have?",
+   "a": [
+    "Ten",
+    "Two"
+   ],
+   "c": 1,
+   "right": "Right! The rocket has two parts.",
+   "wrong": "Not quite. The rocket has two parts."
+  },
+  "in-sensex-asia-markets": {
+   "type": "check",
+   "q": "What do you own if you buy a share?",
+   "a": [
+    "A whole country",
+    "A small part of a company"
+   ],
+   "c": 1,
+   "right": "Right! A share is a small part of a company.",
+   "wrong": "Not quite. A share is a small part of a company."
+  }
+ },
+ "today": {
+  "days": [
+   {
+    "name": "Vijay Diwas",
+    "what": "India marks Vijay Diwas on 16 December. The day remembers the soldiers who served in the 1971 war. In recent years India's Defence Minister has laid a wreath at the National War Memorial in New Delhi on this day.",
+    "where": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Victory Day in Bangladesh",
+    "what": "16 December is Victory Day, a public holiday in Bangladesh. It marks the day in 1971 when the war ended."
+   },
+   {
+    "name": "Independence Day in Kazakhstan",
+    "what": "16 December is Independence Day, a public holiday in Kazakhstan. Kazakhstan declared its independence on 16 December 1991."
+   }
+  ],
+  "born": [
+   {
+    "name": "Jane Austen",
+    "year": 1775,
+    "what": "An English writer, born in a country village in Hampshire, where her father was a clergyman. Her novels include Pride and Prejudice and Emma."
+   },
+   {
+    "name": "Arthur C. Clarke",
+    "year": 1917,
+    "what": "An English science fiction writer, born in Minehead. He moved to Sri Lanka in 1956. One of today's stories is about him."
+   }
+  ]
+ },
+ "learn": {
+  "subject": "Science",
+  "cat": "planet",
+  "link": "December and January often bring morning fog to north India",
+  "x": {
+   "t": "Why are winter mornings foggy?",
+   "b": [
+    "Fog is a cloud that sits on the ground. It is made of lots of tiny drops of water. The drops hang in the air.",
+    "On clear, calm winter nights, the ground loses its heat. The ground cools the air just above it. Cool air cannot hold as much water. So some of the water turns into tiny drops. That is fog.",
+    "This kind of fog often clears soon after sunrise, when the ground warms up again. In north India, December and January often bring foggy mornings."
+   ],
+   "remember": "Fog is a cloud at ground level, made of tiny drops of water.",
+   "q": "What is fog made of?",
+   "a": [
+    "Smoke",
+    "Tiny drops of water",
+    "Dust"
+   ],
+   "c": 1
+  },
+  "o": {
+   "t": "How does winter fog form over north India?",
+   "b": [
+    "Fog is essentially a cloud at ground level, made of lots of tiny water droplets hanging in the air. The Met Office, the United Kingdom's weather service, calls it fog when you cannot see 1,000 metres ahead. If there are fewer droplets and you can see further than that, it is called mist.",
+    "Fog needs moisture in the air, light winds and air that has cooled. One kind that usually forms in winter is called radiation fog. On clear, calm nights the ground loses heat and cools the air just above it. Cooler air holds less moisture, so the water condenses, which means it turns into tiny liquid droplets. Radiation fog usually clears soon after sunrise, as the ground warms.",
+    "December and January often bring morning fog to the Indo-Gangetic Plain, a large plain that includes north India, NASA's Earth Observatory says. On 15 January 2024 a NASA satellite called Terra saw dense fog stretching from Islamabad in Pakistan to Dhaka in Bangladesh. The Met Office says tiny pollution particles help droplets form and grow, so fog in polluted air can become very thick. Fog can delay flights and trains."
+   ],
+   "remember": "Radiation fog forms on clear, calm nights, when the ground cools the air above it and water condenses into tiny droplets.",
+   "q": "What do weather experts call it when you can still see further than 1,000 metres?",
+   "a": [
+    "Fog",
+    "Mist",
+    "Radiation"
+   ],
+   "c": 1
+  }
+ },
+ "hiddenWords": [
+  {
+   "k": "satellite",
+   "o": "Satellite comes from the Latin word satelles, which means an attendant or bodyguard. The astronomer Johannes Kepler used the Latin word for the moons of Jupiter in the 1610s."
+  }
+ ],
+ "backThen": {
+  "y": 1965,
+  "t": "Pioneer 6 sets off to watch the Sun's weather",
+  "o": "On 16 December 1965, NASA launched a small spacecraft called Pioneer 6 from Cape Canaveral in Florida, on a Delta rocket. It weighed about 62 kilograms and went into orbit around the Sun, a little closer to the Sun than Earth is. Its job was to study the space between the planets. With Pioneers 7, 8 and 9 it formed a ring of solar weather stations spaced along Earth's orbit, NASA says. Pioneer 6 was planned to last six months. NASA last made contact with it on 8 December 2000, in its 35th year.",
+  "x": "On this day in 1965, NASA, America's space agency, launched a small spacecraft called Pioneer 6. It went around the Sun. Its job was to study space between the planets. It was planned to work for six months. NASA last made contact with it in December 2000. That was almost 35 years later.",
+  "why": "Pioneer 6 and three later Pioneers sent data that was used to predict solar storms for about 1,000 users, including airlines and power and communication companies, NASA says. Watching the Sun's weather from space began with spacecraft like these."
+ },
+ "puzzles": {
+  "week": "2026-12-14",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      0,
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      0,
+      3,
+      4
+     ],
+     [
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      4,
+      0
+     ]
+    ],
+    "s": [
+     [
+      4,
+      3,
+      2,
+      1
+     ],
+     [
+      2,
+      1,
+      3,
+      4
+     ],
+     [
+      3,
+      4,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      4,
+      3
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      6,
+      2,
+      0,
+      4,
+      0,
+      1
+     ],
+     [
+      0,
+      6,
+      3,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      5,
+      0,
+      6,
+      0,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    ],
+    "s": [
+     [
+      3,
+      1,
+      4,
+      2,
+      6,
+      5
+     ],
+     [
+      6,
+      2,
+      5,
+      4,
+      3,
+      1
+     ],
+     [
+      4,
+      6,
+      3,
+      1,
+      5,
+      2
+     ],
+     [
+      1,
+      5,
+      2,
+      6,
+      4,
+      3
+     ],
+     [
+      2,
+      3,
+      6,
+      5,
+      1,
+      4
+     ],
+     [
+      5,
+      4,
+      1,
+      3,
+      2,
+      6
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      8,
+      0,
+      0,
+      4,
+      1,
+      5,
+      6,
+      0,
+      0
+     ],
+     [
+      5,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      3,
+      4,
+      2,
+      7,
+      9,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      7,
+      4,
+      0,
+      0,
+      6,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      6,
+      0,
+      0,
+      7,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      5,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      2,
+      0,
+      9,
+      7,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      8
+     ],
+     [
+      0,
+      7,
+      9,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3
+     ]
+    ],
+    "s": [
+     [
+      8,
+      2,
+      7,
+      4,
+      1,
+      5,
+      6,
+      3,
+      9
+     ],
+     [
+      5,
+      9,
+      1,
+      8,
+      3,
+      6,
+      2,
+      4,
+      7
+     ],
+     [
+      6,
+      3,
+      4,
+      2,
+      7,
+      9,
+      1,
+      8,
+      5
+     ],
+     [
+      9,
+      5,
+      3,
+      7,
+      4,
+      2,
+      8,
+      6,
+      1
+     ],
+     [
+      4,
+      1,
+      8,
+      6,
+      5,
+      3,
+      7,
+      9,
+      2
+     ],
+     [
+      7,
+      6,
+      2,
+      9,
+      8,
+      1,
+      3,
+      5,
+      4
+     ],
+     [
+      1,
+      8,
+      5,
+      3,
+      2,
+      4,
+      9,
+      7,
+      6
+     ],
+     [
+      3,
+      4,
+      6,
+      1,
+      9,
+      7,
+      5,
+      2,
+      8
+     ],
+     [
+      2,
+      7,
+      9,
+      5,
+      6,
+      8,
+      4,
+      1,
+      3
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "BATS",
+     "160 chilled ones were rescued in Krakow, Poland"
+    ],
+    [
+     "ROBOT",
+     "A French one that is shaped like a person is called Calvin"
+    ],
+    [
+     "METEOR",
+     "The Geminid shower of these is at its peak"
+    ],
+    [
+     "CRICKET",
+     "The sport Sri Lanka and India played at Visakhapatnam"
+    ],
+    [
+     "DANCE",
+     "Aizawl in Mizoram had a festival of music and this"
+    ]
+   ],
+   "o": [
+    [
+     "HUMANOID",
+     "Shaped like a human; a French robot of this kind is called Calvin"
+    ],
+    [
+     "GEMINID",
+     "The name of the meteor shower that is at its peak"
+    ],
+    [
+     "NORWAY",
+     "Roald Amundsen's team raised this country's flag at the South Pole in 1911"
+    ],
+    [
+     "ENERGY",
+     "India has a National Conservation Day for this on 14 December"
+    ],
+    [
+     "FORECAST",
+     "A statement of what the weather is expected to do; weather satellites help people make one"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-14",
+  "t": "Be an energy detective",
+  "why": "Monday 14 December is National Energy Conservation Day in India. Energy is part of your day too, and finding out where it is used, and where it is wasted, is real reporting.",
+  "tips": [
+   "For one day, list everything at your home or school that uses electricity. Count the things and see which one surprises you most.",
+   "With a grown-up's permission, walk through your home or school and count the lights and fans left on in empty rooms. Only look and count, and never touch plugs, sockets or wires.",
+   "Ask a grown-up to name one way your family or class already saves energy. Check it with a second person, and leave names and addresses out of your report."
+  ],
+  "sample": []
+ },
+ "bigStory": {
+  "week": "2026-12-14",
+  "story": "in-sl-chase-341",
+  "cat": "sports",
+  "t": "Can India fight back in the one-day series?",
+  "sub": "Sri Lanka chased 341 to win the first match in Visakhapatnam and lead the three-match series 1-0",
+  "x": {
+   "why": "India and Sri Lanka are playing three one-day cricket matches. Sri Lanka won the first one on Sunday. India made a big score, but Sri Lanka passed it. Two matches are left."
+  },
+  "o": {
+   "why": "India and Sri Lanka are playing a series of three one-day internationals, or ODIs. An ODI is a one-day cricket match in which each side bats for up to 50 overs. On Sunday 13 December, Sri Lanka chased 341 at Visakhapatnam to win the first match by six wickets. They lead the series 1-0, with matches to come in Bengaluru and Ahmedabad."
+  },
+  "facts": [
+   [
+    "341",
+    "runs Sri Lanka needed to win"
+   ],
+   [
+    "4",
+    "hundreds scored in the match"
+   ],
+   [
+    "243",
+    "runs Mendis and Rathnayake added together"
+   ],
+   [
+    "1-0",
+    "Sri Lanka's lead in the three-match series"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-14",
+    "h": "The big chase",
+    "o": "India and Sri Lanka played the first one-day international, or ODI, at Visakhapatnam on Sunday 13 December. In an ODI each side bats for up to 50 overs, and an over is six balls. India batted first and were all out for 340 in 49.5 overs, which means 49 overs and five balls. Virat Kohli made 136 and Rohit Sharma made 116. A score of 100 runs or more by one batter is called a century, or a hundred. Sri Lanka's Asitha Fernando took four wickets. Sri Lanka then had to chase, which means batting second and trying to pass the other side's score. They needed 341. Kusal Mendis made 123 and Pavan Rathnayake made 119, and the two added 243 runs together for the third wicket. The runs two batters make while batting together are called a partnership. Sri Lanka reached 345 for 4 in 42.1 overs. They had lost only four of their ten wickets, so they won by six wickets. Sri Lanka lead the three-match series 1-0. The second ODI is on Wednesday 16 December in Bengaluru, and the third is on Saturday 19 December in Ahmedabad.",
+    "x": "India played Sri Lanka at cricket on Sunday. The match was in Visakhapatnam. India batted first and made 340 runs. Virat Kohli made 136. Rohit Sharma made 116. Then Sri Lanka had to chase. That means they needed more runs than India. Kusal Mendis made 123. Pavan Rathnayake made 119. Sri Lanka reached 345 and won. They lead the series 1-0. The next match is on Wednesday in Bengaluru."
+   },
+   {
+    "d": "2026-12-15",
+    "h": "How does a run chase work?",
+    "o": "In a one-day international, or ODI, each side bats once for up to 50 overs. The side that bats second must score more runs than the first side to win. The number it needs is called the target, and trying to reach it is called a run chase. On Sunday India were all out for 340, so Sri Lanka needed 341. The run rate is the average number of runs a side scores in each over. The required run rate is the number of runs still needed, divided by the number of overs left. A chase can fail in two ways: the side can be all out, which means it has lost 10 wickets, or its overs can run out. If both sides have batted and the scores are equal, the result is a tie. When the side batting last wins, the result is given as the number of wickets it still had left. Sri Lanka had lost only four of their ten wickets, so they won by six wickets. When the side that batted first wins, the result is given in runs. Sri Lanka lead the series 1-0, and the second ODI is on Wednesday 16 December in Bengaluru.",
+    "x": "In cricket, the side batting second must score more runs to win. The number of runs it needs is called the target. Trying to reach it is called a chase. On Sunday India made 340. So Sri Lanka needed 341. A chase can fail in two ways. The side can lose all its wickets. Or its overs can run out. If the scores are equal, it is a tie. The next match is on Wednesday in Bengaluru."
+   },
+   {
+    "d": "2026-12-16",
+    "h": "Match day in Bengaluru",
+    "o": "Today, Wednesday 16 December, India and Sri Lanka meet in the second one-day international, or ODI, at the M. Chinnaswamy Stadium in Bengaluru. The match is due to start at 2:00 pm. Sri Lanka lead the three-match series 1-0 after chasing 341 at Visakhapatnam on Sunday. A series is a set of matches between the same two sides, and the side that wins more matches wins the series. So today matters a great deal. If Sri Lanka win, they will lead 2-0 and take the series with a match to spare. If India win, the series will be level at 1-1 and the third match will decide it. Shubman Gill captains India and Kusal Mendis captains Sri Lanka. Mendis is also their wicketkeeper. Both sides named squads of 15 players before the series. Reports describe the Bengaluru pitch as friendly to batters, with a fast outfield and short boundaries. That means the ball runs quickly across the grass and the edge of the field is not far away, so both sides may score heavily again. The third and last ODI is on Saturday 19 December in Ahmedabad.",
+    "x": "Today is match day. India play Sri Lanka in Bengaluru. The match is due to start at 2 pm. Sri Lanka won the first match. So they lead 1-0. There are three matches in all. If Sri Lanka win today, they win the series. If India win, it will be 1-1. Then the last match on Saturday will decide it. Shubman Gill is India's captain. Kusal Mendis is Sri Lanka's captain."
+   },
+   {
+    "d": "2026-12-17",
+    "h": "What happened in the second match?",
+    "lock": "Thursday: what happened in the second match, and where that leaves the series."
+   },
+   {
+    "d": "2026-12-18",
+    "h": "The series so far, and Saturday's match",
+    "lock": "Friday: the series so far, and a look ahead to the third match on Saturday 19 December in Ahmedabad."
+   }
+  ],
+  "words": [
+   "odi-cricket",
+   "cricket-target",
+   "run-chase",
+   "cricket-century",
+   "batting-partnership"
+  ],
+  "poll": {
+   "q": "What matters most when a team chases a big score?",
+   "a": [
+    [
+     "Staying calm",
+     "A calm mind can make it easier to choose the next shot."
+    ],
+    [
+     "Batting together",
+     "Two batters who stay in together can add many runs."
+    ],
+    [
+     "A fast start",
+     "Early runs can make the target feel smaller."
+    ],
+    [
+     "Not giving up",
+     "A big target can look far away at first."
+    ]
+   ]
+  },
+  "talk": "Think of a job that looked too big at first, like a long project or a tough match. How did you, or how could you, break it into smaller steps?"
+ }
+}

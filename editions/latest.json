@@ -97,14 +97,14 @@
    },
    "think": "How would your day change if nobody could forecast the weather?",
    "quiz": {
-    "q": "About how high above the Earth is the satellite's planned orbit?",
+    "q": "Where is the rocket planned to lift off from?",
     "a": [
-     "About 8 km",
-     "About 80 km",
-     "About 800 km",
-     "About 80,000 km"
+     "Sriharikota, India",
+     "Kourou, French Guiana",
+     "Cheongju, South Korea",
+     "Al Rayyan, Qatar"
     ],
-    "c": 2
+    "c": 1
    },
    "src": [
     [
@@ -303,7 +303,7 @@
     "b": [
      "[[kp-twins|Rui Bao and Hui Bao]] are twin panda sisters. They were born in South Korea in July 2023.",
      "On Tuesday they said goodbye at their park in Yongin, South Korea. Then they set off for China.",
-     "Their keeper, [[kp-song|Song Young-kwan]], was due to travel with them. Pandas born in other countries must go to China before they turn four."
+     "Their keeper, [[kp-song|Song Young-kwan]], was due to travel with them. Their park says pandas born outside China should go there before they turn four."
     ]
    },
    "o": {
@@ -311,12 +311,12 @@
     "b": [
      "Twin giant panda sisters [[kp-twins|Rui Bao and Hui Bao]] set off for China on Tuesday 15 December. They were born in South Korea in July 2023 and lived at [[kp-everland|Everland]], a theme park in Yongin, South Korea.",
      "A farewell was held that day near the park's Rose Garden, and large numbers of visitors came. The four zookeepers who cared for the twins were there, and keeper [[kp-song|Song Young-kwan]] thanked visitors. The pandas rode in a special shock-absorbing vehicle, made to soften bumps on the road.",
-     "Why leave? Giant pandas born in other countries must go to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins were not due to travel alone. Keeper Song Young-kwan was due to go with them to China."
+     "Why leave? Everland says giant pandas born outside China should go to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins were not due to travel alone. Keeper Song Young-kwan was due to go with them to China."
     ]
    },
    "think": "The keepers cared for the twins every day. How do you say goodbye to someone you will miss?",
    "quiz": {
-    "q": "By what age must giant pandas born in other countries go to China?",
+    "q": "By what age does the park say pandas born outside China should go to China?",
     "a": [
      "Before the age of two",
      "Before the age of four",
@@ -532,7 +532,7 @@
     "t": "Paris Saint-Germain win the Intercontinental Cup final 2-0",
     "b": [
      "Paris Saint-Germain have won a football final. They beat Mamelodi Sundowns 2-0 in [[ps-rayyan|Al Rayyan, Qatar]].",
-     "The match was the final of the [[ps-cup|Intercontinental Cup]]. Champion clubs from different parts of the world play for it.",
+     "The match was the final of the [[ps-cup|Intercontinental Cup]]. Champion clubs from different parts of the world play for it. Paris Saint-Germain went straight to the final as champions of Europe.",
      "Sundowns are a club from Africa. Paris Saint-Germain also won this cup last year."
     ]
    },
@@ -1055,7 +1055,7 @@
    ]
   },
   "g-korea-panda-twins-home": {
-   "ctx": "The IUCN lists the giant panda as \"vulnerable\". An estimated 1,900 pandas remain in the wild. Giant pandas born overseas must go to China before the age of four.",
+   "ctx": "The IUCN lists the giant panda as \"vulnerable\". An estimated 1,900 pandas remain in the wild. Everland says giant pandas born outside China should be returned before the age of four.",
    "ask": "Is it kinder for a young panda to stay with the keepers it knows, or right for it to move to China as the rule requires? What should matter most in that choice?",
    "jobs": [
     "Zookeeper",
@@ -1155,7 +1155,7 @@
   "g-korea-panda-twins-home": {
    "type": "number",
    "v": "4",
-   "l": "Pandas born in other countries must go to China before this age"
+   "l": "The park says pandas born outside China should go there before this age"
   },
   "g-wildfire-emissions-low": {
    "type": "number",

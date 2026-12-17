@@ -7,166 +7,6 @@
  ],
  "stories": [
   {
-   "id": "g-tiktok-eu-fine",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "📱",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Europe gives TikTok a big fine over the way its app works",
-    "b": [
-     "TikTok is an app for watching videos. On Thursday, the [[tk-ec|European Commission]] gave it a big fine.",
-     "It said the app's design keeps people scrolling. When one video ends, the next starts by itself. That is called [[tk-autoplay|autoplay]]. It said this can be a risk for young people.",
-     "TikTok must change its design. TikTok says it strongly disagrees. It will ask a court to look again."
-    ]
-   },
-   "o": {
-    "t": "Europe fines TikTok 1.91 billion euros over its app design",
-    "b": [
-     "On Thursday 17 December, the [[tk-ec|European Commission]], a body of the European Union (EU), fined the video app TikTok 1.91 billion euros. It said TikTok broke an EU law called the [[tk-dsa|Digital Services Act]].",
-     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company did not properly look at the risks to users' physical and mental well-being. Addictive means very hard to stop. It named two features. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
-     "TikTok must change its design and set limits and safeguards that work. TikTok sees it differently. It said it strongly disagrees with the decision and will [[tk-appeal|appeal]], which means asking the EU courts to look at it again."
-    ]
-   },
-   "think": "What makes it hard for you to stop a game, a show or an app, and what helps you stop?",
-   "quiz": {
-    "q": "Which two features of TikTok did the European Commission name?",
-    "a": [
-     "Likes and comments",
-     "Filters and stickers",
-     "Infinite scroll and autoplay",
-     "Private messages and live videos"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "European Commission, 17 Dec",
-     "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-    ],
-    [
-     "Associated Press via ABC News, 17 Dec",
-     "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
-    ],
-    [
-     "Bloomberg via Insurance Journal, 17 Dec",
-     "https://www.insurancejournal.com/news/international/2026/12/17/896251.htm"
-    ],
-    [
-     "The Next Web, 17 Dec",
-     "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
-    ]
-   ]
-  },
-  {
-   "id": "in-ganga-floodplain-court",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌊",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Court says no building on the Ganga's floodplains",
-    "b": [
-     "India's [[gf-court|Supreme Court]] gave an order on Wednesday. Nobody may build on the [[gf-floodplain|floodplains]] of the Ganga river.",
-     "Floodplains are the plains beside a river that its floods cover. Buildings put up there without permission must be removed. Satellites will watch the land.",
-     "Eleven states must now map and mark these plains. The court will look at the case again in February."
-    ]
-   },
-   "o": {
-    "t": "Supreme Court bars construction on the Ganga's floodplains",
-    "b": [
-     "India's [[gf-court|Supreme Court]] has ordered that nothing may be built on the [[gf-floodplain|floodplains]] of the Ganga river. Floodplains are the plains beside the river that its floods cover. Justices JB Pardiwala and KV Viswanathan gave the order on Wednesday 16 December. Construction put up without valid permission must be removed as soon as possible.",
-     "The order tells governments what to do. Eleven states, including Uttar Pradesh, Bihar and West Bengal, must start immediately. They must map the floodplains of the Ganga and the rivers that join it, and mark them on the ground. The court also ordered [[gf-watch|satellite surveillance]]: satellites will keep watch for new building.",
-     "A court checks that its orders are followed. Each state must send a report on its work. A government ministry, the Ministry of Jal Shakti, will put the reports together for the court. The court hears the case again on 24 February 2027."
-    ]
-   },
-   "think": "The court asked every state to report back on its work. Why might checking afterwards matter when someone is given an important job?",
-   "quiz": {
-    "q": "When will the Supreme Court hear the Ganga floodplains case again?",
-    "a": [
-     "16 December 2026",
-     "1 January 2027",
-     "24 February 2027",
-     "It will not hear it again"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Bar and Bench, 17 Dec",
-     "https://www.barandbench.com/news/supreme-court-bans-all-construction-across-ganga-floodplains-orders-immediate-removal-of-illegal-structures"
-    ],
-    [
-     "News On AIR, 17 Dec",
-     "https://newsonair.gov.in/supreme-court-bans-construction-work-in-entire-100-year-floodplain-zone-of-river-ganga/"
-    ],
-    [
-     "Business Today, 17 Dec",
-     "https://www.businesstoday.in/india/story/supreme-court-bans-construction-across-ganga-floodplains-tells-states-to-remove-illegal-structures-574117-2026-12-17"
-    ],
-    [
-     "Courtbook, 17 Dec",
-     "https://courtbook.in/posts/supreme-court-bars-all-construction-in-ganga-floodplain-zones-orders-satellite-monitoring-and-state-wide-demarcation"
-    ]
-   ],
-   "where": {
-    "n": "Ganga river, India",
-    "lat": 25.3,
-    "lon": 83.0
-   }
-  },
-  {
-   "id": "g-osiris-apex-ocean-glint",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌍",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "A spacecraft saw Earth's oceans sparkle from far away",
-    "b": [
-     "A NASA spacecraft called [[oa-osiris|OSIRIS-APEX]] looked back at Earth in 2025. It began looking from about 16 million km away.",
-     "It saw a [[oa-glint|glint]]. That is sunlight bouncing off our oceans, like a sparkle.",
-     "Now scientists have a clue to look for. A sparkle on a planet near another star could mean oceans there too. The study came out this week."
-    ]
-   },
-   "o": {
-    "t": "NASA spacecraft spots the glint of Earth's oceans from deep space",
-    "b": [
-     "NASA's [[oa-osiris|OSIRIS-APEX]] spacecraft is on its way to an asteroid called [[oa-apophis|Apophis]]. In 2025 it flew towards Earth for a gravity assist, often called a slingshot. As it came, scientists used it to study our planet as if it were a faraway world. It began collecting data about 16 million km from Earth.",
-     "The spacecraft picked up a [[oa-glint|glint]]: sunlight reflected off Earth's oceans. One instrument collected the signal and the spacecraft's cameras confirmed it. The results were published this week in the journal Nature.",
-     "An [[oa-exoplanet|exoplanet]] is a planet around another star. A glint like this, seen on an exoplanet, would be a sign of liquid water oceans, and of a world that may be habitable, meaning fit for life. NASA has a concept for a space telescope, the [[oa-hwo|Habitable Worlds Observatory]], to study rocky, Earth-like exoplanets. Earth's glint gives scientists an example of what to look for."
-    ]
-   },
-   "think": "If you saw Earth from far away for the very first time, what would you want to find out first?",
-   "quiz": {
-    "q": "What is the glint that the spacecraft picked up?",
-    "a": [
-     "Sunlight reflected off Earth's oceans",
-     "Lights from big cities at night",
-     "Lightning inside storm clouds",
-     "Light from the asteroid Apophis"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "University of Arizona via Astrobiology.com, 17 Dec",
-     "https://astrobiology.com/2026/12/17/habitable-world-search-by-osiris-apex-repurposed-osiris-rex/"
-    ],
-    [
-     "Universe Today, 17 Dec",
-     "https://universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search"
-    ],
-    [
-     "NASA, 25 Nov 2025 (background)",
-     "https://science.nasa.gov/blogs/osiris-apex/2025/11/25/nasas-osiris-apex-spacecraft-slingshots-past-earth"
-    ]
-   ]
-  },
-  {
    "id": "in-squash-world-teams",
    "scope": "IN",
    "cat": "sports",
@@ -178,7 +18,7 @@
     "b": [
      "India's men's squash team has reached a [[sq-semi|semi-final]] at the [[sq-champs|world team championships]]. It is the first time ever.",
      "On Thursday, India beat Switzerland 2-0 in [[sq-cheongju|Cheongju, South Korea]]. Ramit Tandon and Abhay Singh won their matches.",
-     "A semi-final is the round before the final. In the semi-final, India face France."
+     "A semi-final is the round before the final. India's opponents in the semi-final are France."
     ]
    },
    "o": {
@@ -186,7 +26,7 @@
     "b": [
      "India's men have reached the [[sq-semi|semi-final]] of the [[sq-champs|World Squash Team Championships]] for the first time. A semi-final is the round before the final. On Thursday 17 December they beat Switzerland 2-0 in the quarter-final in [[sq-cheongju|Cheongju, South Korea]].",
      "A contest between two teams here is called a tie, and it is made up of separate matches. Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8. Abhay Singh beat Dimitri Steinmann 12-10, 12-10, 11-4. With the tie already won, the third match was not played.",
-     "A day earlier, India's men beat Germany 2-0 in the round of 16. India's women lost 0-2 to Hong Kong in their round of 16 and moved on to matches that decide places 9 to 16. In 2024, India's men finished fifth. In the semi-final, India face France."
+     "A day earlier, India's men beat Germany 2-0 in the round of 16. India's women lost 0-2 to Hong Kong in their round of 16 and moved on to matches that decide places 9 to 16. In 2024, India's men finished fifth. India's opponents in the semi-final are France."
     ]
    },
    "think": "India's men had never reached this stage before. How do you think it feels to do something your team has never done?",
@@ -233,6 +73,64 @@
    }
   },
   {
+   "id": "g-metop-sgb1-launch",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🛰️",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "A new weather satellite is made to watch winds and sea ice",
+    "b": [
+     "Europe has built a new weather [[ms-satellite|satellite]]. When we wrote this, its lift-off was planned for 6:06 am in India today.",
+     "A rocket is planned to carry it up from [[ms-kourou|Kourou, French Guiana]]. A satellite is a machine that circles the Earth. This one is made to watch winds, clouds and sea ice.",
+     "That helps people forecast the weather. Launches are sometimes delayed, so the time may change."
+    ]
+   },
+   "o": {
+    "t": "Europe's Metop-SGB1 weather satellite and its planned launch",
+    "b": [
+     "When this edition was written, a European weather [[ms-satellite|satellite]] called Metop-SGB1 was due to lift off at 6:06 am India time on Friday 18 December. It is planned to ride an [[ms-ariane|Ariane 6]] rocket from Europe's Spaceport in [[ms-kourou|Kourou, French Guiana]]. Launches are sometimes delayed, so the time or the day could change.",
+     "If all goes well, the satellite will fly in a [[ms-polar|polar orbit]] about 800 km up. An orbit is a path around the Earth, and a polar one goes from pole to pole. The satellite weighs about four tonnes and carries five instruments.",
+     "They are designed to measure winds, clouds, temperature, soil moisture and sea ice. The aim is to make weather forecasts sharper. Metop-SGB1 is the second satellite of a new generation. Its partner satellite, Metop-SGA1, launched in August 2025. The two carry different instruments. [[ms-eumetsat|EUMETSAT]], Europe's weather satellite organisation, is due to operate it."
+    ]
+   },
+   "think": "How would your day change if nobody could forecast the weather?",
+   "quiz": {
+    "q": "About how high above the Earth is the satellite's planned orbit?",
+    "a": [
+     "About 8 km",
+     "About 80 km",
+     "About 800 km",
+     "About 80,000 km"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "CNES, 15 Dec",
+     "https://cnes.fr/sites/default/files/2026-12/CP040-2026_-_Pre_VA272.pdf"
+    ],
+    [
+     "Airbus, 15 Dec",
+     "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
+    ],
+    [
+     "Cité de l'espace, 15 Dec",
+     "https://www.cite-espace.com/actualites-spatiales/ariane-6-sapprete-a-lancer-le-satellite-meteo-metop-sgb1/"
+    ],
+    [
+     "European Space Agency, 13 Aug 2025 (background)",
+     "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp-SG_and_Sentinel-5_launched"
+    ]
+   ],
+   "where": {
+    "n": "Kourou, French Guiana",
+    "lat": 5.2,
+    "lon": -52.8
+   }
+  },
+  {
    "id": "g-wildfire-emissions-low",
    "scope": "global",
    "cat": "planet",
@@ -243,21 +141,21 @@
     "t": "Wildfires sent less carbon into the air this year",
     "b": [
      "When wildfires burn, they send [[wf-carbon|carbon]] into the air. A [[wf-cams|European service]] counts it every year.",
-     "So far this year, the count is the lowest since records began in 2003. The main reason is fewer yearly grass fires in Africa.",
-     "Some places still had big fires, such as Indonesia, Spain and Canada. The count runs to 12 December, so the last number is still to come."
+     "So far this year, the count is the lowest since records began in 2003. One important reason is fewer yearly grass fires in Africa.",
+     "Some places still had big fires, such as Indonesia, Spain and Canada. The count runs to 12 December, so it does not cover the whole year yet."
     ]
    },
    "o": {
     "t": "Carbon from wildfires is the lowest in 24 years of records",
     "b": [
      "Wildfires around the world have released less [[wf-carbon|carbon]] this year than in any year since records began in 2003. That is the finding this week of Europe's [[wf-cams|Copernicus Atmosphere Monitoring Service]].",
-     "Up to 12 December, fires had released about 1,320 [[wf-megatonne|megatonnes]] of carbon. A megatonne is a million tonnes. It is the lowest total in the service's 24 years of records. The main reason was Africa, where fewer of the seasonal [[wf-savanna|savanna]] and grassland fires burned in the dry season.",
-     "A low world total does not mean every place had a quiet year. Asia had the biggest rises, linked to drought, a long spell with too little rain. Indonesia's fire emissions, meaning what its fires released, were the third highest in the records. Spain had its second highest year, and Canada had major fires. The final figure for 2026 is still to come."
+     "Up to 12 December, fires had released about 1,320 [[wf-megatonne|megatonnes]] of carbon. A megatonne is a million tonnes. It is the lowest total in the service's 24 years of records. One important reason was Africa, where fewer of the seasonal [[wf-savanna|savanna]] and grassland fires burned in the dry season.",
+     "A low world total does not mean every place had a quiet year. Asia had the biggest rises, linked to drought, a long spell with too little rain. Indonesia's fire emissions, meaning what its fires released, were the third highest in the records. Spain had its second highest year, and Canada had major fires. The count runs only to 12 December, so it does not yet cover the whole year."
     ]
    },
    "think": "A world total can be good news while some places have a hard year. Can you think of another example like that?",
    "quiz": {
-    "q": "What was the main reason the world total was so low?",
+    "q": "What was one important reason the world total was so low?",
     "a": [
      "Heavy rain in Canada all year",
      "Fewer seasonal fires in Africa",
@@ -282,49 +180,177 @@
    ]
   },
   {
-   "id": "g-interest-rates-explained",
+   "id": "g-tiktok-eu-fine",
    "scope": "global",
-   "cat": "business",
-   "emoji": "🏦",
+   "cat": "tech",
+   "emoji": "📱",
    "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "What is interest? Two big banks made different choices",
+    "t": "Europe gives TikTok a big fine over the way its app works",
     "b": [
-     "When you borrow money, you pay back a little extra. That extra is called [[ir-rate|interest]].",
-     "Special banks called [[ir-central|central banks]] set a main rate of interest. On Thursday, two of them made different choices.",
-     "The Bank of England kept its rate the same. The vote was close, 5 to 4. The European Central Bank made its rate a little higher."
+     "TikTok is an app for watching videos. On Thursday, the [[tk-ec|European Commission]] said it must pay a big fine.",
+     "It said the app's design keeps people scrolling. When one video ends, the next starts by itself. That is called [[tk-autoplay|autoplay]]. It said this can be a risk for young people.",
+     "TikTok must change its design. TikTok says it strongly disagrees. It will ask a court to look again."
     ]
    },
    "o": {
-    "t": "Interest rates explained: two central banks, two decisions",
+    "t": "Europe fines TikTok 1.91 billion euros over its app design",
     "b": [
-     "An [[ir-rate|interest rate]] is the price of borrowing money. If you borrow, you pay back the amount plus a little extra, called interest. A [[ir-central|central bank]], such as the Bank of England, sets a main interest rate.",
-     "On Thursday 17 December, two central banks decided differently. The [[ir-boe|Bank of England]] kept its main rate unchanged. The vote was close, 5 to 4, and the result surprised people who trade in money markets. The [[ir-ecb|European Central Bank (ECB)]] raised its main rate by a quarter of a percentage point.",
-     "Why change a rate at all? Both banks are watching prices, which have been pushed up by an energy shock, a sudden jump in the cost of energy. Raising a rate makes borrowing cost more, and central banks use this to slow rising prices. The Bank of England could still raise its rate in February."
+     "On Thursday 17 December, the [[tk-ec|European Commission]], a body of the European Union (EU), fined the video app TikTok 1.91 billion euros. It said TikTok broke an EU law called the [[tk-dsa|Digital Services Act]].",
+     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company did not properly look at the risks to users' physical and mental well-being. Addictive means very hard to stop. It named several features. Here are two. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
+     "TikTok must change its design and set limits and safeguards that work. TikTok sees it differently. It said it strongly disagrees with the decision and will [[tk-appeal|appeal]], which means asking the EU courts to look at it again."
     ]
    },
-   "think": "Nine people vote and the result is 5 to 4. Is a close vote a good way to make a big decision? Why?",
+   "think": "What makes it hard for you to stop a game, a show or an app, and what helps you stop?",
    "quiz": {
-    "q": "How did the Bank of England's vote on its interest rate end?",
+    "q": "Which of these pairs of features did the European Commission name?",
     "a": [
-     "9 to 0",
-     "7 to 2",
-     "5 to 4",
-     "6 to 3"
+     "Likes and comments",
+     "Filters and stickers",
+     "Infinite scroll and autoplay",
+     "Private messages and live videos"
     ],
     "c": 2
    },
    "src": [
     [
-     "Reuters via CP24, 17 Dec",
-     "https://www.cp24.com/news/money/2026/12/17/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
+     "European Commission, 17 Dec",
+     "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
     ],
     [
-     "Axios, 17 Dec",
-     "https://www.axios.com/2026/12/17/fed-ecb-boe-rates-lagarde-bailey"
+     "Associated Press via ABC News, 17 Dec",
+     "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
+    ],
+    [
+     "Bloomberg via Insurance Journal, 17 Dec",
+     "https://www.insurancejournal.com/news/international/2026/12/17/896251.htm"
+    ],
+    [
+     "The Next Web, 17 Dec",
+     "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
     ]
    ]
+  },
+  {
+   "id": "in-ganga-floodplain-court",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌊",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Court says no building on the Ganga's floodplains",
+    "b": [
+     "India's [[gf-court|Supreme Court]] gave an order on Wednesday. Nobody may build on the [[gf-floodplain|floodplains]] of the Ganga river.",
+     "Floodplains are the plains beside a river that its floods cover. Buildings put up there without permission must be removed. Satellites will watch the land for new building.",
+     "Eleven states must now map and mark these plains. The court will look at the case again in February."
+    ]
+   },
+   "o": {
+    "t": "Supreme Court bars construction on the Ganga's floodplains",
+    "b": [
+     "India's [[gf-court|Supreme Court]] has ordered that nothing may be built on the [[gf-floodplain|floodplains]] of the Ganga river. Floodplains are the plains beside the river that its floods cover. Two judges gave the order on Wednesday 16 December, in a case about a government order on protecting and managing the Ganga. Construction put up without valid permission must be removed as soon as possible.",
+     "The order tells governments what to do. Eleven states, including Uttar Pradesh, Bihar and West Bengal, must start work as a priority. They must map the floodplains of the Ganga and the rivers that join it, and mark them on the ground. The court also ordered [[gf-watch|satellite surveillance]]: satellites will keep watch for new building.",
+     "A court checks that its orders are followed. Each state must send a report on its work. A government ministry, the Ministry of Jal Shakti, will put the reports together for the court. The court hears the case again on 24 February 2027."
+    ]
+   },
+   "think": "Why might a court want the land that a river floods to be kept clear of buildings? And what would be fair to people who already live or work there?",
+   "quiz": {
+    "q": "When will the Supreme Court hear the Ganga floodplains case again?",
+    "a": [
+     "16 December 2026",
+     "1 January 2027",
+     "24 February 2027",
+     "It will not hear it again"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Bar and Bench, 17 Dec",
+     "https://www.barandbench.com/news/supreme-court-bans-all-construction-across-ganga-floodplains-orders-immediate-removal-of-illegal-structures"
+    ],
+    [
+     "News On AIR, 17 Dec",
+     "https://newsonair.gov.in/supreme-court-bans-construction-work-in-entire-100-year-floodplain-zone-of-river-ganga/"
+    ],
+    [
+     "Business Today, 17 Dec",
+     "https://www.businesstoday.in/india/story/supreme-court-bans-construction-across-ganga-floodplains-tells-states-to-remove-illegal-structures-574117-2026-12-17"
+    ],
+    [
+     "Courtbook, 17 Dec",
+     "https://courtbook.in/posts/supreme-court-bars-all-construction-in-ganga-floodplain-zones-orders-satellite-monitoring-and-state-wide-demarcation"
+    ]
+   ],
+   "where": {
+    "n": "Ganga river, India",
+    "lat": 25.3,
+    "lon": 83.0
+   }
+  },
+  {
+   "id": "g-korea-panda-twins-home",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🐼",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "Twin pandas born in South Korea set off for China",
+    "b": [
+     "[[kp-twins|Rui Bao and Hui Bao]] are twin panda sisters. They were born in South Korea in July 2023.",
+     "On Tuesday they said goodbye at their park in Yongin, South Korea. Then they set off for China.",
+     "Their keeper, [[kp-song|Song Young-kwan]], set off with them. Pandas born in other countries must go to China before they turn four."
+    ]
+   },
+   "o": {
+    "t": "South Korea waves goodbye as twin pandas set off for China",
+    "b": [
+     "Twin giant panda sisters [[kp-twins|Rui Bao and Hui Bao]] set off for China on Tuesday 15 December. They were born in South Korea in July 2023 and lived at [[kp-everland|Everland]], a theme park in Yongin, South Korea.",
+     "A farewell was held that day near the park's Rose Garden, and large numbers of visitors came. The four zookeepers who cared for the twins were there, and keeper [[kp-song|Song Young-kwan]] thanked visitors. The pandas rode in a special shock-absorbing vehicle, made to soften bumps on the road.",
+     "Why leave? Giant pandas born in other countries must go to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins did not set off alone. Keeper Song Young-kwan set off with them for China."
+    ]
+   },
+   "think": "The keepers cared for the twins every day. How do you say goodbye to someone you will miss?",
+   "quiz": {
+    "q": "By what age must giant pandas born in other countries go to China?",
+    "a": [
+     "Before the age of two",
+     "Before the age of four",
+     "Before the age of six",
+     "Before the age of ten"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Xinhua via UNB, 15 Dec",
+     "https://unb.com.bd/category/Lifestyle/south-korea-bids-emotional-farewell-to-twin-pandas-returning-to-china/202846"
+    ],
+    [
+     "China News Service (ECNS), 15 Dec",
+     "https://www.ecns.cn/cns-wire/2026-12-15/detail-ihfnzsym3211160.shtml"
+    ],
+    [
+     "Global Times, 15 Dec",
+     "https://www.globaltimes.cn/page/202612/1376278.shtml"
+    ],
+    [
+     "Xinhua via The Star, 16 Dec",
+     "https://www.thestar.com.my/news/world/2026/12/16/twin-pandas-relocate-to-china-from-rok"
+    ],
+    [
+     "RFI with AFP via ModernGhana, 2 Dec (background)",
+     "https://www.modernghana.com/news/1550066/beauval-zoo-plans-year-of-the-panda-as-two-new.amp"
+    ]
+   ],
+   "where": {
+    "n": "Yongin, South Korea",
+    "lat": 37.3,
+    "lon": 127.2
+   }
   },
   {
    "id": "in-khelo-india-youth-games",
@@ -344,9 +370,9 @@
    "o": {
     "t": "Khelo India Youth Games: Maharashtra first after seven days",
     "b": [
-     "The eighth [[ky-games|Khelo India Youth Games]] are being held in [[ky-telangana|Telangana, India]], from 11 to 22 December. More than 5,000 young athletes are taking part, and there are 27 medal sports. Softball is a competitive sport at the Games for the first time.",
+     "The eighth [[ky-games|Khelo India Youth Games]] are being held in [[ky-telangana|Telangana, India]], from 11 to 22 December. More than 5,000 young athletes are taking part, and there are 27 medal sports.",
      "A [[ky-table|medal table]] lists the gold, silver and bronze medals each state's athletes have won. After seven days of competition (Thursday 17 December), Maharashtra were first with 43 gold, 15 silver and 28 bronze medals. Haryana were second with 28 gold, 10 silver and 11 bronze. Karnataka were third, and the hosts, Telangana, were eighth.",
-     "Telangana's women's basketball team won gold, beating Tamil Nadu 85-52 in the final. Events are held at different venues: swimming is at Gachibowli and table tennis is in Nizamabad. The Games end on 22 December, so there are more medals still to be won."
+     "Telangana's women's basketball team won gold, beating Tamil Nadu 85-52 in the final. Events are held at different venues: swimming, for example, is at Gachibowli. The Games end on 22 December, so there are more medals still to be won."
     ]
    },
    "think": "Athletes at these Games play for their state. What is different about playing for a team or a place, compared with playing just for yourself?",
@@ -401,62 +427,98 @@
    }
   },
   {
-   "id": "g-metop-sgb1-launch",
+   "id": "g-osiris-apex-ocean-glint",
    "scope": "global",
    "cat": "space",
-   "emoji": "🛰️",
-   "date": "2026-12-18",
+   "emoji": "🌍",
+   "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "A new weather satellite is due to launch this morning",
+    "t": "A spacecraft saw Earth's oceans sparkle from far away",
     "b": [
-     "A new weather [[ms-satellite|satellite]] is due to lift off today. The planned time is 6:06 am in India.",
-     "A rocket is planned to carry it up from [[ms-kourou|Kourou, French Guiana]]. A satellite is a machine that circles the Earth. This one is made to watch winds, clouds and sea ice.",
-     "That helps people forecast the weather. Launches are sometimes delayed, so the time may change."
+     "A NASA spacecraft called [[oa-osiris|OSIRIS-APEX]] looked at Earth in 2025 as it flew towards it. It began looking from about 16 million km away.",
+     "It saw a [[oa-glint|glint]]. That is sunlight bouncing off our oceans, like a sparkle.",
+     "Now scientists have a clue to look for. A sparkle on a planet near another star could mean oceans there too. The study came out this week."
     ]
    },
    "o": {
-    "t": "Europe's Metop-SGB1 weather satellite is due to lift off today",
+    "t": "NASA spacecraft spots the glint of Earth's oceans from deep space",
     "b": [
-     "A European weather [[ms-satellite|satellite]] called Metop-SGB1 is due to lift off at 6:06 am India time on Friday 18 December. It is planned to ride an [[ms-ariane|Ariane 6]] rocket from Europe's Spaceport in [[ms-kourou|Kourou, French Guiana]]. Launches are sometimes delayed, so the time could change.",
-     "If all goes well, the satellite will fly in a [[ms-polar|polar orbit]] about 800 km up. An orbit is a path around the Earth, and a polar one goes from pole to pole. The satellite weighs about four tonnes and carries five instruments.",
-     "They are designed to measure winds, clouds, temperature, soil moisture and sea ice. The aim is to make weather forecasts sharper and to help people see extreme weather coming sooner. Metop-SGB1 is the second satellite of a new generation. Its twin, Metop-SGA1, launched in August 2025. [[ms-eumetsat|EUMETSAT]], Europe's weather satellite organisation, is due to operate it."
+     "NASA's [[oa-osiris|OSIRIS-APEX]] spacecraft is on its way to an asteroid called [[oa-apophis|Apophis]]. In 2025 it flew towards Earth for a gravity assist, often called a slingshot. As it came, scientists used it to study our planet as if it were a faraway world. It began collecting data about 16 million km from Earth.",
+     "The spacecraft picked up a [[oa-glint|glint]]: sunlight reflected off Earth's oceans. One instrument collected the signal and the spacecraft's cameras confirmed it. The results were published this week in the journal Nature.",
+     "An [[oa-exoplanet|exoplanet]] is a planet around another star. A glint like this, seen on an exoplanet, would be a sign of liquid on its surface, such as an ocean, and of a world that may be habitable, meaning fit for life. NASA has a concept for a space telescope, the [[oa-hwo|Habitable Worlds Observatory]], to study rocky, Earth-like exoplanets. Earth's glint gives scientists an example of what to look for."
     ]
    },
-   "think": "How would your day change if nobody could forecast the weather?",
+   "think": "If you saw Earth from far away for the very first time, what would you want to find out first?",
    "quiz": {
-    "q": "About how high above the Earth is the satellite's planned orbit?",
+    "q": "What is the glint that the spacecraft picked up?",
     "a": [
-     "About 8 km",
-     "About 80 km",
-     "About 800 km",
-     "About 80,000 km"
+     "Sunlight reflected off Earth's oceans",
+     "Lights from big cities at night",
+     "Lightning inside storm clouds",
+     "Light from the asteroid Apophis"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "University of Arizona via Astrobiology.com, 17 Dec",
+     "https://astrobiology.com/2026/12/17/habitable-world-search-by-osiris-apex-repurposed-osiris-rex/"
+    ],
+    [
+     "Universe Today, 17 Dec",
+     "https://universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search"
+    ],
+    [
+     "NASA, 25 Nov 2025 (background)",
+     "https://science.nasa.gov/blogs/osiris-apex/2025/11/25/nasas-osiris-apex-spacecraft-slingshots-past-earth"
+    ]
+   ]
+  },
+  {
+   "id": "g-interest-rates-explained",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🏦",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "What is interest? Two big banks made different choices",
+    "b": [
+     "When you borrow money, you pay back a little extra. That extra is called [[ir-rate|interest]].",
+     "Special banks called [[ir-central|central banks]] set a main rate of interest. On Thursday, two of them made different choices.",
+     "The Bank of England kept its rate the same. The vote was close, 5 to 4. The European Central Bank made its rate a little higher."
+    ]
+   },
+   "o": {
+    "t": "Interest rates explained: two central banks, two decisions",
+    "b": [
+     "An [[ir-rate|interest rate]] is the price of borrowing money. If you borrow, you pay back the amount plus a little extra, called interest. A [[ir-central|central bank]], such as the Bank of England, sets a main interest rate.",
+     "On Thursday 17 December, two central banks decided differently. The [[ir-boe|Bank of England]] kept its main rate unchanged. The vote was close, 5 to 4, and the result surprised investors, people who put money into things hoping it will grow. The [[ir-ecb|European Central Bank (ECB)]] raised its main rate by a quarter of a percentage point.",
+     "Why change a rate at all? Both banks are watching prices after an energy shock, a sudden jump in the cost of energy. Raising a rate raises the cost of borrowing, and central banks do this to bring price rises down. The Bank of England could still raise its rate in February."
+    ]
+   },
+   "think": "Nine people vote and the result is 5 to 4. Is a close vote a good way to make a big decision? Why?",
+   "quiz": {
+    "q": "How did the Bank of England's vote on its interest rate end?",
+    "a": [
+     "9 to 0",
+     "7 to 2",
+     "5 to 4",
+     "6 to 3"
     ],
     "c": 2
    },
    "src": [
     [
-     "CNES, 15 Dec",
-     "https://cnes.fr/sites/default/files/2026-12/CP040-2026_-_Pre_VA272.pdf"
+     "Reuters via CP24, 17 Dec",
+     "https://www.cp24.com/news/money/2026/12/17/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
     ],
     [
-     "Airbus, 15 Dec",
-     "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
-    ],
-    [
-     "Cité de l'espace, 15 Dec",
-     "https://www.cite-espace.com/actualites-spatiales/ariane-6-sapprete-a-lancer-le-satellite-meteo-metop-sgb1/"
-    ],
-    [
-     "European Space Agency, 13 Aug 2025 (background)",
-     "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp-SG_and_Sentinel-5_launched"
+     "Axios, 17 Dec",
+     "https://www.axios.com/2026/12/17/fed-ecb-boe-rates-lagarde-bailey"
     ]
-   ],
-   "where": {
-    "n": "Kourou, French Guiana",
-    "lat": 5.2,
-    "lon": -52.8
-   }
+   ]
   },
   {
    "id": "g-psg-intercontinental",
@@ -563,74 +625,16 @@
     [
      "ISRO, GSLV Mk III page (background)",
      "https://www.isro.gov.in/ISRO_EN/gslvmk3.html"
+    ],
+    [
+     "NPR, 18 Dec 2014 (background)",
+     "https://www.npr.org/sections/thetwo-way/2014/12/18/371660324/india-tests-crew-capsule-new-heavy-lift-rocket"
     ]
    ],
    "where": {
     "n": "Sriharikota, India",
     "lat": 13.7,
     "lon": 80.2
-   }
-  },
-  {
-   "id": "g-korea-panda-twins-home",
-   "scope": "global",
-   "cat": "nature",
-   "emoji": "🐼",
-   "date": "2026-12-15",
-   "kind": "news",
-   "x": {
-    "t": "Twin pandas born in South Korea set off for China",
-    "b": [
-     "[[kp-twins|Rui Bao and Hui Bao]] are twin panda sisters. They were born in South Korea in July 2023.",
-     "On Tuesday they said goodbye at their park in Yongin, South Korea. Then they set off for China.",
-     "Their keeper, [[kp-song|Song Young-kwan]], is travelling with them. Pandas born in other countries must go to China before they turn four."
-    ]
-   },
-   "o": {
-    "t": "South Korea waves goodbye as twin pandas set off for China",
-    "b": [
-     "Twin giant panda sisters [[kp-twins|Rui Bao and Hui Bao]] set off for China on Tuesday 15 December. They were born in South Korea in July 2023 and lived at [[kp-everland|Everland]], a theme park in Yongin, South Korea.",
-     "A farewell was held that morning near the park's Rose Garden, and large numbers of visitors came. The four zookeepers who cared for the twins thanked the public. The pandas rode in a special shock-absorbing vehicle, made to soften bumps on the road.",
-     "Why leave? Giant pandas born in other countries must return to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins are not travelling alone. Keeper [[kp-song|Song Young-kwan]] is going with them to China, and so is a Chinese [[kp-vet|veterinarian]], a doctor for animals."
-    ]
-   },
-   "think": "The keepers cared for the twins every day. How do you say goodbye to someone you will miss?",
-   "quiz": {
-    "q": "By what age must giant pandas born in other countries return to China?",
-    "a": [
-     "Before the age of two",
-     "Before the age of four",
-     "Before the age of six",
-     "Before the age of ten"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Xinhua via UNB, 15 Dec",
-     "https://unb.com.bd/category/Lifestyle/south-korea-bids-emotional-farewell-to-twin-pandas-returning-to-china/202846"
-    ],
-    [
-     "China News Service (ECNS), 15 Dec",
-     "https://www.ecns.cn/cns-wire/2026-12-15/detail-ihfnzsym3211160.shtml"
-    ],
-    [
-     "Global Times, 15 Dec",
-     "https://www.globaltimes.cn/page/202612/1376278.shtml"
-    ],
-    [
-     "Xinhua via The Star, 16 Dec",
-     "https://www.thestar.com.my/news/world/2026/12/16/twin-pandas-relocate-to-china-from-rok"
-    ],
-    [
-     "RFI with AFP via ModernGhana, 2 Dec (background)",
-     "https://www.modernghana.com/news/1550066/beauval-zoo-plans-year-of-the-panda-as-two-new.amp"
-    ]
-   ],
-   "where": {
-    "n": "Yongin, South Korea",
-    "lat": 37.3,
-    "lon": 127.2
    }
   },
   {
@@ -646,20 +650,20 @@
     "b": [
      "[[bt-thakur|Bhikhari Thakur]] was born on this day in 1887. He was born in Kutubpur, a village in [[bt-saran|Saran, Bihar]].",
      "He wrote plays in the Bhojpuri language. People call him the Shakespeare of Bhojpuri. Shakespeare was a famous writer of plays.",
-     "His best-known play is called [[bt-bidesiya|Bidesiya]]. It is about people who move away from home. Today is also International Migrants Day."
+     "One of his plays is called [[bt-bidesiya|Bidesiya]]. It is about people who move away from home. Today is also International Migrants Day."
     ]
    },
    "o": {
     "t": "Born on this day in 1887: the \"Shakespeare of Bhojpuri\"",
     "b": [
      "[[bt-thakur|Bhikhari Thakur]] was born on 18 December 1887, 139 years ago today, in Kutubpur village in [[bt-saran|Saran, Bihar]]. He was a playwright, which means a person who writes plays. His language was [[bt-bhojpuri|Bhojpuri]], and he is known as the \"Shakespeare of Bhojpuri\". The name compares him with Shakespeare, a famous writer of plays.",
-     "His best-known play is [[bt-bidesiya|Bidesiya]]. It is about migration, which means people moving away from home to live somewhere else. His other plays include Gabarghichor, Beti Bechwa and Bhai Birodh. He lived from 1887 to 1971.",
-     "Today is also [[bt-migrants|International Migrants Day]]. The United Nations General Assembly proclaimed the day on 4 December 2000. To proclaim is to announce something officially. It chose 18 December because on that date in 1990 the Assembly adopted, or agreed, an international agreement on the rights of migrant workers and their families."
+     "One of his plays is [[bt-bidesiya|Bidesiya]]. It is about migration, which means people moving away from home to live somewhere else. His other plays include Gabarghichor, Beti Bechwa and Bhai Birodh. He lived from 1887 to 1971.",
+     "Today is also [[bt-migrants|International Migrants Day]]. The United Nations General Assembly proclaimed the day on 4 December 2000. To proclaim is to announce something officially. On 18 December 1990 the Assembly had adopted an international agreement on the rights of migrant workers and their families. To adopt is to agree to something formally."
     ]
    },
    "think": "Bhikhari Thakur is remembered for plays in the language of his home. What story about your own town or village would make a good play?",
    "quiz": {
-    "q": "What is Bhikhari Thakur's best-known play, Bidesiya, about?",
+    "q": "What is Bhikhari Thakur's play Bidesiya about?",
     "a": [
      "Migration",
      "A cricket match",
@@ -688,6 +692,10 @@
     [
      "Government of South Africa (background)",
      "https://www.gov.za/InternationalMigrantsDay2026"
+    ],
+    [
+     "Hindustan Times via PressReader, 8 Aug 2021 (background)",
+     "https://www.pressreader.com/india/hindustan-times-st-mumbai/20210808/281960315807470"
     ]
    ],
    "where": {
@@ -709,7 +717,7 @@
     "t": "Leaders of big economies agree on a shared text in Florida",
     "b": [
      "The [[gt-g20|G20]] is a group of big economies. Its leaders met in Doral, Florida, USA.",
-     "On Tuesday they agreed on a shared text. It is called the [[gt-decl|Doral Declaration]]. One member, Brazil, did not sign it.",
+     "On Tuesday they agreed on a shared text. It is called the [[gt-decl|Doral Declaration]]. Brazil was at the meeting but did not sign it.",
      "The text welcomes promises of more than 2.5 billion US dollars. The money is to help fight an illness called [[gt-ebola|Ebola]]."
     ]
    },
@@ -717,16 +725,16 @@
     "t": "G20 leaders adopt the Doral Declaration, but Brazil does not sign",
     "b": [
      "The [[gt-g20|G20]] is a group of the world's big economies. An economy is all the making, buying, selling and working in a place. Its leaders held a summit, a meeting of top leaders, in Doral, Florida, USA. The United States was the host.",
-     "On Tuesday 15 December the leaders adopted a shared text called the [[gt-decl|Doral Declaration]]. To adopt a text is to agree to it formally. It calls for stronger economic growth, more investment, and energy that is affordable, secure and reliable. One member, Brazil, did not sign it.",
+     "On Tuesday 15 December the leaders adopted a shared text called the [[gt-decl|Doral Declaration]]. To adopt a text is to agree to it formally. It calls for stronger economic growth, more investment, and energy that is affordable, secure and reliable. Brazil was at the summit but did not sign it.",
      "The text also welcomes pledges, which are promises, of more than 2.5 billion US dollars to fight an outbreak of the illness [[gt-ebola|Ebola]] in the [[gt-drc|Democratic Republic of the Congo]] and other affected countries. Next, the G20 presidency, the job of leading the group, passes to the United Kingdom for 2027."
     ]
    },
    "local": {
-    "IN": "India's Prime Minister Narendra Modi was at the summit, and on 14 December India and the United States announced an interim, or first-stage, trade deal on its sidelines that is not yet in force."
+    "IN": "India's Prime Minister Narendra Modi was at the summit. Alongside it, India and the United States announced an interim trade deal that is not yet in force. Interim means for the time being."
    },
    "think": "When almost everyone in a group agrees but one member does not, what are fair ways to go on?",
    "quiz": {
-    "q": "Which country did not sign the Doral Declaration?",
+    "q": "Which G20 member at the summit did not sign the Doral Declaration?",
     "a": [
      "The United Kingdom",
      "Brazil",
@@ -833,7 +841,7 @@
    "Central bank",
    "civics",
    "A special bank that sets a main rate of interest.",
-   "A bank, such as the Bank of England or the European Central Bank, that sets a main interest rate. It can raise the rate to slow rising prices."
+   "A bank, such as the Bank of England or the European Central Bank, that sets a main interest rate. It can raise the rate to bring price rises down."
   ],
   "ir-boe": [
    "Bank of England",
@@ -857,7 +865,7 @@
    "Glint",
    "science",
    "A sparkle of sunlight bouncing off the oceans.",
-   "Sunlight reflected off oceans. Seen on a planet around another star, it would be a sign of liquid water."
+   "Sunlight reflected off oceans. Seen on a planet around another star, it would be a sign of liquid on the surface, such as an ocean."
   ],
   "oa-apophis": [
    "Apophis",
@@ -922,14 +930,8 @@
   "kp-song": [
    "Song Young-kwan",
    "people",
-   "A keeper who is travelling with the twins.",
-   "A zookeeper who is travelling with the twins to China."
-  ],
-  "kp-vet": [
-   "Veterinarian",
-   "words",
-   "A doctor for animals.",
-   "A doctor for animals, often called a vet. A Chinese veterinarian is going with the pandas."
+   "A keeper who set off for China with the twins.",
+   "A zookeeper who set off for China with the twins."
   ],
   "wf-carbon": [
    "Carbon",
@@ -1078,8 +1080,8 @@
   "bt-bidesiya": [
    "Bidesiya",
    "words",
-   "Bhikhari Thakur's best-known play. It is about people who move away from home.",
-   "Bhikhari Thakur's best-known play. It is about migration, which means people moving away from home to live somewhere else."
+   "A play by Bhikhari Thakur. It is about people who move away from home.",
+   "A play by Bhikhari Thakur. It is about migration, which means people moving away from home to live somewhere else."
   ],
   "bt-migrants": [
    "International Migrants Day",
@@ -1138,7 +1140,7 @@
    ]
   },
   "g-interest-rates-explained": {
-   "ctx": "The Bank of England's decision to keep its rate steady was a surprise to markets, and a rise is possible in February. The Bank's Governor, Andrew Bailey, voted to hold. Both the Bank of England and the European Central Bank are responding to an energy shock that has pushed prices up.",
+   "ctx": "The Bank of England's decision to keep its rate steady was a surprise to markets, and a rise is possible in February. Both the Bank of England and the European Central Bank are watching how an energy shock affects prices.",
    "ask": "When prices are rising, should a central bank raise its rate quickly to slow them, even though borrowing then costs more for families and businesses, or wait for more evidence?",
    "jobs": [
     "Economist",
@@ -1165,7 +1167,7 @@
    ]
   },
   "g-korea-panda-twins-home": {
-   "ctx": "The IUCN lists the giant panda as \"vulnerable\", after reclassifying it from \"endangered\". An estimated 1,900 pandas remain in the wild. Giant pandas born overseas must return to China before the age of four.",
+   "ctx": "The IUCN lists the giant panda as \"vulnerable\". An estimated 1,900 pandas remain in the wild. Giant pandas born overseas must go to China before the age of four.",
    "ask": "Is it kinder for a young panda to stay with the keepers it knows, or right for it to move to China as the rule requires? What should matter most in that choice?",
    "jobs": [
     "Zookeeper",
@@ -1192,7 +1194,7 @@
    ]
   },
   "in-khelo-india-youth-games": {
-   "ctx": "The Games are organised by the Government of Telangana with the Sports Authority of India. A day earlier, after six days, Maharashtra already had 43 gold medals and Haryana had 26, so Haryana added two gold medals on the seventh day while Maharashtra's count stayed the same.",
+   "ctx": "After six days of competition, Maharashtra had 43 gold medals and Haryana had 26. So on the seventh day Haryana added two gold medals, while Maharashtra's gold count stayed the same.",
    "ask": "Should a youth games keep a medal table of states? Some people say it adds excitement and pride. Others say young athletes should think about their own progress, not a ranking. What do you think, and why?",
    "jobs": [
     "Sports coach",
@@ -1201,8 +1203,8 @@
    ]
   },
   "in-squash-world-teams": {
-   "ctx": "Before the round of 16, India's men won both of their Pool E ties 3-0, against Kuwait and Spain, and finished top of the pool. The men's team was seeded fifth. In 2024, India's men finished fifth and the women seventh, and Egypt won both titles.",
-   "ask": "Once a tie is won, the last match is not played. Is that fair to the player who was waiting and to the people watching, or is it sensible to save players' energy for the next round?",
+   "ctx": "Before the round of 16, India's men beat Spain 3-0 and finished top of Pool E. In 2024, India's men finished fifth and the women seventh, and Egypt won both titles.",
+   "ask": "In the quarter-final, the third match was not played because India had already won the tie. Is that fair to the player who was waiting and to the people watching, or is it sensible to save players' energy for the next round?",
    "jobs": [
     "Squash coach",
     "Sports physiotherapist",
@@ -1228,7 +1230,7 @@
    ]
   },
   "in-bhikhari-thakur-birthday": {
-   "ctx": "The United Nations General Assembly proclaimed International Migrants Day in resolution 55/93 on 4 December 2000. The date marks 18 December 1990, when the Assembly adopted the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families. A convention is a formal agreement between countries.",
+   "ctx": "The United Nations General Assembly proclaimed International Migrants Day in resolution 55/93 on 4 December 2000. On 18 December 1990, the Assembly adopted the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families. A convention is a formal agreement between countries.",
    "ask": "Should a writer use the language of their own home region, which their neighbours know best, or a language that more people across a country can read?",
    "jobs": [
     "Playwright",
@@ -1266,7 +1268,7 @@
   "g-korea-panda-twins-home": {
    "type": "number",
    "v": "4",
-   "l": "Pandas born in other countries must return to China before this age"
+   "l": "Pandas born in other countries must go to China before this age"
   },
   "g-wildfire-emissions-low": {
    "type": "number",
@@ -1276,7 +1278,7 @@
   "in-ganga-floodplain-court": {
    "type": "number",
    "v": "11",
-   "l": "States told to map and mark the floodplains of the Ganga and its tributaries"
+   "l": "States told to map and mark the floodplains of the Ganga and the rivers that join it"
   },
   "in-khelo-india-youth-games": {
    "type": "number",
@@ -1442,7 +1444,7 @@
   "days": [
    {
     "name": "International Migrants Day",
-    "what": "A United Nations day. The UN General Assembly proclaimed it on 4 December 2000. It is held on 18 December because on that date in 1990 the Assembly adopted an international agreement on the rights of migrant workers and their families."
+    "what": "A United Nations day. The UN General Assembly proclaimed it on 4 December 2000. It is held on 18 December. On that date in 1990 the Assembly adopted an international agreement on the rights of migrant workers and their families."
    },
    {
     "name": "Arabic Language Day",
@@ -1470,7 +1472,7 @@
    "t": "How does a vaccine work?",
    "b": [
     "Germs are tiny things, such as bacteria and viruses, that can make you ill. Your body has a way to fight germs. It is called the immune system.",
-    "A vaccine has a weak or inactive piece of a germ in it. Inactive means it is not working. It does not give you the illness. But your body can practise fighting it.",
+    "Many vaccines have a weak or inactive germ in them, or a piece of one. Inactive means it is not working. The vaccine does not give you the illness. But your body can practise fighting it.",
     "Then your body remembers that germ. If the real germ ever comes, your body can fight back fast. Some vaccines need more than one dose. A dose is one measured amount."
    ],
    "remember": "A vaccine trains your body to fight a germ without giving you the illness.",
@@ -1486,8 +1488,8 @@
    "t": "How a vaccine trains the immune system",
    "b": [
     "A pathogen is a germ, such as a virus or a bacterium, that can cause disease. Each pathogen carries markers called antigens. The immune system is the body's defence against germs. When it meets an antigen, it makes antibodies that target the germ, the World Health Organization (WHO) explains.",
-    "A vaccine contains a weakened or inactive form of a germ, or a part of one. WHO says this will not cause the disease in the person who receives the vaccine, but it prompts the immune system to respond much as it would to the real pathogen. The European Centre for Disease Prevention and Control puts it this way: vaccines teach the immune system how to fight off a disease in case it ever meets it. Afterwards, memory cells stay in the body. If the real pathogen arrives, the response is much faster.",
-    "Some vaccines need more than one dose, or a later dose called a booster. When many people in a community are vaccinated, the germ spreads less. This also helps to protect people who cannot be vaccinated. It is called herd immunity or community immunity. The idea of vaccines goes back to 1796, when an English doctor, Edward Jenner, tested whether cowpox, an illness caught from cows, could protect people from smallpox. He published his results in 1798. The word vaccine comes from vacca, the Latin word for cow."
+    "Many vaccines contain a weakened or inactive form of a germ, or a part of one. WHO says this will not cause the disease in the person who receives the vaccine, but it prompts the immune system to respond much as it would to the real pathogen. The European Centre for Disease Prevention and Control puts it this way: vaccines teach the immune system how to fight off a disease in case it ever meets it. Afterwards, memory cells stay in the body. If the real pathogen arrives, the response is much faster.",
+    "Some vaccines need more than one dose, or a later dose called a booster. When many people in a community are vaccinated, the germ spreads less. This also helps to protect people who cannot be vaccinated. It is called herd immunity or community immunity. In 1796 an English doctor, Edward Jenner, tested whether cowpox, an illness caught from cows, could protect people from smallpox. He published his results in 1798. The word vaccine comes from vacca, the Latin word for cow."
    ],
    "remember": "A vaccine lets the immune system train on a weakened or inactive germ, so memory cells are ready if the real one arrives.",
    "q": "What stays in the body after a vaccine and helps it respond faster next time?",
@@ -1508,8 +1510,8 @@
  "backThen": {
   "y": 1958,
   "t": "The first communications satellite is launched",
-  "o": "On 18 December 1958, the United States launched SCORE, the first communications satellite. A communications satellite is a machine in orbit that passes messages on. Orbit is the path of an object travelling around the Earth. SCORE carried a recorded message of peace from the US President, Dwight Eisenhower. It was the first human voice heard from space.",
-  "x": "On this day in 1958, the United States launched a satellite called SCORE. It was the first communications satellite. That is a machine in space that passes messages on. It carried a recorded message of peace from the US President. It was the first human voice heard from space.",
+  "o": "On 18 December 1958 (United States time), the United States launched SCORE, the first communications satellite. A communications satellite is a machine in orbit that passes messages on. Orbit is the path of an object travelling around the Earth. SCORE carried a recorded Christmas message of peace from the US President, Dwight Eisenhower. It was the first human voice heard from space.",
+  "x": "On this day in 1958, the United States launched a satellite called SCORE. It was the first communications satellite. That is a machine in space that passes messages on. It carried a recorded Christmas message of peace from the US President. It was the first human voice heard from space.",
   "why": "Communications satellites are still used to pass messages over long distances. SCORE, launched on this date, was the first one."
  },
  "puzzles": {
@@ -2001,7 +2003,7 @@
    {
     "d": "2026-12-18",
     "h": "The series so far, and Saturday's match",
-    "o": "The one-day series between India and Sri Lanka is level at 1-1, and the third match on Saturday will decide it. Here is the story so far. On Sunday 13 December at Visakhapatnam, India made 340 and Sri Lanka chased the target, reaching 345 for 4 to win by six wickets. Kusal Mendis made 123 and Pavan Rathnayake made 119, in a partnership of 243. On Wednesday 16 December in Bengaluru, India batted first again and made 397 for 8. Rohit Sharma made 179. Sri Lanka were all out for 301, so India won by 96 runs. Rohit Sharma has made a century in both matches: 116 and 179, which add up to 295 runs. The two matches also show the two ways a result is written. Sri Lanka won the first while batting second, so their win is given in wickets. India won the second after batting first, so their win is given in runs. The third and last ODI is on Saturday 19 December at the Narendra Modi Stadium in Ahmedabad, and it is due to start at 2:00 pm India time. A match that settles a level series is often called a decider. If one side wins it, that side wins the series 2-1.",
+    "o": "The one-day series between India and Sri Lanka is level at 1-1, and the third match on Saturday will decide it. Here is the story so far. On Sunday 13 December at Visakhapatnam, India made 340 and Sri Lanka chased the target, reaching 345 for 4 to win by six wickets. Kusal Mendis made 123 and Pavan Rathnayake made 119, in a partnership of 243. On Wednesday 16 December in Bengaluru, India batted first again and made 397 for 8. Rohit Sharma made 179. Sri Lanka were all out for 301, so India won by 96 runs. Rohit Sharma has made a century in both matches: 116 and 179, which add up to 295 runs. The two matches also show the two ways a result is written. Sri Lanka won the first while batting second, so their win is given in wickets. India won the second after batting first, so their win is given in runs. The third and last one-day international, or ODI, is on Saturday 19 December at the Narendra Modi Stadium in Ahmedabad, and it is due to start at 2:00 pm India time. A match that settles a level series is often called a decider. If one side wins it, that side wins the series 2-1.",
     "x": "The series is level. India and Sri Lanka have won one match each. Sri Lanka won the first match on Sunday. They chased 341 and won by six wickets. India won the second match on Wednesday. Rohit Sharma made 179, and India won by 96 runs. The last match is on Saturday. It is in Ahmedabad, at the Narendra Modi Stadium. It is due to start at 2 pm. If one side wins on Saturday, it wins the series."
    }
   ],

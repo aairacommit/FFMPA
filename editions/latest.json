@@ -73,12 +73,12 @@
    }
   },
   {
-   "id": "g-metop-sgb1-launch",
+   "id": "g-metop-sgb1-launch-day",
    "scope": "global",
    "cat": "space",
    "emoji": "🛰️",
    "date": "2026-12-18",
-   "kind": "news",
+   "kind": "calendar",
    "x": {
     "t": "A new weather satellite is made to watch winds and sea ice",
     "b": [
@@ -92,7 +92,7 @@
     "b": [
      "When this edition was written, a European weather [[ms-satellite|satellite]] called Metop-SGB1 was due to lift off at 6:06 am India time on Friday 18 December. It is planned to ride an [[ms-ariane|Ariane 6]] rocket from Europe's Spaceport in [[ms-kourou|Kourou, French Guiana]]. Launches are sometimes delayed, so the time or the day could change.",
      "If all goes well, the satellite will fly in a [[ms-polar|polar orbit]] about 800 km up. An orbit is a path around the Earth, and a polar one goes from pole to pole. The satellite weighs about four tonnes and carries five instruments.",
-     "They are designed to measure winds, clouds, temperature, soil moisture and sea ice. The aim is to make weather forecasts sharper. Metop-SGB1 is the second satellite of a new generation. Its partner satellite, Metop-SGA1, launched in August 2025. The two carry different instruments. [[ms-eumetsat|EUMETSAT]], Europe's weather satellite organisation, is due to operate it."
+     "They are designed to measure winds, clouds, temperature, soil moisture and sea ice. The aim is to make weather forecasts sharper. Its partner satellite, Metop-SGA1, launched in August 2025. The two carry different instruments. [[ms-eumetsat|EUMETSAT]], Europe's weather satellite organisation, is due to operate it."
     ]
    },
    "think": "How would your day change if nobody could forecast the weather?",
@@ -128,7 +128,8 @@
     "n": "Kourou, French Guiana",
     "lat": 5.2,
     "lon": -52.8
-   }
+   },
+   "when": "Friday 18 December"
   },
   {
    "id": "g-wildfire-emissions-low",
@@ -148,7 +149,7 @@
    "o": {
     "t": "Carbon from wildfires is the lowest in 24 years of records",
     "b": [
-     "Wildfires around the world have released less [[wf-carbon|carbon]] this year than in any year since records began in 2003. That is the finding this week of Europe's [[wf-cams|Copernicus Atmosphere Monitoring Service]].",
+     "The world's wildfires have released less [[wf-carbon|carbon]] this year than in any year since records began in 2003. That is this week's finding from Europe's [[wf-cams|Copernicus Atmosphere Monitoring Service]].",
      "Up to 12 December, fires had released about 1,320 [[wf-megatonne|megatonnes]] of carbon. A megatonne is a million tonnes. It is the lowest total in the service's 24 years of records. One important reason was Africa, where fewer of the seasonal [[wf-savanna|savanna]] and grassland fires burned in the dry season.",
      "A low world total does not mean every place had a quiet year. Asia had the biggest rises, linked to drought, a long spell with too little rain. Indonesia's fire emissions, meaning what its fires released, were the third highest in the records. Spain had its second highest year, and Canada had major fires. The count runs only to 12 December, so it does not yet cover the whole year."
     ]
@@ -198,8 +199,8 @@
     "t": "Europe fines TikTok 1.91 billion euros over its app design",
     "b": [
      "On Thursday 17 December, the [[tk-ec|European Commission]], a body of the European Union (EU), fined the video app TikTok 1.91 billion euros. It said TikTok broke an EU law called the [[tk-dsa|Digital Services Act]].",
-     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company did not properly look at the risks to users' physical and mental well-being. Addictive means very hard to stop. It named several features. Here are two. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
-     "TikTok must change its design and set limits and safeguards that work. TikTok sees it differently. It said it strongly disagrees with the decision and will [[tk-appeal|appeal]], which means asking the EU courts to look at it again."
+     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company did not properly look at the risks to users' physical and mental well-being. Addictive means very hard to stop. It named several features, including two. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
+     "TikTok must change its design and set limits and safeguards that work. TikTok said it strongly disagrees with the decision and will [[tk-appeal|appeal]], which means asking the EU courts to look again."
     ]
    },
    "think": "What makes it hard for you to stop a game, a show or an app, and what helps you stop?",
@@ -250,9 +251,9 @@
    "o": {
     "t": "Supreme Court bars construction on the Ganga's floodplains",
     "b": [
-     "India's [[gf-court|Supreme Court]] has ordered that nothing may be built on the [[gf-floodplain|floodplains]] of the Ganga river. Floodplains are the plains beside the river that its floods cover. Two judges gave the order on Wednesday 16 December, in a case about a government order on protecting and managing the Ganga. Construction put up without valid permission must be removed as soon as possible.",
+     "India's [[gf-court|Supreme Court]] has ordered that nothing may be built on the [[gf-floodplain|floodplains]] of the Ganga river. Floodplains are the plains beside the river that its floods cover. Two judges gave the order on Wednesday 16 December. Construction put up without valid permission must be removed as soon as possible.",
      "The order tells governments what to do. Eleven states, including Uttar Pradesh, Bihar and West Bengal, must start work as a priority. They must map the floodplains of the Ganga and the rivers that join it, and mark them on the ground. The court also ordered [[gf-watch|satellite surveillance]]: satellites will keep watch for new building.",
-     "A court checks that its orders are followed. Each state must send a report on its work. A government ministry, the Ministry of Jal Shakti, will put the reports together for the court. The court hears the case again on 24 February 2027."
+     "Each state must send a report on its work. A government ministry, the Ministry of Jal Shakti, will put the reports together for the court. The court hears the case again on 24 February 2027."
     ]
    },
    "think": "Why might a court want the land that a river floods to be kept clear of buildings? And what would be fair to people who already live or work there?",
@@ -302,7 +303,7 @@
     "b": [
      "[[kp-twins|Rui Bao and Hui Bao]] are twin panda sisters. They were born in South Korea in July 2023.",
      "On Tuesday they said goodbye at their park in Yongin, South Korea. Then they set off for China.",
-     "Their keeper, [[kp-song|Song Young-kwan]], set off with them. Pandas born in other countries must go to China before they turn four."
+     "Their keeper, [[kp-song|Song Young-kwan]], was due to travel with them. Pandas born in other countries must go to China before they turn four."
     ]
    },
    "o": {
@@ -310,7 +311,7 @@
     "b": [
      "Twin giant panda sisters [[kp-twins|Rui Bao and Hui Bao]] set off for China on Tuesday 15 December. They were born in South Korea in July 2023 and lived at [[kp-everland|Everland]], a theme park in Yongin, South Korea.",
      "A farewell was held that day near the park's Rose Garden, and large numbers of visitors came. The four zookeepers who cared for the twins were there, and keeper [[kp-song|Song Young-kwan]] thanked visitors. The pandas rode in a special shock-absorbing vehicle, made to soften bumps on the road.",
-     "Why leave? Giant pandas born in other countries must go to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins did not set off alone. Keeper Song Young-kwan set off with them for China."
+     "Why leave? Giant pandas born in other countries must go to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins were not due to travel alone. Keeper Song Young-kwan was due to go with them to China."
     ]
    },
    "think": "The keepers cared for the twins every day. How do you say goodbye to someone you will miss?",
@@ -445,7 +446,7 @@
     "t": "NASA spacecraft spots the glint of Earth's oceans from deep space",
     "b": [
      "NASA's [[oa-osiris|OSIRIS-APEX]] spacecraft is on its way to an asteroid called [[oa-apophis|Apophis]]. In 2025 it flew towards Earth for a gravity assist, often called a slingshot. As it came, scientists used it to study our planet as if it were a faraway world. It began collecting data about 16 million km from Earth.",
-     "The spacecraft picked up a [[oa-glint|glint]]: sunlight reflected off Earth's oceans. One instrument collected the signal and the spacecraft's cameras confirmed it. The results were published this week in the journal Nature.",
+     "The spacecraft picked up a [[oa-glint|glint]]: sunlight reflected off Earth's oceans. The results were published this week in the journal Nature.",
      "An [[oa-exoplanet|exoplanet]] is a planet around another star. A glint like this, seen on an exoplanet, would be a sign of liquid on its surface, such as an ocean, and of a world that may be habitable, meaning fit for life. NASA has a concept for a space telescope, the [[oa-hwo|Habitable Worlds Observatory]], to study rocky, Earth-like exoplanets. Earth's glint gives scientists an example of what to look for."
     ]
    },
@@ -540,7 +541,7 @@
     "b": [
      "Paris Saint-Germain (PSG) beat Mamelodi Sundowns 2-0 in the final of the [[ps-cup|FIFA Intercontinental Cup]] on Wednesday 16 December. The match was played at the Ahmad bin Ali Stadium in [[ps-rayyan|Al Rayyan, Qatar]]. Ferran Torres scored in the 44th minute. Quentin Ndjantou, a [[ps-sub|substitute]], added the second in the 87th minute.",
      "The Intercontinental Cup is played every year. Champion clubs from football's confederations, the groups that run the sport in different parts of the world, take part. PSG went straight to the final as champions of Europe. The other champions played earlier rounds to decide who would meet them.",
-     "Sundowns won that place by beating Al Ahli 2-1 in September and Palmeiras on Saturday 12 December. They are only the third African club to reach the final of a FIFA club competition. PSG, coached by Luis Enrique, have now won the trophy two years in a row."
+     "Sundowns won that place by beating Al Ahli 2-1 in September and Palmeiras on Saturday 12 December. They are the third African club to reach the final of FIFA's yearly intercontinental club competition. PSG, coached by Luis Enrique, have won the trophy two years in a row."
     ]
    },
    "think": "Sundowns lost the final, but they won two matches to get there. Can a team be proud of a competition it did not win? Why?",
@@ -703,77 +704,6 @@
     "lat": 25.9,
     "lon": 84.7
    }
-  },
-  {
-   "id": "g-g20-doral-declaration",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🤝",
-   "date": "2026-12-16",
-   "kind": "news",
-   "olderOnly": true,
-   "sensitive": "politics",
-   "x": {
-    "t": "Leaders of big economies agree on a shared text in Florida",
-    "b": [
-     "The [[gt-g20|G20]] is a group of big economies. Its leaders met in Doral, Florida, USA.",
-     "On Tuesday they agreed on a shared text. It is called the [[gt-decl|Doral Declaration]]. Brazil was at the meeting but did not sign it.",
-     "The text welcomes promises of more than 2.5 billion US dollars. The money is to help fight an illness called [[gt-ebola|Ebola]]."
-    ]
-   },
-   "o": {
-    "t": "G20 leaders adopt the Doral Declaration, but Brazil does not sign",
-    "b": [
-     "The [[gt-g20|G20]] is a group of the world's big economies. An economy is all the making, buying, selling and working in a place. Its leaders held a summit, a meeting of top leaders, in Doral, Florida, USA. The United States was the host.",
-     "On Tuesday 15 December the leaders adopted a shared text called the [[gt-decl|Doral Declaration]]. To adopt a text is to agree to it formally. It calls for stronger economic growth, more investment, and energy that is affordable, secure and reliable. Brazil was at the summit but did not sign it.",
-     "The text also welcomes pledges, which are promises, of more than 2.5 billion US dollars to fight an outbreak of the illness [[gt-ebola|Ebola]] in the [[gt-drc|Democratic Republic of the Congo]] and other affected countries. Next, the G20 presidency, the job of leading the group, passes to the United Kingdom for 2027."
-    ]
-   },
-   "local": {
-    "IN": "India's Prime Minister Narendra Modi was at the summit. Alongside it, India and the United States announced an interim trade deal that is not yet in force. Interim means for the time being."
-   },
-   "think": "When almost everyone in a group agrees but one member does not, what are fair ways to go on?",
-   "quiz": {
-    "q": "Which G20 member at the summit did not sign the Doral Declaration?",
-    "a": [
-     "The United Kingdom",
-     "Brazil",
-     "The United States",
-     "The Democratic Republic of the Congo"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "News On AIR, 16 Dec",
-     "https://newsonair.gov.in/g20-leaders-adopt-doral-declaration-on-economic-growth-and-energy-abundance/"
-    ],
-    [
-     "South China Morning Post, 16 Dec",
-     "https://scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight"
-    ],
-    [
-     "Il Sole 24 Ore, 15 Dec",
-     "https://en.ilsole24ore.com/art/g20-final-communiqu-ending-wars-is-essential-for-growth-AJknDMnC"
-    ],
-    [
-     "Report.az, 16 Dec",
-     "https://report.az/en/other-countries/trump-g20-leaders-joint-declaration-focuses-on-private-sector-and-ai"
-    ],
-    [
-     "Associated Press via YourValley.net, 15 Dec",
-     "https://www.yourvalley.net/stories/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs,749682"
-    ],
-    [
-     "Manorama Yearbook, 15 Dec",
-     "https://www.manoramayearbook.in/current-affairs/india/2026/12/15/india-us-interim-trade-deal-upsc-explained.html"
-    ]
-   ],
-   "where": {
-    "n": "Doral, Florida, USA",
-    "lat": 25.8,
-    "lon": -80.3
-   }
   }
  ],
  "glossary": {
@@ -806,30 +736,6 @@
    "words",
    "Asking a court to look at a decision again.",
    "To ask a court to look again at a decision you disagree with. TikTok says it will appeal to the EU courts."
-  ],
-  "gt-g20": [
-   "G20",
-   "civics",
-   "A group of big economies. Its leaders meet and write down what they agree on.",
-   "A group of the world's big economies. Its leaders hold a summit, and a different member holds the presidency each year. The United States hosted the 2026 summit, and the United Kingdom holds the presidency in 2027."
-  ],
-  "gt-decl": [
-   "Doral Declaration",
-   "civics",
-   "The shared text that G20 leaders agreed on in Doral, Florida.",
-   "The joint text adopted by G20 leaders on Tuesday 15 December 2026 in Doral, Florida. A declaration is a written statement of what a group agrees on."
-  ],
-  "gt-ebola": [
-   "Ebola",
-   "science",
-   "An illness. More than 2.5 billion US dollars has been promised to help fight it.",
-   "An illness. The G20 text welcomes pledges of more than 2.5 billion US dollars to fight an outbreak of it. An outbreak is when an illness spreads in an area."
-  ],
-  "gt-drc": [
-   "Democratic Republic of the Congo",
-   "places",
-   "A country that is getting help to fight an illness called Ebola.",
-   "A country with an Ebola outbreak. The pledges welcomed by the G20 are to fight the outbreak there and in other affected countries."
   ],
   "ir-rate": [
    "Interest rate",
@@ -930,8 +836,8 @@
   "kp-song": [
    "Song Young-kwan",
    "people",
-   "A keeper who set off for China with the twins.",
-   "A zookeeper who set off for China with the twins."
+   "A keeper who was due to travel to China with the twins.",
+   "A zookeeper who was due to travel to China with the twins."
   ],
   "wf-carbon": [
    "Carbon",
@@ -1130,15 +1036,6 @@
     "Child psychologist"
    ]
   },
-  "g-g20-doral-declaration": {
-   "ctx": "The Doral Declaration also mentions superintelligence, meaning very advanced artificial intelligence, and calls for it to be used in a safe and trustworthy way. After the United Kingdom in 2027, the G20 presidency is due to pass to the Republic of Korea in 2028, Mexico in 2029 and Saudi Arabia in 2030. India's Prime Minister Narendra Modi attended the summit in Florida.",
-   "ask": "Is a shared text stronger when every member signs it, even if it then has to say less, or is it better to say more when one member will not sign?",
-   "jobs": [
-    "Diplomat",
-    "Economist",
-    "Public health worker"
-   ]
-  },
   "g-interest-rates-explained": {
    "ctx": "The Bank of England's decision to keep its rate steady was a surprise to markets, and a rise is possible in February. Both the Bank of England and the European Central Bank are watching how an energy shock affects prices.",
    "ask": "When prices are rising, should a central bank raise its rate quickly to slow them, even though borrowing then costs more for families and businesses, or wait for more evidence?",
@@ -1149,21 +1046,12 @@
    ]
   },
   "g-osiris-apex-ocean-glint": {
-   "ctx": "OSIRIS-APEX is the extended mission of NASA's OSIRIS-REx spacecraft. The study in Nature is titled \"Spectral observations of Earth as a habitable exoplanet analogue\". On 24 September 2025 one of the spacecraft's cameras took an image of Earth from about 37,000 miles, or about 59,600 km, away.",
+   "ctx": "OSIRIS-APEX is the extended mission of NASA's OSIRIS-REx spacecraft. The study in Nature is titled \"Spectral observations of Earth as a habitable exoplanet analogue\". On 24 September 2025 one of the spacecraft's cameras took an image of Earth from about 59,600 km away.",
    "ask": "Should space agencies put more effort into searching for oceans on faraway planets, or into studying the oceans of the one planet we already know has them?",
    "jobs": [
     "Planetary scientist",
     "Spacecraft engineer",
     "Astronomer"
-   ]
-  },
-  "g-metop-sgb1-launch": {
-   "ctx": "Metop-SGB1 was built by Airbus Defence and Space for the European Space Agency and is designed to work for 7.5 years. The launch is planned as the 11th flight of Ariane 6, in the version with two boosters called Ariane 62. As well as sharper forecasts, the satellite is meant to strengthen the monitoring of climate.",
-   "ask": "Weather satellites cost a great deal to build and launch. Should their data be shared freely with every country, or should the countries that paid get more say over it?",
-   "jobs": [
-    "Meteorologist (a scientist who studies the weather)",
-    "Rocket engineer",
-    "Satellite operator"
    ]
   },
   "g-korea-panda-twins-home": {
@@ -1212,7 +1100,7 @@
    ]
   },
   "g-psg-intercontinental": {
-   "ctx": "Sundowns' win over Al Ahli in September gave them a trophy called the African-Asian-Pacific Cup, and they then beat Palmeiras on penalties to reach the final. They are the third African club to reach the final of a FIFA club competition; an earlier one was Raja Casablanca in 2013.",
+   "ctx": "Sundowns' win over Al Ahli in September gave them a trophy called the African-Asian-Pacific Cup, and they then beat Palmeiras on penalties to reach the final. They are the third African club to reach the final of FIFA's yearly intercontinental club competition; an earlier one was Raja Casablanca in 2013.",
    "ask": "PSG went straight to the final while the other champions had to win earlier rounds. Is that a fair reward for the champions of Europe, or should every champion start at the same stage?",
    "jobs": [
     "Football coach",
@@ -1237,6 +1125,15 @@
     "Theatre director",
     "Translator (a person who turns writing from one language into another)"
    ]
+  },
+  "g-metop-sgb1-launch-day": {
+   "ctx": "Metop-SGB1 was built by Airbus Defence and Space for the European Space Agency and is designed to work for 7.5 years. The launch is planned as the 11th flight of Ariane 6, in the version with two boosters called Ariane 62. As well as sharper forecasts, the satellite is meant to strengthen the monitoring of climate.",
+   "ask": "Weather satellites cost a great deal to build and launch. Should their data be shared freely with every country, or should the countries that paid get more say over it?",
+   "jobs": [
+    "Meteorologist (a scientist who studies the weather)",
+    "Rocket engineer",
+    "Satellite operator"
+   ]
   }
  },
  "keys": {
@@ -1244,11 +1141,6 @@
    "type": "number",
    "v": "€1.91 billion",
    "l": "The fine the European Commission gave TikTok on 17 December"
-  },
-  "g-g20-doral-declaration": {
-   "type": "number",
-   "v": "$2.5 billion",
-   "l": "More than this much has been pledged to fight the Ebola outbreak, the G20 text says"
   },
   "g-interest-rates-explained": {
    "type": "number",
@@ -1259,11 +1151,6 @@
    "type": "number",
    "v": "16 million km",
    "l": "About how far from Earth the spacecraft was when it began collecting data"
-  },
-  "g-metop-sgb1-launch": {
-   "type": "number",
-   "v": "800 km",
-   "l": "About how high above the Earth the satellite is planned to fly"
   },
   "g-korea-panda-twins-home": {
    "type": "number",
@@ -1304,6 +1191,11 @@
    "type": "number",
    "v": "1887",
    "l": "The year Bhikhari Thakur was born, in Kutubpur village in Bihar"
+  },
+  "g-metop-sgb1-launch-day": {
+   "type": "number",
+   "v": "800 km",
+   "l": "About how high above the Earth the satellite is planned to fly"
   }
  },
  "xkeys": {
@@ -1339,17 +1231,6 @@
    "c": 0,
    "right": "Right! The glint is sunlight bouncing off our oceans.",
    "wrong": "Not quite. The glint is sunlight bouncing off our oceans."
-  },
-  "g-metop-sgb1-launch": {
-   "type": "check",
-   "q": "What is the new satellite made to watch?",
-   "a": [
-    "Winds, clouds and sea ice",
-    "Cars and trains"
-   ],
-   "c": 0,
-   "right": "Right! It is made to watch winds, clouds and sea ice.",
-   "wrong": "Not quite. It is made to watch winds, clouds and sea ice."
   },
   "g-korea-panda-twins-home": {
    "type": "check",
@@ -1438,6 +1319,17 @@
    "c": 0,
    "right": "Right! He wrote plays in the Bhojpuri language.",
    "wrong": "Not quite. He wrote plays in the Bhojpuri language."
+  },
+  "g-metop-sgb1-launch-day": {
+   "type": "check",
+   "q": "What is the new satellite made to watch?",
+   "a": [
+    "Winds, clouds and sea ice",
+    "Cars and trains"
+   ],
+   "c": 0,
+   "right": "Right! It is made to watch winds, clouds and sea ice.",
+   "wrong": "Not quite. It is made to watch winds, clouds and sea ice."
   }
  },
  "today": {

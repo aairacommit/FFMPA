@@ -1,856 +1,1091 @@
 {
  "schema": 1,
- "date": "2026-12-17",
- "edition": "pm",
+ "date": "2026-12-18",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-bhutan-malaria-free",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🦟",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "Bhutan has stopped malaria from spreading inside the country",
-    "b": [
-     "[[bm-bhutan|Bhutan]] is a country between India and China. It has stopped an illness called [[bm-malaria|malaria]] from spreading there.",
-     "Mosquitoes spread malaria. It can be prevented and cured. Stopping it in Bhutan took about 60 years of work. People who were ill got free treatment. Homes were checked too.",
-     "People can still arrive with malaria from other places. So Bhutan will keep watching and act fast."
-    ]
-   },
-   "o": {
-    "t": "Bhutan is certified malaria-free after about 60 years of work",
-    "b": [
-     "[[bm-bhutan|Bhutan]], a Himalayan country between India and China, has been certified [[bm-free|malaria-free]]. To certify is to confirm something officially. The [[bm-who|World Health Organization (WHO)]] did this on Wednesday 16 December. [[bm-malaria|Malaria]] is an illness caused by a parasite, a living thing that lives in or on another. Mosquitoes spread it.",
-     "Bhutan's national programme began in 1964. Cases peaked at nearly 40,000 in 1994. Patients get free treatment from the day malaria is found, and house-to-house checks begin within 24 to 48 hours. The last case caught inside Bhutan was in November 2021.",
-     "Malaria-free does not mean nobody there will ever have malaria. It means local spread has stopped for at least three years in a row, and a system is ready to keep it from coming back. People can still arrive with it, so Bhutan's health minister says the next job is to keep watching."
-    ]
-   },
-   "local": {
-    "IN": "India and Bhutan share a border, and WHO says Bhutan has worked closely with India since 2019 to lower the risk of malaria spreading across it."
-   },
-   "think": "Bhutan kept working on one problem for about 60 years. What helps people keep going when a goal is far away?",
-   "quiz": {
-    "q": "What does it mean when a country is certified malaria-free?",
-    "a": [
-     "Nobody there can ever get malaria again",
-     "All its mosquitoes have gone",
-     "Local spread has stopped for at least three years in a row",
-     "It has closed its borders to visitors"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "World Health Organization, 16 Dec",
-     "https://who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
-    ],
-    [
-     "AFP via The Daily Star, 17 Dec",
-     "https://www.thedailystar.net/news/world/south-asia/news/bhutan-certified-malaria-free-who-4362886"
-    ],
-    [
-     "Bhutan Ministry of Health report, 2026",
-     "https://moh.gov.bt/wp-content/uploads/2026/09/Final-Bhutan-malaria-elimination-report-V1.8-20260813.pdf"
-    ],
-    [
-     "WHO malaria fact sheet (background)",
-     "https://who.int/news-room/fact-sheets/detail/malaria"
-    ]
-   ],
-   "where": {
-    "n": "Bhutan",
-    "lat": 27.5,
-    "lon": 90.5
-   }
-  },
-  {
-   "id": "in-jk-third-vande-bharat",
-   "scope": "IN",
-   "cat": "tech",
-   "emoji": "🚆",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "New Vande Bharat train sets off from Jammu to Srinagar",
-    "b": [
-     "A third [[vb-vande|Vande Bharat]] train has set off from [[vb-jammu|Jammu]] to [[vb-srinagar|Srinagar]]. It left today, Thursday. It has 8 [[vb-coach|coaches]].",
-     "A government minister gave the start signal by video. Two other Vande Bharat services already run there. Many people wanted seats on them.",
-     "This was a special first trip. Regular trips are due to come later, six days a week."
-    ]
-   },
-   "o": {
-    "t": "Third Vande Bharat sets off from Jammu on its first run to Srinagar",
-    "b": [
-     "A third [[vb-vande|Vande Bharat Express]] train has set off on its first run, from [[vb-jammu|Jammu]] to [[vb-srinagar|Srinagar]]. Railway Minister Ashwini Vaishnaw [[vb-flag|flagged off]] the train on Thursday 17 December, which means he gave the signal to start. He did it by video link, and the train left from Jammu Tawi station. We have a mistake to correct: this morning we said he would flag it off from Srinagar.",
-     "The train has eight [[vb-coach|coaches]], the carriages where passengers sit. This was a special first trip. A regular service, six days a week, has been approved, but the official notice for it is still to come.",
-     "The two earlier services have together carried more than 17 lakh (1.7 million) passengers. Demand was so high that those trains grew from 16 coaches to 20. Officials say the new train will add seats and cut the waiting list for tickets."
-    ]
-   },
-   "think": "Why might a railway make one special trip before the regular trains begin?",
-   "quiz": {
-    "q": "Which station did the new train leave from on its first run?",
-    "a": [
-     "Jammu Tawi",
-     "Srinagar",
-     "New Delhi",
-     "Mumbai"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "PTI via Kashmir Vision, 17 Dec",
-     "https://kashmirvision.in/2026/12/17/3rd-vande-bharat-service-between-jammu-srinagar-flagged-off-by-railway-minister-ashwini-vaishnaw/"
-    ],
-    [
-     "IANS via Prokerala, 17 Dec",
-     "https://www.prokerala.com/news/articles/a1850167.html"
-    ],
-    [
-     "Greater Kashmir, 17 Dec",
-     "https://www.greaterkashmir.com/jammu/vaishnaw-to-flag-off-3rd-vande-bharat-express-service-to-srinagar-from-jammu-today-12916817"
-    ]
-   ],
-   "where": {
-    "n": "Jammu, India",
-    "lat": 32.7,
-    "lon": 74.9
-   }
-  },
-  {
-   "id": "g-google-ai-children-privacy",
+   "id": "g-tiktok-eu-fine",
    "scope": "global",
    "cat": "tech",
-   "emoji": "🤖",
-   "date": "2026-12-16",
+   "emoji": "📱",
+   "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "Google agrees to pay $1 billion in a case about children and AI",
+    "t": "Europe gives TikTok a big fine over the way its app works",
     "b": [
-     "Google has an AI [[gp-chatbot|chatbot]] called Gemini. A chatbot is a computer program that answers you in words.",
-     "A US government agency says Google turned it on for children under 13. It says Google did not properly ask parents first.",
-     "Google has agreed to pay $1 billion, but does not admit doing wrong. A judge must still approve the deal. Then parents could turn Gemini on and off."
+     "TikTok is an app for watching videos. On Thursday, the [[tk-ec|European Commission]] gave it a big fine.",
+     "It said the app's design keeps people scrolling. When one video ends, the next starts by itself. That is called [[tk-autoplay|autoplay]]. It said this can be a risk for young people.",
+     "TikTok must change its design. TikTok says it strongly disagrees. It will ask a court to look again."
     ]
    },
    "o": {
-    "t": "Google agrees to pay $1 billion in US case over children and AI",
+    "t": "Europe fines TikTok 1.91 billion euros over its app design",
     "b": [
-     "Google has agreed to pay $1 billion to settle, or end, a US case about children and Gemini, its AI [[gp-chatbot|chatbot]]. A chatbot is a computer program that answers people in words. The deal was announced on Wednesday 16 December by the [[gp-ftc|FTC]], a US government agency that works to protect consumers.",
-     "The FTC says Google turned Gemini on for children under 13 without clearly telling parents or getting their [[gp-consent|consent]], meaning permission. A US rule protects children's [[gp-info|personal information]], such as names, addresses and photos. Google does not admit wrongdoing. It says it will give \"schools and families more control\".",
-     "A judge must still approve the deal. Under it, parents must be able to turn Gemini on and off. Google must also delete personal information collected from children through Gemini, unless parents agreed it could be kept."
+     "On Thursday 17 December, the [[tk-ec|European Commission]], a body of the European Union (EU), fined the video app TikTok 1.91 billion euros. It said TikTok broke an EU law called the [[tk-dsa|Digital Services Act]].",
+     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company did not properly look at the risks to users' physical and mental well-being. Addictive means very hard to stop. It named two features. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
+     "TikTok must change its design and set limits and safeguards that work. TikTok sees it differently. It said it strongly disagrees with the decision and will [[tk-appeal|appeal]], which means asking the EU courts to look at it again."
     ]
    },
-   "local": {
-    "IN": "This is a US case, but ABC News reports that school administrators worldwide are to be offered a Google Search without AI features in the coming months."
-   },
-   "think": "What would you want to know about an app before you shared anything about yourself with it?",
+   "think": "What makes it hard for you to stop a game, a show or an app, and what helps you stop?",
    "quiz": {
-    "q": "What does the FTC say Google did not properly do?",
+    "q": "Which two features of TikTok did the European Commission name?",
     "a": [
-     "Make Gemini fast enough",
-     "Teach Gemini more languages",
-     "Put Gemini on phones",
-     "Tell parents and get their permission"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "US Federal Trade Commission, 16 Dec",
-     "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
-    ],
-    [
-     "ABC News (US), 16 Dec",
-     "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911"
-    ],
-    [
-     "Fortune, 16 Dec",
-     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-    ],
-    [
-     "FTC Consumer Advice (background)",
-     "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online"
-    ]
-   ],
-   "where": {
-    "n": "United States",
-    "lat": 39.8,
-    "lon": -98.6
-   }
-  },
-  {
-   "id": "in-cwg-2030-five-sports",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏸",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "Five sports return for the 2030 Commonwealth Games in Ahmedabad",
-    "b": [
-     "Five sports are coming back to the [[cw-games|Commonwealth Games]]. They are badminton, wrestling, shooting, archery and [[cw-squash|squash]].",
-     "India will host the Games in 2030, in the city of [[cw-ahmedabad|Ahmedabad]]. The Games will be 100 years old!",
-     "The five sports were left out of this year's smaller Games in Glasgow. Now 13 sports are confirmed for 2030. The full list is due next year."
-    ]
-   },
-   "o": {
-    "t": "Badminton, wrestling and three more sports return for 2030 Games",
-    "b": [
-     "Archery, badminton, shooting, [[cw-squash|squash]] and wrestling will be part of the 2030 [[cw-games|Commonwealth Games]] in [[cw-ahmedabad|Ahmedabad]]. Organisers announced it on Wednesday 16 December. Commonwealth Sport, the body that runs the Games, has 74 member nations and territories. The 2030 Games are the [[cw-centenary|centenary]] Games, marking 100 years since the first, held in Hamilton, Canada, in 1930.",
-     "All five sports were left out of the 2026 Games in Glasgow, which were made smaller because of limits on money. Archery was last included much earlier, at the Delhi Games in 2010.",
-     "The five join eight sports already confirmed: athletics, swimming, table tennis, bowls, weightlifting, artistic gymnastics, netball and boxing. That makes 13. The list is not finished. The full programme and the dates of the Games are to be confirmed in 2027."
-    ]
-   },
-   "think": "If you could add one sport to a big Games, which would you choose, and why?",
-   "quiz": {
-    "q": "How many sports are now confirmed for the 2030 Games?",
-    "a": [
-     "5",
-     "8",
-     "13",
-     "30"
+     "Likes and comments",
+     "Filters and stickers",
+     "Infinite scroll and autoplay",
+     "Private messages and live videos"
     ],
     "c": 2
    },
    "src": [
     [
-     "PTI via DT Next, 16 Dec",
-     "https://www.dtnext.in/news/sports/shooting-archery-badminton-squash-wrestling-confirmed-for-2030-cwg"
+     "European Commission, 17 Dec",
+     "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
     ],
     [
-     "AAP via 1News, 17 Dec",
-     "https://www.1news.co.nz/2026/12/17/commonwealth-games-adds-five-sports-for-india-2030/"
+     "Associated Press via ABC News, 17 Dec",
+     "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
     ],
     [
-     "Team England (background)",
-     "https://teamengland.org/news/all-you-need-to-know-about-amdavad-2030"
+     "Bloomberg via Insurance Journal, 17 Dec",
+     "https://www.insurancejournal.com/news/international/2026/12/17/896251.htm"
     ],
     [
-     "Commonwealth Sport (background)",
-     "https://www.commonwealthsport.com/commonwealth-games/amdavad-2030"
-    ],
-    [
-     "Team GB, squash explained (background)",
-     "https://www.teamgb.com/article/explained-squash/21dWn9PZ0dhfeciScSLWW9"
-    ]
-   ],
-   "where": {
-    "n": "Ahmedabad, India",
-    "lat": 23.0,
-    "lon": 72.6
-   }
-  },
-  {
-   "id": "g-philippines-vp-verdict",
-   "scope": "global",
-   "cat": "civics",
-   "emoji": "⚖️",
-   "date": "2026-12-17",
-   "kind": "news",
-   "olderOnly": true,
-   "sensitive": "politics",
-   "x": {
-    "t": "The Philippines' vice president must leave her job",
-    "b": [
-     "Lawmakers in the Philippines have finished a special trial. It is called an [[pv-impeach|impeachment]] trial.",
-     "It was about Vice President Sara Duterte. She was accused of not reporting all her money. She says she did nothing wrong.",
-     "Today the [[pv-senate|Senate]] voted and found her guilty. So she must leave her job. Next, the president will suggest someone new."
-    ]
-   },
-   "o": {
-    "t": "Philippine Senate finds vice president guilty in impeachment trial",
-    "b": [
-     "The [[pv-senate|Senate]] of the Philippines found Vice President Sara Duterte guilty today, Thursday 17 December, in an [[pv-impeach|impeachment]] trial. The penalty is removal from office and a permanent ban from public office. She has denied any wrongdoing.",
-     "An impeachment trial is held by lawmakers, not by an ordinary court. The [[pv-house|House of Representatives]] makes the accusation. Senators then act as the judges. They can remove an official, but cannot send anyone to prison. This trial was about [[pv-wealth|unexplained wealth]], and whether she had declared, or officially listed, what she owned.",
-     "Of the 20 senators taking part, 15 voted guilty, four voted not guilty, and one did neither. At least 14 guilty votes were needed. Next, President Marcos must pick a nominee, a person put forward for the job, from the Senate or the House. A majority, meaning more than half, of each must then approve that person."
-    ]
-   },
-   "think": "If someone in charge is accused of breaking a rule, who should decide whether it is true?",
-   "quiz": {
-    "q": "Who act as the judges in an impeachment trial in the Philippines?",
-    "a": [
-     "The president's helpers",
-     "Senators",
-     "Police officers",
-     "Newspaper editors"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "AP via Khaosod English, 17 Dec",
-     "https://www.khaosodenglish.com/news/international/2026/12/17/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth/"
-    ],
-    [
-     "BBC via Yahoo News, 17 Dec",
-     "https://www.yahoo.com/news/world/articles/sara-duterte-ousted-philippines-vp-112018603.html"
-    ],
-    [
-     "Philstar, 17 Dec",
-     "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
-    ],
-    [
-     "Gulf News explainer, 12 Dec",
-     "https://gulfnews.com/world/asia/philippines/how-the-philippines-will-decide-sara-dutertes-impeachment-1.500781196"
-    ]
-   ],
-   "where": {
-    "n": "The Philippines",
-    "lat": 12.9,
-    "lon": 121.8
-   }
-  },
-  {
-   "id": "in-delhi-fog-air-quality",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌫️",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Delhi's air number was 308 on a foggy morning",
-    "b": [
-     "This morning, the air in [[df-delhi|Delhi]] was given a number. It was 308. That means \"very poor\" air.",
-     "The number is called the [[df-aqi|air quality index]]. A smaller number means cleaner air. From 0 to 50 is \"good\".",
-     "It was foggy too. More thick fog is forecast in Delhi on Friday. The number can change. A grown-up can check it and help plan your day."
-    ]
-   },
-   "o": {
-    "t": "Delhi's air quality index read 308 on a foggy morning",
-    "b": [
-     "At 7 am today, Thursday 17 December, the [[df-aqi|air quality index]] (AQI) in [[df-delhi|Delhi]] stood at 308. That is \"very poor\" on the scale of the [[df-cpcb|Central Pollution Control Board]].",
-     "The AQI turns measurements of eight pollutants, the things that make air dirty, into one number. It is not an average of them. The pollutant with the worst score sets the number. From 0 to 50 is \"good\", 201 to 300 is \"poor\" and 301 to 400 is \"very poor\". The top band, \"severe\", runs from 401 to 500.",
-     "Fog was measured separately. At 5:30 am, [[df-visibility|visibility]], or how far a person can see, was 600 metres at Safdarjung in Delhi. The [[df-imd|weather office]] has forecast dense fog in Delhi on Friday too. The AQI can change too, so families can check the latest number and official advice."
-    ]
-   },
-   "think": "If you could check one number about your neighbourhood every morning, what would you want it to measure?",
-   "quiz": {
-    "q": "Which of these air quality numbers would mean \"good\" air?",
-    "a": [
-     "308",
-     "40",
-     "210",
-     "450"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "National Herald with PTI, 17 Dec",
-     "https://www.nationalheraldindia.com/national/dense-fog-blankets-delhi-visibility-dips-aqi-slips-to-very-poor-category"
-    ],
-    [
-     "The Statesman, 17 Dec",
-     "https://www.thestatesman.com/cities/delhi/delhi-aqi-today-at-308-dense-fog-flight-disruptions-and-imd-weather-forecast-1503675401.html"
-    ],
-    [
-     "India News Network, 17 Dec",
-     "https://www.indianewsnetwork.com/en/dense-fog-cold-wave-grip-northern-india-imd-issues-yellow-alert-20261217"
-    ],
-    [
-     "Business Today, 27 Oct",
-     "https://www.businesstoday.in/latest/trends/photo/delhis-aqi-explained-what-the-six-pollution-categories-mean-and-why-a-city-average-may-miss-local-differences-564000-2026-10-27"
-    ]
-   ],
-   "where": {
-    "n": "Delhi, India",
-    "lat": 28.6,
-    "lon": 77.2
-   }
-  },
-  {
-   "id": "g-france-panda-twins",
-   "scope": "global",
-   "cat": "nature",
-   "emoji": "🐼",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Twin pandas leave their French zoo to travel to China",
-    "b": [
-     "Two [[fp-panda|giant pandas]] left their zoo in France today. They are twin sisters called Yuandudu and Huanlili.",
-     "They were born at [[fp-beauval|Beauval zoo]] in 2021. The zoo says its pandas belong to China. Now the twins are off to a panda centre there.",
-     "A keeper said their empty home will feel strange. But it should not be empty for long. Two new pandas are due in January."
-    ]
-   },
-   "o": {
-    "t": "Panda twins born in France set off for a new home in China",
-    "b": [
-     "Twin [[fp-panda|giant pandas]] Yuandudu and Huanlili left [[fp-beauval|Beauval zoo]] in central France today, Thursday 17 December. A truck set off with them at 5:40 am, French time, for an airport in Paris. They were on their way to a panda breeding centre in [[fp-chengdu|Chengdu]], China. When we wrote this, we had seen no report that they had arrived.",
-     "The sisters were born at the zoo in August 2021. The zoo says its giant pandas belong to China. Cubs born there are sent to China to help the species have more young. The giant panda is listed as [[fp-vulnerable|vulnerable]], which means it is still under threat.",
-     "France now has no giant pandas for the first time since 2012. A new pair, Ziyu and Xingyun, is due from China in January. Visitors should be able to meet them in early February, and they are to stay for 10 years."
-    ]
-   },
-   "think": "If you were a keeper saying goodbye to the twins, what would you tell the people who will look after them next?",
-   "quiz": {
-    "q": "When are two new pandas due to come to the French zoo?",
-    "a": [
-     "Later today",
-     "In June",
-     "In January",
-     "In ten years"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "AFP via Yahoo News, 17 Dec",
-     "https://www.yahoo.com/news/world/articles/panda-twins-leave-france-china-072345977.html"
-    ],
-    [
-     "RFI via Yahoo News UK, 17 Dec",
-     "https://uk.news.yahoo.com/panda-twins-leave-france-china-080923803.html"
-    ],
-    [
-     "ZooParc de Beauval, questions and answers, Dec",
-     "https://actus.zoobeauval.com/en/frequently-asked-questions-about-the-giant-pandas-at-beauval/"
-    ],
-    [
-     "ZooParc de Beauval, giant panda page",
-     "https://www.zoobeauval.com/en/zooparc/animals/giant-panda"
-    ]
-   ],
-   "where": {
-    "n": "Beauval zoo, France",
-    "lat": 47.3,
-    "lon": 1.4
-   }
-  },
-  {
-   "id": "in-women-odi-sa-first",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "India's women win the opening one-day match in South Africa",
-    "b": [
-     "India's women beat South Africa by 80 runs on Wednesday. The cricket match was in [[wo-paarl|Paarl]], South Africa.",
-     "In a [[wo-odi|one-day match]], each team gets one turn to bat. The team with more runs wins.",
-     "India made 286 runs. [[wo-harmanpreet|Harmanpreet Kaur]] scored 110 of them. South Africa made 206. The teams are due to play again on Saturday."
-    ]
-   },
-   "o": {
-    "t": "Harmanpreet Kaur's 110 helps India beat South Africa by 80 runs",
-    "b": [
-     "India's women beat South Africa by 80 runs in [[wo-paarl|Paarl]], South Africa, on Wednesday 16 December. [[wo-harmanpreet|Harmanpreet Kaur]] made 110 runs from 103 balls and was named Player of the Match.",
-     "It was a [[wo-odi|one-day international]]. Each team bats once, for up to 50 [[wo-over|overs]]. An over is six balls, so that is 300 balls. A team's turn ends early if 10 of its players are out. That happened to both teams. India made 286, so South Africa needed 287 to win. They were all out for 206, and 286 minus 206 is 80.",
-     "India's captain, [[wo-mandhana|Smriti Mandhana]], made 40. Sune Luus made the most runs for South Africa, with 55. India now lead the three-match series 1-0. The second match is due on Saturday 19 December in Cape Town."
-    ]
-   },
-   "think": "If your team needed a lot of runs to win, would you try to score quickly from the start or go slowly first? Why?",
-   "quiz": {
-    "q": "How does a team win a one-day cricket match?",
-    "a": [
-     "By batting first",
-     "By finishing its turn faster",
-     "By using more players",
-     "By scoring more runs than the other team"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "PTI via ThePrint, 16 Dec",
-     "https://theprint.in/sport/india-defeat-south-africa-by-80-runs-in-first-womens-odi/3128641/"
-    ],
-    [
-     "ESPN, 16 Dec",
-     "https://www.espn.com.au/cricket/series/24559/game/1543893/south-africa-women-vs-india-women-1st-odi-24559"
-    ],
-    [
-     "Outlook India series guide, Dec 2026",
-     "https://www.outlookindia.com/sports/cricket/india-women-tour-of-south-africa-2026-series-guide-squads-schedule-and-live-streaming-all-you-need-to-know-ind-w-vs-sa-w"
-    ],
-    [
-     "Al Jazeera guide to cricket, 5 May 2024",
-     "https://www.aljazeera.com/sports/longform/2024/5/5/how-is-cricket-played-a-simple-illustrated-guide"
-    ]
-   ],
-   "where": {
-    "n": "Paarl, South Africa",
-    "lat": -33.7,
-    "lon": 19.0
-   }
-  },
-  {
-   "id": "g-pristine-galaxy",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌌",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "A tiny galaxy made of almost only two ingredients",
-    "b": [
-     "Scientists have shared news of a very unusual [[pg-galaxy|galaxy]]. It is tiny, and it is made almost only of [[pg-hydrogen|hydrogen and helium]].",
-     "Those were the very first ingredients in the Universe.",
-     "The galaxy is too faint to see by its own starlight. So how did they spot it? It blocked some light from something bright behind it. They saw its shadow!"
-    ]
-   },
-   "o": {
-    "t": "Astronomers report the most chemically pristine galaxy yet seen",
-    "b": [
-     "Astronomers have described the most chemically pristine [[pg-galaxy|galaxy]] yet seen, in a study published this week in the journal Nature. Pristine means it is made almost entirely of [[pg-hydrogen|hydrogen and helium]], the simplest atoms, which were created in the [[pg-bigbang|Big Bang]].",
-     "At first, the Universe held almost only those two. Heavier ones, such as carbon, oxygen and iron, were made later inside stars. In this galaxy, named UMP-DLA-1, carbon is about 11,000 times rarer than in our Solar System. The galaxy probably has fewer than 10,000 stars. The Milky Way has at least 100 billion.",
-     "It is too faint to detect by its own starlight. The team was using the Gemini South telescope in Chile to study light from a distant [[pg-quasar|quasar]], an extremely bright object. The galaxy was in the way, so its shadow showed up in that light. Next, the team hopes to find more like it."
-    ]
-   },
-   "local": {
-    "IN": "Dr Prakash Gaikwad of IIT Indore was part of the international team, the Free Press Journal reports."
-   },
-   "think": "This galaxy was found by its shadow. What else could you find out about something from its shadow alone?",
-   "quiz": {
-    "q": "How did scientists spot the tiny galaxy?",
-    "a": [
-     "A spacecraft flew past it",
-     "It blocked light from something behind it",
-     "It was the brightest thing in the sky",
-     "It sent out a radio message"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "NOIRLab via EurekAlert, 16 Dec",
-     "https://www.eurekalert.org/news-releases/1156074"
-    ],
-    [
-     "Durham University, 16 Dec",
-     "https://www.durham.ac.uk/news-events/latest-news/2026/12/astronomers-discover-most-chemically-pristine-galaxy-ever-seen-/"
-    ],
-    [
-     "Sci.News, 16 Dec",
-     "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"
-    ],
-    [
-     "Free Press Journal, 17 Dec",
-     "https://www.freepressjournal.in/indore/iit-indore-researcher-plays-key-role-in-discovering-most-chemically-pristine-galaxy-ever-observed"
+     "The Next Web, 17 Dec",
+     "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
     ]
    ]
   },
   {
-   "id": "g-leaning-tower-pisa",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🏛️",
-   "date": "2026-12-15",
+   "id": "in-ganga-floodplain-court",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌊",
+   "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "How engineers helped the Leaning Tower of Pisa lean less",
+    "t": "Court says no building on the Ganga's floodplains",
     "b": [
-     "The [[pt-tower|Leaning Tower of Pisa]] is in Italy. It leans because the ground under it was too soft.",
-     "In 1990 it was closed to keep people safe. [[pt-engineer|Engineers]] carefully took a little soil from under one side. The tower tipped back a tiny bit.",
-     "It opened again 25 years ago this week. It still leans! Its caretakers say it is stable, or steady. They keep checking."
+     "India's [[gf-court|Supreme Court]] gave an order on Wednesday. Nobody may build on the [[gf-floodplain|floodplains]] of the Ganga river.",
+     "Floodplains are the plains beside a river that its floods cover. Buildings put up there without permission must be removed. Satellites will watch the land.",
+     "Eleven states must now map and mark these plains. The court will look at the case again in February."
     ]
    },
    "o": {
-    "t": "Pisa's famous tower leans a little less than it did in 1993",
+    "t": "Supreme Court bars construction on the Ganga's floodplains",
     "b": [
-     "The [[pt-tower|Leaning Tower of Pisa]] in Italy is stable, and leans just over half a degree less than in 1993. A degree is a unit for measuring angles. That is the news this week from the tower's caretakers, the [[pt-opera|Opera della Primaziale Pisana]], 25 years after it reopened on 15 December 2001.",
-     "Building began in 1173 on ground that was too soft, and the bell tower has leaned ever since. It was closed in 1990 over safety worries. The tower leans south, so [[pt-engineer|engineers]] carefully drilled out small amounts of soil from under the north side. That tipped it back a little.",
-     "It still leans. [[pt-sensor|Sensors]], devices that measure things, keep watch on it. The caretakers say its top, about 56 metres up, now moves less than half a millimetre a year. The checks will go on."
+     "India's [[gf-court|Supreme Court]] has ordered that nothing may be built on the [[gf-floodplain|floodplains]] of the Ganga river. Floodplains are the plains beside the river that its floods cover. Justices JB Pardiwala and KV Viswanathan gave the order on Wednesday 16 December. Construction put up without valid permission must be removed as soon as possible.",
+     "The order tells governments what to do. Eleven states, including Uttar Pradesh, Bihar and West Bengal, must start immediately. They must map the floodplains of the Ganga and the rivers that join it, and mark them on the ground. The court also ordered [[gf-watch|satellite surveillance]]: satellites will keep watch for new building.",
+     "A court checks that its orders are followed. Each state must send a report on its work. A government ministry, the Ministry of Jal Shakti, will put the reports together for the court. The court hears the case again on 24 February 2027."
     ]
    },
-   "think": "The tower is famous because something went wrong. Can you think of another mistake that turned into something people enjoy?",
+   "think": "The court asked every state to report back on its work. Why might checking afterwards matter when someone is given an important job?",
    "quiz": {
-    "q": "How did engineers make the tower lean a little less?",
+    "q": "When will the Supreme Court hear the Ganga floodplains case again?",
     "a": [
-     "They took soil from under one side",
-     "They pulled it with ropes",
-     "They made the tower shorter",
-     "They built a wall against it"
+     "16 December 2026",
+     "1 January 2027",
+     "24 February 2027",
+     "It will not hear it again"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Bar and Bench, 17 Dec",
+     "https://www.barandbench.com/news/supreme-court-bans-all-construction-across-ganga-floodplains-orders-immediate-removal-of-illegal-structures"
+    ],
+    [
+     "News On AIR, 17 Dec",
+     "https://newsonair.gov.in/supreme-court-bans-construction-work-in-entire-100-year-floodplain-zone-of-river-ganga/"
+    ],
+    [
+     "Business Today, 17 Dec",
+     "https://www.businesstoday.in/india/story/supreme-court-bans-construction-across-ganga-floodplains-tells-states-to-remove-illegal-structures-574117-2026-12-17"
+    ],
+    [
+     "Courtbook, 17 Dec",
+     "https://courtbook.in/posts/supreme-court-bars-all-construction-in-ganga-floodplain-zones-orders-satellite-monitoring-and-state-wide-demarcation"
+    ]
+   ],
+   "where": {
+    "n": "Ganga river, India",
+    "lat": 25.3,
+    "lon": 83.0
+   }
+  },
+  {
+   "id": "g-osiris-apex-ocean-glint",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🌍",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "A spacecraft saw Earth's oceans sparkle from far away",
+    "b": [
+     "A NASA spacecraft called [[oa-osiris|OSIRIS-APEX]] looked back at Earth in 2025. It began looking from about 16 million km away.",
+     "It saw a [[oa-glint|glint]]. That is sunlight bouncing off our oceans, like a sparkle.",
+     "Now scientists have a clue to look for. A sparkle on a planet near another star could mean oceans there too. The study came out this week."
+    ]
+   },
+   "o": {
+    "t": "NASA spacecraft spots the glint of Earth's oceans from deep space",
+    "b": [
+     "NASA's [[oa-osiris|OSIRIS-APEX]] spacecraft is on its way to an asteroid called [[oa-apophis|Apophis]]. In 2025 it flew towards Earth for a gravity assist, often called a slingshot. As it came, scientists used it to study our planet as if it were a faraway world. It began collecting data about 16 million km from Earth.",
+     "The spacecraft picked up a [[oa-glint|glint]]: sunlight reflected off Earth's oceans. One instrument collected the signal and the spacecraft's cameras confirmed it. The results were published this week in the journal Nature.",
+     "An [[oa-exoplanet|exoplanet]] is a planet around another star. A glint like this, seen on an exoplanet, would be a sign of liquid water oceans, and of a world that may be habitable, meaning fit for life. NASA has a concept for a space telescope, the [[oa-hwo|Habitable Worlds Observatory]], to study rocky, Earth-like exoplanets. Earth's glint gives scientists an example of what to look for."
+    ]
+   },
+   "think": "If you saw Earth from far away for the very first time, what would you want to find out first?",
+   "quiz": {
+    "q": "What is the glint that the spacecraft picked up?",
+    "a": [
+     "Sunlight reflected off Earth's oceans",
+     "Lights from big cities at night",
+     "Lightning inside storm clouds",
+     "Light from the asteroid Apophis"
     ],
     "c": 0
    },
    "src": [
     [
-     "ANSA, 15 Dec (in Italian)",
-     "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/15/la-torre-di-pisa-e-stabile-pendenza-varia-solo-mezzo-millimetro-lanno_9d2be849-4bf9-4cdf-9149-4d8e0dd5de44.html"
+     "University of Arizona via Astrobiology.com, 17 Dec",
+     "https://astrobiology.com/2026/12/17/habitable-world-search-by-osiris-apex-repurposed-osiris-rex/"
     ],
     [
-     "Artribune, 15 Dec (in Italian)",
-     "https://www.artribune.com/professioni-e-professionisti/2026/12/torre-di-pisa-raddrizzata-ricerca/"
+     "Universe Today, 17 Dec",
+     "https://universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search"
     ],
     [
-     "Nove da Firenze, 16 Dec (in Italian)",
-     "https://www.nove.firenze.it/torre-di-pisa-la-scienza-di-restare-in-piedi.htm"
+     "NASA, 25 Nov 2025 (background)",
+     "https://science.nasa.gov/blogs/osiris-apex/2025/11/25/nasas-osiris-apex-spacecraft-slingshots-past-earth"
+    ]
+   ]
+  },
+  {
+   "id": "in-squash-world-teams",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏆",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "India's men reach a world squash semi-final for the first time",
+    "b": [
+     "India's men's squash team has reached a [[sq-semi|semi-final]] at the [[sq-champs|world team championships]]. It is the first time ever.",
+     "On Thursday, India beat Switzerland 2-0 in [[sq-cheongju|Cheongju, South Korea]]. Ramit Tandon and Abhay Singh won their matches.",
+     "A semi-final is the round before the final. In the semi-final, India face France."
+    ]
+   },
+   "o": {
+    "t": "India's men reach first World Squash Team Championships semi-final",
+    "b": [
+     "India's men have reached the [[sq-semi|semi-final]] of the [[sq-champs|World Squash Team Championships]] for the first time. A semi-final is the round before the final. On Thursday 17 December they beat Switzerland 2-0 in the quarter-final in [[sq-cheongju|Cheongju, South Korea]].",
+     "A contest between two teams here is called a tie, and it is made up of separate matches. Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8. Abhay Singh beat Dimitri Steinmann 12-10, 12-10, 11-4. With the tie already won, the third match was not played.",
+     "A day earlier, India's men beat Germany 2-0 in the round of 16. India's women lost 0-2 to Hong Kong in their round of 16 and moved on to matches that decide places 9 to 16. In 2024, India's men finished fifth. In the semi-final, India face France."
+    ]
+   },
+   "think": "India's men had never reached this stage before. How do you think it feels to do something your team has never done?",
+   "quiz": {
+    "q": "Which team did India's men beat in the quarter-final?",
+    "a": [
+     "Germany",
+     "France",
+     "Switzerland",
+     "Hong Kong"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "RevSportz, 17 Dec",
+     "https://revsportz.in/indian-men-create-history-reach-maiden-world-squash-team-championships-semi-finals/"
     ],
     [
-     "AFP via Gulf News, 2 Dec 2018",
-     "https://gulfnews.com/world/europe/how-engineers-are-straightening-the-leaning-tower-of-pisa-1.1543732303266"
+     "IANS via The Weekend Leader, 17 Dec",
+     "https://www.theweekendleader.com/Headlines/81782/india-beat-switzerland-20-to-reach-first-world-squash-team-championships-semifinal.html"
+    ],
+    [
+     "IndiaSportsHub, 17 Dec",
+     "https://www.indiasportshub.com/articles/india-make-history-at-world-squash-team-championships-secure-first-ever-semi-final-and-assured-medal"
+    ],
+    [
+     "PTI via The Bridge, 16 Dec",
+     "https://thebridge.in/squash/india-men-quarterfinals-world-team-championships-2026-58708"
+    ],
+    [
+     "PTI via Deccan Chronicle, 15 Dec",
+     "https://www.deccanchronicle.com/amp/sports/world-squash-team-championship-indian-mens-womens-teams-enter-pre-quarters-2014155"
+    ],
+    [
+     "ANI via Asianet Newsable, 15 Dec",
+     "https://newsable.asianetnews.com/sports/indian-men-top-pool-e-at-squash-world-championships-2026-in-korea-articleshow-4i3fa2f"
     ]
    ],
    "where": {
-    "n": "Pisa, Italy",
-    "lat": 43.7,
-    "lon": 10.4
+    "n": "Cheongju, South Korea",
+    "lat": 36.6,
+    "lon": 127.5
+   }
+  },
+  {
+   "id": "g-wildfire-emissions-low",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌳",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "Wildfires sent less carbon into the air this year",
+    "b": [
+     "When wildfires burn, they send [[wf-carbon|carbon]] into the air. A [[wf-cams|European service]] counts it every year.",
+     "So far this year, the count is the lowest since records began in 2003. The main reason is fewer yearly grass fires in Africa.",
+     "Some places still had big fires, such as Indonesia, Spain and Canada. The count runs to 12 December, so the last number is still to come."
+    ]
+   },
+   "o": {
+    "t": "Carbon from wildfires is the lowest in 24 years of records",
+    "b": [
+     "Wildfires around the world have released less [[wf-carbon|carbon]] this year than in any year since records began in 2003. That is the finding this week of Europe's [[wf-cams|Copernicus Atmosphere Monitoring Service]].",
+     "Up to 12 December, fires had released about 1,320 [[wf-megatonne|megatonnes]] of carbon. A megatonne is a million tonnes. It is the lowest total in the service's 24 years of records. The main reason was Africa, where fewer of the seasonal [[wf-savanna|savanna]] and grassland fires burned in the dry season.",
+     "A low world total does not mean every place had a quiet year. Asia had the biggest rises, linked to drought, a long spell with too little rain. Indonesia's fire emissions, meaning what its fires released, were the third highest in the records. Spain had its second highest year, and Canada had major fires. The final figure for 2026 is still to come."
+    ]
+   },
+   "think": "A world total can be good news while some places have a hard year. Can you think of another example like that?",
+   "quiz": {
+    "q": "What was the main reason the world total was so low?",
+    "a": [
+     "Heavy rain in Canada all year",
+     "Fewer seasonal fires in Africa",
+     "No fires at all in Asia",
+     "A cold summer in Spain"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "AFP via Kuwait Times, 16 Dec",
+     "https://kuwaittimes.com/article/55645/world/global-wildfire-emissions-hit-lowest-level-in-24-years-eu-monitor-says/"
+    ],
+    [
+     "Lesprom Network, 17 Dec",
+     "https://www.lesprom.com/en/news/Global_wildfire_emissions_fall_to_lowest_in_24_years_of_Copernicus_records_125902"
+    ],
+    [
+     "CCTV News via Beijing Daily, 15 Dec",
+     "https://news.bjd.com.cn/2026/12/15/12068050.shtml"
+    ]
+   ]
+  },
+  {
+   "id": "g-interest-rates-explained",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🏦",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "What is interest? Two big banks made different choices",
+    "b": [
+     "When you borrow money, you pay back a little extra. That extra is called [[ir-rate|interest]].",
+     "Special banks called [[ir-central|central banks]] set a main rate of interest. On Thursday, two of them made different choices.",
+     "The Bank of England kept its rate the same. The vote was close, 5 to 4. The European Central Bank made its rate a little higher."
+    ]
+   },
+   "o": {
+    "t": "Interest rates explained: two central banks, two decisions",
+    "b": [
+     "An [[ir-rate|interest rate]] is the price of borrowing money. If you borrow, you pay back the amount plus a little extra, called interest. A [[ir-central|central bank]], such as the Bank of England, sets a main interest rate.",
+     "On Thursday 17 December, two central banks decided differently. The [[ir-boe|Bank of England]] kept its main rate unchanged. The vote was close, 5 to 4, and the result surprised people who trade in money markets. The [[ir-ecb|European Central Bank (ECB)]] raised its main rate by a quarter of a percentage point.",
+     "Why change a rate at all? Both banks are watching prices, which have been pushed up by an energy shock, a sudden jump in the cost of energy. Raising a rate makes borrowing cost more, and central banks use this to slow rising prices. The Bank of England could still raise its rate in February."
+    ]
+   },
+   "think": "Nine people vote and the result is 5 to 4. Is a close vote a good way to make a big decision? Why?",
+   "quiz": {
+    "q": "How did the Bank of England's vote on its interest rate end?",
+    "a": [
+     "9 to 0",
+     "7 to 2",
+     "5 to 4",
+     "6 to 3"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Reuters via CP24, 17 Dec",
+     "https://www.cp24.com/news/money/2026/12/17/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
+    ],
+    [
+     "Axios, 17 Dec",
+     "https://www.axios.com/2026/12/17/fed-ecb-boe-rates-lagarde-bailey"
+    ]
+   ]
+  },
+  {
+   "id": "in-khelo-india-youth-games",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏅",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Maharashtra lead the medals at the Khelo India Youth Games",
+    "b": [
+     "A big sports event for young athletes is on in [[ky-telangana|Telangana, India]]. It is the [[ky-games|Khelo India Youth Games]].",
+     "More than 5,000 young athletes are taking part. There are 27 sports with medals. After seven days, Maharashtra were first with 43 gold medals. Haryana were next with 28.",
+     "Telangana's women won gold in basketball. The Games go on until 22 December."
+    ]
+   },
+   "o": {
+    "t": "Khelo India Youth Games: Maharashtra first after seven days",
+    "b": [
+     "The eighth [[ky-games|Khelo India Youth Games]] are being held in [[ky-telangana|Telangana, India]], from 11 to 22 December. More than 5,000 young athletes are taking part, and there are 27 medal sports. Softball is a competitive sport at the Games for the first time.",
+     "A [[ky-table|medal table]] lists the gold, silver and bronze medals each state's athletes have won. After seven days of competition (Thursday 17 December), Maharashtra were first with 43 gold, 15 silver and 28 bronze medals. Haryana were second with 28 gold, 10 silver and 11 bronze. Karnataka were third, and the hosts, Telangana, were eighth.",
+     "Telangana's women's basketball team won gold, beating Tamil Nadu 85-52 in the final. Events are held at different venues: swimming is at Gachibowli and table tennis is in Nizamabad. The Games end on 22 December, so there are more medals still to be won."
+    ]
+   },
+   "think": "Athletes at these Games play for their state. What is different about playing for a team or a place, compared with playing just for yourself?",
+   "quiz": {
+    "q": "Which state were second in the medal table after seven days of competition?",
+    "a": [
+     "Maharashtra",
+     "Haryana",
+     "Karnataka",
+     "Telangana"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Khelo India Youth Games official site (Government of Telangana), 17 Dec",
+     "https://kiyg.telangana.gov.in/kimedaltally"
+    ],
+    [
+     "MyKhel, 17 Dec",
+     "https://www.mykhel.com/more-sports/kiyg-2026-telangana-haryana-clinches-10m-air-pistol-golds-on-day-7-462269.html"
+    ],
+    [
+     "Telangana Today, 17 Dec",
+     "https://telanganatoday.com/telangana-women-win-basketball-gold-shreyans-clinches-honours"
+    ],
+    [
+     "Telangana Today, 16 Dec",
+     "https://telanganatoday.com/telangana-win-four-silver-at-kiyg"
+    ],
+    [
+     "Daijiworld, 17 Dec",
+     "https://daijiworld.com/news/newsDisplay?newsID=1338215"
+    ],
+    [
+     "ANI via MENAFN, 16 Dec",
+     "https://menafn.com/1112126171/Khelo-India-Youth-Games-2026-Maharashtra-Leads-Medals-Tally-Day-Six"
+    ],
+    [
+     "IANS via ap7am, 12 Dec",
+     "https://www.ap7am.com/en/141234/khelo-india-youth-games-begin-with-colourful-opening-ceremony-in-hyderabad"
+    ],
+    [
+     "News On AIR, 17 Dec",
+     "https://newsonair.gov.in/maharashtra-leads-khelo-india-youth-games-2026-medal-tally-with-43-gold-haryana-remains-second/"
+    ]
+   ],
+   "where": {
+    "n": "Telangana, India",
+    "lat": 17.4,
+    "lon": 78.5
+   }
+  },
+  {
+   "id": "g-metop-sgb1-launch",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🛰️",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "A new weather satellite is due to launch this morning",
+    "b": [
+     "A new weather [[ms-satellite|satellite]] is due to lift off today. The planned time is 6:06 am in India.",
+     "A rocket is planned to carry it up from [[ms-kourou|Kourou, French Guiana]]. A satellite is a machine that circles the Earth. This one is made to watch winds, clouds and sea ice.",
+     "That helps people forecast the weather. Launches are sometimes delayed, so the time may change."
+    ]
+   },
+   "o": {
+    "t": "Europe's Metop-SGB1 weather satellite is due to lift off today",
+    "b": [
+     "A European weather [[ms-satellite|satellite]] called Metop-SGB1 is due to lift off at 6:06 am India time on Friday 18 December. It is planned to ride an [[ms-ariane|Ariane 6]] rocket from Europe's Spaceport in [[ms-kourou|Kourou, French Guiana]]. Launches are sometimes delayed, so the time could change.",
+     "If all goes well, the satellite will fly in a [[ms-polar|polar orbit]] about 800 km up. An orbit is a path around the Earth, and a polar one goes from pole to pole. The satellite weighs about four tonnes and carries five instruments.",
+     "They are designed to measure winds, clouds, temperature, soil moisture and sea ice. The aim is to make weather forecasts sharper and to help people see extreme weather coming sooner. Metop-SGB1 is the second satellite of a new generation. Its twin, Metop-SGA1, launched in August 2025. [[ms-eumetsat|EUMETSAT]], Europe's weather satellite organisation, is due to operate it."
+    ]
+   },
+   "think": "How would your day change if nobody could forecast the weather?",
+   "quiz": {
+    "q": "About how high above the Earth is the satellite's planned orbit?",
+    "a": [
+     "About 8 km",
+     "About 80 km",
+     "About 800 km",
+     "About 80,000 km"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "CNES, 15 Dec",
+     "https://cnes.fr/sites/default/files/2026-12/CP040-2026_-_Pre_VA272.pdf"
+    ],
+    [
+     "Airbus, 15 Dec",
+     "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
+    ],
+    [
+     "Cité de l'espace, 15 Dec",
+     "https://www.cite-espace.com/actualites-spatiales/ariane-6-sapprete-a-lancer-le-satellite-meteo-metop-sgb1/"
+    ],
+    [
+     "European Space Agency, 13 Aug 2025 (background)",
+     "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp-SG_and_Sentinel-5_launched"
+    ]
+   ],
+   "where": {
+    "n": "Kourou, French Guiana",
+    "lat": 5.2,
+    "lon": -52.8
+   }
+  },
+  {
+   "id": "g-psg-intercontinental",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "⚽",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Paris Saint-Germain win the Intercontinental Cup final 2-0",
+    "b": [
+     "Paris Saint-Germain have won a football final. They beat Mamelodi Sundowns 2-0 in [[ps-rayyan|Al Rayyan, Qatar]].",
+     "The match was the final of the [[ps-cup|Intercontinental Cup]]. Champion clubs from different parts of the world play for it.",
+     "Sundowns are a club from Africa. Paris Saint-Germain also won this cup last year."
+    ]
+   },
+   "o": {
+    "t": "PSG beat Mamelodi Sundowns 2-0 to keep the Intercontinental Cup",
+    "b": [
+     "Paris Saint-Germain (PSG) beat Mamelodi Sundowns 2-0 in the final of the [[ps-cup|FIFA Intercontinental Cup]] on Wednesday 16 December. The match was played at the Ahmad bin Ali Stadium in [[ps-rayyan|Al Rayyan, Qatar]]. Ferran Torres scored in the 44th minute. Quentin Ndjantou, a [[ps-sub|substitute]], added the second in the 87th minute.",
+     "The Intercontinental Cup is played every year. Champion clubs from football's confederations, the groups that run the sport in different parts of the world, take part. PSG went straight to the final as champions of Europe. The other champions played earlier rounds to decide who would meet them.",
+     "Sundowns won that place by beating Al Ahli 2-1 in September and Palmeiras on Saturday 12 December. They are only the third African club to reach the final of a FIFA club competition. PSG, coached by Luis Enrique, have now won the trophy two years in a row."
+    ]
+   },
+   "think": "Sundowns lost the final, but they won two matches to get there. Can a team be proud of a competition it did not win? Why?",
+   "quiz": {
+    "q": "Why did PSG go straight to the final of the Intercontinental Cup?",
+    "a": [
+     "They were the champions of Europe",
+     "They won a draw of names",
+     "The final was played in their home stadium",
+     "They beat Palmeiras in an earlier round"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Euronews, 16 Dec",
+     "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title"
+    ],
+    [
+     "ESPN, 16 Dec",
+     "https://global.espn.com/football/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+    ],
+    [
+     "Al Jazeera, 13 Dec",
+     "https://aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+    ]
+   ],
+   "where": {
+    "n": "Al Rayyan, Qatar",
+    "lat": 25.3,
+    "lon": 51.3
+   }
+  },
+  {
+   "id": "in-lvm3-care-2014",
+   "scope": "IN",
+   "cat": "history",
+   "emoji": "🚀",
+   "date": "2026-12-18",
+   "kind": "calendar",
+   "when": "Friday 18 December",
+   "x": {
+    "t": "On this day: India tested a rocket and a crew capsule",
+    "b": [
+     "On this day in 2014, [[lv-isro|ISRO]] flew one of its rockets for the first time. ISRO is India's space agency.",
+     "The rocket lifted off from [[lv-sriharikota|Sriharikota]] in India. It carried a test capsule called [[lv-care|CARE]]. Nobody was inside.",
+     "The rocket carried the capsule 126 km up. Then the capsule came down safely by parachute. It landed in the sea the same day."
+    ]
+   },
+   "o": {
+    "t": "On this day in 2014: ISRO's first GSLV Mk III test flight",
+    "b": [
+     "On 18 December 2014, 12 years ago today, [[lv-isro|ISRO]], India's space agency, launched its [[lv-gslv|GSLV Mk III]] rocket for the first time. The test flight, called LVM3-X, lifted off at 9:30 am India time from the Second Launch Pad at the Satish Dhawan Space Centre in [[lv-sriharikota|Sriharikota]].",
+     "The rocket carried a test capsule called [[lv-care|CARE]], short for Crew Module Atmospheric Re-entry Experiment. A crew module is a capsule built to carry astronauts. This one was uncrewed, which means nobody was on board. The rocket took it to a height of 126 km.",
+     "[[lv-reentry|Re-entry]] means coming back down into the atmosphere, the layer of air around Earth. The flight tested whether the capsule could come back through the air and be recovered. CARE came down safely by parachute the same day, in the sea near the Andaman and Nicobar Islands."
+    ]
+   },
+   "think": "The capsule flew with nobody inside. Why might it be wise to test something carefully before people use it?",
+   "quiz": {
+    "q": "How high did the rocket carry the CARE capsule?",
+    "a": [
+     "12 km",
+     "126 km",
+     "930 km",
+     "2,014 km"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "ISRO (background)",
+     "https://www.isro.gov.in/ISRO_EN/mission_GSLVMkIIILVM3.html"
+    ],
+    [
+     "Space.com (background)",
+     "https://www.space.com/28044-india-most-powerful-rocket-crew-capsule-photos.html"
+    ],
+    [
+     "NASASpaceflight.com (background)",
+     "https://www.nasaspaceflight.com/2014/12/india-gslv-mk-iii-prototype-crew-capsule/"
+    ],
+    [
+     "ISRO, GSLV Mk III page (background)",
+     "https://www.isro.gov.in/ISRO_EN/gslvmk3.html"
+    ]
+   ],
+   "where": {
+    "n": "Sriharikota, India",
+    "lat": 13.7,
+    "lon": 80.2
+   }
+  },
+  {
+   "id": "g-korea-panda-twins-home",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🐼",
+   "date": "2026-12-15",
+   "kind": "news",
+   "x": {
+    "t": "Twin pandas born in South Korea set off for China",
+    "b": [
+     "[[kp-twins|Rui Bao and Hui Bao]] are twin panda sisters. They were born in South Korea in July 2023.",
+     "On Tuesday they said goodbye at their park in Yongin, South Korea. Then they set off for China.",
+     "Their keeper, [[kp-song|Song Young-kwan]], is travelling with them. Pandas born in other countries must go to China before they turn four."
+    ]
+   },
+   "o": {
+    "t": "South Korea waves goodbye as twin pandas set off for China",
+    "b": [
+     "Twin giant panda sisters [[kp-twins|Rui Bao and Hui Bao]] set off for China on Tuesday 15 December. They were born in South Korea in July 2023 and lived at [[kp-everland|Everland]], a theme park in Yongin, South Korea.",
+     "A farewell was held that morning near the park's Rose Garden, and large numbers of visitors came. The four zookeepers who cared for the twins thanked the public. The pandas rode in a special shock-absorbing vehicle, made to soften bumps on the road.",
+     "Why leave? Giant pandas born in other countries must return to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins are not travelling alone. Keeper [[kp-song|Song Young-kwan]] is going with them to China, and so is a Chinese [[kp-vet|veterinarian]], a doctor for animals."
+    ]
+   },
+   "think": "The keepers cared for the twins every day. How do you say goodbye to someone you will miss?",
+   "quiz": {
+    "q": "By what age must giant pandas born in other countries return to China?",
+    "a": [
+     "Before the age of two",
+     "Before the age of four",
+     "Before the age of six",
+     "Before the age of ten"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Xinhua via UNB, 15 Dec",
+     "https://unb.com.bd/category/Lifestyle/south-korea-bids-emotional-farewell-to-twin-pandas-returning-to-china/202846"
+    ],
+    [
+     "China News Service (ECNS), 15 Dec",
+     "https://www.ecns.cn/cns-wire/2026-12-15/detail-ihfnzsym3211160.shtml"
+    ],
+    [
+     "Global Times, 15 Dec",
+     "https://www.globaltimes.cn/page/202612/1376278.shtml"
+    ],
+    [
+     "Xinhua via The Star, 16 Dec",
+     "https://www.thestar.com.my/news/world/2026/12/16/twin-pandas-relocate-to-china-from-rok"
+    ],
+    [
+     "RFI with AFP via ModernGhana, 2 Dec (background)",
+     "https://www.modernghana.com/news/1550066/beauval-zoo-plans-year-of-the-panda-as-two-new.amp"
+    ]
+   ],
+   "where": {
+    "n": "Yongin, South Korea",
+    "lat": 37.3,
+    "lon": 127.2
+   }
+  },
+  {
+   "id": "in-bhikhari-thakur-birthday",
+   "scope": "IN",
+   "cat": "culture",
+   "emoji": "🎭",
+   "date": "2026-12-18",
+   "kind": "calendar",
+   "when": "Friday 18 December",
+   "x": {
+    "t": "Born on this day: Bhikhari Thakur, a playwright from Bihar",
+    "b": [
+     "[[bt-thakur|Bhikhari Thakur]] was born on this day in 1887. He was born in Kutubpur, a village in [[bt-saran|Saran, Bihar]].",
+     "He wrote plays in the Bhojpuri language. People call him the Shakespeare of Bhojpuri. Shakespeare was a famous writer of plays.",
+     "His best-known play is called [[bt-bidesiya|Bidesiya]]. It is about people who move away from home. Today is also International Migrants Day."
+    ]
+   },
+   "o": {
+    "t": "Born on this day in 1887: the \"Shakespeare of Bhojpuri\"",
+    "b": [
+     "[[bt-thakur|Bhikhari Thakur]] was born on 18 December 1887, 139 years ago today, in Kutubpur village in [[bt-saran|Saran, Bihar]]. He was a playwright, which means a person who writes plays. His language was [[bt-bhojpuri|Bhojpuri]], and he is known as the \"Shakespeare of Bhojpuri\". The name compares him with Shakespeare, a famous writer of plays.",
+     "His best-known play is [[bt-bidesiya|Bidesiya]]. It is about migration, which means people moving away from home to live somewhere else. His other plays include Gabarghichor, Beti Bechwa and Bhai Birodh. He lived from 1887 to 1971.",
+     "Today is also [[bt-migrants|International Migrants Day]]. The United Nations General Assembly proclaimed the day on 4 December 2000. To proclaim is to announce something officially. It chose 18 December because on that date in 1990 the Assembly adopted, or agreed, an international agreement on the rights of migrant workers and their families."
+    ]
+   },
+   "think": "Bhikhari Thakur is remembered for plays in the language of his home. What story about your own town or village would make a good play?",
+   "quiz": {
+    "q": "What is Bhikhari Thakur's best-known play, Bidesiya, about?",
+    "a": [
+     "Migration",
+     "A cricket match",
+     "A journey to the Moon",
+     "A king and his palace"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Free Press Journal (background)",
+     "https://www.freepressjournal.in/india/bhikhari-thakur-birth-anniversary-all-you-need-to-know-about-shakespeare-from-bihar"
+    ],
+    [
+     "PTI via ThePrint (background)",
+     "https://theprint.in/india/bihar-52nd-death-anniv-of-folk-artiste-bhikhari-thakur-observed/1663887"
+    ],
+    [
+     "Aaj Tak (background)",
+     "https://www.aajtak.in/education/story/shakespeare-of-bhojpuri-bhikari-thakur-indian-playwright-tedu-476833-2017-12-18"
+    ],
+    [
+     "United Nations, Department of Economic and Social Affairs (background)",
+     "https://www.un.org/development/desa/pd/node/4267"
+    ],
+    [
+     "Government of South Africa (background)",
+     "https://www.gov.za/InternationalMigrantsDay2026"
+    ]
+   ],
+   "where": {
+    "n": "Saran, Bihar",
+    "lat": 25.9,
+    "lon": 84.7
+   }
+  },
+  {
+   "id": "g-g20-doral-declaration",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🤝",
+   "date": "2026-12-16",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
+   "x": {
+    "t": "Leaders of big economies agree on a shared text in Florida",
+    "b": [
+     "The [[gt-g20|G20]] is a group of big economies. Its leaders met in Doral, Florida, USA.",
+     "On Tuesday they agreed on a shared text. It is called the [[gt-decl|Doral Declaration]]. One member, Brazil, did not sign it.",
+     "The text welcomes promises of more than 2.5 billion US dollars. The money is to help fight an illness called [[gt-ebola|Ebola]]."
+    ]
+   },
+   "o": {
+    "t": "G20 leaders adopt the Doral Declaration, but Brazil does not sign",
+    "b": [
+     "The [[gt-g20|G20]] is a group of the world's big economies. An economy is all the making, buying, selling and working in a place. Its leaders held a summit, a meeting of top leaders, in Doral, Florida, USA. The United States was the host.",
+     "On Tuesday 15 December the leaders adopted a shared text called the [[gt-decl|Doral Declaration]]. To adopt a text is to agree to it formally. It calls for stronger economic growth, more investment, and energy that is affordable, secure and reliable. One member, Brazil, did not sign it.",
+     "The text also welcomes pledges, which are promises, of more than 2.5 billion US dollars to fight an outbreak of the illness [[gt-ebola|Ebola]] in the [[gt-drc|Democratic Republic of the Congo]] and other affected countries. Next, the G20 presidency, the job of leading the group, passes to the United Kingdom for 2027."
+    ]
+   },
+   "local": {
+    "IN": "India's Prime Minister Narendra Modi was at the summit, and on 14 December India and the United States announced an interim, or first-stage, trade deal on its sidelines that is not yet in force."
+   },
+   "think": "When almost everyone in a group agrees but one member does not, what are fair ways to go on?",
+   "quiz": {
+    "q": "Which country did not sign the Doral Declaration?",
+    "a": [
+     "The United Kingdom",
+     "Brazil",
+     "The United States",
+     "The Democratic Republic of the Congo"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "News On AIR, 16 Dec",
+     "https://newsonair.gov.in/g20-leaders-adopt-doral-declaration-on-economic-growth-and-energy-abundance/"
+    ],
+    [
+     "South China Morning Post, 16 Dec",
+     "https://scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight"
+    ],
+    [
+     "Il Sole 24 Ore, 15 Dec",
+     "https://en.ilsole24ore.com/art/g20-final-communiqu-ending-wars-is-essential-for-growth-AJknDMnC"
+    ],
+    [
+     "Report.az, 16 Dec",
+     "https://report.az/en/other-countries/trump-g20-leaders-joint-declaration-focuses-on-private-sector-and-ai"
+    ],
+    [
+     "Associated Press via YourValley.net, 15 Dec",
+     "https://www.yourvalley.net/stories/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs,749682"
+    ],
+    [
+     "Manorama Yearbook, 15 Dec",
+     "https://www.manoramayearbook.in/current-affairs/india/2026/12/15/india-us-interim-trade-deal-upsc-explained.html"
+    ]
+   ],
+   "where": {
+    "n": "Doral, Florida, USA",
+    "lat": 25.8,
+    "lon": -80.3
    }
   }
  ],
  "glossary": {
-  "bm-malaria": [
-   "Malaria",
-   "science",
-   "An illness that mosquitoes spread. It can be prevented and cured.",
-   "An illness caused by a parasite and spread by mosquitoes. It is found mostly in tropical countries, and it can be prevented and cured."
-  ],
-  "bm-bhutan": [
-   "Bhutan",
-   "places",
-   "A country between India and China.",
-   "A Himalayan country between India and China, with no sea coast. Just under 800,000 people live there."
-  ],
-  "bm-who": [
-   "World Health Organization",
+  "tk-ec": [
+   "European Commission",
    "civics",
-   "A world health group. One of its jobs is to check if countries have stopped malaria from spreading.",
-   "Also called WHO. Among its jobs, it checks the evidence and certifies countries as malaria-free."
+   "A group that works for the European Union. It gave TikTok a fine, which is money paid for breaking a rule.",
+   "A body of the European Union (EU). It decided that TikTok broke the EU's Digital Services Act and fined the company."
   ],
-  "bm-free": [
-   "Malaria-free",
-   "science",
-   "When malaria has stopped spreading inside a country for at least three years.",
-   "A WHO certificate for a country where local spread has stopped everywhere for at least three years in a row, and where a system is in place to stop it coming back."
+  "tk-dsa": [
+   "Digital Services Act",
+   "civics",
+   "A law of the European Union with rules for the digital world.",
+   "A European Union law, also called the DSA, that is part of the EU's digital rules. The Commission used it to fine TikTok."
   ],
-  "vb-vande": [
-   "Vande Bharat Express",
+  "tk-scroll": [
+   "Infinite scroll",
    "tech",
-   "The name of a kind of passenger train made in India.",
-   "A semi-high-speed passenger train built with Indian technology."
+   "When a page never ends. New things keep coming as you swipe.",
+   "A design where the feed has no end: more videos keep appearing each time you scroll."
   ],
-  "vb-jammu": [
-   "Jammu",
-   "places",
-   "A city in Jammu and Kashmir, in India.",
-   "A city in Jammu and Kashmir, in India. The new train left from its Jammu Tawi station."
-  ],
-  "vb-srinagar": [
-   "Srinagar",
-   "places",
-   "A city in Jammu and Kashmir, in India.",
-   "A city in Jammu and Kashmir, in India. The new train runs to here from Jammu."
-  ],
-  "vb-flag": [
-   "Flag off",
-   "words",
-   "To give the signal to start a journey.",
-   "To give the signal for a train, race or journey to begin. It can even be done by video link."
-  ],
-  "vb-coach": [
-   "Coach",
-   "words",
-   "One of the long cars of a train, where passengers sit.",
-   "A railway carriage for passengers. A train with more coaches can carry more people."
-  ],
-  "gp-chatbot": [
-   "Chatbot",
+  "tk-autoplay": [
+   "Autoplay",
    "tech",
-   "A computer program that answers you in words.",
-   "A computer program that answers people in words. Gemini is Google's AI chatbot."
+   "When the next video starts by itself.",
+   "A feature that starts the next video by itself, without the viewer choosing it."
   ],
-  "gp-ftc": [
-   "FTC",
+  "tk-appeal": [
+   "Appeal",
+   "words",
+   "Asking a court to look at a decision again.",
+   "To ask a court to look again at a decision you disagree with. TikTok says it will appeal to the EU courts."
+  ],
+  "gt-g20": [
+   "G20",
    "civics",
-   "A US government agency that works to protect people who buy and use things.",
-   "The Federal Trade Commission, a US government agency. It works to promote fair competition between companies and to protect and educate consumers."
+   "A group of big economies. Its leaders meet and write down what they agree on.",
+   "A group of the world's big economies. Its leaders hold a summit, and a different member holds the presidency each year. The United States hosted the 2026 summit, and the United Kingdom holds the presidency in 2027."
   ],
-  "gp-consent": [
-   "Consent",
-   "words",
-   "Saying yes to something.",
-   "Permission that a person gives. The US children's privacy rule is about getting a parent's consent."
-  ],
-  "gp-info": [
-   "Personal information",
-   "words",
-   "Facts about you, such as your name or address.",
-   "Facts about a person, such as a full name, address, phone number, location or photo."
-  ],
-  "cw-games": [
-   "Commonwealth Games",
-   "words",
-   "A big sports event for teams from many countries.",
-   "A sports event run by Commonwealth Sport, which has 74 member nations and territories. The first was held in 1930."
-  ],
-  "cw-ahmedabad": [
-   "Ahmedabad",
-   "places",
-   "A big city in the west of India.",
-   "The largest city in the state of Gujarat, in the west of India. Its Gujarati name is Amdavad, and the 2030 Games will use that name."
-  ],
-  "cw-squash": [
-   "Squash",
-   "words",
-   "A game where players hit a small rubber ball against a wall.",
-   "A sport played on a court with four walls. Players use rackets to hit a small rubber ball against the front wall."
-  ],
-  "cw-centenary": [
-   "Centenary",
-   "words",
-   "A 100th birthday.",
-   "The marking of 100 years since something began."
-  ],
-  "pv-impeach": [
-   "Impeachment",
+  "gt-decl": [
+   "Doral Declaration",
    "civics",
-   "A way for lawmakers to decide if a leader must leave a job.",
-   "A process in which lawmakers accuse a top official and then hold a trial. In the Philippines it can end in removal from office, but it is not a criminal trial."
+   "The shared text that G20 leaders agreed on in Doral, Florida.",
+   "The joint text adopted by G20 leaders on Tuesday 15 December 2026 in Doral, Florida. A declaration is a written statement of what a group agrees on."
   ],
-  "pv-senate": [
-   "Senate",
-   "civics",
-   "A group of lawmakers. In this trial, they were the judges.",
-   "One of the two chambers, or parts, of the Philippine Congress. It has 24 seats, and it alone can try impeachment cases."
+  "gt-ebola": [
+   "Ebola",
+   "science",
+   "An illness. More than 2.5 billion US dollars has been promised to help fight it.",
+   "An illness. The G20 text welcomes pledges of more than 2.5 billion US dollars to fight an outbreak of it. An outbreak is when an illness spreads in an area."
   ],
-  "pv-house": [
-   "House of Representatives",
-   "civics",
-   "A group of lawmakers in the Philippines.",
-   "One of the two chambers, or parts, of the Philippine Congress. Only the House can start an impeachment."
-  ],
-  "pv-wealth": [
-   "Unexplained wealth",
-   "civics",
-   "Money or things a person has not explained owning.",
-   "Money or property that an official has not accounted for. In this case, prosecutors said it had not been reported as the law requires."
-  ],
-  "df-delhi": [
-   "Delhi",
+  "gt-drc": [
+   "Democratic Republic of the Congo",
    "places",
-   "India's capital.",
-   "India's national capital. Its air quality index is reported as one number for the whole city, and stations in different areas give their own readings."
+   "A country that is getting help to fight an illness called Ebola.",
+   "A country with an Ebola outbreak. The pledges welcomed by the G20 are to fight the outbreak there and in other affected countries."
   ],
-  "df-aqi": [
-   "Air quality index (AQI)",
-   "science",
-   "A number that tells people how clean or dirty the air is.",
-   "A scale that turns measurements of eight pollutants into one number. In India it has six bands, from \"good\" (0 to 50) to \"severe\" (401 to 500)."
-  ],
-  "df-cpcb": [
-   "Central Pollution Control Board",
-   "civics",
-   "The group in India whose scale says if air is good or poor.",
-   "The body, CPCB for short, whose scale sorts India's air quality numbers into six bands. It gives health advice to go with the bands."
-  ],
-  "df-visibility": [
-   "Visibility",
-   "science",
-   "How far you can see.",
-   "How far a person can see through the air. It is given in metres, and thick fog makes it smaller."
-  ],
-  "df-imd": [
-   "India Meteorological Department",
-   "science",
-   "India's weather office.",
-   "India's weather office, IMD for short. It measures visibility and sends out fog forecasts and alerts."
-  ],
-  "fp-panda": [
-   "Giant panda",
-   "science",
-   "A rare animal from the mountains of China. It eats almost only bamboo.",
-   "A rare animal from the mountain forests of China. It eats almost only bamboo, up to 20 kilograms a day, and can spend about 14 hours a day feeding."
-  ],
-  "fp-beauval": [
-   "Beauval zoo",
-   "places",
-   "A zoo in the middle of France.",
-   "A zoo in Saint-Aignan, central France. Its full name is ZooParc de Beauval."
-  ],
-  "fp-chengdu": [
-   "Chengdu",
-   "places",
-   "A city in China with a panda centre.",
-   "A city in southwestern China. It is home to the Chengdu Research Base of Giant Panda Breeding."
-  ],
-  "fp-vulnerable": [
-   "Vulnerable",
-   "science",
-   "A label for a kind of animal that still needs help to stay safe.",
-   "A label on the Red List of the IUCN. The giant panda used to have the label endangered. Its status has improved, but it still faces threats, such as its habitat being broken into pieces."
-  ],
-  "wo-paarl": [
-   "Paarl",
-   "places",
-   "A place in South Africa with a cricket ground.",
-   "A place in South Africa. Its cricket ground, Boland Park, held the first one-day match of this series."
-  ],
-  "wo-odi": [
-   "One-day international (ODI)",
+  "ir-rate": [
+   "Interest rate",
    "words",
-   "A cricket match between two countries. Each team bats once.",
-   "A cricket match between two countries in which each team bats once, for up to 50 overs. It usually lasts about seven to eight hours."
+   "Interest is the little extra you pay back when you borrow money.",
+   "The price of borrowing money. It is the extra a borrower pays back on top of the amount borrowed."
   ],
-  "wo-harmanpreet": [
-   "Harmanpreet Kaur",
-   "people",
-   "A cricketer who plays for India.",
-   "A batter for India and a former captain of the team. She made 110 in the first one-day match in Paarl."
+  "ir-central": [
+   "Central bank",
+   "civics",
+   "A special bank that sets a main rate of interest.",
+   "A bank, such as the Bank of England or the European Central Bank, that sets a main interest rate. It can raise the rate to slow rising prices."
   ],
-  "wo-over": [
-   "Over",
-   "words",
-   "Six balls bowled in a row by one bowler.",
-   "A set of six balls bowled one after another by the same bowler. Then a different bowler takes the next over."
+  "ir-boe": [
+   "Bank of England",
+   "civics",
+   "A central bank. On Thursday it kept its rate the same.",
+   "A central bank. On 17 December 2026 it kept its main interest rate unchanged in a vote of 5 to 4."
   ],
-  "wo-mandhana": [
-   "Smriti Mandhana",
-   "people",
-   "The captain of India's women's cricket team.",
-   "The captain of India's women's team in all three formats on this tour of South Africa."
+  "ir-ecb": [
+   "European Central Bank",
+   "civics",
+   "A central bank. On Thursday it made its rate a little higher.",
+   "A central bank, also called the ECB. On 17 December 2026 it raised its main rate by a quarter of a percentage point."
   ],
-  "pg-galaxy": [
-   "Galaxy",
-   "science",
-   "A group of stars in space. Some have billions and billions of stars.",
-   "A group of stars and gas in space. The Milky Way has 100 to 400 billion stars, but this one probably has fewer than 10,000."
-  ],
-  "pg-hydrogen": [
-   "Hydrogen and helium",
-   "science",
-   "The two simplest ingredients in the Universe.",
-   "The two simplest kinds of atom. Early in the Universe they were almost the only ones. Astronomers call the heavier ones, such as carbon and iron, \"metals\"."
-  ],
-  "pg-bigbang": [
-   "Big Bang",
-   "science",
-   "The start of the Universe, long, long ago.",
-   "The beginning of the Universe. Hydrogen and helium were created in it."
-  ],
-  "pg-quasar": [
-   "Quasar",
-   "science",
-   "A very bright object far away in space.",
-   "The centre of a galaxy where a supermassive black hole is feeding on nearby gas. This releases huge amounts of energy."
-  ],
-  "pt-tower": [
-   "Leaning Tower of Pisa",
-   "places",
-   "A very old bell tower in Italy that leans to one side.",
-   "A medieval bell tower in Pisa, Italy. Building began in 1173 on soft ground, and it has leaned ever since."
-  ],
-  "pt-engineer": [
-   "Engineer",
-   "people",
-   "A person who works out how to build things or make them safe.",
-   "A person who uses science and maths to design, build or repair things. At Pisa, engineers found a way to reduce the lean."
-  ],
-  "pt-opera": [
-   "Opera della Primaziale Pisana",
-   "people",
-   "The group that looks after the tower.",
-   "The body that looks after the Leaning Tower of Pisa and shares its measurements."
-  ],
-  "pt-sensor": [
-   "Sensor",
+  "oa-osiris": [
+   "OSIRIS-APEX",
    "tech",
-   "A device that notices and measures things.",
-   "A device that measures something. At the tower, 24 sensors record how it and the ground move, and 10 more measure the width of cracks in its marble."
+   "A NASA spacecraft. It is flying to an asteroid called Apophis.",
+   "A NASA spacecraft on its way to the asteroid Apophis. It is the extended mission of an earlier one called OSIRIS-REx."
+  ],
+  "oa-glint": [
+   "Glint",
+   "science",
+   "A sparkle of sunlight bouncing off the oceans.",
+   "Sunlight reflected off oceans. Seen on a planet around another star, it would be a sign of liquid water."
+  ],
+  "oa-apophis": [
+   "Apophis",
+   "places",
+   "An asteroid. The spacecraft is on its way to it.",
+   "An asteroid. The OSIRIS-APEX spacecraft is on its way to it."
+  ],
+  "oa-exoplanet": [
+   "Exoplanet",
+   "science",
+   "A planet that goes around another star.",
+   "A planet around another star, not our Sun."
+  ],
+  "oa-hwo": [
+   "Habitable Worlds Observatory",
+   "tech",
+   "An idea from NASA for a telescope in space. It would study planets like Earth.",
+   "A NASA concept for a space telescope that would study rocky, Earth-like exoplanets."
+  ],
+  "ms-satellite": [
+   "Satellite",
+   "science",
+   "A machine that circles the Earth.",
+   "A machine that circles the Earth in orbit."
+  ],
+  "ms-kourou": [
+   "Kourou",
+   "places",
+   "A place in French Guiana. Rockets lift off from there.",
+   "A place in French Guiana. It is home to Europe's Spaceport, also called the Guiana Space Centre."
+  ],
+  "ms-ariane": [
+   "Ariane 6",
+   "tech",
+   "The rocket that is due to carry the satellite up.",
+   "The rocket that is due to carry the satellite. The version with two boosters is called Ariane 62."
+  ],
+  "ms-polar": [
+   "Polar orbit",
+   "science",
+   "A path around the Earth that goes from pole to pole.",
+   "A path around the Earth that goes from pole to pole. This satellite's planned orbit is about 800 km up."
+  ],
+  "ms-eumetsat": [
+   "EUMETSAT",
+   "civics",
+   "A European group that looks after weather satellites.",
+   "The European meteorological satellite organisation. Meteorological means to do with the weather. It is due to operate Metop-SGB1."
+  ],
+  "kp-twins": [
+   "Rui Bao and Hui Bao",
+   "people",
+   "Twin panda sisters. They were born in South Korea in July 2023.",
+   "Twin giant panda sisters born in South Korea in July 2023. They lived at Everland in Yongin."
+  ],
+  "kp-everland": [
+   "Everland",
+   "places",
+   "A theme park in Yongin, South Korea. The twins lived there.",
+   "A theme park in Yongin, South Korea, where the panda twins lived."
+  ],
+  "kp-song": [
+   "Song Young-kwan",
+   "people",
+   "A keeper who is travelling with the twins.",
+   "A zookeeper who is travelling with the twins to China."
+  ],
+  "kp-vet": [
+   "Veterinarian",
+   "words",
+   "A doctor for animals.",
+   "A doctor for animals, often called a vet. A Chinese veterinarian is going with the pandas."
+  ],
+  "wf-carbon": [
+   "Carbon",
+   "science",
+   "Something wildfires send into the air as they burn.",
+   "What wildfires release as they burn. This count is of carbon, measured in megatonnes."
+  ],
+  "wf-cams": [
+   "Copernicus Atmosphere Monitoring Service",
+   "civics",
+   "A European service. It counts the carbon that wildfires send out.",
+   "A European service, also called CAMS, that reports how much carbon wildfires release. Its records began in 2003."
+  ],
+  "wf-megatonne": [
+   "Megatonne",
+   "words",
+   "A million tonnes.",
+   "A million tonnes. So 1,320 megatonnes is 1.32 billion tonnes."
+  ],
+  "wf-savanna": [
+   "Savanna",
+   "places",
+   "Grassy land. In Africa, fires burn there each year in the dry season.",
+   "Grassy land. In Africa, savanna and grassland fires burn each year in the dry season."
+  ],
+  "gf-court": [
+   "Supreme Court of India",
+   "civics",
+   "The court that gave this order. It told 11 states what they must do.",
+   "The court that gave this order. Its orders can tell governments what to do, and it can ask them to report back on their work."
+  ],
+  "gf-floodplain": [
+   "Floodplain",
+   "science",
+   "The plains beside a river that its floods cover.",
+   "The plains beside a river that its floods cover. The court's order names three zones of the Ganga's floodplain."
+  ],
+  "gf-watch": [
+   "Satellite surveillance",
+   "tech",
+   "Watching the land with satellites.",
+   "Surveillance means keeping watch. The court ordered continuous, real-time satellite surveillance, to detect construction on the floodplains as it happens."
+  ],
+  "ky-games": [
+   "Khelo India Youth Games",
+   "words",
+   "A sports event in India for young athletes. This year it is in Telangana.",
+   "A sports event for young athletes in India. The eighth Games are in Telangana from 11 to 22 December 2026, with 27 medal sports."
+  ],
+  "ky-telangana": [
+   "Telangana",
+   "places",
+   "The Indian state where the Games are being held.",
+   "The Indian state hosting the eighth Khelo India Youth Games. Hyderabad and Nizamabad are among its host cities."
+  ],
+  "ky-table": [
+   "Medal table",
+   "words",
+   "A list that shows how many medals each team has won.",
+   "A list that shows how many gold, silver and bronze medals each team has won so far."
+  ],
+  "sq-champs": [
+   "World Squash Team Championships",
+   "words",
+   "A squash contest where countries play as teams.",
+   "A squash event where national teams play each other. The 2026 championships are in Cheongju, South Korea."
+  ],
+  "sq-semi": [
+   "Semi-final",
+   "words",
+   "The round before the final.",
+   "The round before the final. The winner of a semi-final goes on to play in the final."
+  ],
+  "sq-cheongju": [
+   "Cheongju",
+   "places",
+   "A city in South Korea. The championships are being played there.",
+   "The city in South Korea where the 2026 World Squash Team Championships are being held."
+  ],
+  "ps-cup": [
+   "FIFA Intercontinental Cup",
+   "words",
+   "A football contest for champion clubs from different parts of the world.",
+   "A yearly football competition for champion clubs. The champions of Europe go straight to the final, and the other champions play earlier rounds to meet them."
+  ],
+  "ps-rayyan": [
+   "Al Rayyan",
+   "places",
+   "The place in Qatar where the final was played.",
+   "The place in Qatar where the final was played, at the Ahmad bin Ali Stadium."
+  ],
+  "ps-sub": [
+   "Substitute",
+   "words",
+   "A player who comes on during a match in place of a teammate.",
+   "A player who does not start a match but comes on during it in place of a teammate."
+  ],
+  "lv-isro": [
+   "ISRO",
+   "tech",
+   "India's space agency. It launches rockets.",
+   "India's space agency. On 18 December 2014 it launched its GSLV Mk III rocket for the first time."
+  ],
+  "lv-gslv": [
+   "GSLV Mk III",
+   "tech",
+   "A rocket that belongs to India's space agency. It first flew in 2014.",
+   "An ISRO rocket. Its first experimental flight, called LVM3-X, was on 18 December 2014."
+  ],
+  "lv-sriharikota": [
+   "Sriharikota",
+   "places",
+   "A place in India. Rockets lift off from a space centre there.",
+   "The place in India where the Satish Dhawan Space Centre is. The 2014 test flight lifted off from the centre's Second Launch Pad."
+  ],
+  "lv-care": [
+   "CARE",
+   "tech",
+   "A test capsule that flew in 2014 with nobody inside. It was built to test a capsule for astronauts.",
+   "Short for Crew Module Atmospheric Re-entry Experiment. An uncrewed test capsule that an ISRO rocket carried to a height of 126 km on 18 December 2014."
+  ],
+  "lv-reentry": [
+   "Re-entry",
+   "science",
+   "Coming back down into the air around Earth from very high up.",
+   "Coming back down into the atmosphere, the layer of air around Earth, from very high above it."
+  ],
+  "bt-thakur": [
+   "Bhikhari Thakur",
+   "people",
+   "A writer of plays from Bihar. He was born in 1887.",
+   "A playwright from Bihar who lived from 1887 to 1971. He is known as the \"Shakespeare of Bhojpuri\"."
+  ],
+  "bt-saran": [
+   "Saran, Bihar",
+   "places",
+   "The part of Bihar where the village of Kutubpur is. Bhikhari Thakur was born there.",
+   "The part of Bihar, in India, where Kutubpur village is. Bhikhari Thakur was born in Kutubpur on 18 December 1887."
+  ],
+  "bt-bhojpuri": [
+   "Bhojpuri",
+   "words",
+   "The language of Bhikhari Thakur's plays.",
+   "The language of Bhikhari Thakur's plays. He is known as the \"Shakespeare of Bhojpuri\"."
+  ],
+  "bt-bidesiya": [
+   "Bidesiya",
+   "words",
+   "Bhikhari Thakur's best-known play. It is about people who move away from home.",
+   "Bhikhari Thakur's best-known play. It is about migration, which means people moving away from home to live somewhere else."
+  ],
+  "bt-migrants": [
+   "International Migrants Day",
+   "civics",
+   "A United Nations day held on 18 December.",
+   "A United Nations day held on 18 December. The UN General Assembly proclaimed it on 4 December 2000."
   ],
   "odi-cricket": [
    "One-day international (ODI)",
@@ -884,327 +1119,398 @@
   ]
  },
  "deep": {
-  "g-bhutan-malaria-free": {
-   "ctx": "WHO counts four certified countries in its South-East Asia Region: Maldives, Sri Lanka, Timor-Leste and now Bhutan. Across the world, 48 countries and one territory have been certified. In Bhutan, cases fell by more than 95 percent between 2006 and 2012.",
-   "ask": "Once a country has stopped an illness from spreading, should it keep spending as much on watching for it, or move some of that money to health problems people have now?",
+  "g-tiktok-eu-fine": {
+   "ctx": "The fine was made under the Digital Services Act, part of the European Union's digital rules. The Commission said minors and vulnerable adults are most at risk from the app's design, and Henna Virkkunen, an Executive Vice-President of the Commission, said the design poses \"serious well-being risks\". TikTok said it strongly disagrees and will appeal to the EU courts.",
+   "ask": "Who should decide how an app is designed for young users: the company that makes it, governments, parents, or the young people themselves?",
    "jobs": [
-    "Malaria technician",
-    "Entomologist (a scientist who studies insects)",
-    "Village health worker"
+    "App designer",
+    "Technology lawyer",
+    "Child psychologist"
    ]
   },
-  "in-jk-third-vande-bharat": {
-   "ctx": "The first Vande Bharat service on this line ran between Katra and Srinagar from June 2025, and was extended to Jammu Tawi in April 2026, PTI reports. The railway approved the new regular service under the train numbers 26407 and 26408. Officials link the extra trains to rising passenger demand.",
-   "ask": "When more people want to travel, should a railway first add trains on its busiest lines, or first improve lines that have fewer trains?",
+  "g-g20-doral-declaration": {
+   "ctx": "The Doral Declaration also mentions superintelligence, meaning very advanced artificial intelligence, and calls for it to be used in a safe and trustworthy way. After the United Kingdom in 2027, the G20 presidency is due to pass to the Republic of Korea in 2028, Mexico in 2029 and Saudi Arabia in 2030. India's Prime Minister Narendra Modi attended the summit in Florida.",
+   "ask": "Is a shared text stronger when every member signs it, even if it then has to say less, or is it better to say more when one member will not sign?",
    "jobs": [
-    "Train driver (loco pilot)",
-    "Railway timetable planner",
-    "Train coach engineer"
+    "Diplomat",
+    "Economist",
+    "Public health worker"
    ]
   },
-  "g-google-ai-children-privacy": {
-   "ctx": "Fortune reports that the US law behind the case dates from 1998 and bars companies from collecting personal information from children under 13 without a parent's permission. The FTC says Google offered Gemini to under-13s from May 2025, and that $1 billion is the largest amount ever obtained in a case under the children's privacy rule. Google says it still believes well-designed AI features in Search can help students learn.",
-   "ask": "Should an AI tool for children stay off until a parent turns it on, or start on with a clear way to switch it off?",
+  "g-interest-rates-explained": {
+   "ctx": "The Bank of England's decision to keep its rate steady was a surprise to markets, and a rise is possible in February. The Bank's Governor, Andrew Bailey, voted to hold. Both the Bank of England and the European Central Bank are responding to an energy shock that has pushed prices up.",
+   "ask": "When prices are rising, should a central bank raise its rate quickly to slow them, even though borrowing then costs more for families and businesses, or wait for more evidence?",
    "jobs": [
-    "Privacy lawyer",
-    "Child online safety researcher",
-    "AI product designer"
+    "Economist",
+    "Financial journalist",
+    "Bank manager"
    ]
   },
-  "in-cwg-2030-five-sports": {
-   "ctx": "The 2030 Games will be the second time India has hosted the Commonwealth Games, after Delhi 2010. PTI reports that hosts can now shape the programme to fit their own sporting strengths, while aiming for Games that are affordable. Wrestling was part of the first Games in 1930, and shooting was last included at Gold Coast in 2018.",
-   "ask": "Should a host country help choose the sports at a big Games, or should the list stay the same every time?",
+  "g-osiris-apex-ocean-glint": {
+   "ctx": "OSIRIS-APEX is the extended mission of NASA's OSIRIS-REx spacecraft. The study in Nature is titled \"Spectral observations of Earth as a habitable exoplanet analogue\". On 24 September 2025 one of the spacecraft's cameras took an image of Earth from about 37,000 miles, or about 59,600 km, away.",
+   "ask": "Should space agencies put more effort into searching for oceans on faraway planets, or into studying the oceans of the one planet we already know has them?",
    "jobs": [
-    "Sports event planner",
-    "Badminton coach",
-    "Sports venue architect"
+    "Planetary scientist",
+    "Spacecraft engineer",
+    "Astronomer"
    ]
   },
-  "g-philippines-vp-verdict": {
-   "ctx": "The Senate has 24 seats, but four senators did not take part, so the votes needed were set at 14 instead of the usual 16. The vice president challenged this, and the Supreme Court dismissed her petition. Prosecutors said she held wealth she had not reported as the law requires, and her lawyers said prosecutors had not shown clear evidence. A guilty vote in an impeachment trial does not by itself establish that someone has committed a crime.",
-   "ask": "Should lawmakers decide whether a leader is removed, because voters chose them, or should judges in an ordinary court decide, because judging cases is their job?",
+  "g-metop-sgb1-launch": {
+   "ctx": "Metop-SGB1 was built by Airbus Defence and Space for the European Space Agency and is designed to work for 7.5 years. The launch is planned as the 11th flight of Ariane 6, in the version with two boosters called Ariane 62. As well as sharper forecasts, the satellite is meant to strengthen the monitoring of climate.",
+   "ask": "Weather satellites cost a great deal to build and launch. Should their data be shared freely with every country, or should the countries that paid get more say over it?",
    "jobs": [
-    "Constitutional lawyer",
-    "Political reporter",
-    "Senate clerk"
+    "Meteorologist (a scientist who studies the weather)",
+    "Rocket engineer",
+    "Satellite operator"
    ]
   },
-  "in-delhi-fog-air-quality": {
-   "ctx": "A city's AQI is a summary, and one figure cannot show the air in every neighbourhood. The Statesman reported that Wazirpur and Rohini each read 384 on Thursday morning, while IIT Delhi read 158, which is \"moderate\". The eight pollutants in the index are PM2.5 and PM10 (two size groups of tiny particles), nitrogen dioxide, sulphur dioxide, carbon monoxide, ozone, ammonia and lead.",
-   "ask": "Should a city share one simple air quality number that everyone remembers, or a separate number for each area that is more exact but harder to follow?",
-   "jobs": [
-    "Air quality scientist",
-    "Weather forecaster",
-    "City planner"
-   ]
-  },
-  "g-france-panda-twins": {
-   "ctx": "China lends giant pandas to some countries for a fee, a practice known as \"panda diplomacy\", and only about 20 zoos outside China have them, AFP reports. The twins' older brother, Yuan Meng, was the first giant panda born in France, in 2017, and went to China in 2023. The species was once classed as endangered, and decades of conservation work have improved its status.",
-   "ask": "Should zoos around the world share the care of giant pandas, or is it better for them all to live in China, where wild pandas are found?",
+  "g-korea-panda-twins-home": {
+   "ctx": "The IUCN lists the giant panda as \"vulnerable\", after reclassifying it from \"endangered\". An estimated 1,900 pandas remain in the wild. Giant pandas born overseas must return to China before the age of four.",
+   "ask": "Is it kinder for a young panda to stay with the keepers it knows, or right for it to move to China as the rule requires? What should matter most in that choice?",
    "jobs": [
     "Zookeeper",
-    "Wildlife vet",
+    "Wildlife veterinarian",
     "Conservation biologist"
    ]
   },
-  "in-women-odi-sa-first": {
-   "ctx": "The tour covers all three formats of cricket: one Test, three one-day internationals and three T20 internationals, from 9 to 30 December. In Paarl, India's Shree Charani and Sayali Satghare took three wickets each, and so did Marizanne Kapp for South Africa. The third one-day match is listed for 22 December in Bloemfontein.",
-   "ask": "Is a cricket tour better with a mix of long and short matches, or with more matches of just one kind?",
+  "g-wildfire-emissions-low": {
+   "ctx": "The Copernicus Atmosphere Monitoring Service is also called CAMS, and its fire records run from 2003 to 2026. Indonesia's fire emissions this year were behind only 2015 and 2006, and its West Kalimantan region had its highest on record. France had its third highest year, behind 2003 and 2022, while Spain's 3.5 megatonnes was second only to 2025.",
+   "ask": "When a world total gets better but some regions get worse, which should leaders look at first: the big picture or the places having the hardest time?",
    "jobs": [
-    "Cricket umpire",
-    "Match scorer",
-    "Sports data analyst"
+    "Atmospheric scientist",
+    "Wildland firefighter",
+    "Climate data analyst"
    ]
   },
-  "g-pristine-galaxy": {
-   "ctx": "The galaxy is seen as it was when the Universe was about 1.1 billion years old. Sarah Bosman, who co-led the team, said such a pristine galaxy \"was not expected to exist at this epoch in the Universe\". An epoch is a period of time. The team says counting more galaxies like this should help explain how the Universe's chemistry changed over time.",
-   "ask": "This galaxy turned up by chance during another project. Should telescopes spend most of their time on carefully planned targets, or on wide searches where surprises can appear?",
+  "in-ganga-floodplain-court": {
+   "ctx": "The court asked three centres to help with the satellite watching: the Space Applications Centre of ISRO, the National Remote Sensing Centre and the Remote Sensing Application Centre in Lucknow. States may make the boundary of the active floodplain wider, but the court said they must not reduce it. The Central Pollution Control Board was also told to make sure the Ganga is not polluted, especially by sewage.",
+   "ask": "Some people live or work on land beside a river. When a court says buildings put up without permission must be removed, what would be fair both to those people and to the river?",
    "jobs": [
-    "Astronomer",
-    "Telescope engineer",
-    "Computer simulation scientist"
+    "Judge",
+    "Remote sensing scientist (studies land using pictures from satellites)",
+    "Surveyor (measures and maps land)"
    ]
   },
-  "g-leaning-tower-pisa": {
-   "ctx": "An international committee led by Michele Jamiolkowski ran the rescue, which ended in 2001. The lean also changes with the seasons: in summer the warm stone on the southern side expands, and the tower leans slightly less. In 2018 Roberto Cela, technical director at the body that looks after the tower, said it would never be completely straight.",
-   "ask": "When a famous old building has a fault, should experts make it safe but keep the fault, or correct it as fully as they can?",
+  "in-khelo-india-youth-games": {
+   "ctx": "The Games are organised by the Government of Telangana with the Sports Authority of India. A day earlier, after six days, Maharashtra already had 43 gold medals and Haryana had 26, so Haryana added two gold medals on the seventh day while Maharashtra's count stayed the same.",
+   "ask": "Should a youth games keep a medal table of states? Some people say it adds excitement and pride. Others say young athletes should think about their own progress, not a ranking. What do you think, and why?",
    "jobs": [
-    "Geotechnical engineer (an engineer who studies soil and ground)",
-    "Surveyor",
-    "Building conservator"
+    "Sports coach",
+    "Sports physiotherapist",
+    "Referee or umpire"
+   ]
+  },
+  "in-squash-world-teams": {
+   "ctx": "Before the round of 16, India's men won both of their Pool E ties 3-0, against Kuwait and Spain, and finished top of the pool. The men's team was seeded fifth. In 2024, India's men finished fifth and the women seventh, and Egypt won both titles.",
+   "ask": "Once a tie is won, the last match is not played. Is that fair to the player who was waiting and to the people watching, or is it sensible to save players' energy for the next round?",
+   "jobs": [
+    "Squash coach",
+    "Sports physiotherapist",
+    "Referee"
+   ]
+  },
+  "g-psg-intercontinental": {
+   "ctx": "Sundowns' win over Al Ahli in September gave them a trophy called the African-Asian-Pacific Cup, and they then beat Palmeiras on penalties to reach the final. They are the third African club to reach the final of a FIFA club competition; an earlier one was Raja Casablanca in 2013.",
+   "ask": "PSG went straight to the final while the other champions had to win earlier rounds. Is that a fair reward for the champions of Europe, or should every champion start at the same stage?",
+   "jobs": [
+    "Football coach",
+    "Referee",
+    "Sports journalist"
+   ]
+  },
+  "in-lvm3-care-2014": {
+   "ctx": "ISRO says the mission tested the rocket during the critical atmospheric phase of its flight, which is the part spent passing through the air. The specialist news site NASASpaceflight says the aim was to validate the re-entry and recovery of the prototype capsule. To validate is to show that something works as planned.",
+   "ask": "Should a space agency run many uncrewed test flights before it lets people fly, or can too much testing use up time and money that are needed elsewhere?",
+   "jobs": [
+    "Rocket engineer",
+    "Parachute systems engineer",
+    "Flight test engineer"
+   ]
+  },
+  "in-bhikhari-thakur-birthday": {
+   "ctx": "The United Nations General Assembly proclaimed International Migrants Day in resolution 55/93 on 4 December 2000. The date marks 18 December 1990, when the Assembly adopted the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families. A convention is a formal agreement between countries.",
+   "ask": "Should a writer use the language of their own home region, which their neighbours know best, or a language that more people across a country can read?",
+   "jobs": [
+    "Playwright",
+    "Theatre director",
+    "Translator (a person who turns writing from one language into another)"
    ]
   }
  },
  "keys": {
-  "g-bhutan-malaria-free": {
+  "g-tiktok-eu-fine": {
    "type": "number",
-   "v": "40,000",
-   "l": "Nearly this many malaria cases in Bhutan in 1994, its peak year"
+   "v": "€1.91 billion",
+   "l": "The fine the European Commission gave TikTok on 17 December"
   },
-  "in-jk-third-vande-bharat": {
+  "g-g20-doral-declaration": {
    "type": "number",
-   "v": "17 lakh",
-   "l": "More than this many passengers (1.7 million) have used the two earlier services"
+   "v": "$2.5 billion",
+   "l": "More than this much has been pledged to fight the Ebola outbreak, the G20 text says"
   },
-  "g-google-ai-children-privacy": {
+  "g-interest-rates-explained": {
    "type": "number",
-   "v": "$1 billion",
-   "l": "What Google has agreed to pay. The FTC says it is the most ever in a case under the children's privacy rule"
+   "v": "5 to 4",
+   "l": "The vote by which the Bank of England kept its interest rate unchanged"
   },
-  "in-cwg-2030-five-sports": {
+  "g-osiris-apex-ocean-glint": {
    "type": "number",
-   "v": "13",
-   "l": "Sports confirmed so far for the 2030 Commonwealth Games"
+   "v": "16 million km",
+   "l": "About how far from Earth the spacecraft was when it began collecting data"
   },
-  "g-philippines-vp-verdict": {
+  "g-metop-sgb1-launch": {
    "type": "number",
-   "v": "14",
-   "l": "Guilty votes needed, at the least, in this trial"
+   "v": "800 km",
+   "l": "About how high above the Earth the satellite is planned to fly"
   },
-  "in-delhi-fog-air-quality": {
+  "g-korea-panda-twins-home": {
    "type": "number",
-   "v": "308",
-   "l": "Delhi's air quality index at 7 am on Thursday, in the \"very poor\" band"
+   "v": "4",
+   "l": "Pandas born in other countries must return to China before this age"
   },
-  "g-france-panda-twins": {
+  "g-wildfire-emissions-low": {
    "type": "number",
-   "v": "10",
-   "l": "Years the new pair of pandas is due to stay in France"
+   "v": "1,320",
+   "l": "About this many megatonnes of carbon came from wildfires up to 12 December, the lowest since 2003"
   },
-  "in-women-odi-sa-first": {
+  "in-ganga-floodplain-court": {
    "type": "number",
-   "v": "80",
-   "l": "Runs India won by: 286 against South Africa's 206"
+   "v": "11",
+   "l": "States told to map and mark the floodplains of the Ganga and its tributaries"
   },
-  "g-pristine-galaxy": {
+  "in-khelo-india-youth-games": {
    "type": "number",
-   "v": "11,000",
-   "l": "Times rarer carbon is in this galaxy than in our Solar System"
+   "v": "43",
+   "l": "Gold medals won by Maharashtra after seven days of competition"
   },
-  "g-leaning-tower-pisa": {
+  "in-squash-world-teams": {
    "type": "number",
-   "v": "0.5°",
-   "l": "The tower leans just over half a degree less than in 1993"
+   "v": "2-0",
+   "l": "India's winning score against Switzerland in the quarter-final"
+  },
+  "g-psg-intercontinental": {
+   "type": "number",
+   "v": "2-0",
+   "l": "The score in the final: PSG 2, Mamelodi Sundowns 0"
+  },
+  "in-lvm3-care-2014": {
+   "type": "number",
+   "v": "126 km",
+   "l": "The height the rocket carried the CARE test capsule to on 18 December 2014"
+  },
+  "in-bhikhari-thakur-birthday": {
+   "type": "number",
+   "v": "1887",
+   "l": "The year Bhikhari Thakur was born, in Kutubpur village in Bihar"
   }
  },
  "xkeys": {
-  "g-bhutan-malaria-free": {
+  "g-tiktok-eu-fine": {
    "type": "check",
-   "q": "What spreads malaria?",
+   "q": "What does autoplay do?",
    "a": [
-    "Mosquitoes",
-    "Rain"
+    "Starts the next video by itself",
+    "Turns the app off"
    ],
    "c": 0,
-   "right": "Right! Mosquitoes spread malaria.",
-   "wrong": "Not quite. Mosquitoes spread malaria."
+   "right": "Right! With autoplay, the next video starts by itself.",
+   "wrong": "Not quite. With autoplay, the next video starts by itself."
   },
-  "in-jk-third-vande-bharat": {
+  "g-interest-rates-explained": {
    "type": "check",
-   "q": "Where did the new train start its first trip?",
+   "q": "What did the Bank of England do with its rate?",
    "a": [
-    "Jammu",
-    "Srinagar"
+    "Made it higher",
+    "Kept it the same"
+   ],
+   "c": 1,
+   "right": "Right! The Bank of England kept its rate the same.",
+   "wrong": "Not quite. The Bank of England kept its rate the same."
+  },
+  "g-osiris-apex-ocean-glint": {
+   "type": "check",
+   "q": "What made the glint the spacecraft saw?",
+   "a": [
+    "Sunlight on the oceans",
+    "City lights"
    ],
    "c": 0,
-   "right": "Right! It left from Jammu and headed for Srinagar.",
-   "wrong": "Not quite. It left from Jammu and headed for Srinagar."
+   "right": "Right! The glint is sunlight bouncing off our oceans.",
+   "wrong": "Not quite. The glint is sunlight bouncing off our oceans."
   },
-  "g-google-ai-children-privacy": {
+  "g-metop-sgb1-launch": {
    "type": "check",
-   "q": "Who does the agency say Google should have asked first?",
+   "q": "What is the new satellite made to watch?",
    "a": [
-    "Technology companies",
-    "Parents"
-   ],
-   "c": 1,
-   "right": "Right! The agency says Google did not properly ask parents first.",
-   "wrong": "Not quite. The agency says Google did not properly ask parents first."
-  },
-  "in-cwg-2030-five-sports": {
-   "type": "check",
-   "q": "Which country will host the 2030 Games?",
-   "a": [
-    "Canada",
-    "India"
-   ],
-   "c": 1,
-   "right": "Right! The Games will be in Ahmedabad, India.",
-   "wrong": "Not quite. The Games will be in Ahmedabad, India. Canada hosted the first Games."
-  },
-  "g-philippines-vp-verdict": {
-   "type": "check",
-   "q": "Who voted at the end of this trial?",
-   "a": [
-    "The Senate",
-    "A school"
+    "Winds, clouds and sea ice",
+    "Cars and trains"
    ],
    "c": 0,
-   "right": "Right! The Senate voted and found her guilty.",
-   "wrong": "Not quite. The Senate voted and found her guilty."
+   "right": "Right! It is made to watch winds, clouds and sea ice.",
+   "wrong": "Not quite. It is made to watch winds, clouds and sea ice."
   },
-  "in-delhi-fog-air-quality": {
+  "g-korea-panda-twins-home": {
    "type": "check",
-   "q": "Which number means cleaner air?",
+   "q": "Where did the panda twins set off for?",
    "a": [
-    "30",
-    "308"
+    "Japan",
+    "China"
+   ],
+   "c": 1,
+   "right": "Right! The twins set off for China.",
+   "wrong": "Not quite. The twins set off for China."
+  },
+  "g-wildfire-emissions-low": {
+   "type": "check",
+   "q": "When did the records begin?",
+   "a": [
+    "2003",
+    "1903"
    ],
    "c": 0,
-   "right": "Right! A smaller number means cleaner air. From 0 to 50 is \"good\".",
-   "wrong": "Not quite. A smaller number means cleaner air, so 30 is cleaner than 308."
+   "right": "Right! The records began in 2003.",
+   "wrong": "Not quite. The records began in 2003."
   },
-  "g-france-panda-twins": {
+  "in-ganga-floodplain-court": {
    "type": "check",
-   "q": "Where are the twin pandas going?",
+   "q": "How many states must map and mark the floodplains?",
    "a": [
-    "China",
-    "Canada"
+    "Eleven",
+    "Two"
    ],
    "c": 0,
-   "right": "Right! They are on their way to a panda centre in China.",
-   "wrong": "Not quite. They are on their way to a panda centre in China."
+   "right": "Right! Eleven states must map and mark them.",
+   "wrong": "Not quite. Eleven states must map and mark them."
   },
-  "in-women-odi-sa-first": {
+  "in-khelo-india-youth-games": {
    "type": "check",
-   "q": "Which team scored more runs?",
+   "q": "Which state had 43 gold medals after seven days?",
    "a": [
-    "South Africa",
-    "India"
+    "Haryana",
+    "Maharashtra"
    ],
    "c": 1,
-   "right": "Right! India made 286 and South Africa made 206.",
-   "wrong": "Not quite. India made 286, and South Africa made 206."
+   "right": "Right! Maharashtra had 43 gold medals.",
+   "wrong": "Not quite. Maharashtra had 43 gold medals."
   },
-  "g-pristine-galaxy": {
+  "in-squash-world-teams": {
    "type": "check",
-   "q": "What is the tiny galaxy mostly made of?",
+   "q": "Which team did India beat on Thursday?",
    "a": [
-    "Rock and ice",
-    "Hydrogen and helium"
+    "Switzerland",
+    "France"
+   ],
+   "c": 0,
+   "right": "Right! India beat Switzerland 2-0.",
+   "wrong": "Not quite. India beat Switzerland 2-0."
+  },
+  "g-psg-intercontinental": {
+   "type": "check",
+   "q": "What was the score in the final?",
+   "a": [
+    "5-0",
+    "2-0"
    ],
    "c": 1,
-   "right": "Right! It is almost only hydrogen and helium.",
-   "wrong": "Not quite. It is almost only hydrogen and helium."
+   "right": "Right! Paris Saint-Germain won 2-0.",
+   "wrong": "Not quite. Paris Saint-Germain won 2-0."
   },
-  "g-leaning-tower-pisa": {
+  "in-lvm3-care-2014": {
    "type": "check",
-   "q": "Is the tower straight now?",
+   "q": "Was anybody inside the CARE capsule?",
    "a": [
-    "Yes, it is straight",
-    "No, it still leans"
+    "No, nobody was inside",
+    "Yes, three astronauts"
    ],
-   "c": 1,
-   "right": "Right! It leans a little less, but it still leans.",
-   "wrong": "Not quite. It leans a little less, but it still leans."
+   "c": 0,
+   "right": "Right! It was a test, and nobody was inside.",
+   "wrong": "Not quite. Nobody was inside. It was a test."
+  },
+  "in-bhikhari-thakur-birthday": {
+   "type": "check",
+   "q": "What did Bhikhari Thakur write?",
+   "a": [
+    "Plays",
+    "Computer games"
+   ],
+   "c": 0,
+   "right": "Right! He wrote plays in the Bhojpuri language.",
+   "wrong": "Not quite. He wrote plays in the Bhojpuri language."
   }
  },
  "today": {
   "days": [
    {
-    "name": "Wright Brothers Day",
-    "what": "In the United States, 17 December is Wright Brothers Day. It marks the first powered aeroplane flights by the brothers Orville and Wilbur Wright on 17 December 1903, near Kitty Hawk in North Carolina. It has been a day in United States law since 1963."
+    "name": "International Migrants Day",
+    "what": "A United Nations day. The UN General Assembly proclaimed it on 4 December 2000. It is held on 18 December because on that date in 1990 the Assembly adopted an international agreement on the rights of migrant workers and their families."
+   },
+   {
+    "name": "Arabic Language Day",
+    "what": "A United Nations day about the Arabic language. It is held on 18 December because on that date in 1973 the UN General Assembly included Arabic among the official and working languages of the United Nations."
    }
   ],
   "born": [
    {
-    "name": "Syed Mushtaq Ali",
-    "year": 1914,
-    "what": "An Indian cricketer, born in Indore. In 1936 he made 112 against England at Old Trafford. That made him the first Indian to score a Test century outside India.",
-    "where": [
-     "IN"
-    ]
+    "name": "J. J. Thomson",
+    "year": 1856,
+    "what": "A physicist, born in Cheetham Hill, a suburb of Manchester in England. He discovered the electron, a very tiny particle. He won the Nobel Prize in Physics in 1906 for his work on how electricity passes through gases."
    },
    {
-    "name": "Willard Libby",
-    "year": 1908,
-    "what": "An American chemist, born in Grand Valley, Colorado. He won the Nobel Prize in Chemistry in 1960 for his method of using carbon-14 to work out the age of very old things."
+    "name": "Paul Klee",
+    "year": 1879,
+    "what": "A painter, born in Münchenbuchsee, near Bern in Switzerland. His first big solo show, in Munich in 1920, had 362 works. In 1921 he started teaching at the Bauhaus art school in Weimar."
    }
   ]
  },
  "learn": {
   "subject": "Science",
-  "cat": "tech",
-  "link": "The Wright brothers made the first powered aeroplane flights on 17 December 1903",
+  "cat": "science",
+  "link": "The word vaccine comes from vacca, the Latin word for cow: on 14 May 1796 the English doctor Edward Jenner used cowpox in a test against smallpox",
   "x": {
-   "t": "How does an aeroplane stay up?",
+   "t": "How does a vaccine work?",
    "b": [
-    "Four forces act on an aeroplane when it flies. A force is a push or a pull. The four forces are lift, weight, thrust and drag.",
-    "Weight pulls the aeroplane down towards the Earth. Lift pushes it up. Most of the lift comes from the wings. As the aeroplane moves, its wings turn the air downwards. The air pushes the wings up.",
-    "Thrust comes from the engines. It pushes the aeroplane forward. Drag is the air holding the aeroplane back. With no movement there is no lift. So an aeroplane must keep moving to fly."
+    "Germs are tiny things, such as bacteria and viruses, that can make you ill. Your body has a way to fight germs. It is called the immune system.",
+    "A vaccine has a weak or inactive piece of a germ in it. Inactive means it is not working. It does not give you the illness. But your body can practise fighting it.",
+    "Then your body remembers that germ. If the real germ ever comes, your body can fight back fast. Some vaccines need more than one dose. A dose is one measured amount."
    ],
-   "remember": "Four forces act on a flying aeroplane: lift, weight, thrust and drag.",
-   "q": "Which force pushes an aeroplane up?",
+   "remember": "A vaccine trains your body to fight a germ without giving you the illness.",
+   "q": "What does a vaccine help your body do?",
    "a": [
-    "Drag",
-    "Lift",
-    "Weight"
+    "Grow taller",
+    "Remember how to fight a germ",
+    "Sleep longer"
    ],
    "c": 1
   },
   "o": {
-   "t": "The four forces of flight",
+   "t": "How a vaccine trains the immune system",
    "b": [
-    "Four forces act on an aeroplane in flight: lift, weight, thrust and drag, NASA's Glenn Research Center explains. Weight is a force that always points towards the centre of the Earth. Lift is the force that overcomes weight, and most of it is made by the wings.",
-    "How does a wing make lift? NASA says lift occurs when a moving flow of gas is turned by a solid object. The wing turns the air one way, and the air pushes the wing the opposite way. This follows Newton's third law of motion, which says that every action has an equal and opposite reaction. Lift needs both air and movement. NASA puts it this way: no fluid, no lift, and no motion, no lift. Air is a fluid, which means it can flow.",
-    "Thrust comes from the engines and overcomes drag, which is the air resisting the aeroplane's motion. If the four forces are balanced, the aircraft cruises at a constant velocity, which means a steady speed in a steady direction. On the Wright brothers' 1903 Flyer, thrust came from a pair of propellers turned by a small motor. The brothers controlled roll, or tilting to one side, by wing warping: twisting the wing tips with cables. Modern aeroplanes use moving parts called ailerons or spoilers instead."
+    "A pathogen is a germ, such as a virus or a bacterium, that can cause disease. Each pathogen carries markers called antigens. The immune system is the body's defence against germs. When it meets an antigen, it makes antibodies that target the germ, the World Health Organization (WHO) explains.",
+    "A vaccine contains a weakened or inactive form of a germ, or a part of one. WHO says this will not cause the disease in the person who receives the vaccine, but it prompts the immune system to respond much as it would to the real pathogen. The European Centre for Disease Prevention and Control puts it this way: vaccines teach the immune system how to fight off a disease in case it ever meets it. Afterwards, memory cells stay in the body. If the real pathogen arrives, the response is much faster.",
+    "Some vaccines need more than one dose, or a later dose called a booster. When many people in a community are vaccinated, the germ spreads less. This also helps to protect people who cannot be vaccinated. It is called herd immunity or community immunity. The idea of vaccines goes back to 1796, when an English doctor, Edward Jenner, tested whether cowpox, an illness caught from cows, could protect people from smallpox. He published his results in 1798. The word vaccine comes from vacca, the Latin word for cow."
    ],
-   "remember": "A wing makes lift by turning the moving air: the wing pushes the air one way and the air pushes the wing the other way.",
-   "q": "According to NASA, which two things does lift need?",
+   "remember": "A vaccine lets the immune system train on a weakened or inactive germ, so memory cells are ready if the real one arrives.",
+   "q": "What stays in the body after a vaccine and helps it respond faster next time?",
    "a": [
-    "Air and movement",
-    "Engines and wheels",
-    "Heat and light"
+    "Memory cells",
+    "Muscle cells",
+    "Skin cells"
    ],
    "c": 0
   }
  },
+ "hiddenWords": [
+  {
+   "k": "ms-satellite",
+   "o": "Satellite comes through French from the Latin word satelles. That meant an attendant: a person who follows and serves someone important. English first used the word for a follower of a powerful person. Later the astronomer Johannes Kepler used the Latin word for the moons of Jupiter."
+  }
+ ],
  "backThen": {
-  "y": 1907,
-  "t": "Bhutan gets its first king",
-  "o": "On 17 December 1907, Ugyen Wangchuck became the first Druk Gyalpo of Bhutan, a country that is a neighbour of India. Druk Gyalpo means Dragon King, and it is the title of Bhutan's king. He was the country's first hereditary king. Hereditary means the title passes down through a family.",
-  "x": "On this day in 1907, Bhutan got its first king. His name was Ugyen Wangchuck. His title was Druk Gyalpo. That means Dragon King. Bhutan is a neighbour of India.",
-  "why": "Bhutan still marks 17 December every year as its National Day. A date from more than a hundred years ago is how the country remembers its first king."
+  "y": 1958,
+  "t": "The first communications satellite is launched",
+  "o": "On 18 December 1958, the United States launched SCORE, the first communications satellite. A communications satellite is a machine in orbit that passes messages on. Orbit is the path of an object travelling around the Earth. SCORE carried a recorded message of peace from the US President, Dwight Eisenhower. It was the first human voice heard from space.",
+  "x": "On this day in 1958, the United States launched a satellite called SCORE. It was the first communications satellite. That is a machine in space that passes messages on. It carried a recorded message of peace from the US President. It was the first human voice heard from space.",
+  "why": "Communications satellites are still used to pass messages over long distances. SCORE, launched on this date, was the first one."
  },
  "puzzles": {
   "week": "2026-12-14",
@@ -1695,7 +2001,8 @@
    {
     "d": "2026-12-18",
     "h": "The series so far, and Saturday's match",
-    "lock": "Friday: the series so far, and a look ahead to the third match on Saturday 19 December in Ahmedabad."
+    "o": "The one-day series between India and Sri Lanka is level at 1-1, and the third match on Saturday will decide it. Here is the story so far. On Sunday 13 December at Visakhapatnam, India made 340 and Sri Lanka chased the target, reaching 345 for 4 to win by six wickets. Kusal Mendis made 123 and Pavan Rathnayake made 119, in a partnership of 243. On Wednesday 16 December in Bengaluru, India batted first again and made 397 for 8. Rohit Sharma made 179. Sri Lanka were all out for 301, so India won by 96 runs. Rohit Sharma has made a century in both matches: 116 and 179, which add up to 295 runs. The two matches also show the two ways a result is written. Sri Lanka won the first while batting second, so their win is given in wickets. India won the second after batting first, so their win is given in runs. The third and last ODI is on Saturday 19 December at the Narendra Modi Stadium in Ahmedabad, and it is due to start at 2:00 pm India time. A match that settles a level series is often called a decider. If one side wins it, that side wins the series 2-1.",
+    "x": "The series is level. India and Sri Lanka have won one match each. Sri Lanka won the first match on Sunday. They chased 341 and won by six wickets. India won the second match on Wednesday. Rohit Sharma made 179, and India won by 96 runs. The last match is on Saturday. It is in Ahmedabad, at the Narendra Modi Stadium. It is due to start at 2 pm. If one side wins on Saturday, it wins the series."
    }
   ],
   "words": [
@@ -1727,11 +2034,5 @@
    ]
   },
   "talk": "Think of a job that looked too big at first, like a long project or a tough match. How did you, or how could you, break it into smaller steps?"
- },
- "hiddenWords": [
-  {
-   "k": "bm-malaria",
-   "o": "Malaria comes from the Italian words mala aria, which mean bad air. English speakers have used the word since the 1700s. At first it meant unhealthy air, not an illness."
-  }
- ]
+ }
 }

@@ -1,218 +1,67 @@
 {
  "schema": 1,
  "date": "2026-12-17",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-eu-india-trade-pact",
-   "scope": "IN",
-   "cat": "business",
-   "emoji": "🤝",
+   "id": "g-bhutan-malaria-free",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🦟",
    "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "India and Europe sign a big trade deal",
+    "t": "Bhutan has stopped malaria from spreading at home",
     "b": [
-     "India signed a trade deal on Wednesday. It is with the [[eu-union|European Union]], a group of European countries. They signed it in [[eu-brussels|Brussels]].",
-     "A [[eu-tariff|tariff]] is a tax on goods from another country. The deal will cut or remove tariffs on most goods.",
-     "The talks began in 2007. The deal has not started yet. It must be approved first."
+     "[[bm-bhutan|Bhutan]] is a country between India and China. It has stopped an illness called [[bm-malaria|malaria]] from spreading there.",
+     "Mosquitoes spread malaria. Stopping it took about 60 years of work. People who were ill got free treatment. Homes were checked too.",
+     "People can still arrive with malaria from other places. So Bhutan will keep watching and act fast."
     ]
    },
    "o": {
-    "t": "India and the EU sign a trade agreement after long talks",
+    "t": "Bhutan is certified malaria-free after about 60 years of work",
     "b": [
-     "Yesterday we said India and the [[eu-union|European Union]] (EU), a group of European countries, were due to sign a [[eu-fta|free trade agreement]], a deal to make trade easier. Now it is signed. India's Commerce and Industry Minister Piyush Goyal and the EU's trade commissioner Maros Sefcovic signed it in [[eu-brussels|Brussels]] on Wednesday 16 December. Prime Minister Narendra Modi and European Commission President Ursula von der Leyen were present.",
-     "A [[eu-tariff|tariff]] is a tax on goods that come in from abroad. This agreement will cut or remove tariffs on most goods. Together, India and the EU are a market of about two billion people. The talks began in 2007.",
-     "Signing is not the last step. The agreement must now be [[eu-ratify|ratified]], or formally approved, including by the European Parliament. It is expected to take effect around the middle of 2027."
+     "[[bm-bhutan|Bhutan]], a Himalayan country between India and China, has been certified [[bm-free|malaria-free]]. To certify is to confirm something officially. The [[bm-who|World Health Organization (WHO)]] did this on Wednesday 16 December. [[bm-malaria|Malaria]] is an illness caused by a parasite, a living thing that lives in or on another. Mosquitoes spread it.",
+     "Bhutan's national programme began in 1964. Cases peaked at nearly 40,000 in 1994. Patients get free treatment from the day malaria is found, and house-to-house checks begin within 24 to 48 hours. The last case caught inside Bhutan was in November 2021.",
+     "Malaria-free does not mean nobody there will ever have malaria. It means local spread has stopped for at least three years in a row, and a system is ready to keep it from coming back. People can still arrive with it, so Bhutan's health minister says the next job is to keep watching."
     ]
    },
-   "think": "Look at something at home that was made in another country. How do you think it reached you?",
+   "local": {
+    "IN": "India and Bhutan share a border, and WHO says Bhutan has worked closely with India since 2019 to lower the risk of malaria spreading across it."
+   },
+   "think": "Bhutan kept working on one problem for about 60 years. What helps people keep going when a goal is far away?",
    "quiz": {
-    "q": "In which year did the talks on this trade agreement begin?",
+    "q": "What does it mean when a country is certified malaria-free?",
     "a": [
-     "2013",
-     "2007",
-     "2022",
-     "2027"
+     "Nobody there can ever get malaria again",
+     "All its mosquitoes have gone",
+     "Local spread has stopped for at least three years in a row",
+     "It has closed its borders to visitors"
     ],
-    "c": 1
+    "c": 2
    },
    "src": [
     [
-     "PTI via The Pioneer, 16 Dec",
-     "https://dailypioneer.com/world/india-european-union-ink-mother-of-all-trade-deals-in-brussels"
+     "World Health Organization, 16 Dec",
+     "https://who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
     ],
     [
-     "Outlook India, 16 Dec",
-     "https://www.outlookindia.com/international/mother-of-all-deals-india-eu-fta-signed-two-billion-market-trade-deal-tariff-cuts"
+     "AFP via The Daily Star, 17 Dec",
+     "https://www.thedailystar.net/news/world/south-asia/news/bhutan-certified-malaria-free-who-4362886"
     ],
     [
-     "ANI via The Tribune, 17 Dec",
-     "https://www.tribuneindia.com/news/eu-fta/pm-modi-holds-delegation-level-talks-with-eu-leaders-costa-von-der-leyen-as-india-eu-seal-landmark-fta"
-    ],
-    [
-     "European Commission, 16 Dec",
-     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+     "Bhutan Ministry of Health report, 2026",
+     "https://moh.gov.bt/wp-content/uploads/2026/09/Final-Bhutan-malaria-elimination-report-V1.8-20260813.pdf"
     ]
    ],
    "where": {
-    "n": "Brussels, Belgium",
-    "lat": 50.8,
-    "lon": 4.4
+    "n": "Bhutan",
+    "lat": 27.5,
+    "lon": 90.5
    }
-  },
-  {
-   "id": "g-naked-mole-rat-skin",
-   "scope": "global",
-   "cat": "nature",
-   "emoji": "🐀",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "Naked mole-rats breathe a little through their skin",
-    "b": [
-     "[[mr-molerat|Naked mole-rats]] are small animals with almost no hair. Scientists in Canada found something new about them.",
-     "They take in a little [[mr-oxygen|oxygen]] through their bare skin. Oxygen is the part of air that bodies need.",
-     "A thin rubber sheet round the neck kept head air and body air apart. Then the scientists measured each one. The animals still breathe mainly with their [[mr-lungs|lungs]]."
-    ]
-   },
-   "o": {
-    "t": "Study finds naked mole-rats breathe a little through skin",
-    "b": [
-     "[[mr-molerat|Naked mole-rats]] do a little of their breathing through their skin, says a study reported on Wednesday 16 December. It was published in the journal Proceedings of the Royal Society B by a team from three universities in Canada.",
-     "To test the idea, they used a [[mr-respirometer|respirometer]], a device that measures the gases an animal breathes. A thin rubber sheet fitted snugly round the animal's neck kept the air round the head apart from the air round the body, so each could be measured separately.",
-     "One newborn pup took in 23.7 percent of its [[mr-oxygen|oxygen]] through its skin, almost a quarter. The effect fades with age. The skin also lets out a little [[mr-co2|carbon dioxide]], a waste gas. The animals still breathe mainly with their [[mr-lungs|lungs]]. The University of Ottawa says their hairless skin and slow use of energy may help."
-    ]
-   },
-   "think": "If you wanted to find out how an animal breathes, what would you measure, and how would you do it gently?",
-   "quiz": {
-    "q": "What kept the air round the animal's head apart from the air round its body?",
-    "a": [
-     "A glass wall",
-     "A tiny mask",
-     "A thin rubber sheet",
-     "A tank of water"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "University of Ottawa via Brightsurf, 16 Dec",
-     "https://www.brightsurf.com/news/8J45JOWL/naked-mole-rats-breathe-through-their-skin-study-finds.html"
-    ],
-    [
-     "ScienceAlert, 16 Dec",
-     "https://www.sciencealert.com/just-when-you-thought-they-couldnt-get-weirder-naked-mole-rats-can-breathe-through-their-skin-scientists-find"
-    ]
-   ]
-  },
-  {
-   "id": "in-india-sl-odi-series-level",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "India beat Sri Lanka to level the series",
-    "b": [
-     "India beat Sri Lanka by 96 runs on Wednesday. The match was in [[sl2-bengaluru|Bengaluru]].",
-     "India made 397 runs. [[sl2-rohit|Rohit Sharma]] made 179 of them. Sri Lanka fought back. [[sl2-wellalage|Dunith Wellalage]] made 94 runs. That is six short of a [[sl2-century|century]], which means 100 runs.",
-     "Each team has now won one match. The last match is on Saturday in Ahmedabad."
-    ]
-   },
-   "o": {
-    "t": "India win by 96 runs, and the series goes to a decider",
-    "b": [
-     "India beat Sri Lanka by 96 runs on Wednesday 16 December in [[sl2-bengaluru|Bengaluru]]. It was the second [[sl2-odi|one-day international]] (ODI), a one-day match between two national teams, in a series of three. Sri Lanka won the toss, a coin flip before the match, and chose to bowl, so India batted first.",
-     "India made 397 for 8, which means 397 runs with eight batters out. [[sl2-rohit|Rohit Sharma]] made 179 from 122 balls, with 11 sixes, hits worth six runs each. Shubman Gill made 52 and Ishan Kishan made 64.",
-     "Sri Lanka fought back. [[sl2-wellalage|Dunith Wellalage]] made 94 from 65 balls and was the last man out, six short of a [[sl2-century|century]], a score of 100. Sri Lanka were all out for 301. They had won the first match, so the series is level at 1-1. The third and deciding ODI is on Saturday 19 December in Ahmedabad."
-    ]
-   },
-   "think": "Sri Lanka kept trying even when the target was very big. Why does it matter to keep going when you are behind?",
-   "quiz": {
-    "q": "How many runs did Dunith Wellalage make for Sri Lanka?",
-    "a": [
-     "64",
-     "100",
-     "94",
-     "179"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "PTI via Deccan Herald, 17 Dec",
-     "https://www.deccanherald.com/sports/cricket/rohit-sharmas-majestic-179-helps-india-level-odi-series-with-96-run-win-over-sri-lanka-4257101"
-    ],
-    [
-     "Pratidin Time, 16 Dec",
-     "https://www.pratidintime.com/sports/india-sri-lanka-second-odi-rohit-sharma-12916496"
-    ],
-    [
-     "CricketAddictor scorecard, 16 Dec",
-     "https://cricketaddictor.com/livescore/india-vs-sri-lanka-2nd-odi-ind-vs-sl-2026/"
-    ]
-   ],
-   "where": {
-    "n": "Bengaluru, India",
-    "lat": 13.0,
-    "lon": 77.6
-   }
-  },
-  {
-   "id": "g-un-chief-straw-poll",
-   "scope": "global",
-   "cat": "civics",
-   "emoji": "🗳️",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "Who will lead the United Nations next?",
-    "b": [
-     "At the [[un-un|United Nations]], countries meet to talk and work together. Its leader is called the [[un-sg|Secretary-General]].",
-     "The leader's time ends on 31 December. On Wednesday 16 December, 15 countries held a secret vote about who comes next.",
-     "They did not agree yet. They will meet again on Friday 18 December."
-    ]
-   },
-   "o": {
-    "t": "UN's 11th secret vote does not settle who leads next",
-    "b": [
-     "On Wednesday 16 December, the [[un-council|United Nations (UN) Security Council]], a group of 15 countries, held its 11th [[un-straw|straw poll]]. A straw poll is an informal, secret vote. This one was on who should be the next [[un-sg|Secretary-General]], the UN's leader. It is not settled.",
-     "A candidate needs at least nine votes and no [[un-veto|veto]], or block, from any of the five permanent members: Britain, China, France, Russia and the United States. The [[un-ga|General Assembly]], where all member countries meet, then appoints the person. The results are not published. Diplomats, who represent their countries, said Rebeca Grynspan of Costa Rica led with 10 supporting votes. No candidate has the support of all five permanent members.",
-     "Seven candidates remain. Antonio Guterres's term ends on 31 December. He said that without agreement, a caretaker, or temporary leader, is very likely. The Council meets on Friday 18 December to decide next steps."
-    ]
-   },
-   "think": "When a group cannot agree on a leader, what are fair ways to keep things running while they keep talking?",
-   "quiz": {
-    "q": "How many votes, at least, does a candidate need in the Security Council?",
-    "a": [
-     "Five",
-     "Seven",
-     "Nine",
-     "Fifteen"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "AP via WPXI, 16 Dec",
-     "https://www.wpxi.com/news/world/with-time-running/26MZBKDI74ZKTDI5WZJVXHXEGA/"
-    ],
-    [
-     "The National, 16 Dec",
-     "https://www.thenationalnews.com/news/2026/12/16/race-to-succeed-antonio-guterres-remains-deadlocked-amid-security-council-divisions/"
-    ],
-    [
-     "Security Council Report, 15 Dec",
-     "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
-    ]
-   ],
-   "olderOnly": true,
-   "sensitive": "politics"
   },
   {
    "id": "in-jk-third-vande-bharat",
@@ -222,540 +71,568 @@
    "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "Third Vande Bharat train due between Jammu and Srinagar",
+    "t": "New Vande Bharat train sets off from Jammu to Srinagar",
     "b": [
-     "A new [[vb-vande|Vande Bharat]] train is due to start today, Thursday. It is to run between [[vb-jammu|Jammu]] and [[vb-srinagar|Srinagar]].",
-     "Two pairs of these trains already run there. A pair means one train each way.",
-     "Many people wanted seats. So the railway moved to make those trains longer, from 16 coaches to 20. Now a third pair is due to join them."
+     "A third [[vb-vande|Vande Bharat]] train has set off from [[vb-jammu|Jammu]] to [[vb-srinagar|Srinagar]]. It left today, Thursday. It has 8 coaches.",
+     "We must fix a mistake. This morning we said a minister would start it from Srinagar. In fact, he did it by video, and the train left from Jammu.",
+     "This was a special first trip. Regular trips are due to come later, six days a week."
     ]
    },
    "o": {
-    "t": "A third Vande Bharat pair is due on the Jammu to Srinagar line",
+    "t": "Third Vande Bharat sets off from Jammu on its first run to Srinagar",
     "b": [
-     "A third pair of [[vb-vande|Vande Bharat Express]] trains between [[vb-jammu|Jammu]] and [[vb-srinagar|Srinagar]] is due to be [[vb-flag|flagged off]] today, Thursday 17 December. To flag off a train is to wave a flag as the signal for its first journey. Railway Minister Ashwini Vaishnaw is to flag it off from Srinagar. When we wrote this, it had not yet happened.",
-     "The new trains, numbered 26407 and 26408, are to run between Jammu Tawi station and Srinagar via Udhampur. A pair means one train in each direction.",
-     "Two pairs of Vande Bharat trains already run on this route. So many people wanted to travel that the railway moved to raise the number of [[vb-coach|coaches]], the carriages passengers sit in, from 16 to 20. Making trains longer is one way a railway meets high demand. Adding trains is another, and that is expected to happen today."
+     "A third [[vb-vande|Vande Bharat Express]] service has begun its first run, from [[vb-jammu|Jammu]] to [[vb-srinagar|Srinagar]]. Railway Minister Ashwini Vaishnaw [[vb-flag|flagged off]] the train on Thursday 17 December, which means he gave the signal to start. This morning we said he would do this from Srinagar. That was wrong. He did it by video link, and the train left from Jammu Tawi station.",
+     "The train has eight [[vb-coach|coaches]], the carriages where passengers sit. This was a special first trip. A regular service, six days a week, has been approved, but the official notice for it is still to come.",
+     "The two earlier services have together carried more than 17 lakh (1.7 million) passengers. Demand was so high that those trains grew from 16 coaches to 20. Officials say the new train will add seats and cut the waiting list for tickets."
     ]
    },
-   "think": "If your school bus was full every morning, what could the school do to help?",
+   "think": "Why might a railway make one special trip before the regular trains begin?",
    "quiz": {
-    "q": "The railway moved to make the existing trains longer. How many coaches would each one have?",
+    "q": "Which station did the new train leave from on its first run?",
     "a": [
-     "8",
-     "12",
-     "16",
-     "20"
+     "Jammu Tawi",
+     "Srinagar",
+     "New Delhi",
+     "Mumbai"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "PTI via Kashmir Vision, 17 Dec",
+     "https://kashmirvision.in/2026/12/17/3rd-vande-bharat-service-between-jammu-srinagar-flagged-off-by-railway-minister-ashwini-vaishnaw/"
+    ],
+    [
+     "IANS via Prokerala, 17 Dec",
+     "https://www.prokerala.com/news/articles/a1850167.html"
+    ],
+    [
+     "Greater Kashmir, 17 Dec",
+     "https://www.greaterkashmir.com/jammu/vaishnaw-to-flag-off-3rd-vande-bharat-express-service-to-srinagar-from-jammu-today-12916817"
+    ]
+   ],
+   "where": {
+    "n": "Jammu, India",
+    "lat": 32.7,
+    "lon": 74.9
+   }
+  },
+  {
+   "id": "g-google-ai-children-privacy",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🤖",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Google to pay $1 billion in a case about children and AI",
+    "b": [
+     "Google has an AI [[gp-chatbot|chatbot]] called Gemini. A chatbot is a computer program that answers you in words.",
+     "A US government agency says Google turned it on for children under 13. It says Google did not properly ask parents first.",
+     "Google has agreed to pay $1 billion, but does not admit doing wrong. A judge must still approve the deal. Then parents could turn Gemini on and off."
+    ]
+   },
+   "o": {
+    "t": "Google to pay $1 billion in US case over children and its AI chatbot",
+    "b": [
+     "Google has agreed to pay $1 billion to settle, or end, a US case about children and Gemini, its AI [[gp-chatbot|chatbot]]. A chatbot is a computer program that answers people in words. The deal was announced on Wednesday 16 December by the [[gp-ftc|FTC]], a US government agency that works to protect consumers.",
+     "The FTC says Google turned Gemini on for children under 13 without clearly telling parents or getting their [[gp-consent|consent]], meaning permission. A US rule protects children's [[gp-info|personal information]], such as names, addresses and photos. Google does not admit wrongdoing. It says it will give \"schools and families more control\".",
+     "A judge must still approve the deal. Under it, parents must be able to turn Gemini on and off. Google must also delete personal information collected from children through Gemini, unless parents agreed it could be kept."
+    ]
+   },
+   "local": {
+    "IN": "This is a US case, but ABC News reports that school administrators worldwide are to be offered a Google Search without AI features in the coming months."
+   },
+   "think": "What would you want to know about an app before you shared anything about yourself with it?",
+   "quiz": {
+    "q": "What does the FTC say Google did not properly do?",
+    "a": [
+     "Make Gemini fast enough",
+     "Teach Gemini more languages",
+     "Put Gemini on phones",
+     "Tell parents and get their permission"
     ],
     "c": 3
    },
    "src": [
     [
-     "PTI via ThePrint, 14 Dec",
-     "https://theprint.in/india/3rd-vande-bharat-train-to-augment-jammu-srinagar-services-flag-off-likely-on-december-17/3126103/"
+     "US Federal Trade Commission, 16 Dec",
+     "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
     ],
     [
-     "Greater Kashmir, 14 Dec",
-     "https://www.greaterkashmir.com/jammu-kashmir/third-vande-bharat-train-between-jammu-and-srinagar-likely-to-be-flagged-off-on-december-17-12907043/amp"
+     "ABC News (US), 16 Dec",
+     "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911"
     ],
     [
-     "The Pioneer, 15 Dec",
-     "https://dailypioneer.com/india/third-pair-of-vande-bharat-express-on-jammu-srinagar-route-on-december-17"
+     "Fortune, 16 Dec",
+     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
     ],
     [
-     "The News Now, 17 Dec",
-     "https://www.thenewsnow.co.in/jammu-srinagar-to-get-third-vande-bharat-today/"
+     "FTC Consumer Advice (background)",
+     "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online"
     ]
    ],
    "where": {
-    "n": "Srinagar, India",
-    "lat": 34.1,
-    "lon": 74.8
+    "n": "United States",
+    "lat": 39.8,
+    "lon": -98.6
    }
   },
   {
-   "id": "g-wright-brothers-first-flight",
+   "id": "in-cwg-2030-five-sports",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏸",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "Five sports return for the 2030 Commonwealth Games in Ahmedabad",
+    "b": [
+     "Five sports are coming back to the [[cw-games|Commonwealth Games]]. They are badminton, wrestling, shooting, archery and [[cw-squash|squash]].",
+     "India will host the Games in 2030, in the city of [[cw-ahmedabad|Ahmedabad]]. The Games will be 100 years old!",
+     "The five sports were left out of this year's smaller Games in Glasgow. Now 13 sports are confirmed for 2030. More are expected to be added next year."
+    ]
+   },
+   "o": {
+    "t": "Badminton, wrestling and three more sports return for 2030 Games",
+    "b": [
+     "Archery, badminton, shooting, [[cw-squash|squash]] and wrestling will be part of the 2030 [[cw-games|Commonwealth Games]] in [[cw-ahmedabad|Ahmedabad]]. Organisers announced it on Wednesday 16 December. The Commonwealth is a group of 74 nations and territories. The 2030 Games are the [[cw-centenary|centenary]] Games, marking 100 years since the first, held in Hamilton, Canada, in 1930.",
+     "All five sports were left out of the 2026 Games in Glasgow, which were made smaller because of limits on money. Archery was last included much earlier, at the Delhi Games in 2010.",
+     "The five join eight sports already confirmed: athletics, swimming, table tennis, bowls, weightlifting, artistic gymnastics, netball and boxing. That makes 13. The list is not finished. The full programme and the dates of the Games are to be confirmed in 2027."
+    ]
+   },
+   "think": "If you could add one sport to a big Games, which would you choose, and why?",
+   "quiz": {
+    "q": "How many sports are now confirmed for the 2030 Games?",
+    "a": [
+     "5",
+     "8",
+     "13",
+     "30"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "PTI via DT Next, 16 Dec",
+     "https://www.dtnext.in/news/sports/shooting-archery-badminton-squash-wrestling-confirmed-for-2030-cwg"
+    ],
+    [
+     "AAP via 1News, 17 Dec",
+     "https://www.1news.co.nz/2026/12/17/commonwealth-games-adds-five-sports-for-india-2030/"
+    ],
+    [
+     "Team England (background)",
+     "https://teamengland.org/news/all-you-need-to-know-about-amdavad-2030"
+    ],
+    [
+     "Team GB, squash explained (background)",
+     "https://www.teamgb.com/article/explained-squash/21dWn9PZ0dhfeciScSLWW9"
+    ]
+   ],
+   "where": {
+    "n": "Ahmedabad, India",
+    "lat": 23.0,
+    "lon": 72.6
+   }
+  },
+  {
+   "id": "g-philippines-vp-verdict",
    "scope": "global",
-   "cat": "history",
-   "emoji": "🛩️",
+   "cat": "civics",
+   "emoji": "⚖️",
    "date": "2026-12-17",
-   "kind": "calendar",
-   "when": "Thursday 17 December",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
    "x": {
-    "t": "On this day: the Wright brothers flew",
+    "t": "The Philippines' vice president must leave her job",
     "b": [
-     "On this day in 1903, two brothers made the first aeroplane flights with an engine.",
-     "They were [[wb-wrights|Orville and Wilbur Wright]]. Their aeroplane was called the [[wb-flyer|Wright Flyer]].",
-     "The first flight lasted only 12 seconds. They flew four times that day near [[wb-kittyhawk|Kitty Hawk]] in the United States. The longest flight lasted 59 seconds."
+     "Lawmakers in the Philippines have finished a special trial. It is called an [[pv-impeach|impeachment]] trial.",
+     "It was about Vice President Sara Duterte. She was accused of not reporting all her money. She says she did nothing wrong.",
+     "Today the [[pv-senate|Senate]] voted and found her guilty. So she must leave her job. Next, the president will suggest someone new."
     ]
    },
    "o": {
-    "t": "On this day in 1903: the Wright brothers' first flights",
+    "t": "Philippine Senate finds Vice President Sara Duterte guilty",
     "b": [
-     "On 17 December 1903, 123 years ago today, brothers [[wb-wrights|Orville and Wilbur Wright]] made the first powered aeroplane flights near [[wb-kittyhawk|Kitty Hawk]], North Carolina, in the United States. Powered means the aircraft had an engine. It was called the [[wb-flyer|Wright Flyer]].",
-     "Orville flew first, covering 120 feet, about 37 metres, in 12 seconds. The brothers took turns and made four flights that day. The longest was the fourth, flown by Wilbur. The US National Park Service gives it as 852 feet, about 260 metres, in 59 seconds.",
-     "To control the aircraft, the pilot lay flat and twisted, or warped, the wing tips with cables. This made the aircraft roll, which means tilt to one side. The method is called [[wb-warping|wing warping]]. After the fourth flight, a gust of wind tipped the Flyer over and damaged it. It never flew again."
+     "The [[pv-senate|Senate]] of the Philippines found Vice President Sara Duterte guilty today, Thursday 17 December, in an [[pv-impeach|impeachment]] trial. The penalty is removal from office and a permanent ban from public office. She has denied any wrongdoing.",
+     "An impeachment trial is held by lawmakers, not by an ordinary court. The [[pv-house|House of Representatives]] makes the accusation. Senators then act as the judges. They can remove an official, but cannot send anyone to prison. This trial was about [[pv-wealth|unexplained wealth]], and whether she had declared, or officially listed, what she owned.",
+     "At least 14 guilty votes were needed, and 15 senators voted guilty. Next, President Marcos must pick a nominee, a person put forward for the job, from the Senate or the House. A majority, meaning more than half, of each must then approve that person."
     ]
    },
-   "think": "The first flight lasted 12 seconds. What small first try have you made that later grew into something bigger?",
+   "think": "If someone in charge is accused of breaking a rule, who should decide whether it is true?",
    "quiz": {
-    "q": "How long did the first flight last?",
+    "q": "Who act as the judges in an impeachment trial in the Philippines?",
     "a": [
-     "59 seconds",
-     "12 minutes",
-     "12 seconds",
-     "One hour"
+     "The president's helpers",
+     "Senators",
+     "Police officers",
+     "Newspaper editors"
     ],
-    "c": 2
+    "c": 1
    },
    "src": [
     [
-     "US National Park Service",
-     "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+     "AP via Khaosod English, 17 Dec",
+     "https://www.khaosodenglish.com/news/international/2026/12/17/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth/"
     ],
     [
-     "NASA History",
-     "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/?rand=772114"
+     "BBC via Yahoo News, 17 Dec",
+     "https://www.yahoo.com/news/world/articles/sara-duterte-ousted-philippines-vp-112018603.html"
     ],
     [
-     "NASA, wing warping",
-     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wing-warping/"
+     "Philstar, 17 Dec",
+     "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
     ],
     [
-     "National Geographic",
-     "https://www.nationalgeographic.com/history/article/wright-brothers-first-airplane"
+     "Gulf News explainer, 12 Dec",
+     "https://gulfnews.com/world/asia/philippines/how-the-philippines-will-decide-sara-dutertes-impeachment-1.500781196"
     ]
    ],
    "where": {
-    "n": "Kitty Hawk, United States",
-    "lat": 36.1,
-    "lon": -75.7
+    "n": "The Philippines",
+    "lat": 12.9,
+    "lon": 121.8
    }
   },
   {
-   "id": "g-eu-2035-cars-vote",
-   "scope": "global",
+   "id": "in-delhi-fog-air-quality",
+   "scope": "IN",
    "cat": "planet",
-   "emoji": "🚗",
-   "date": "2026-12-15",
+   "emoji": "🌫️",
+   "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "Europe may change its rule on new cars",
+    "t": "What does 308 mean for Delhi's air?",
     "b": [
-     "Cars that burn petrol or diesel give off a gas called [[car-co2|CO2]]. It warms the Earth.",
-     "A European rule says new cars must stop giving it off by 2035. On Tuesday 15 December, [[car-parliament|lawmakers]] voted to make that rule a little easier.",
-     "Some say it gives car makers more freedom. Others say it weakens plans to protect the planet. It is not a law yet."
+     "This morning, the air in [[df-delhi|Delhi]] was given a number. It was 308. That means \"very poor\" air.",
+     "The number is called the [[df-aqi|air quality index]]. A small number means cleaner air. From 0 to 50 is \"good\".",
+     "It was foggy too. More thick fog is forecast in Delhi on Friday. The number can change, so families can check it again."
     ]
    },
    "o": {
-    "t": "European Parliament votes to ease 2035 target for new cars",
+    "t": "Delhi's air quality index reads 308 on a foggy morning",
     "b": [
-     "On Tuesday 15 December, in [[car-strasbourg|Strasbourg]], the [[car-parliament|European Parliament]] voted to change a rule on new cars. Its members, called MEPs, are lawmakers for the European Union (EU), a group of countries. They voted 363 in favour and 189 against, with 102 [[car-abstain|abstentions]], members who did not vote either way.",
-     "The rule covers [[car-co2|carbon dioxide]], or CO2, a gas that warms the planet. Cars that burn petrol or diesel release it. Such releases are called [[car-emissions|emissions]]. The current EU rule says new cars must cut CO2 emissions by 100% from 2035. In practice, that means no new petrol or diesel cars. Parliament voted for a 95% cut instead.",
-     "Supporters say the change gives carmakers more freedom to innovate and compete while still cutting emissions. Critics say the change weakens climate goals. It is not law yet. Parliament will now negotiate the final law with EU governments."
+     "At 7 am today, Thursday 17 December, the [[df-aqi|air quality index]] (AQI) in [[df-delhi|Delhi]] stood at 308. That is \"very poor\" on the scale of the [[df-cpcb|Central Pollution Control Board]].",
+     "The AQI turns measurements of eight pollutants, the things that make air dirty, into one number. It is not an average of them. The pollutant with the worst score sets the number. From 0 to 50 is \"good\", 201 to 300 is \"poor\" and 301 to 400 is \"very poor\". The top band, \"severe\", runs from 401 to 500.",
+     "Fog was measured separately. At 5:30 am, [[df-visibility|visibility]], or how far a person can see, was 600 metres at Safdarjung in Delhi. The [[df-imd|weather office]] has forecast dense fog in Delhi today and on Friday. The AQI can change too, so families can check the latest number and official advice."
     ]
    },
-   "think": "Think of a rule at home or at school that was changed. Who had a say, and how could it be fair to everyone?",
+   "think": "If you could check one number about your neighbourhood every morning, what would you want it to measure?",
    "quiz": {
-    "q": "What cut in CO2 from new cars by 2035 did the European Parliament vote for?",
+    "q": "Which of these air quality numbers would mean \"good\" air?",
     "a": [
-     "50%",
-     "75%",
-     "95%",
-     "100%"
+     "308",
+     "40",
+     "210",
+     "450"
     ],
-    "c": 2
+    "c": 1
    },
    "src": [
     [
-     "European Parliament, 15 Dec",
-     "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars"
+     "National Herald with PTI, 17 Dec",
+     "https://www.nationalheraldindia.com/national/dense-fog-blankets-delhi-visibility-dips-aqi-slips-to-very-poor-category"
     ],
     [
-     "Brussels Signal, 15 Dec",
-     "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/"
+     "The Statesman, 17 Dec",
+     "https://www.thestatesman.com/cities/delhi/delhi-aqi-today-at-308-dense-fog-flight-disruptions-and-imd-weather-forecast-1503675401.html"
+    ],
+    [
+     "India News Network, 17 Dec",
+     "https://www.indianewsnetwork.com/en/dense-fog-cold-wave-grip-northern-india-imd-issues-yellow-alert-20261217"
+    ],
+    [
+     "Business Today, 27 Oct",
+     "https://www.businesstoday.in/latest/trends/photo/delhis-aqi-explained-what-the-six-pollution-categories-mean-and-why-a-city-average-may-miss-local-differences-564000-2026-10-27"
     ]
    ],
    "where": {
-    "n": "Strasbourg, France",
-    "lat": 48.6,
-    "lon": 7.8
-   },
-   "olderOnly": true,
-   "sensitive": "politics"
+    "n": "Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   }
   },
   {
-   "id": "g-word-of-year-agency",
+   "id": "g-france-panda-twins",
    "scope": "global",
-   "cat": "culture",
-   "emoji": "📖",
-   "date": "2026-12-14",
+   "cat": "nature",
+   "emoji": "🐼",
+   "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "The word of the year is 'agency'",
+    "t": "Twin pandas leave their French zoo to travel to China",
     "b": [
-     "A [[woy-dictionary|dictionary]] tells you what words mean. A dictionary maker called [[woy-mw|Merriam-Webster]] has picked its word of the year.",
-     "On Monday 14 December, it said the word is [[woy-agency|agency]].",
-     "Agency means the power to make your own choices. You use it when you choose which book to read."
+     "Two [[fp-panda|giant pandas]] left their zoo in France early today. They are twin sisters called Yuandudu and Huanlili.",
+     "They were born at [[fp-beauval|Beauval zoo]] in 2021. Now they are off to a panda centre in China.",
+     "A keeper said the empty enclosure will feel strange. But it should not be empty for long. Two new pandas are due in January."
     ]
    },
    "o": {
-    "t": "'Agency' is Merriam-Webster's word of the year for 2026",
+    "t": "Panda twins born in France set off for a new home in China",
     "b": [
-     "[[woy-mw|Merriam-Webster]], an American [[woy-dictionary|dictionary]] publisher, has chosen 'agency' as its word of the year for 2026. It announced the choice on Monday 14 December.",
-     "The dictionary defines [[woy-agency|agency]] as \"the ability and freedom to exert one's own will\". In plain words, it is the power to make your own choices and act on them. The choice reflects people's worry about humans losing control to [[woy-ai|artificial intelligence]], or AI, and a wish to take back control. AI means computer systems that do tasks which usually need human thinking.",
-     "Other words in the top 10 include Odyssey, the title of a summer film, and Artemis, after the Artemis II flight around the Moon. There is also Prompt, the instruction you give an AI tool, and Maxxing, short for maximizing."
+     "Twin [[fp-panda|giant pandas]] Yuandudu and Huanlili left [[fp-beauval|Beauval zoo]] in central France today, Thursday 17 December. A truck set off with them at 5:40 am for an airport in Paris. They were on their way to a panda breeding centre in [[fp-chengdu|Chengdu]], China. When we wrote this, we had seen no report that they had arrived.",
+     "The sisters were born at the zoo in August 2021. But the zoo says its giant pandas belong to China. Cubs born there are sent to China to help the species have more young. The giant panda is listed as [[fp-vulnerable|vulnerable]], which means it is still under threat.",
+     "France now has no giant pandas for the first time since 2012. A new pair, Ziyu and Xingyun, is due from China in January. Visitors should be able to meet them in early February, and they are to stay for 10 years."
     ]
    },
-   "think": "Where in your day do you have agency, the power to choose for yourself? Where would you like more of it?",
+   "think": "If you were a keeper saying goodbye to the twins, what would you tell the people who will look after them next?",
    "quiz": {
-    "q": "What does the word 'agency' mean in this story?",
+    "q": "When are two new pandas due to come to the French zoo?",
     "a": [
-     "A very long journey",
-     "An instruction you give an AI tool",
-     "The power to make your own choices",
-     "A book that explains words"
+     "Later today",
+     "In June",
+     "In January",
+     "In ten years"
     ],
     "c": 2
    },
    "src": [
     [
-     "AP via KPTV, 14 Dec",
-     "https://www.kptv.com/2026/12/14/agency-is-merriam-websters-2026-word-year-ai-played-role/?outputType=amp"
+     "AFP via Yahoo News, 17 Dec",
+     "https://www.yahoo.com/news/world/articles/panda-twins-leave-france-china-072345977.html"
     ],
     [
-     "Cox Media Group via WSOC-TV, 14 Dec",
-     "https://www.wsoctv.com/news/trending/merriam-webster-selects-agency-2026-word-year/O6KQOKH57VDRBJPNLHQMK227WE/"
+     "RFI via Yahoo News UK, 17 Dec",
+     "https://uk.news.yahoo.com/panda-twins-leave-france-china-080923803.html"
     ],
     [
-     "FOX 9, 14 Dec",
-     "https://www.fox9.com/news/merriam-webster-top-10-words-2026"
+     "ZooParc de Beauval, questions and answers, Dec",
+     "https://actus.zoobeauval.com/en/frequently-asked-questions-about-the-giant-pandas-at-beauval/"
+    ],
+    [
+     "ZooParc de Beauval, giant panda page",
+     "https://www.zoobeauval.com/en/zooparc/animals/giant-panda"
+    ]
+   ],
+   "where": {
+    "n": "Saint-Aignan, France",
+    "lat": 47.3,
+    "lon": 1.4
+   }
+  },
+  {
+   "id": "in-women-odi-sa-first",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "India's women win first one-day match in South Africa",
+    "b": [
+     "India's women beat South Africa by 80 runs on Wednesday. The cricket match was in [[wo-paarl|Paarl]], South Africa.",
+     "In a [[wo-odi|one-day match]], each team gets one turn to bat. The team with more runs wins.",
+     "India made 286 runs. [[wo-harmanpreet|Harmanpreet Kaur]] scored 110 of them. South Africa made 206. The teams are due to play again on Saturday."
+    ]
+   },
+   "o": {
+    "t": "Harmanpreet Kaur's 110 helps India beat South Africa by 80 runs",
+    "b": [
+     "India's women beat South Africa by 80 runs in [[wo-paarl|Paarl]], South Africa, on Wednesday 16 December. [[wo-harmanpreet|Harmanpreet Kaur]] made 110 runs from 103 balls and was named Player of the Match.",
+     "It was a [[wo-odi|one-day international]]. Each team bats once, for up to 50 [[wo-over|overs]]. An over is six balls, so that is 300 balls. A team's turn ends early if 10 of its players are out. That happened to both teams. India made 286, so South Africa needed 287 to win. They were all out for 206, and 286 minus 206 is 80.",
+     "India's captain, [[wo-mandhana|Smriti Mandhana]], made 40. Sune Luus top-scored for South Africa with 55. India now lead the three-match series 1-0. The second match is due on Saturday 19 December in Cape Town."
+    ]
+   },
+   "think": "If your team was chasing a big score, would you try to score quickly from the start or go slowly first? Why?",
+   "quiz": {
+    "q": "How does a team win a one-day cricket match?",
+    "a": [
+     "By batting first",
+     "By finishing its turn faster",
+     "By using more players",
+     "By scoring more runs than the other team"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "PTI via ThePrint, 16 Dec",
+     "https://theprint.in/sport/india-defeat-south-africa-by-80-runs-in-first-womens-odi/3128641/"
+    ],
+    [
+     "ESPN, 16 Dec",
+     "https://www.espn.com.au/cricket/series/24559/game/1543893/south-africa-women-vs-india-women-1st-odi-24559"
+    ],
+    [
+     "Outlook India series guide, Dec 2026",
+     "https://www.outlookindia.com/sports/cricket/india-women-tour-of-south-africa-2026-series-guide-squads-schedule-and-live-streaming-all-you-need-to-know-ind-w-vs-sa-w"
+    ],
+    [
+     "Al Jazeera guide to cricket, 5 May 2024",
+     "https://www.aljazeera.com/sports/longform/2024/5/5/how-is-cricket-played-a-simple-illustrated-guide"
+    ]
+   ],
+   "where": {
+    "n": "Paarl, South Africa",
+    "lat": -33.7,
+    "lon": 19.0
+   }
+  },
+  {
+   "id": "g-pristine-galaxy",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🌌",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "A tiny galaxy made of almost only two ingredients",
+    "b": [
+     "Scientists have told the world about a very unusual [[pg-galaxy|galaxy]]. It is tiny, and it is made almost only of [[pg-hydrogen|hydrogen and helium]].",
+     "Those were the very first ingredients in the Universe.",
+     "The galaxy is too faint to see by its own starlight. So how did they spot it? It blocked some light from something bright behind it. They saw its shadow!"
+    ]
+   },
+   "o": {
+    "t": "Astronomers report the most chemically pristine galaxy yet seen",
+    "b": [
+     "Astronomers have described the most chemically pristine [[pg-galaxy|galaxy]] yet seen, in a study published this week in the journal Nature. Pristine means it is made almost entirely of [[pg-hydrogen|hydrogen and helium]], the simplest atoms, which were created in the [[pg-bigbang|Big Bang]].",
+     "At first, the Universe held only those two. Heavier ones, such as carbon, oxygen and iron, were made later inside stars. In this galaxy, named UMP-DLA-1, carbon is about 11,000 times rarer than in our Solar System. The galaxy probably has fewer than 10,000 stars. The Milky Way has at least 100 billion.",
+     "It is too faint to detect by its own starlight. The team was using the Gemini South telescope in Chile to study light from a distant [[pg-quasar|quasar]], an extremely bright object. The galaxy was in the way, so its shadow showed up in that light. Next, the team hopes to find more like it."
+    ]
+   },
+   "local": {
+    "IN": "Dr Prakash Gaikwad of IIT Indore was part of the international team, the Free Press Journal reports."
+   },
+   "think": "This galaxy was found by its shadow. What else could you find out about something from its shadow alone?",
+   "quiz": {
+    "q": "How did scientists spot the tiny galaxy?",
+    "a": [
+     "A spacecraft flew past it",
+     "It blocked light from something behind it",
+     "It was the brightest thing in the sky",
+     "It sent out a radio message"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "NOIRLab via EurekAlert, 16 Dec",
+     "https://www.eurekalert.org/news-releases/1156074"
+    ],
+    [
+     "Durham University, 16 Dec",
+     "https://www.durham.ac.uk/news-events/latest-news/2026/12/astronomers-discover-most-chemically-pristine-galaxy-ever-seen-/"
+    ],
+    [
+     "Sci.News, 16 Dec",
+     "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"
+    ],
+    [
+     "Free Press Journal, 17 Dec",
+     "https://www.freepressjournal.in/indore/iit-indore-researcher-plays-key-role-in-discovering-most-chemically-pristine-galaxy-ever-observed"
     ]
    ]
   },
   {
-   "id": "g-priapulid-worm-genomes",
+   "id": "g-leaning-tower-pisa",
    "scope": "global",
-   "cat": "science",
-   "emoji": "🪱",
-   "date": "2026-12-16",
+   "cat": "culture",
+   "emoji": "🏛️",
+   "date": "2026-12-15",
    "kind": "news",
    "x": {
-    "t": "Sea worms keep very old instructions safe",
+    "t": "How engineers helped the Leaning Tower of Pisa lean less",
     "b": [
-     "[[pw-worm|Priapulid worms]] live on the sea floor. Scientists studied two kinds from Sweden.",
-     "They read each worm's [[pw-genome|genome]]. A genome is the full set of instructions inside a living thing.",
-     "The instructions sit in packages called [[pw-chromosome|chromosomes]]. The two kinds have changed separately for about 450 million years. Eight packages still match in both worms. One scientist called the worms a \"genetic vault\", a safe store for instructions."
+     "The [[pt-tower|Leaning Tower of Pisa]] is in Italy. It leans because the ground under it was too soft.",
+     "In 1990 it was closed to keep people safe. [[pt-engineer|Engineers]] carefully took a little soil from under one side. The tower tipped back a tiny bit.",
+     "It opened again 25 years ago this week. It still leans! Its caretakers say it is stable, or steady. They keep checking."
     ]
    },
    "o": {
-    "t": "Sea-floor worms are a \"genetic vault\", study says",
+    "t": "Pisa's famous tower leans a little less than it did in 1993",
     "b": [
-     "Scientists have read the [[pw-genome|genomes]] of two kinds of [[pw-worm|priapulid worms]], sea-floor animals from Sweden. A genome is a living thing's full set of DNA instructions. The study appeared in the journal Nature on Wednesday 16 December.",
-     "One kind came from off Sweden's east coast, the other from the [[pw-gullmar|Gullmar Fjord]] on the west coast. DNA is packed into thread-like packages called [[pw-chromosome|chromosomes]]. The two kinds have evolved, or slowly changed, separately for about 450 million years. Yet eight of their chromosomes still match one to one.",
-     "Priapulids first appeared about 540 million years ago, in the early [[pw-cambrian|Cambrian]], a period of Earth's history. Researcher Alexandre de Mendoza called them a \"genetic vault\", meaning a safe store. Queen Mary University of London compared them to the giant sandworms of the Dune stories. The largest priapulids are 39 centimetres long."
+     "The [[pt-tower|Leaning Tower of Pisa]] in Italy is stable, and leans just over half a degree less than in 1993. A degree is a unit for measuring angles. That is the news this week from the tower's caretakers, the [[pt-opera|Opera della Primaziale Pisana]], 25 years after it reopened on 15 December 2001.",
+     "Building began in 1173 on ground that was too soft, and the bell tower has leaned ever since. It was closed in 1990 over safety worries. The tower leans south, so [[pt-engineer|engineers]] carefully drilled out small amounts of soil from under the north side. That tipped it back a little.",
+     "It still leans. [[pt-sensor|Sensors]], devices that measure things, keep watch on it. The caretakers say its top, about 56 metres up, now moves less than half a millimetre a year. The checks will go on."
     ]
    },
-   "think": "What is the oldest thing your family has kept safe, and why did you keep it?",
+   "think": "The tower is famous because something went wrong. Can you think of another mistake that turned into something people enjoy?",
    "quiz": {
-    "q": "How many chromosomes still match in the two kinds of priapulid worm?",
+    "q": "How did engineers make the tower lean a little less?",
     "a": [
-     "Two",
-     "Eight",
-     "Twenty",
-     "Forty"
+     "They took soil from under one side",
+     "They pulled it with ropes",
+     "They made the tower shorter",
+     "They built a wall against it"
     ],
-    "c": 1
+    "c": 0
    },
    "src": [
     [
-     "Queen Mary University of London via EurekAlert, 16 Dec",
-     "https://www.eurekalert.org/news-releases/1156268"
+     "ANSA, 15 Dec (in Italian)",
+     "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/15/la-torre-di-pisa-e-stabile-pendenza-varia-solo-mezzo-millimetro-lanno_9d2be849-4bf9-4cdf-9149-4d8e0dd5de44.html"
     ],
     [
-     "Popular Science, 16 Dec",
-     "https://www.popsci.com/environment/penis-worms-genetics-dune/"
+     "Artribune, 15 Dec (in Italian)",
+     "https://www.artribune.com/professioni-e-professionisti/2026/12/torre-di-pisa-raddrizzata-ricerca/"
+    ],
+    [
+     "Nove da Firenze, 16 Dec (in Italian)",
+     "https://www.nove.firenze.it/torre-di-pisa-la-scienza-di-restare-in-piedi.htm"
+    ],
+    [
+     "AFP via Gulf News, 2 Dec 2018",
+     "https://gulfnews.com/world/europe/how-engineers-are-straightening-the-leaning-tower-of-pisa-1.1543732303266"
     ]
    ],
    "where": {
-    "n": "Gullmar Fjord, Sweden",
-    "lat": 58.3,
-    "lon": 11.5
-   }
-  },
-  {
-   "id": "in-ipl-auction-2027",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "💰",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "IPL auction ends: 68 players and a pay rule",
-    "b": [
-     "The [[ipl2-ipl|IPL]] player [[ipl2-auction|auction]] ended in Goa on Wednesday. Teams bought 68 players.",
-     "Mumbai Indians bid 28 [[ipl2-crore|crore]] rupees for bowler Matheesha Pathirana. One crore is 10 million. No IPL auction price has been higher.",
-     "But a rule limits his pay. A player from another country gets 18 crore at most. The rest goes to a fund that helps players."
-    ]
-   },
-   "o": {
-    "t": "IPL auction ends: a record bid, and a cap on pay",
-    "b": [
-     "The Indian Premier League ([[ipl2-ipl|IPL]]) finished its 2027 player [[ipl2-auction|auction]] in Goa on Wednesday 16 December. At an auction, the highest offer, called a bid, wins. Teams bought 68 players, 21 of them from overseas, for about Rs 223 [[ipl2-crore|crore]]. Rs means rupees, and one crore is 10 million.",
-     "The top bid, a record for an IPL auction, was Rs 28 crore. Mumbai Indians made it for Sri Lankan fast bowler Matheesha Pathirana. But a [[ipl2-cap|pay cap]], or top limit, means an overseas player receives at most Rs 18 crore. The other Rs 10 crore goes to a players' welfare fund.",
-     "Siddharth Joon, 20, went to Lucknow Super Giants for Rs 19.75 crore. That is a record for an [[ipl2-uncapped|uncapped]] player, one who has not played for India. The teams now have their new players for IPL 2027."
-    ]
-   },
-   "think": "If you won more money than a rule let you keep, where would you want the rest to go?",
-   "quiz": {
-    "q": "What is the most an overseas player can be paid from an IPL auction bid?",
-    "a": [
-     "Rs 10 crore",
-     "Rs 18 crore",
-     "Rs 27 crore",
-     "Rs 28 crore"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "IANS via The Hawk, 16 Dec",
-     "https://www.thehawk.in/news/sports/cricket/ipl-2027-auction-pathirana-baker-joon-headline-record-breaking-day-as-franchises-splurge-on-pace-and-uncapped-talent"
-    ],
-    [
-     "myKhel, 16 Dec",
-     "https://www.mykhel.com/cricket/ipl-2027-auction-8-biggest-talking-points-records-and-surprise-buys-462119.html"
-    ],
-    [
-     "The Pioneer, 16 Dec",
-     "https://dailypioneer.com/sports/ipl-2027-auction-who-fetched-the-highest-bids-and-which-big-names-missed-out"
-    ]
-   ],
-   "where": {
-    "n": "Goa, India",
-    "lat": 15.5,
-    "lon": 73.8
-   }
-  },
-  {
-   "id": "g-humphry-davy-birthday",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🔦",
-   "date": "2026-12-17",
-   "kind": "calendar",
-   "when": "Thursday 17 December",
-   "x": {
-    "t": "A chemist born on this day made a safer lamp for miners",
-    "b": [
-     "[[hd-davy|Humphry Davy]] was born on 17 December 1778. That is 248 years ago today.",
-     "He was a [[hd-chemist|chemist]]. A chemist studies what things are made of.",
-     "He made the [[hd-lamp|Davy lamp]]. It was a safety lamp for coal miners. Miners work under the ground. Science can make hard jobs safer."
-    ]
-   },
-   "o": {
-    "t": "Humphry Davy, maker of the miners' safety lamp, born on this day",
-    "b": [
-     "The chemist Sir [[hd-davy|Humphry Davy]] was born on 17 December 1778, 248 years ago today, in [[hd-penzance|Penzance]], Cornwall, in the United Kingdom. A [[hd-chemist|chemist]] studies what substances are made of.",
-     "Davy used electricity to isolate potassium and sodium. To isolate means to separate from everything else. Both are chemical [[hd-element|elements]]: pure substances that cannot be broken down into simpler ones.",
-     "He also made the [[hd-lamp|Davy lamp]], a safety lamp for coal miners. He made it after studying how to prevent accidents in coal mines. His lamp shows how science can make hard jobs safer."
-    ]
-   },
-   "think": "Which jobs today are hard or risky, and what invention might make them safer?",
-   "quiz": {
-    "q": "Who was the Davy lamp made for?",
-    "a": [
-     "Sailors",
-     "Coal miners",
-     "Train drivers",
-     "Farmers"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Science Museum Group",
-     "https://collection.sciencemuseumgroup.org.uk/people/ap24471/davy-humphry"
-    ],
-    [
-     "Linda Hall Library",
-     "https://www.lindahall.org/about/news/scientist-of-the-day/humphry-davy/"
-    ],
-    [
-     "Today in Science History",
-     "https://www.todayinsci.com/12/12_17.htm"
-    ]
-   ],
-   "where": {
-    "n": "Penzance, United Kingdom",
-    "lat": 50.1,
-    "lon": -5.5
-   }
-  },
-  {
-   "id": "g-atrociraptor-skull",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🦖",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "Skull bones likely from a dinosaur named in 2004",
-    "b": [
-     "[[at-raptor|Atrociraptor]] was a meat-eating dinosaur. It lived about 70 million years ago.",
-     "It was named in 2004 from just three jaw bones. No more of its bones were known.",
-     "Now scientists have described bones from the top of a [[at-skull|skull]]. They say the bones likely belong to Atrociraptor. The skull is the bone inside the head. The bones were found near [[at-drumheller|Drumheller]] in Canada."
-    ]
-   },
-   "o": {
-    "t": "New skull bones likely belong to a raptor named in 2004",
-    "b": [
-     "A dinosaur known from only three jaw bones may now have more of its [[at-skull|skull]]. On Wednesday 16 December, scientists described new bones that they say likely belong to [[at-raptor|Atrociraptor marshalli]], in the Canadian Journal of Earth Sciences. Atrociraptor was a raptor, a kind of meat-eating dinosaur that lived about 70 million years ago.",
-     "It was named in 2004. No more of its bones were identified until now. The new bones come from the top of the skull, above the eyes. They come from the [[at-horseshoe|Horseshoe Canyon Formation]], a set of rock layers near [[at-drumheller|Drumheller]] in Alberta, Canada.",
-     "Dr Darla Zelenitsky of the University of Calgary led the work. She compared the animal to a pit bull among raptors. A pit bull is a sturdy kind of dog. The new [[at-fossil|fossils]], remains from long ago, add to the picture."
-    ]
-   },
-   "think": "If you had only three pieces of a jigsaw, what could you tell about the picture, and what would you still be guessing?",
-   "quiz": {
-    "q": "In which year was Atrociraptor named?",
-    "a": [
-     "1994",
-     "2004",
-     "2014",
-     "2024"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "University of Calgary via EurekAlert, 16 Dec",
-     "https://www.eurekalert.org/news-releases/1156185"
-    ],
-    [
-     "Live Science via Yahoo News, 16 Dec",
-     "https://www.yahoo.com/news/science/articles/velociraptor-cousin-bigger-beefier-70-150000387.html"
-    ]
-   ],
-   "where": {
-    "n": "Drumheller, Canada",
-    "lat": 51.5,
-    "lon": -112.7
+    "n": "Pisa, Italy",
+    "lat": 43.7,
+    "lon": 10.4
    }
   }
  ],
  "glossary": {
-  "eu-union": [
-   "European Union (EU)",
-   "civics",
-   "A group of countries in Europe that work together.",
-   "A group of European countries that share many rules and make trade agreements together."
+  "bm-malaria": [
+   "Malaria",
+   "science",
+   "An illness that mosquitoes spread. It can be prevented and cured.",
+   "An illness caused by a parasite and spread by mosquitoes. It is found mostly in tropical countries, and it can be prevented and cured."
   ],
-  "eu-brussels": [
-   "Brussels",
+  "bm-bhutan": [
+   "Bhutan",
    "places",
-   "A city in Belgium, a country in Europe.",
-   "A city in Belgium, in western Europe. India and the EU signed their trade agreement there."
+   "A country between India and China.",
+   "A Himalayan country between India and China, with no sea coast. Just under 800,000 people live there."
   ],
-  "eu-tariff": [
-   "Tariff",
-   "words",
-   "A tax on goods that come from another country.",
-   "A tax a country charges on goods brought in from abroad. It makes those goods cost more."
-  ],
-  "eu-fta": [
-   "Free trade agreement",
+  "bm-who": [
+   "World Health Organization",
    "civics",
-   "A deal that makes buying and selling between countries easier.",
-   "A deal between countries to cut or remove tariffs and other limits on what they sell to each other."
+   "A group that checks if countries have stopped malaria from spreading.",
+   "Also called WHO. Among its jobs, it checks the evidence and certifies countries as malaria-free."
   ],
-  "eu-ratify": [
-   "Ratify",
-   "civics",
-   "To say a final, official yes to a deal.",
-   "To approve an agreement formally, so that it can take effect."
-  ],
-  "sl2-bengaluru": [
-   "Bengaluru",
-   "places",
-   "A big city in the south of India.",
-   "A city in southern India. The second ODI was played there at the M. Chinnaswamy Stadium."
-  ],
-  "sl2-rohit": [
-   "Rohit Sharma",
-   "people",
-   "A cricketer who bats for India.",
-   "An Indian batter. He made 179 from 122 balls in the second ODI against Sri Lanka."
-  ],
-  "sl2-wellalage": [
-   "Dunith Wellalage",
-   "people",
-   "A cricketer who plays for Sri Lanka.",
-   "A Sri Lankan cricketer. He made 94 from 65 balls in the second ODI against India."
-  ],
-  "sl2-century": [
-   "Century",
-   "words",
-   "In cricket, 100 runs or more made by one batter.",
-   "In cricket, a score of 100 runs or more by one batter in a single innings, or turn at batting."
-  ],
-  "sl2-odi": [
-   "One-day international (ODI)",
-   "words",
-   "A cricket match between two countries that is played in one day.",
-   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
-  ],
-  "ipl2-ipl": [
-   "Indian Premier League (IPL)",
-   "words",
-   "A cricket competition in India.",
-   "A cricket competition in India. Its teams buy players at an auction."
-  ],
-  "ipl2-auction": [
-   "Auction",
-   "words",
-   "A sale where people offer more and more. The highest offer wins.",
-   "A sale where buyers make higher and higher offers, called bids. The highest bid wins."
-  ],
-  "ipl2-crore": [
-   "Crore",
-   "words",
-   "A number used in India. One crore is 10 million.",
-   "A number used in India. One crore is 10 million, or 100 lakh."
-  ],
-  "ipl2-cap": [
-   "Pay cap",
-   "words",
-   "A rule that sets the most someone can be paid.",
-   "A rule that sets a top limit on pay. Money above the limit goes somewhere else."
-  ],
-  "ipl2-uncapped": [
-   "Uncapped",
-   "words",
-   "A player who has not yet played for their country.",
-   "In cricket, a player who has not yet played for their national team."
+  "bm-free": [
+   "Malaria-free",
+   "science",
+   "When malaria has stopped spreading inside a country for at least three years.",
+   "A WHO certificate for a country where local spread has stopped everywhere for at least three years in a row, and where a system is in place to stop it coming back."
   ],
   "vb-vande": [
    "Vande Bharat Express",
    "tech",
-   "The name of a kind of passenger train in India.",
-   "The name of a kind of express passenger train run by the railways in India."
+   "The name of a kind of passenger train made in India.",
+   "A semi-high-speed passenger train built with Indian technology."
   ],
   "vb-jammu": [
    "Jammu",
    "places",
-   "A city in the north of India.",
-   "A city in Jammu and Kashmir, in the north of India. Its main railway station is Jammu Tawi."
+   "A city in Jammu and Kashmir, in India.",
+   "One of the two capital cities of Jammu and Kashmir, in India. The new train left from its Jammu Tawi station."
   ],
   "vb-srinagar": [
    "Srinagar",
    "places",
-   "A city in the north of India.",
-   "A city in Jammu and Kashmir, in the north of India."
+   "A city in Jammu and Kashmir, in India.",
+   "One of the two capital cities of Jammu and Kashmir, in India. The new train runs to here from Jammu."
   ],
   "vb-flag": [
    "Flag off",
    "words",
-   "To wave a flag to start a journey.",
-   "To wave a flag as the signal for a train, race or journey to begin."
+   "To give the signal to start a journey.",
+   "To give the signal for a train, race or journey to begin. It can even be done by video link."
   ],
   "vb-coach": [
    "Coach",
@@ -763,239 +640,209 @@
    "One of the long cars of a train, where passengers sit.",
    "A railway carriage for passengers. A train with more coaches can carry more people."
   ],
-  "un-un": [
-   "United Nations",
-   "civics",
-   "A group where the world's countries meet to talk and work together.",
-   "An organisation where the world's countries meet to discuss problems and work together. It is often called the UN."
-  ],
-  "un-sg": [
-   "Secretary-General",
-   "civics",
-   "The leader of the United Nations.",
-   "The person who leads the United Nations."
-  ],
-  "un-council": [
-   "UN Security Council",
-   "civics",
-   "A group of 15 countries at the United Nations.",
-   "A group of 15 countries at the United Nations. Five of them are permanent members: Britain, China, France, Russia and the United States."
-  ],
-  "un-straw": [
-   "Straw poll",
-   "civics",
-   "A practice vote to see what people think.",
-   "An informal vote taken to see how much support each choice has before a final decision."
-  ],
-  "un-veto": [
-   "Veto",
-   "civics",
-   "The power to say no and stop a decision.",
-   "The power to block a decision, even when most others agree with it."
-  ],
-  "un-ga": [
-   "General Assembly",
-   "civics",
-   "The big meeting of all the countries in the United Nations.",
-   "The part of the United Nations where all member countries meet. It appoints the Secretary-General."
-  ],
-  "car-co2": [
-   "Carbon dioxide (CO2)",
-   "science",
-   "A gas that comes out when petrol or diesel burns. It warms the Earth.",
-   "A gas released when fuels such as petrol and diesel burn. In the air it traps heat and warms the planet."
-  ],
-  "car-parliament": [
-   "European Parliament",
-   "civics",
-   "A group of people chosen to vote on rules for many countries in Europe.",
-   "The elected body of lawmakers for the European Union. Its members are called MEPs."
-  ],
-  "car-strasbourg": [
-   "Strasbourg",
-   "places",
-   "A city in France where the European Parliament meets.",
-   "A city in France where the European Parliament meets and votes."
-  ],
-  "car-abstain": [
-   "Abstention",
-   "civics",
-   "When someone chooses not to vote yes or no.",
-   "A choice not to vote either for or against something."
-  ],
-  "car-emissions": [
-   "Emissions",
-   "science",
-   "Gases that come out of things like cars.",
-   "Gases released into the air, for example from car engines."
-  ],
-  "woy-dictionary": [
-   "Dictionary",
-   "words",
-   "A book or website that tells you what words mean.",
-   "A book or website that lists words and explains their meanings."
-  ],
-  "woy-mw": [
-   "Merriam-Webster",
-   "words",
-   "An American company that makes dictionaries.",
-   "An American dictionary publisher. It chooses a word of the year."
-  ],
-  "woy-agency": [
-   "Agency",
-   "words",
-   "The power to make your own choices.",
-   "The ability and freedom to make your own choices and act on them."
-  ],
-  "woy-ai": [
-   "Artificial intelligence (AI)",
+  "gp-chatbot": [
+   "Chatbot",
    "tech",
-   "Computer tools that can do some tasks that usually need a person's thinking.",
-   "Computer systems that can do tasks which usually need human thinking, such as answering questions."
+   "A computer program that answers you in words.",
+   "A computer program that answers people in words. Gemini is Google's AI chatbot."
   ],
-  "wb-wrights": [
-   "Orville and Wilbur Wright",
+  "gp-ftc": [
+   "FTC",
+   "civics",
+   "A US government agency that works to protect people who buy and use things.",
+   "The Federal Trade Commission, a US government agency. It works to promote fair competition between companies and to protect and educate consumers."
+  ],
+  "gp-consent": [
+   "Consent",
+   "words",
+   "Saying yes to something.",
+   "Permission that a person gives. The US children's privacy rule is about getting a parent's consent."
+  ],
+  "gp-info": [
+   "Personal information",
+   "words",
+   "Facts about you, such as your name or address.",
+   "Facts about a person, such as a full name, address, phone number, location or photo."
+  ],
+  "cw-games": [
+   "Commonwealth Games",
+   "words",
+   "A big sports event for teams from many countries.",
+   "A sports event for teams from the Commonwealth, a group of 74 member nations and territories. The first was held in 1930."
+  ],
+  "cw-ahmedabad": [
+   "Ahmedabad",
+   "places",
+   "A big city in the west of India.",
+   "The largest city in the state of Gujarat, in the west of India. Its Gujarati name is Amdavad, and the 2030 Games will use that name."
+  ],
+  "cw-squash": [
+   "Squash",
+   "words",
+   "A game where players hit a small rubber ball against a wall.",
+   "A sport played on a court with four walls. Players use rackets to hit a small rubber ball against the front wall."
+  ],
+  "cw-centenary": [
+   "Centenary",
+   "words",
+   "A 100th birthday.",
+   "The marking of 100 years since something began."
+  ],
+  "pv-impeach": [
+   "Impeachment",
+   "civics",
+   "A way for lawmakers to decide if a leader must leave a job.",
+   "A process in which lawmakers accuse a top official and then hold a trial. In the Philippines it can end in removal from office, but it is not a criminal trial."
+  ],
+  "pv-senate": [
+   "Senate",
+   "civics",
+   "A group of lawmakers. In this trial, they were the judges.",
+   "One of the two chambers, or parts, of the Philippine Congress. It has 24 seats, and it alone can try impeachment cases."
+  ],
+  "pv-house": [
+   "House of Representatives",
+   "civics",
+   "A group of lawmakers in the Philippines.",
+   "One of the two chambers, or parts, of the Philippine Congress. Only the House can start an impeachment."
+  ],
+  "pv-wealth": [
+   "Unexplained wealth",
+   "civics",
+   "Money or things a person has not explained owning.",
+   "Money or property that an official has not accounted for. In this case, prosecutors said it had not been reported as the law requires."
+  ],
+  "df-delhi": [
+   "Delhi",
+   "places",
+   "India's capital.",
+   "India's national capital. Its air quality index is reported as one number for the whole city, and stations in different areas give their own readings."
+  ],
+  "df-aqi": [
+   "Air quality index (AQI)",
+   "science",
+   "A number that tells people how clean or dirty the air is.",
+   "A scale that turns measurements of eight pollutants into one number. In India it has six bands, from \"good\" (0 to 50) to \"severe\" (401 to 500)."
+  ],
+  "df-cpcb": [
+   "Central Pollution Control Board",
+   "civics",
+   "The group in India whose scale says if air is good or poor.",
+   "The body, CPCB for short, whose scale sorts India's air quality numbers into six bands. It gives health advice to go with the bands."
+  ],
+  "df-visibility": [
+   "Visibility",
+   "science",
+   "How far you can see.",
+   "How far a person can see through the air. It is given in metres, and thick fog makes it smaller."
+  ],
+  "df-imd": [
+   "India Meteorological Department",
+   "science",
+   "India's weather office.",
+   "India's weather office, IMD for short. It measures visibility and sends out fog forecasts and alerts."
+  ],
+  "fp-panda": [
+   "Giant panda",
+   "science",
+   "A rare animal from the mountains of China. It eats almost only bamboo.",
+   "A rare animal from the mountain forests of China. It eats almost only bamboo, up to 20 kilograms a day, and can spend about 14 hours a day feeding."
+  ],
+  "fp-beauval": [
+   "Beauval zoo",
+   "places",
+   "A zoo in the middle of France.",
+   "A zoo in Saint-Aignan, central France. Its full name is ZooParc de Beauval."
+  ],
+  "fp-chengdu": [
+   "Chengdu",
+   "places",
+   "A city in China with a panda centre.",
+   "A city in southwestern China. It is home to the Chengdu Research Base of Giant Panda Breeding."
+  ],
+  "fp-vulnerable": [
+   "Vulnerable",
+   "science",
+   "A label for a kind of animal that still needs help to stay safe.",
+   "A label on the Red List of the IUCN. The giant panda used to have the label endangered. Its status has improved, but it still faces threats, such as its habitat being broken into pieces."
+  ],
+  "wo-paarl": [
+   "Paarl",
+   "places",
+   "A place in South Africa with a cricket ground.",
+   "A place in South Africa. Its cricket ground, Boland Park, held the first one-day match of this series."
+  ],
+  "wo-odi": [
+   "One-day international (ODI)",
+   "words",
+   "A cricket match between two countries. Each team bats once.",
+   "A cricket match between two countries in which each team bats once, for up to 50 overs. It usually lasts about seven to eight hours."
+  ],
+  "wo-harmanpreet": [
+   "Harmanpreet Kaur",
    "people",
-   "Two brothers who flew an aeroplane with an engine in 1903.",
-   "Two brothers who made the first powered aeroplane flights on 17 December 1903. They are known as the Wright brothers."
+   "A cricketer who plays for India.",
+   "A batter for India and a former captain of the team. She made 110 in the first one-day match in Paarl."
   ],
-  "wb-flyer": [
-   "Wright Flyer",
-   "tech",
-   "The aeroplane the Wright brothers flew in 1903.",
-   "The aircraft the Wright brothers flew on 17 December 1903."
+  "wo-over": [
+   "Over",
+   "words",
+   "Six balls bowled in a row by one bowler.",
+   "A set of six balls bowled one after another by the same bowler. Then a different bowler takes the next over."
   ],
-  "wb-kittyhawk": [
-   "Kitty Hawk",
-   "places",
-   "A town in the United States.",
-   "A town in North Carolina, in the United States. The Wright brothers flew near it."
-  ],
-  "wb-warping": [
-   "Wing warping",
-   "tech",
-   "Twisting the tips of the wings to tilt an aeroplane.",
-   "A way to control an aircraft by twisting the wing tips with cables so that it rolls."
-  ],
-  "mr-molerat": [
-   "Naked mole-rat",
-   "science",
-   "A small animal with almost no hair. It lives in burrows under the ground.",
-   "A small, nearly hairless rodent that lives in burrows under the ground."
-  ],
-  "mr-oxygen": [
-   "Oxygen",
-   "science",
-   "A gas in the air. Animals need it to live.",
-   "A gas in the air that animals need to stay alive. Bodies take it in when they breathe."
-  ],
-  "mr-lungs": [
-   "Lungs",
-   "science",
-   "The parts inside the chest that you breathe with.",
-   "The organs in the chest that take oxygen from the air and let carbon dioxide out."
-  ],
-  "mr-respirometer": [
-   "Respirometer",
-   "science",
-   "A device that measures breathing.",
-   "A device that measures the gases a living thing takes in and gives out."
-  ],
-  "mr-co2": [
-   "Carbon dioxide",
-   "science",
-   "A gas that bodies breathe out.",
-   "A gas that animals make as waste and breathe out."
-  ],
-  "pw-worm": [
-   "Priapulid worms",
-   "science",
-   "Worms that live on the sea floor.",
-   "A group of sea-floor worms that first appeared about 540 million years ago. The largest are 39 centimetres long."
-  ],
-  "pw-genome": [
-   "Genome",
-   "science",
-   "The full set of instructions inside a living thing.",
-   "The full set of a living thing's DNA instructions."
-  ],
-  "pw-chromosome": [
-   "Chromosome",
-   "science",
-   "A tiny package of instructions inside a living thing.",
-   "A thread-like package of DNA inside cells."
-  ],
-  "pw-cambrian": [
-   "Cambrian",
-   "science",
-   "A time very long ago in Earth's history.",
-   "A period of Earth's history. Its early part was about 540 million years ago."
-  ],
-  "pw-gullmar": [
-   "Gullmar Fjord",
-   "places",
-   "A long, narrow arm of the sea in Sweden.",
-   "A fjord, which is a long and narrow arm of the sea, on the west coast of Sweden."
-  ],
-  "at-raptor": [
-   "Atrociraptor",
-   "science",
-   "A meat-eating dinosaur that lived about 70 million years ago.",
-   "Atrociraptor marshalli, a raptor dinosaur that lived about 70 million years ago. It was named in 2004."
-  ],
-  "at-skull": [
-   "Skull",
-   "science",
-   "The bone inside the head.",
-   "The bony frame of the head, which protects the brain."
-  ],
-  "at-drumheller": [
-   "Drumheller",
-   "places",
-   "A place in Canada. The bones were found near it.",
-   "A place in Alberta, Canada. The new bones were found near it."
-  ],
-  "at-horseshoe": [
-   "Horseshoe Canyon Formation",
-   "places",
-   "Layers of rock in Canada where the bones were found.",
-   "A set of rock layers near Drumheller in Alberta, Canada."
-  ],
-  "at-fossil": [
-   "Fossil",
-   "science",
-   "What is left of a plant or animal from very long ago.",
-   "The remains or traces of a living thing from long ago, often preserved in rock."
-  ],
-  "hd-davy": [
-   "Humphry Davy",
+  "wo-mandhana": [
+   "Smriti Mandhana",
    "people",
-   "A chemist born on 17 December 1778. He made a safety lamp for coal miners.",
-   "A chemist born in Penzance, Cornwall, on 17 December 1778. He used electricity to isolate potassium and sodium, and he made the Davy lamp."
+   "The captain of India's women's cricket team.",
+   "The captain of India's women's team in all three formats on this tour of South Africa."
   ],
-  "hd-chemist": [
-   "Chemist",
+  "pg-galaxy": [
+   "Galaxy",
    "science",
-   "A scientist who studies what things are made of.",
-   "A scientist who studies substances: what they are made of and how they change."
+   "A group of stars in space. Some have billions and billions of stars.",
+   "A group of stars and gas in space. The Milky Way has 100 to 400 billion stars, but this one probably has fewer than 10,000."
   ],
-  "hd-lamp": [
-   "Davy lamp",
-   "tech",
-   "A safety lamp made for coal miners.",
-   "A safety lamp that Humphry Davy made for coal miners."
-  ],
-  "hd-element": [
-   "Element",
+  "pg-hydrogen": [
+   "Hydrogen and helium",
    "science",
-   "A pure substance that cannot be split into simpler ones.",
-   "A pure substance, such as potassium or sodium, that cannot be broken down into simpler substances."
+   "The two simplest ingredients in the Universe.",
+   "The two simplest kinds of atom. Early in the Universe they were the only ones. Astronomers call the heavier ones, such as carbon and iron, \"metals\"."
   ],
-  "hd-penzance": [
-   "Penzance",
+  "pg-bigbang": [
+   "Big Bang",
+   "science",
+   "The start of the Universe, long, long ago.",
+   "The beginning of the Universe. Hydrogen and helium were created in it."
+  ],
+  "pg-quasar": [
+   "Quasar",
+   "science",
+   "A very bright object far away in space.",
+   "The centre of a galaxy where a supermassive black hole is feeding on nearby gas. This releases huge amounts of energy."
+  ],
+  "pt-tower": [
+   "Leaning Tower of Pisa",
    "places",
-   "A place in Cornwall, in the United Kingdom.",
-   "A place in Cornwall, in the United Kingdom, where Humphry Davy was born."
+   "A very old bell tower in Italy that leans to one side.",
+   "A medieval bell tower in Pisa, Italy. Building began in 1173 on soft ground, and it has leaned ever since."
+  ],
+  "pt-engineer": [
+   "Engineer",
+   "people",
+   "A person who works out how to build things or make them safe.",
+   "A person who uses science and maths to design, build or repair things. At Pisa, engineers found a way to reduce the lean."
+  ],
+  "pt-opera": [
+   "Opera della Primaziale Pisana",
+   "people",
+   "The group that looks after the tower.",
+   "The body that looks after the Leaning Tower of Pisa and shares its measurements."
+  ],
+  "pt-sensor": [
+   "Sensor",
+   "tech",
+   "A device that notices and measures things.",
+   "A device that measures something. At the tower, 24 sensors record how it moves and 10 more measure the width of cracks in its marble."
   ],
   "odi-cricket": [
    "One-day international (ODI)",
@@ -1029,309 +876,259 @@
   ]
  },
  "deep": {
-  "in-eu-india-trade-pact": {
-   "ctx": "The end of the negotiations was announced in January 2026, and the signing followed on 16 December. Together India and the EU make up about a quarter of the world's GDP, the total value of what economies produce, and the EU says its exporters could save about 4 billion euros a year in duties. Three other agreements were signed at the same meeting, on research and innovation, climate and maritime security.",
-   "ask": "Lower tariffs can make goods cheaper for shoppers, but they also bring more competition for local producers. How should a country weigh the two?",
+  "g-bhutan-malaria-free": {
+   "ctx": "WHO counts four certified countries in its South-East Asia Region: Maldives, Sri Lanka, Timor-Leste and now Bhutan. Across the world, 48 countries and one territory have been certified. In Bhutan, cases fell by more than 95 percent between 2006 and 2012.",
+   "ask": "Once a country has stopped an illness from spreading, should it keep spending as much on watching for it, or move some of that money to health problems people have now?",
    "jobs": [
-    "Trade negotiator",
-    "Customs officer",
-    "Economist"
-   ]
-  },
-  "g-naked-mole-rat-skin": {
-   "ctx": "The study, published in Proceedings of the Royal Society B, measured the air round a naked mole-rat's head and the air round its body separately, using a two-chamber respirometer and a thin rubber sheet round the neck. One newborn pup took in 23.7 percent of its oxygen through its skin, but the effect fades with age and the animals still breathe mainly with their lungs. Fish, amphibians and reptiles can also exchange gases through their skin, to varying degrees.",
-   "ask": "The biggest result came from one newborn pup. How much should one striking measurement change what we believe about an animal before other scientists have repeated the test?",
-   "jobs": [
-    "Zoologist",
-    "Animal physiologist",
-    "Laboratory technician"
-   ]
-  },
-  "in-india-sl-odi-series-level": {
-   "ctx": "Sri Lanka won the first ODI by six wickets, so a second defeat would have cost India the three-match series. In Bengaluru, Wanindu Hasaranga also made 58 from 39 balls for Sri Lanka, while Mohammed Siraj took three wickets and Jasprit Bumrah took two for India. Sri Lanka were all out in 39.4 overs.",
-   "ask": "Sri Lanka won the toss and chose to bowl first. Is it better to bat first and set a target, or to bat second and know exactly what you need?",
-   "jobs": [
-    "Cricket scorer",
-    "Sports journalist",
-    "Team physiotherapist"
-   ]
-  },
-  "g-un-chief-straw-poll": {
-   "ctx": "A straw poll is informal: members mark \"encourage\", \"discourage\" or \"no opinion\" for each candidate, and the results are not published. Diplomats said Rebeca Grynspan, a former vice president of Costa Rica who leads the UN's trade and development agency, received 10 \"encourage\" votes, but two permanent members voted \"discourage\". Lana Nusseibeh, a diplomat from the United Arab Emirates, received 8 \"encourage\" votes, and one permanent member discouraged her.",
-   "ask": "Five countries can each block the choice of the UN's leader. Does the veto help by making sure the five permanent members accept the result, or does it give a few countries too much say over all the others?",
-   "jobs": [
-    "Diplomat",
-    "Interpreter",
-    "International lawyer"
+    "Malaria technician",
+    "Entomologist (a scientist who studies insects)",
+    "Village health worker"
    ]
   },
   "in-jk-third-vande-bharat": {
-   "ctx": "The existing Vande Bharat service was extended to Jammu Tawi in April 2026. Because of high demand, the railway moved to raise the coaches on the two existing pairs from 16 to 20. The third pair is to run via Udhampur, with a halt at Martyr Captain Tushar Mahajan railway station.",
-   "ask": "When a route is crowded, is it better to add coaches to the trains that already run, or to run extra trains at new times?",
+   "ctx": "The first Vande Bharat service on this line ran between Katra and Srinagar from June 2025, and was extended to Jammu Tawi in April 2026, PTI reports. The railway approved the new regular service under the train numbers 26407 and 26408. Officials link the extra trains to rising passenger demand.",
+   "ask": "When more people want to travel, should a railway first add trains on its busiest lines, or first improve lines that have fewer trains?",
    "jobs": [
-    "Locomotive pilot",
+    "Train driver (loco pilot)",
     "Railway timetable planner",
-    "Station master"
+    "Train coach engineer"
    ]
   },
-  "g-wright-brothers-first-flight": {
-   "ctx": "The first flight on 17 December 1903 covered 120 feet in 12 seconds, and the fourth and longest covered 852 feet in 59 seconds, according to the US National Park Service. The pilot controlled the Flyer by wing warping, twisting the wing tips with cables to roll the aircraft. NASA says pieces of the Flyer later went to the Moon on Apollo 11 in 1969 and to Mars on the Ingenuity helicopter.",
-   "ask": "The Wright brothers worked as a pair and took turns as pilot. Do big inventions come mostly from a few determined people, or from many people building on each other's ideas over time?",
+  "g-google-ai-children-privacy": {
+   "ctx": "Fortune reports that the US law behind the case dates from 1998 and bars companies from collecting personal information from children under 13 without a parent's permission. The FTC says Google offered Gemini to under-13s from May 2025, and that $1 billion is the largest amount ever obtained for breaking the children's privacy rule. Google says it still believes well-designed AI features in Search can help students learn.",
+   "ask": "Should an AI tool for children stay off until a parent turns it on, or start on with a clear way to switch it off?",
    "jobs": [
-    "Pilot",
-    "Aerospace engineer",
-    "Aircraft maintenance engineer"
+    "Privacy lawyer",
+    "Child online safety researcher",
+    "AI product designer"
    ]
   },
-  "g-eu-2035-cars-vote": {
-   "ctx": "The vote sets Parliament's position for talks with EU governments, and the lead MEP was Massimiliano Salini of Italy. Under that position, vans would have to cut CO2 emissions by 80% by 2035 instead of 100%, and up to 7.5 percentage points of the car target could be met with credits for low-carbon steel made in the EU. Small electric cars made in the EU, up to 4.2 metres long, would count extra: one would count as 1.4 vehicles.",
-   "ask": "When a climate target is hard for an industry to meet, is it better to keep the target and push harder, or to give companies more freedom in how they meet it?",
+  "in-cwg-2030-five-sports": {
+   "ctx": "Ahmedabad 2030 will be the second time India has hosted the Commonwealth Games, after Delhi 2010. PTI reports that hosts can now shape the programme to fit their own sporting strengths, while aiming for Games that are affordable. Wrestling was part of the first Games in 1930, and shooting was last included at Gold Coast in 2018.",
+   "ask": "Should a host country help choose the sports at a big Games, or should the list stay the same every time?",
    "jobs": [
-    "Automotive engineer",
-    "Environmental scientist",
-    "Policy adviser"
+    "Sports event planner",
+    "Badminton coach",
+    "Sports venue architect"
    ]
   },
-  "g-word-of-year-agency": {
-   "ctx": "Merriam-Webster's choice reflects people's worry about humans losing control to artificial intelligence, and a wish to take back control. Two other words in its top 10 are also linked to AI: Prompt, the instruction you give an AI tool, and Verity, a fictional Minecraft AI assistant that became a meme.",
-   "ask": "As AI tools do more tasks for people, do they give us more agency by saving time and effort, or less agency because we make fewer choices ourselves?",
+  "g-philippines-vp-verdict": {
+   "ctx": "The House impeached the vice president in May and the trial began in July. Prosecutors said she held wealth she had not reported as the law requires, while her lawyers said there was no clear evidence and she called the case political persecution. A guilty vote in an impeachment trial does not by itself establish that someone has committed a crime.",
+   "ask": "Should lawmakers decide whether a leader is removed, because voters chose them, or should that decision belong to judges in an ordinary court?",
    "jobs": [
-    "Lexicographer (dictionary editor)",
-    "Linguist",
-    "AI researcher"
+    "Constitutional lawyer",
+    "Political reporter",
+    "Senate clerk"
    ]
   },
-  "g-priapulid-worm-genomes": {
-   "ctx": "Priapulids first appeared in the early Cambrian, about 540 million years ago. The study in Nature read the genomes of two species, Priapulus caudatus with 14 chromosomes and Halicryptus spinulosus with 13. Although the two have evolved separately for about 450 million years, eight of their chromosomes still match one to one.",
-   "ask": "Should research money go first to living things that help people directly, such as crops and farm animals, or is it just as valuable to study little-known sea creatures that may teach us about the history of life?",
+  "in-delhi-fog-air-quality": {
+   "ctx": "A city's AQI is a summary, and one figure cannot show the air in every neighbourhood. The Statesman reported that Wazirpur and Rohini each read 384 on Thursday morning, while IIT Delhi read 158, which is \"moderate\". The eight pollutants in the index are PM2.5, PM10, nitrogen dioxide, sulphur dioxide, carbon monoxide, ozone, ammonia and lead.",
+   "ask": "Should a city share one simple air quality number that everyone remembers, or a separate number for each area that is more exact but harder to follow?",
    "jobs": [
-    "Evolutionary biologist",
-    "Marine biologist",
-    "Geneticist"
+    "Air quality scientist",
+    "Weather forecaster",
+    "City planner"
    ]
   },
-  "in-ipl-auction-2027": {
-   "ctx": "Siddharth Joon, a wicketkeeper-batter from Delhi, had a base price of Rs 30 lakh, the amount where bidding for him began, and the old record for an uncapped player was Rs 14.20 crore. England fast bowler Sonny Baker went to Delhi Capitals for Rs 24 crore, and Ben Stokes went to Kolkata Knight Riders for Rs 14 crore. A lakh is 100,000, so 100 lakh make one crore.",
-   "ask": "Is it fair to cap what an overseas player can receive and send the rest to a welfare fund, or should a player get the full amount a team bids?",
+  "g-france-panda-twins": {
+   "ctx": "China lends giant pandas to some countries for a fee, a practice known as \"panda diplomacy\", and only about 20 zoos outside China have them, AFP reports. The twins' older brother, Yuan Meng, was the first giant panda born in France, in 2017, and went to China in 2023. The species was once classed as endangered, and decades of conservation work have improved its status.",
+   "ask": "Should zoos around the world share the care of giant pandas, or is it better for them all to live in China, where wild pandas are found?",
    "jobs": [
-    "Talent scout",
-    "Sports lawyer",
-    "Team accountant"
+    "Zookeeper",
+    "Wildlife vet",
+    "Conservation biologist"
    ]
   },
-  "g-humphry-davy-birthday": {
-   "ctx": "Humphry Davy was a chemist, born in Penzance, Cornwall, on 17 December 1778. He used electricity to isolate the elements potassium and sodium. He also made the Davy lamp, a safety lamp for coal miners.",
-   "ask": "When a job is dangerous, who should do the most to make it safer: the scientists and inventors who can design new tools, the employers who run the workplace, or the governments that write the rules?",
+  "in-women-odi-sa-first": {
+   "ctx": "The tour covers all three formats of cricket: one Test, three one-day internationals and three T20 internationals, from 9 to 30 December. In Paarl, India's Shree Charani and Sayali Satghare took three wickets each, and so did Marizanne Kapp for South Africa. The third one-day match is listed for 22 December in Bloemfontein.",
+   "ask": "Is a cricket tour better with a mix of long and short matches, or with more matches of just one kind?",
    "jobs": [
-    "Chemist",
-    "Mine safety engineer",
-    "Chemical engineer"
+    "Cricket umpire",
+    "Match scorer",
+    "Sports data analyst"
    ]
   },
-  "g-atrociraptor-skull": {
-   "ctx": "Atrociraptor marshalli was named in 2004 from three jaw bones, and no more of its bones were identified until now. The newly described bones, which the scientists say likely belong to it, are from the top of the skull above the eyes and come from the Horseshoe Canyon Formation near Drumheller in Alberta, Canada. The work was led by Dr Darla Zelenitsky of the University of Calgary and published in the Canadian Journal of Earth Sciences.",
-   "ask": "Is it right to name a new species from only a few bones, so that others can study and discuss it, or should scientists wait until they have found more of the animal?",
+  "g-pristine-galaxy": {
+   "ctx": "The galaxy is seen as it was when the Universe was about 1.1 billion years old. Sarah Bosman, who co-led the team, said such a pristine galaxy \"was not expected to exist at this epoch in the Universe\". The team says counting more galaxies like this should help explain how the Universe's chemistry changed over time.",
+   "ask": "This galaxy turned up by chance during another project. Should telescopes spend most of their time on carefully planned targets, or on wide searches where surprises can appear?",
    "jobs": [
-    "Palaeontologist",
-    "Fossil preparator",
-    "Museum curator"
+    "Astronomer",
+    "Telescope engineer",
+    "Computer simulation scientist"
+   ]
+  },
+  "g-leaning-tower-pisa": {
+   "ctx": "An international committee led by Michele Jamiolkowski ran the rescue, which ended in 2001. The lean also changes with the seasons: in summer the warm stone on the southern side expands, and the tower leans slightly less. In 2018 Roberto Cela, technical director at the body that looks after the tower, said it would never be completely straight.",
+   "ask": "When a famous old building has a fault, should experts make it safe but keep the fault, or correct it as fully as they can?",
+   "jobs": [
+    "Geotechnical engineer (an engineer who studies soil and ground)",
+    "Surveyor",
+    "Building conservator"
    ]
   }
  },
  "keys": {
-  "in-eu-india-trade-pact": {
+  "g-bhutan-malaria-free": {
    "type": "number",
-   "v": "About 2 billion",
-   "l": "People in India and the EU together"
-  },
-  "g-naked-mole-rat-skin": {
-   "type": "number",
-   "v": "23.7%",
-   "l": "Share of its oxygen that one newborn pup took in through its skin, almost a quarter"
-  },
-  "in-india-sl-odi-series-level": {
-   "type": "number",
-   "v": "96",
-   "l": "Runs India won by"
-  },
-  "g-un-chief-straw-poll": {
-   "type": "number",
-   "v": "11",
-   "l": "Straw polls the Security Council has now held on who should be the next UN Secretary-General"
+   "v": "40,000",
+   "l": "Nearly this many malaria cases in Bhutan in 1994, its peak year"
   },
   "in-jk-third-vande-bharat": {
    "type": "number",
-   "v": "20",
-   "l": "Coaches the railway moved to give each existing train, up from 16"
+   "v": "17 lakh",
+   "l": "More than this many passengers (1.7 million) have used the two earlier services"
   },
-  "g-wright-brothers-first-flight": {
+  "g-google-ai-children-privacy": {
    "type": "number",
-   "v": "12",
-   "l": "Seconds the first powered aeroplane flight lasted on 17 December 1903"
+   "v": "$1 billion",
+   "l": "What Google has agreed to pay. The FTC says it is the most ever for breaking this rule"
   },
-  "g-eu-2035-cars-vote": {
+  "in-cwg-2030-five-sports": {
    "type": "number",
-   "v": "95%",
-   "l": "The cut in CO2 from new cars by 2035 that the European Parliament voted for, instead of 100%"
+   "v": "13",
+   "l": "Sports confirmed so far for the 2030 Commonwealth Games"
   },
-  "g-word-of-year-agency": {
+  "g-philippines-vp-verdict": {
+   "type": "number",
+   "v": "14",
+   "l": "Guilty votes needed, at the least, in this trial"
+  },
+  "in-delhi-fog-air-quality": {
+   "type": "number",
+   "v": "308",
+   "l": "Delhi's air quality index at 7 am on Thursday, in the \"very poor\" band"
+  },
+  "g-france-panda-twins": {
    "type": "number",
    "v": "10",
-   "l": "Words in Merriam-Webster's top list for 2026, with 'agency' as the word of the year"
+   "l": "Years the new pair of pandas is due to stay in France"
   },
-  "g-priapulid-worm-genomes": {
+  "in-women-odi-sa-first": {
    "type": "number",
-   "v": "8",
-   "l": "Chromosomes that still match one to one in the two worm species"
+   "v": "80",
+   "l": "Runs India won by: 286 against South Africa's 206"
   },
-  "in-ipl-auction-2027": {
+  "g-pristine-galaxy": {
    "type": "number",
-   "v": "Rs 28 crore",
-   "l": "Record bid, by Mumbai Indians for Matheesha Pathirana"
+   "v": "11,000",
+   "l": "Times rarer carbon is in this galaxy than in our Solar System"
   },
-  "g-humphry-davy-birthday": {
+  "g-leaning-tower-pisa": {
    "type": "number",
-   "v": "1778",
-   "l": "Year Humphry Davy was born, on 17 December"
-  },
-  "g-atrociraptor-skull": {
-   "type": "number",
-   "v": "70 million",
-   "l": "About how many years ago Atrociraptor lived"
+   "v": "0.5°",
+   "l": "The tower leans just over half a degree less than in 1993"
   }
  },
  "xkeys": {
-  "in-eu-india-trade-pact": {
+  "g-bhutan-malaria-free": {
    "type": "check",
-   "q": "What is a tariff?",
+   "q": "What spreads malaria?",
    "a": [
-    "A tax on goods from another country",
-    "A kind of cargo ship"
+    "Mosquitoes",
+    "Rain"
    ],
    "c": 0,
-   "right": "Right! A tariff is a tax on goods from another country.",
-   "wrong": "Not quite. A tariff is a tax on goods from another country."
-  },
-  "g-naked-mole-rat-skin": {
-   "type": "check",
-   "q": "How do naked mole-rats mainly breathe?",
-   "a": [
-    "With their lungs",
-    "Through their skin"
-   ],
-   "c": 0,
-   "right": "Right! They still breathe mainly with their lungs.",
-   "wrong": "Not quite. They still breathe mainly with their lungs."
-  },
-  "in-india-sl-odi-series-level": {
-   "type": "check",
-   "q": "Who won the match on Wednesday?",
-   "a": [
-    "Sri Lanka",
-    "India"
-   ],
-   "c": 1,
-   "right": "Right! India beat Sri Lanka by 96 runs.",
-   "wrong": "Not quite. India beat Sri Lanka by 96 runs."
-  },
-  "g-un-chief-straw-poll": {
-   "type": "check",
-   "q": "Did the countries agree on a new leader?",
-   "a": [
-    "Yes, they did",
-    "No, not yet"
-   ],
-   "c": 1,
-   "right": "Right! They did not agree yet. They will meet again on Friday 18 December.",
-   "wrong": "Not quite. They did not agree yet. They will meet again on Friday 18 December."
+   "right": "Right! Mosquitoes spread malaria.",
+   "wrong": "Not quite. Mosquitoes spread malaria."
   },
   "in-jk-third-vande-bharat": {
    "type": "check",
-   "q": "How many coaches are the longer trains to have?",
+   "q": "Where did the new train start its first trip?",
    "a": [
-    "16",
-    "20"
+    "Jammu",
+    "Srinagar"
+   ],
+   "c": 0,
+   "right": "Right! It left from Jammu and headed for Srinagar.",
+   "wrong": "Not quite. It left from Jammu and headed for Srinagar."
+  },
+  "g-google-ai-children-privacy": {
+   "type": "check",
+   "q": "Who does the agency say should decide when children use AI?",
+   "a": [
+    "Technology companies",
+    "Parents"
    ],
    "c": 1,
-   "right": "Right! The railway moved to raise them from 16 coaches to 20.",
-   "wrong": "Not quite. The railway moved to raise them from 16 coaches to 20."
+   "right": "Right! The agency says parents get to decide, not technology companies.",
+   "wrong": "Not quite. The agency says parents get to decide, not technology companies."
   },
-  "g-wright-brothers-first-flight": {
+  "in-cwg-2030-five-sports": {
    "type": "check",
-   "q": "How many times did the brothers fly that day?",
+   "q": "Which country will host the 2030 Games?",
    "a": [
-    "Four times",
-    "Forty times"
-   ],
-   "c": 0,
-   "right": "Right! They flew four times that day.",
-   "wrong": "Not quite. They flew four times that day."
-  },
-  "g-eu-2035-cars-vote": {
-   "type": "check",
-   "q": "Is the change to the car rule a law yet?",
-   "a": [
-    "No, not yet",
-    "Yes, it is"
-   ],
-   "c": 0,
-   "right": "Right! Lawmakers voted, but it is not a law yet.",
-   "wrong": "Not quite. Lawmakers voted, but it is not a law yet."
-  },
-  "g-word-of-year-agency": {
-   "type": "check",
-   "q": "What does agency mean?",
-   "a": [
-    "A very tall building",
-    "The power to make your own choices"
+    "Canada",
+    "India"
    ],
    "c": 1,
-   "right": "Right! Agency means the power to make your own choices.",
-   "wrong": "Not quite. Agency means the power to make your own choices."
+   "right": "Right! The Games will be in Ahmedabad, India.",
+   "wrong": "Not quite. The Games will be in Ahmedabad, India. Canada hosted the first Games."
   },
-  "g-priapulid-worm-genomes": {
+  "g-philippines-vp-verdict": {
    "type": "check",
-   "q": "What is a genome?",
+   "q": "Who voted at the end of this trial?",
    "a": [
-    "A kind of sea shell",
-    "The full set of instructions inside a living thing"
+    "The Senate",
+    "A school"
+   ],
+   "c": 0,
+   "right": "Right! The Senate voted and found her guilty.",
+   "wrong": "Not quite. The Senate voted and found her guilty."
+  },
+  "in-delhi-fog-air-quality": {
+   "type": "check",
+   "q": "Which number means cleaner air?",
+   "a": [
+    "30",
+    "308"
+   ],
+   "c": 0,
+   "right": "Right! A small number means cleaner air. From 0 to 50 is \"good\".",
+   "wrong": "Not quite. A small number means cleaner air, so 30 is cleaner than 308."
+  },
+  "g-france-panda-twins": {
+   "type": "check",
+   "q": "Where are the twin pandas going?",
+   "a": [
+    "China",
+    "Canada"
+   ],
+   "c": 0,
+   "right": "Right! They are on their way to a panda centre in China.",
+   "wrong": "Not quite. They are on their way to a panda centre in China."
+  },
+  "in-women-odi-sa-first": {
+   "type": "check",
+   "q": "Which team scored more runs?",
+   "a": [
+    "South Africa",
+    "India"
    ],
    "c": 1,
-   "right": "Right! A genome is the full set of instructions inside a living thing.",
-   "wrong": "Not quite. A genome is the full set of instructions inside a living thing."
+   "right": "Right! India made 286 and South Africa made 206.",
+   "wrong": "Not quite. India made 286, and South Africa made 206."
   },
-  "in-ipl-auction-2027": {
+  "g-pristine-galaxy": {
    "type": "check",
-   "q": "Where does the money above 18 crore go?",
+   "q": "What is the tiny galaxy mostly made of?",
    "a": [
-    "To a fund that helps players",
-    "To the team that lost the bidding"
+    "Rock and ice",
+    "Hydrogen and helium"
    ],
-   "c": 0,
-   "right": "Right! The rest goes to a fund that helps players.",
-   "wrong": "Not quite. The rest goes to a fund that helps players."
+   "c": 1,
+   "right": "Right! It is almost only hydrogen and helium.",
+   "wrong": "Not quite. It is almost only hydrogen and helium."
   },
-  "g-humphry-davy-birthday": {
+  "g-leaning-tower-pisa": {
    "type": "check",
-   "q": "What kind of scientist was Humphry Davy?",
+   "q": "Is the tower straight now?",
    "a": [
-    "A chemist",
-    "An astronomer"
+    "Yes, it is straight",
+    "No, it still leans"
    ],
-   "c": 0,
-   "right": "Right! He was a chemist.",
-   "wrong": "Not quite. He was a chemist."
-  },
-  "g-atrociraptor-skull": {
-   "type": "check",
-   "q": "How many jaw bones was the dinosaur named from in 2004?",
-   "a": [
-    "Three",
-    "Thirty"
-   ],
-   "c": 0,
-   "right": "Right! It was named from just three jaw bones.",
-   "wrong": "Not quite. It was named from just three jaw bones."
+   "c": 1,
+   "right": "Right! It leans a little less, but it still leans.",
+   "wrong": "Not quite. It leans a little less, but it still leans."
   }
  },
  "today": {
@@ -1394,12 +1191,6 @@
    "c": 0
   }
  },
- "hiddenWords": [
-  {
-   "k": "eu-tariff",
-   "o": "Tariff comes from the Italian word tariffa, which came from the Arabic word ta'rif, meaning a notification or a making known. It came into English from Italian in the 1590s."
-  }
- ],
  "backThen": {
   "y": 1907,
   "t": "Bhutan gets its first king",
@@ -1928,5 +1719,11 @@
    ]
   },
   "talk": "Think of a job that looked too big at first, like a long project or a tough match. How did you, or how could you, break it into smaller steps?"
- }
+ },
+ "hiddenWords": [
+  {
+   "k": "bm-malaria",
+   "o": "Malaria comes from the Italian words mala aria, which mean bad air. English speakers have used the word since the 1700s. At first it meant unhealthy air, not an illness."
+  }
+ ]
 }

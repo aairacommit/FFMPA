@@ -31,7 +31,7 @@
    },
    "think": "India's men had never reached this stage before. How do you think it feels to do something your team has never done?",
    "quiz": {
-    "q": "Which team did India's men beat in the quarter-final?",
+    "q": "Which team did India's men beat on Thursday to reach the semi-final?",
     "a": [
      "Germany",
      "France",
@@ -199,18 +199,18 @@
     "t": "Europe fines TikTok 1.91 billion euros over its app design",
     "b": [
      "On Thursday 17 December, the [[tk-ec|European Commission]], a body of the European Union (EU), fined the video app TikTok 1.91 billion euros. It said TikTok broke an EU law called the [[tk-dsa|Digital Services Act]].",
-     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company did not properly look at the risks to users' physical and mental well-being. Addictive means very hard to stop. It named several features. Here are two. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
+     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company neglected the harm this does to users' physical and mental well-being. Addictive means very hard to stop. It named several features. Here are two. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
      "TikTok must change its design and set limits and safeguards that work. TikTok said it strongly disagrees with the decision and will [[tk-appeal|appeal]], which means asking the EU courts to look again."
     ]
    },
    "think": "What makes it hard for you to stop a game, a show or an app, and what helps you stop?",
    "quiz": {
-    "q": "Which of these pairs of features did the European Commission name?",
+    "q": "What did TikTok say about the European Commission's decision?",
     "a": [
-     "Likes and comments",
-     "Filters and stickers",
-     "Infinite scroll and autoplay",
-     "Private messages and live videos"
+     "It agrees and will pay at once",
+     "It will close its app in Europe",
+     "It strongly disagrees and will ask a court to look again",
+     "It has said nothing at all"
     ],
     "c": 2
    },
@@ -495,7 +495,7 @@
     "t": "Interest rates explained: two central banks, two decisions",
     "b": [
      "An [[ir-rate|interest rate]] is the price of borrowing money. If you borrow, you pay back the amount plus a little extra, called interest. A [[ir-central|central bank]], such as the Bank of England, sets a main interest rate.",
-     "On Thursday 17 December, two central banks decided differently. The [[ir-boe|Bank of England]] kept its main rate unchanged. The vote was close, 5 to 4, and the result surprised investors, people who put money into things hoping it will grow. The [[ir-ecb|European Central Bank (ECB)]] raised its main rate by a quarter of a percentage point.",
+     "On Thursday 17 December, two central banks decided differently. The [[ir-boe|Bank of England]] kept its main rate unchanged. The vote was close, 5 to 4, and the result was unexpected. The [[ir-ecb|European Central Bank (ECB)]] raised its main rate by a quarter of a percentage point.",
      "Why change a rate at all? Both banks are watching prices after an energy shock, a sudden jump in the cost of energy. Raising a rate raises the cost of borrowing, and central banks do this to bring price rises down. The Bank of England could still raise its rate in February."
     ]
    },
@@ -666,7 +666,7 @@
    "quiz": {
     "q": "What is Bhikhari Thakur's play Bidesiya about?",
     "a": [
-     "Migration",
+     "People moving away from home",
      "A cricket match",
      "A journey to the Moon",
      "A king and his palace"
@@ -1037,7 +1037,7 @@
    ]
   },
   "g-interest-rates-explained": {
-   "ctx": "The Bank of England's decision to keep its rate steady was a surprise to markets, and a rise is possible in February. Both the Bank of England and the European Central Bank are watching how an energy shock affects prices.",
+   "ctx": "The Bank of England's decision to keep its rate steady was unexpected, and a rise is possible in February. Both the Bank of England and the European Central Bank are watching how an energy shock affects prices.",
    "ask": "When prices are rising, should a central bank raise its rate quickly to slow them, even though borrowing then costs more for families and businesses, or wait for more evidence?",
    "jobs": [
     "Economist",

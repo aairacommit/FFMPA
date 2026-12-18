@@ -1,620 +1,1057 @@
 {
  "schema": 1,
- "date": "2026-12-18",
- "edition": "pm",
+ "date": "2026-12-19",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-metop-sgb1-launch-day",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🛰️",
+   "id": "in-squash-bronze",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🥉",
    "date": "2026-12-18",
    "kind": "news",
    "x": {
-    "t": "Rocket launch with a new weather satellite is delayed",
+    "t": "India's men win their first world team squash medal",
     "b": [
-     "A rocket stood ready at [[ms-kourou|Kourou, French Guiana]], with a new weather [[ms-satellite|satellite]]. The satellite is meant to measure winds, rain and sea ice.",
-     "Just before lift-off, a technical problem stopped the countdown. The launch was put off.",
-     "The rocket and the satellite are safe. A new launch date will be announced as soon as possible."
+     "India's men have won a [[sq-bronze|bronze medal]] in [[sq-squash|squash]]. It is the men's team's first medal at the World Squash Team Championships.",
+     "The event is in [[sq-cheongju|Cheongju]], South Korea. On Friday, India played France in the [[sq-semi|semi-final]]. France won two matches and India won one. India lost, but still won bronze.",
+     "Velavan Senthilkumar won India's one match. It was India's first semi-final at this event."
     ]
    },
    "o": {
-    "t": "Ariane 6 launch of Metop-SGB1 weather satellite postponed",
+    "t": "India's men win a first medal at the world team squash event",
     "b": [
-     "Europe's weather [[ms-satellite|satellite]] Metop-SGB1 did not lift off as planned. It was due to ride an [[ms-ariane|Ariane 6]] rocket from [[ms-kourou|Kourou, French Guiana]], at 9:36 pm local time on Thursday 17 December, which was 6:06 am on Friday 18 December in India.",
-     "Shortly before lift-off, the countdown was stopped and the launch was postponed. The launch company Arianespace said a \"technical event\" meant the automatic final part of the countdown had to stop, and it decided to reschedule the launch.",
-     "Arianespace said the rocket and satellite are \"in stable and safe conditions\". Metop-SGB1 is planned to fly in a [[ms-polar|polar orbit]], from pole to pole, about 800 km up, measuring winds, rain, ice clouds and sea ice. [[ms-eumetsat|EUMETSAT]] is due to operate it. Arianespace said a new date would be announced as soon as possible."
+     "India's men have won a [[sq-bronze|bronze medal]] at the World Squash Team Championships in [[sq-cheongju|Cheongju]], South Korea. It is the men's team's first medal at this event in [[sq-squash|squash]], a racket sport. It came despite a 1-2 loss to France on Friday 18 December in the [[sq-semi|semi-final]], the round of the last four teams.",
+     "A [[sq-tie|tie]] here is three matches between two countries. Velavan Senthilkumar won the first for India, beating world No. 17 Baptiste Masotti. Then world No. 6 Victor Crouin beat Abhay Singh, which made it 1-1. In the deciding match, Melvil Scianimanico beat Ramit Tandon.",
+     "It was India's first semi-final at the event. Earlier, India beat Germany 2-0 and then Switzerland in the quarter-final, the round before the semi-final. India's men finished fifth at the 2024 edition in Hong Kong, China. Now they have a medal."
     ]
    },
-   "think": "Have you ever stopped to check something before doing it? How did that help?",
+   "think": "Can a team feel proud after losing a match? When might that happen?",
    "quiz": {
-    "q": "What happens next for the launch?",
+    "q": "Which country did India play in the semi-final?",
     "a": [
-     "It will move to another country",
-     "A new date will be announced",
-     "The satellite will be taken apart",
-     "Nothing, it is cancelled for good"
+     "Germany",
+     "France",
+     "Switzerland",
+     "Egypt"
     ],
     "c": 1
    },
    "src": [
     [
-     "Arianespace, 18 Dec",
-     "https://newsroom.arianespace.com/flight-va272-launch-update/?lang=eng"
+     "IANS, 18 Dec",
+     "https://ianslive.in/india-men-go-down-to-france-in-world-squash-team-championship-semis--20261218194026"
     ],
     [
-     "Clubic, 18 Dec",
-     "https://www.clubic.com/actualite-645025-ariane-6-et-metop-sgb1-restent-au-sol-le-lancement-est-reporte-apres-une-alerte-de-derniere-seconde.html"
+     "ANI in The Tribune, 18 Dec",
+     "https://www.tribuneindia.com/news/abhay-singh/india-clinch-maiden-bronze-at-world-squash-team-championships-despite-semi-final-loss-to-france"
     ],
     [
-     "Spaceflight Now, 17 Dec",
-     "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
-    ],
-    [
-     "Arianespace, 25 Nov",
-     "https://newsroom.arianespace.com/?p=51751"
-    ],
-    [
-     "Airbus, 15 Dec (background)",
-     "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
+     "PTI in Deccan Chronicle, 18 Dec",
+     "https://www.deccanchronicle.com/sports/india-men-clinch-bronze-in-world-squash-team-championships-2015259"
     ]
    ],
    "where": {
-    "n": "Kourou, French Guiana",
-    "lat": 5.2,
-    "lon": -52.8
+    "n": "Cheongju, South Korea",
+    "lat": 36.6,
+    "lon": 127.5
    }
   },
   {
-   "id": "in-paddy-fires-satellite",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌾",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Satellite pictures help measure burnt rice fields in four states",
-    "b": [
-     "After rice is harvested, stalks called [[pf-stubble|stubble]] are left in the fields. Sometimes they are burnt.",
-     "A new study used [[pf-sentinel|satellite]] pictures from space. It compared fields before and after the burning season in four Indian states, including [[pf-punjab|Punjab]].",
-     "Imagine all their rice land cut into 100 equal parts. The study estimates 22 to 36 of those parts were burnt. Smoke from burning stubble makes the air dirty."
-    ]
-   },
-   "o": {
-    "t": "Satellite study estimates burnt paddy land in four Indian states",
-    "b": [
-     "A new report uses satellite pictures to estimate how much paddy (rice-field) land was burnt after harvest in four Indian states. It was released on Thursday 17 December by the International Forum for Environment, Sustainability and Technology (iFOREST). The burning is of [[pf-stubble|stubble]], the stalks left in fields after a crop is harvested.",
-     "The study estimates that between 37,571 and 58,044 square kilometres were burnt across [[pf-punjab|Punjab]], Haryana, Madhya Pradesh and Uttar Pradesh from 1 October to 9 December, which is 22 to 36% of their paddy area. In Punjab the estimate is 47 to 69% of its paddy area.",
-     "The team compared [[pf-sentinel|Sentinel-2]] images of fields before and after the burning season. Chandra Bhushan, head of iFOREST, said stubble burning is \"a major source of air pollution during October and November\"."
-    ]
-   },
-   "think": "Scientists used pictures from space to measure something happening on the ground. What else could pictures from space help us measure?",
-   "quiz": {
-    "q": "What did the study use to measure how much rice-field land was burnt?",
-    "a": [
-     "Satellite pictures",
-     "Weather balloons",
-     "Counting by hand",
-     "Thermometers in the soil"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "PTI via DT Next, 17 Dec",
-     "https://www.dtnext.in/news/national/env-stubble-burning-analysis"
-    ],
-    [
-     "Business Standard, 17 Dec",
-     "https://www.business-standard.com/industry/agriculture/stubble-burning-remains-widespread-across-punjab-and-haryana-study-126121701183_1.html"
-    ]
-   ],
-   "where": {
-    "n": "Punjab, India",
-    "lat": 30.9,
-    "lon": 75.8
-   }
-  },
-  {
-   "id": "g-boj-rate-rise",
-   "scope": "global",
-   "cat": "business",
-   "emoji": "🏦",
-   "date": "2026-12-18",
-   "kind": "news",
-   "x": {
-    "t": "Japan's central bank makes its interest rate higher",
-    "b": [
-     "When you borrow money, you pay back a little extra. That extra is called [[bj-rate|interest]].",
-     "Japan has a special bank called a [[bj-central|central bank]]. It sets a main rate of interest. On Friday, it made that rate higher, to 1.5%. That is its highest in 31 years.",
-     "A higher rate makes borrowing cost more. This is meant to stop prices rising too fast."
-    ]
-   },
-   "o": {
-    "t": "Bank of Japan raises its interest rate to a 31-year high",
-    "b": [
-     "On Friday 18 December, the [[bj-boj|Bank of Japan]] raised its key [[bj-rate|interest rate]] from 1.25% to 1.5%. Interest is the extra a borrower pays back on top of the money borrowed. The rise was 25 [[bj-bp|basis points]]. A basis point is a hundredth of a percentage point, so 25 make a quarter of a point.",
-     "The move was widely expected. The new rate is the highest in 31 years, a level last seen in 1995.",
-     "Raising a rate makes borrowing cost more, which is meant to keep price rises in check. The bank wants [[bj-inflation|inflation]], the rise in prices over time, to settle at its target."
-    ]
-   },
-   "think": "If a friend lends you money, is it fair to pay back a little extra? Why or why not?",
-   "quiz": {
-    "q": "What is the Bank of Japan's new main interest rate?",
-    "a": [
-     "0.5%",
-     "1.5%",
-     "15%",
-     "31%"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Euronews via AOL UK, 18 Dec",
-     "https://aol.co.uk/articles/japans-central-bank-raises-benchmark-053225000.html"
-    ],
-    [
-     "Reuters via Korea Times, 18 Dec",
-     "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
-    ]
-   ],
-   "where": {
-    "n": "Tokyo, Japan",
-    "lat": 35.7,
-    "lon": 139.7
-   }
-  },
-  {
-   "id": "in-kalakshetra-90",
-   "scope": "IN",
-   "cat": "culture",
-   "emoji": "💃",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Chennai arts centre celebrates 90 years of dance and music",
-    "b": [
-     "[[kf-kalakshetra|Kalakshetra]] is an arts centre in [[kf-chennai|Chennai]]. It is marking 90 years. It has helped train many dancers, musicians and teachers.",
-     "On Thursday, India's President, Droupadi Murmu, opened its yearly arts festival there.",
-     "Kalakshetra is linked with classical dance such as [[kf-bharatanatyam|Bharatanatyam]]. For 90 years, its teachers have passed these arts on to their students."
-    ]
-   },
-   "o": {
-    "t": "President opens arts festival as Kalakshetra marks 90 years",
-    "b": [
-     "President Droupadi Murmu spoke at the opening of the 73rd Annual Arts Festival at the [[kf-kalakshetra|Kalakshetra Foundation]] in [[kf-chennai|Chennai]] on Thursday 17 December. The foundation, started by [[kf-rukmini|Rukmini Devi Arundale]], is marking 90 years.",
-     "The foundation, in the words of an official government statement, \"has nurtured generations of dancers, musicians, teachers, researchers and artists\". It has helped preserve and promote Indian classical arts. These include the dance form [[kf-bharatanatyam|Bharatanatyam]].",
-     "The President said India's artistic traditions are \"among the most powerful expressions\" of the country's [[kf-softpower|soft power]]. Soft power is the way a country wins friends and respect through its culture and ideas rather than force. At Kalakshetra, teachers have passed these arts on to students for 90 years, and the President urged young people to look after these traditions."
-    ]
-   },
-   "think": "Has an older person ever taught you a song, a dance, a recipe or a skill? Who could you pass it on to?",
-   "quiz": {
-    "q": "How many years is the Kalakshetra arts centre marking?",
-    "a": [
-     "90 years",
-     "10 years",
-     "50 years",
-     "200 years"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "DD News (PIB), 17 Dec",
-     "https://ddnews.gov.in/en/president-murmu-inaugurates-73rd-annual-arts-festival-marks-90-years-of-kalakshetra-foundation/"
-    ],
-    [
-     "DT Next, 17 Dec",
-     "https://www.dtnext.in/news/tamilnadu/true-development-lies-beyond-economic-and-technological-progress-president-droupadi-murmu"
-    ],
-    [
-     "Dynamite News, 17 Dec",
-     "https://www.dynamitenews.com/national/president-murmu-attends-kalakshetra-foundations-90th-anniversary-celebrations-inaugurates-nataraja-mandapam"
-    ]
-   ],
-   "where": {
-    "n": "Chennai, India",
-    "lat": 13.1,
-    "lon": 80.3
-   }
-  },
-  {
-   "id": "g-operation-thunder-wildlife",
+   "id": "g-okapi-calf-london",
    "scope": "global",
    "cat": "nature",
-   "emoji": "🦜",
+   "emoji": "🌳",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "A baby okapi is born at London Zoo",
+    "b": [
+     "A baby [[ok-okapi|okapi]] was born at [[ok-london-zoo|London Zoo]] on 11 December. The zoo shared the news on 17 December.",
+     "The calf is a boy named Tai. His mother is Oni. He was on his feet within minutes. Then he took his first wobbly steps.",
+     "Okapi are [[ok-endangered|Endangered]], which means at risk of dying out. They are found only in the forests of the [[ok-drc|Democratic Republic of Congo]]."
+    ]
+   },
+   "o": {
+    "t": "London Zoo welcomes its first okapi calf in six years",
+    "b": [
+     "A male [[ok-okapi|okapi]] calf was born at [[ok-london-zoo|London Zoo]] on 11 December, and the zoo announced it on 17 December. He is named Tai, after a former vet at the zoo. His mother is Oni. It is the zoo's first okapi birth in six years.",
+     "Tai was on his feet within minutes and took his first wobbly steps while his mother watched. The pregnancy lasted more than 14 months, much longer than a human one.",
+     "The IUCN, which lists how threatened species are, classifies the okapi as [[ok-endangered|Endangered]], meaning at risk of dying out. Okapi are found only in the forests of the [[ok-drc|Democratic Republic of Congo]], where they are threatened by hunting and the loss of their habitat, or natural home. A global [[ok-breeding|conservation breeding programme]] keeps okapi in zoos healthy."
+    ]
+   },
+   "think": "What do you think a zoo can do to help an Endangered animal?",
+   "quiz": {
+    "q": "What is the name of the okapi calf born at London Zoo?",
+    "a": [
+     "Oni",
+     "Tai",
+     "Kito",
+     "Milo"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "London Zoo (ZSL), 17 Dec",
+     "https://www.londonzoo.org/zoo-stories/news/london-zoo-welcomes-endangered-okapi-calf-just-time-christmas"
+    ],
+    [
+     "Talker News in The Messenger, 17 Dec",
+     "https://www.the-messenger.com/news/national/article_8080da07-0905-5270-afe0-1a369fb25116.html"
+    ]
+   ],
+   "where": {
+    "n": "London, United Kingdom",
+    "lat": 51.5,
+    "lon": -0.1
+   }
+  },
+  {
+   "id": "g-massachusetts-phone-law",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "📱",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "A US state signs new phone rules for children",
+    "b": [
+     "[[ma-massachusetts|Massachusetts]] is a state in the United States. On Thursday, its [[ma-governor|governor]], Maura Healey, signed a new law.",
+     "One rule starts in the 2027-28 school year. Public schools must stop pupils using phones for the whole school day. That includes lunch and break time.",
+     "Another rule starts on 1 January 2028. Children under 14 will not be allowed accounts on some [[ma-social|social media]] apps and websites."
+    ]
+   },
+   "o": {
+    "t": "Massachusetts signs law on school phones and social media",
+    "b": [
+     "On Thursday 17 December, Maura Healey, the [[ma-governor|governor]] of [[ma-massachusetts|Massachusetts]], a state in the United States, signed a new law. A bill, which is a proposed law, becomes law when the governor signs it.",
+     "Starting in the 2027-28 school year, public schools must prohibit, or not allow, student phone use for the whole school day, including lunch, break time and between classes. From 1 January 2028, children under 14 will not be allowed accounts on [[ma-social|social media]] platforms judged \"addictive\", meaning hard to stop using. Features the law names include autoplay, where videos start by themselves, and [[ma-scroll|infinite scroll]].",
+     "The state's [[ma-ag|Attorney General]], Andrea Campbell, must issue rules on how platforms check users' ages. The state's education department will issue guidance and a model policy, an example set of rules, by 1 June. School districts, the local groups of public schools, adopt their own policies by 1 September."
+    ]
+   },
+   "think": "Who should decide when and where children use phones: children, parents, schools or lawmakers? Why?",
+   "quiz": {
+    "q": "Under the new law, children under what age will not be allowed accounts on some social media platforms?",
+    "a": [
+     "8",
+     "10",
+     "12",
+     "14"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "Boston.com, 17 Dec",
+     "https://www.boston.com/news/local-news/2026/12/17/healey-signs-bill-restricting-childrens-social-media-use-bans-phones-in-schools/"
+    ],
+    [
+     "Commonwealth of Massachusetts (Governor's office), 17 Dec",
+     "https://www.mass.gov/news/governor-healey-signs-legislation-implementing-school-cell-phone-ban-strengthening-social-media-protections-for-young-people"
+    ]
+   ],
+   "where": {
+    "n": "Massachusetts, United States",
+    "lat": 42.3,
+    "lon": -71.8
+   }
+  },
+  {
+   "id": "in-saf-flight",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "✈️",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "Air India flight uses new fuel made in India",
+    "b": [
+     "On Friday, Air India started a flight from Delhi to London. It used a new kind of fuel.",
+     "The fuel is called [[saf-saf|Sustainable Aviation Fuel]], or SAF. It was made in India, at [[saf-panipat|Panipat]]. Sustainable means meant to be less harmful to the environment.",
+     "India has a target for 2027. Flights to other countries should use 1 per cent SAF."
+    ]
+   },
+   "o": {
+    "t": "Delhi to London flight uses SAF made in India",
+    "b": [
+     "On Friday 18 December, Air India launched a flight from Delhi to London. It was India's first international commercial flight using Sustainable Aviation Fuel ([[saf-saf|SAF]]) produced in India. Commercial means run as a business.",
+     "SAF is a fuel described as sustainable, meaning meant to be less harmful to the environment. SAF is used as a [[saf-blend|blend]], meaning it is mixed with ordinary [[saf-jet|jet fuel]]. The SAF was produced by Indian Oil Corporation Ltd at [[saf-panipat|Panipat]]. Civil Aviation Minister K Rammohan Naidu and Petroleum Minister Hardeep Singh Puri were present at Delhi airport.",
+     "India's target is 1 per cent SAF blending for international flights in 2027, rising to 2 per cent in 2028. The targets are linked to CORSIA, an international scheme about [[saf-emissions|emissions]], the gases released, from international flights. Ministers said India could supply SAF to the world."
+    ]
+   },
+   "think": "Is 1 per cent a lot or a little? When does a small change start to matter?",
+   "quiz": {
+    "q": "What is India's SAF blending target for international flights in 2027?",
+    "a": [
+     "1 per cent",
+     "10 per cent",
+     "50 per cent",
+     "100 per cent"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ETV Bharat, 18 Dec",
+     "https://www.etvbharat.com/en/bharat/air-india-launches-intl-flight-powered-with-indigenous-sustainable-aviation-fuel-enn26121802928"
+    ],
+    [
+     "PTI in The Pioneer, 18 Dec",
+     "https://dailypioneer.com/india/air-india-first-international-flight-indigenous-sustainable-aviation-fuel"
+    ]
+   ],
+   "where": {
+    "n": "Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   }
+  },
+  {
+   "id": "g-starship-booster-florida",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🚀",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "A rocket booster rolls out to practise being filled",
+    "b": [
+     "SpaceX moved a rocket [[sb-booster|booster]] to a [[sb-pad|launch pad]] at [[sb-kennedy|Kennedy Space Center]] in Florida. A booster is the lower part of a rocket.",
+     "It came without its 33 engines. On Thursday the plan was checks first, then a filling test with [[sb-propellant|propellant]]. That is the fuel and oxygen a rocket burns.",
+     "The first Starship launch from Florida could come as early as January 2027. No date is set."
+    ]
+   },
+   "o": {
+    "t": "SpaceX rolls a Starship booster to a Florida pad for tests",
+    "b": [
+     "Early on Thursday 17 December, US time, SpaceX rolled a [[sb-booster|Super Heavy booster]] out of its Gigabay building to [[sb-pad|launch pad 39A]] at NASA's [[sb-kennedy|Kennedy Space Center]] in Florida. Super Heavy is the booster, the lower, first part, of SpaceX's Starship rocket.",
+     "The booster arrived in Florida by sea the weekend before, without its 33 engines. The plan on Thursday was checkouts, meaning checks, then the first [[sb-propellant|propellant]] loading test. Propellant is the fuel and the oxygen a rocket burns: here, liquid methane and liquid oxygen. The tests try out pad 39A's propellant systems.",
+     "Afterwards, the booster is due to go back to the Gigabay to get its engines, then return to the pad for a [[sb-staticfire|static fire test]], when the engines are fired while the rocket stays on the ground. The first Starship launch from Florida could come as early as January 2027, but no date is set."
+    ]
+   },
+   "think": "Why do you think people test or practise something step by step before doing it for real?",
+   "quiz": {
+    "q": "How many engines did the booster arrive in Florida without?",
+    "a": [
+     "3",
+     "13",
+     "33",
+     "43"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Spaceflight Now, 18 Dec",
+     "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
+    ],
+    [
+     "Spectrum News 13, 16 Dec",
+     "https://mynews13.com/fl/orlando/space/2026/12/16/spacex-starship-first-rollout"
+    ]
+   ],
+   "where": {
+    "n": "Kennedy Space Center, Florida",
+    "lat": 28.6,
+    "lon": -80.6
+   }
+  },
+  {
+   "id": "g-japan-quake-hokkaido",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🗾",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "Japan asks people to check supplies after an earthquake",
+    "b": [
+     "Japan's [[jq-jma|weather agency]] asked people in [[jq-hokkaido|Hokkaido]] to take extra care. The advice is for about a week. It asked them to check their emergency supplies.",
+     "This came after an [[jq-earthquake|earthquake]] on Friday night, off Hokkaido in northern Japan.",
+     "The agency said there was no danger of a [[jq-tsunami|tsunami]], which means big sea waves. By early Saturday in Japan, no injuries had been reported."
+    ]
+   },
+   "o": {
+    "t": "Japan asks people to prepare after an earthquake off Hokkaido",
+    "b": [
+     "The [[jq-jma|Japan Meteorological Agency (JMA)]], the country's weather agency, has issued a special advisory, meaning official advice. It asks people in [[jq-hokkaido|Hokkaido]] and, the AP news agency reports, six other prefectures, or regions, on Japan's north-eastern coasts to take extra care for about a week.",
+     "The advisory followed an [[jq-earthquake|earthquake]] at about 9:55 pm Japan time on Friday 18 December. It was centred off the eastern coast of Hokkaido, about 40 kilometres deep. The agency reported a preliminary, or early, [[jq-magnitude|magnitude]] of 7.2, a number for an earthquake's size.",
+     "The agency said there was no danger of a [[jq-tsunami|tsunami]], a series of large sea waves. By early Saturday in Japan, no injuries had been reported and no power cuts were confirmed. On Friday night, trains were stopped on parts of two local lines in eastern Hokkaido. People were asked to check they are prepared, including their emergency supplies."
+    ]
+   },
+   "think": "What does being prepared mean? What would your family keep ready at home, and why?",
+   "quiz": {
+    "q": "For about how long did Japan's weather agency ask people to take extra care?",
+    "a": [
+     "About a day",
+     "About a week",
+     "About a month",
+     "About a year"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "AP in CP24, 18 Dec",
+     "https://www.cp24.com/news/world/2026/12/18/japans-weather-agency-raises-caution-against-another-major-quake-after-a-m72-quake-off-hokkaido/"
+    ],
+    [
+     "AFP in The Star, 18 Dec",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/magnitude-72-quake-strikes-off-north-japan-no-tsunami-alert"
+    ],
+    [
+     "Hokkaido Shimbun, 18 Dec",
+     "https://www.hokkaido-np.co.jp/article/1429640/"
+    ],
+    [
+     "ANN in KSB, 18 Dec",
+     "https://news.ksb.co.jp/ann/article/17146377"
+    ]
+   ],
+   "where": {
+    "n": "Hokkaido, Japan",
+    "lat": 43.2,
+    "lon": 142.9
+   }
+  },
+  {
+   "id": "in-u19-women-asia-final",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "India's Under-19 women reach the Asia Cup final",
+    "b": [
+     "India's Under-19 women are in the cricket Asia Cup final. They beat Bangladesh by 55 [[u19-runs|runs]] in Dubai on Friday.",
+     "Runs are the points in cricket. India batted first and made 141 runs. Bangladesh were [[u19-allout|all out]] for 86. All out means their batters were out, so their turn to bat was over.",
+     "India will play Sri Lanka in the final on Sunday."
+    ]
+   },
+   "o": {
+    "t": "India beat Bangladesh to reach Under-19 Women's Asia Cup final",
+    "b": [
+     "India have reached the final of the Women's Under-19 Asia Cup 2026, a cricket tournament. They beat Bangladesh by 55 [[u19-runs|runs]] in the second semi-final in Dubai on Friday 18 December.",
+     "India won the [[u19-toss|toss]], the coin flip that decides which team chooses to bat or bowl first, and batted first. They made 141 runs in 20 [[u19-over|overs]]. An over is a set of six balls bowled by one bowler. One India opener, a batter who goes in first, made 51 off 46 balls.",
+     "Bangladesh were [[u19-allout|all out]] for 86, meaning so many of their batters were out that their turn to bat was over. A [[u19-wicket|wicket]] falls each time a batter is out, and one India bowler took three. Sri Lanka beat Pakistan by six wickets in the other semi-final. India play Sri Lanka in the final on Sunday 20 December."
+    ]
+   },
+   "think": "How do you think a team gets ready for a big final?",
+   "quiz": {
+    "q": "By how many runs did India beat Bangladesh?",
+    "a": [
+     "51 runs",
+     "86 runs",
+     "55 runs",
+     "141 runs"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Outlook India, 18 Dec",
+     "https://www.outlookindia.com/sports/cricket/acc-womens-u19-asia-cup-2026-india-beat-bangladesh-by-55-runs-semi-final-bhavika-ahire-ira-jadhav"
+    ],
+    [
+     "SportsTak, 18 Dec",
+     "https://thesportstak.com/cricket/story/india-storm-into-u-19-womens-asia-cup-2026-final-with-55-run-win-over-bangladesh-to-meet-sl-in-title-clash-3570844-2026-12-18"
+    ]
+   ],
+   "where": {
+    "n": "Dubai",
+    "lat": 25.2,
+    "lon": 55.3
+   }
+  },
+  {
+   "id": "g-scotland-estates-nature",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🦅",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "A very large gift of land for nature in Scotland",
+    "b": [
+     "Three [[sc-estate|estates]] have been given to the [[sc-trust|Scottish Wildlife Trust]]. An estate is a very large piece of land.",
+     "The land is south of [[sc-ullapool|Ullapool]] in Scotland. It has rivers, mountain tops and lochs. A loch is a Scottish lake.",
+     "The gift makes the Trust's largest wildlife reserve three times bigger. The aim is [[sc-recovery|nature recovery]]. That means helping damaged land and rivers get healthy again."
+    ]
+   },
+   "o": {
+    "t": "Three Highland estates donated for nature recovery",
+    "b": [
+     "Three [[sc-estate|estates]] named Cabuie, Fada and Bruachaig have been donated to the [[sc-trust|Scottish Wildlife Trust]], a conservation charity in Scotland. An estate here is a very large piece of land with one owner. The land lies south of [[sc-ullapool|Ullapool]], in the north-west Highlands of Scotland.",
+     "The donated land covers 15,502 [[sc-hectare|hectares]]. A hectare is an area 100 metres by 100 metres. With the neighbouring Inverbroom Estate, which the Trust bought in March 2025, it covers about 23,000 hectares. The gift trebles the Trust's largest wildlife reserve, making it three times bigger.",
+     "Jo Pike, the Trust's chief executive, or leader, called it \"a historic moment for nature recovery in Scotland\". [[sc-recovery|Nature recovery]] means helping damaged land and rivers get healthy again. The Trust's vision is of golden eagles soaring over restored peatlands, which are wet, boggy land, pine martens in native woodlands and salmon in healthy rivers."
+    ]
+   },
+   "think": "If you could help one piece of land near you get healthy again, what would you do first?",
+   "quiz": {
+    "q": "How many estates were given to the Scottish Wildlife Trust?",
+    "a": [
+     "Two",
+     "Three",
+     "Six",
+     "Thirteen"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Scottish Wildlife Trust, 18 Dec",
+     "https://scottishwildlifetrust.org.uk/news/scottish-wildlife-trust-trebles-the-size-of-its-largest-wildlife-reserve-thanks-to-landmark-donation/"
+    ],
+    [
+     "The National in Yahoo News UK, 18 Dec",
+     "https://uk.news.yahoo.com/three-highland-estates-worth-40-090722143.html"
+    ]
+   ],
+   "where": {
+    "n": "Ullapool, Scotland",
+    "lat": 57.9,
+    "lon": -5.2
+   }
+  },
+  {
+   "id": "g-nicer-retired",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🔭",
    "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "139 countries team up to protect wild animals",
+    "t": "Robots pack away a space telescope after a long job",
     "b": [
-     "Police and [[ot-customs|customs officers]] in 139 countries worked as a team. They looked for wild animals and plants [[ot-smuggling|smuggled]] across borders.",
-     "Nine lions were rescued in Iraq. In Mozambique, they found three pangolins, scaly animals that eat ants. In Paraguay, they found 44 eggs of macaws, a kind of big parrot.",
-     "The work is called [[ot-thunder|Operation Thunder]]. A leader said it shows the power of working together."
+     "NICER is a [[ni-telescope|telescope]] on the [[ni-iss|International Space Station]]. It sees [[ni-xray|X-rays]], a kind of light our eyes cannot see.",
+     "NICER worked for six and a half years longer than planned. Now NASA has ended its science work.",
+     "On Tuesday, teams on the ground packed it away. They used a [[robot|robot]] arm and a robot called Dextre."
     ]
    },
    "o": {
-    "t": "139 countries join forces against wildlife smuggling",
+    "t": "NASA retires NICER, a telescope that outlasted its plan",
     "b": [
-     "In 139 countries, police and [[ot-customs|customs officers]], who check goods crossing borders, worked together to stop [[ot-smuggling|wildlife smuggling]]: secretly moving animals and plants across borders against the law. This 10th edition of [[ot-thunder|Operation Thunder]] was coordinated by the [[ot-wco|World Customs Organization (WCO)]] and [[ot-interpol|INTERPOL]].",
-     "Officers made 3,300 seizures, taking away more than 60,000 wildlife specimens and products. A specimen here means an animal or plant, alive or dead, or part of one. Live animals were among them: nine lions rescued in Iraq and three pangolins in Mozambique. In Paraguay, officers found 44 blue-and-yellow macaw eggs.",
-     "Ian Saunders, who leads the WCO, said the operation \"demonstrates the power of coordinated Customs and law enforcement efforts\". INTERPOL's leader, Valdecy Urquiza, said lasting impact is measured \"not only by seizures, but by stronger institutions\", meaning the organisations doing this work."
+     "NASA has ended science operations for NICER, an [[ni-xray|X-ray]] [[ni-telescope|telescope]] on the [[ni-iss|International Space Station]]. It announced this on 16 December. X-rays are a kind of light that human eyes cannot see. NICER stands for Neutron star Interior Composition Explorer, and it observed neutron stars, a kind of star.",
+     "The telescope operated for six and a half years beyond its planned mission. On Tuesday 15 December, teams on the ground stowed it, which means they packed it away. They used the Canadarm2 [[robot|robotic]] arm and the Dextre robot, working from Mission Control in Houston and from the Canadian Space Agency's robotics control centre in Saint-Hubert, Quebec.",
+     "NICER will be disposed of, meaning thrown away, with Northrop Grumman's Cygnus XL cargo spacecraft, a craft that carries goods. Both Cygnus and NICER will burn up in Earth's [[ni-atmosphere|atmosphere]], the layer of air around our planet."
     ]
    },
-   "think": "Why might it help when many countries work on the same problem at the same time?",
+   "think": "Why might people use robots, guided from the ground, for some jobs in space?",
    "quiz": {
-    "q": "How many countries took part in Operation Thunder 2026?",
+    "q": "How much longer than planned did NICER operate?",
     "a": [
-     "39",
-     "99",
-     "139",
-     "193"
+     "Six and a half days",
+     "Six and a half weeks",
+     "Six and a half months",
+     "Six and a half years"
     ],
-    "c": 2
+    "c": 3
    },
    "src": [
     [
-     "World Customs Organization, 16 Dec",
-     "https://www.wcoomd.org/en/media/newsroom/2026/december/global-wildlife-trafficking-operation-seizes-over-60000-specimens-identifies-1100-suspects.aspx"
+     "NASA Space Station blog, 16 Dec",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/"
     ],
     [
-     "Euronews, 18 Dec",
-     "https://www.euronews.com/2026/12/18/live-tigers-and-25-tonnes-of-bushmeat-seized-inside-the-biggest-operation-to-tackle-wildli"
+     "Starlust, 18 Dec",
+     "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/"
+    ],
+    [
+     "Space and Sky, 16 Dec",
+     "https://spaceandsky.com/nicer-x-ray-telescope-ends-operations-iss-cygnus-deorbit/"
     ]
    ]
   },
   {
-   "id": "g-gene-therapy-lca1",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "👁️",
-   "date": "2026-12-17",
+   "id": "in-pmi-seven-month-high",
+   "scope": "IN",
+   "cat": "business",
+   "emoji": "📈",
+   "date": "2026-12-16",
    "kind": "news",
    "x": {
-    "t": "Eye treatment helps people sense dim light for three years",
+    "t": "India's businesses got busier in December",
     "b": [
-     "An eye condition that runs in families leads to blindness. It is caused by changes in one [[gt-gene|gene]].",
-     "Scientists, including a team in Philadelphia, USA, tested a treatment. Fifteen people had it once, as an injection into the eye. It gives the eye a working copy of the gene.",
-     "Eyes that got the most treatment became about 100 times better at sensing dim light. This seemed to last three years."
+     "India's businesses got busier in December. A number called the [[pmi-pmi|PMI]] shows this.",
+     "The PMI rose to 58.2. A number above 50 means [[pmi-growth|growth]]. Growth means businesses are doing more.",
+     "It was the highest number in seven months. [[pmi-manufacturing|Factories]] and [[pmi-services|service firms]] both gave jobs to new workers. Service firms do things for people."
     ]
    },
    "o": {
-    "t": "Gene treatment boosts dim-light sensing for three years",
+    "t": "India's business activity reaches a seven-month high",
     "b": [
-     "A one-time treatment has made some people with an eye condition much more sensitive to dim light. The condition is [[gt-lca1|Leber congenital amaurosis type 1 (LCA1)]], a form of blindness passed down in families. It is caused by changes in a [[gt-gene|gene]], one of the instructions inside our cells, called GUCY2D.",
-     "The treatment, ATSN-101, delivers a healthy copy of GUCY2D. Each of 15 people had a one-time injection of it into the eye. Researchers, including a team in Philadelphia, USA, followed them for up to three years.",
-     "In the highest-dose group, treated eyes became on average about 100 times more sensitive to dim light, and the gain appeared to last three years. There were no serious side effects."
+     "India's private businesses grew faster in December. A reading called the HSBC Flash India Composite [[pmi-pmi|PMI]] Output Index, released by HSBC on Wednesday 16 December, rose to 58.2 from 56.6 in November. PMI stands for Purchasing Managers' Index. A reading above 50 indicates [[pmi-growth|growth]], and 58.2 was the highest in seven months.",
+     "Both [[pmi-manufacturing|manufacturing]], which means making goods in factories, and [[pmi-services|services]], businesses that do things for people rather than make goods, picked up. New [[pmi-exports|export]] orders, for goods or services sold to other countries, rose at the fastest pace since April.",
+     "Employment, the number of people in jobs, grew at the fastest pace since September. Input costs, what firms pay for materials and other things they need, rose at the fastest pace in three months. Selling prices rose at the fastest pace in four months, as firms passed on higher costs such as energy and transport."
     ]
    },
-   "think": "How do you find your way in a dark room? What helps you most?",
+   "think": "If you ran a small shop, how would you know it was getting busier?",
    "quiz": {
-    "q": "Eyes that got the most treatment became about how much better at sensing dim light?",
+    "q": "What does a PMI reading above 50 indicate?",
     "a": [
-     "About 2 times",
-     "About 10 times",
-     "About 100 times",
-     "About 1,000 times"
+     "Growth",
+     "Shrinking",
+     "No change at all",
+     "Fewer factories"
     ],
-    "c": 2
+    "c": 0
    },
    "src": [
     [
-     "Penn Medicine, 17 Dec",
-     "https://www.pennmedicine.org/news/vision-remains-100x-better-three-years-after-gene-therapy"
+     "IANS, 16 Dec",
+     "https://ianslive.in/manufacturing-services-activity-gather-pace-in-dec-as-pmi-rises-to-7-month-high--20261216111803"
     ],
     [
-     "JAMA Ophthalmology, 17 Dec",
-     "https://jamanetwork.com/journals/jamaophthalmology/article-abstract/2857537"
+     "ANI in The Tribune, 16 Dec",
+     "https://www.tribuneindia.com/news/business/indias-private-sector-activity-expands-to-seven-month-high-with-composite-pmi-at-58-2-in-december"
+    ],
+    [
+     "Free Press Journal, 16 Dec",
+     "https://www.freepressjournal.in/business/indias-flash-composite-pmi-rises-to-582-in-dec-as-manufacturing-services-activity-accelerate"
     ]
    ],
    "where": {
-    "n": "Philadelphia, USA",
-    "lat": 40.0,
-    "lon": -75.2
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
    }
   },
   {
-   "id": "g-eu-ukraine-moldova-talks",
-   "scope": "global",
-   "cat": "civics",
-   "emoji": "🤝",
+   "id": "in-khelo-india-records",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏅",
    "date": "2026-12-18",
    "kind": "news",
-   "olderOnly": true,
-   "sensitive": "politics",
    "x": {
-    "t": "Ukraine and Moldova open the last topics in talks to join the EU",
+    "t": "Two athletes set meet records at Khelo India Youth Games",
     "b": [
-     "The [[eu-union|European Union]] is a group of countries in Europe. A country that wants to join must hold long talks. The talks are split into many topics.",
-     "Ukraine and Moldova are in talks to join. On Friday 18 December, they opened the last [[eu-cluster|groups of topics]]. These include farming and transport.",
-     "Opening these topics does not mean they have joined. Each topic must still be finished."
+     "Two athletes set [[ki-meetrecord|meet records]] at the [[ki-khelo|Khelo India Youth Games]] on Friday. A meet record is the best mark ever made at these Games.",
+     "A [[ki-highjump|high jumper]] from Maharashtra jumped 2.10 metres. A [[ki-javelin|javelin]] thrower from Madhya Pradesh threw 79.31 metres. A javelin is a light spear thrown in sport.",
+     "The Games are in [[ki-telangana|Telangana]]. Maharashtra are first in the medal table with 45 golds."
     ]
    },
    "o": {
-    "t": "Ukraine and Moldova open final groups of EU membership talks",
+    "t": "Two meet records set on one day at Khelo India Youth Games",
     "b": [
-     "Ukraine and Moldova have opened the last two of six [[eu-cluster|clusters]] in their talks to join the [[eu-union|European Union (EU)]]. A cluster is a group of negotiating topics. A country that wants to join must hold talks with the EU on many topics. On Friday 18 December, the two countries celebrated opening the last two, clusters 4 and 5.",
-     "On Thursday 17 December, EU countries formally agreed to unlock the two clusters, after Hungary withdrew its objections. Ireland's minister Thomas Byrne was set to chair the [[eu-igc|Intergovernmental Conference]] that opened them on 18 December. These clusters cover topics such as farming and transport.",
-     "Opening the clusters does not mean the two countries have joined. Inside the six clusters are 33 chapters, the separate topics of the talks, and each one has to be completed."
+     "Two [[ki-meetrecord|meet records]] were set on Friday 18 December at the [[ki-khelo|Khelo India Youth Games 2026]] in [[ki-telangana|Telangana]]. A meet record is the best mark ever made at these Games.",
+     "In the [[ki-highjump|high jump]], where athletes leap over a raised bar, an athlete from Maharashtra won gold with 2.10 metres. The old mark was 2.07 metres, set in 2022, so the new one is 3 centimetres higher. In the [[ki-javelin|javelin]], a spear thrown for distance, an athlete from Madhya Pradesh won gold with 79.31 metres. The old mark was 75.40 metres, set in 2019.",
+     "In hockey, Odisha beat Madhya Pradesh 4-2 in the men's final. Jharkhand beat defending champions Odisha 4-1 in the women's final. Maharashtra are first in the medal tally, the table of medals won, with 45 gold, 17 silver and 30 bronze. Haryana are second and Rajasthan are third."
     ]
    },
-   "think": "When a group of people makes a big decision together, should everyone have to agree before it goes ahead? Why or why not?",
+   "think": "What do you think helps someone do a little better than anyone before them?",
    "quiz": {
-    "q": "Which two countries opened the last groups of topics in their talks to join the EU?",
+    "q": "Which state's athlete set the high jump meet record?",
     "a": [
-     "Ukraine and Moldova",
-     "Spain and Italy",
-     "Norway and Iceland",
-     "Ireland and Belgium"
+     "Madhya Pradesh",
+     "Haryana",
+     "Maharashtra",
+     "Odisha"
     ],
-    "c": 0
+    "c": 2
    },
    "src": [
     [
-     "Euronews, 18 Dec",
-     "https://euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
+     "PTI in Deccan Chronicle, 18 Dec",
+     "https://www.deccanchronicle.com/sports/ranaware-krishna-chandra-set-meet-records-in-khelo-india-youth-games-2026-2015252"
     ],
     [
-     "Kyiv Independent, 17 Dec",
-     "https://kyivindependent.com/eu-envoys-formally-agree-to-unlock-2-remaining-membership-clusters-for-ukraine-moldova/"
+     "myKhel, 18 Dec",
+     "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+    ]
+   ],
+   "where": {
+    "n": "Telangana, India",
+    "lat": 18.1,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "g-dragon-relocation",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🐉",
+   "date": "2026-12-16",
+   "kind": "calendar",
+   "when": "Monday 21 December",
+   "x": {
+    "t": "Space crew plans to move its ship to a new parking spot",
+    "b": [
+     "The [[dr-iss|International Space Station]] has doors called [[dr-port|docking ports]]. Visiting spaceships join the station there, a bit like parking spots.",
+     "On Monday 21 December, four crew members are due to move their [[dr-dragon|Dragon]] spaceship. They plan to take it to a different port.",
+     "NASA says the move frees a port for another mission that is coming."
+    ]
+   },
+   "o": {
+    "t": "Crew-13 is due to move its Dragon to a new docking port",
+    "b": [
+     "On Monday 21 December, the four members of NASA's SpaceX [[dr-crew13|Crew-13]] are due to move their [[dr-dragon|Dragon]] spacecraft to a different [[dr-port|docking port]] on the [[dr-iss|International Space Station]]. A docking port is a \"door\" where a visiting spacecraft joins the station.",
+     "Dragon is due to move from the forward port of the [[dr-harmony|Harmony module]], a section of the station, to its space-facing port. Undocking, or leaving the port, is planned for 6:20 a.m. EST, United States Eastern time, and redocking for about 7 a.m. The four are Jessica Watkins, Luke Delaney, Joshua Kutryk and Sergey Teteryatnikov.",
+     "NASA says the move frees the forward port for Boeing's upcoming Starliner-1 mission. Flight controllers on the ground are due to monitor it. Crew-13 arrived at the station in October and is due to return to Earth in spring 2027."
+    ]
+   },
+   "think": "When have you had to move something to make room for someone else? What did you need to plan?",
+   "quiz": {
+    "q": "How many crew members are due to move the Dragon spacecraft?",
+    "a": [
+     "Two",
+     "Three",
+     "Four",
+     "Six"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "NASA",
+     "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
     ],
     [
-     "Eunews, 17 Dec",
-     "https://www.eunews.it/en/2026/12/17/ukraine-and-moldova-move-closer-to-the-eu-energy-and-agriculture-clusters-officially-opened/"
+     "Starlust, 16 Dec",
+     "https://starlust.org/crew-13-will-move-their-dragon-capsule-to-a-different-location-on-the-iss-when-and-how-to-watch"
     ]
    ]
   },
   {
-   "id": "g-social-spiders-mutation",
+   "id": "g-christmas-carol-1843",
    "scope": "global",
-   "cat": "nature",
-   "emoji": "🕷️",
-   "date": "2026-12-17",
-   "kind": "news",
+   "cat": "culture",
+   "emoji": "📖",
+   "date": "2026-12-19",
+   "kind": "calendar",
+   "when": "19 December 1843",
    "x": {
-    "t": "Spiders that live together get fewer new DNA changes",
+    "t": "'A Christmas Carol' came out 183 years ago today",
     "b": [
-     "Some spiders live together in groups. Their close relatives live alone.",
-     "Every living thing has DNA, a kind of recipe for the body. When it is copied, small mistakes can slip in. These are called [[ss-mutation|mutations]].",
-     "Scientists at [[ss-aarhus|Aarhus University]] studied seven kinds of spiders. Those living together got new mutations about half as often as those living alone. Scientists had expected the opposite."
+     "A book called \"A Christmas Carol\" came out on 19 December 1843. That was 183 years ago today. [[cc-dickens|Charles Dickens]] wrote it.",
+     "It is a ghost story. In it, a man called [[cc-scrooge|Scrooge]] has visitors.",
+     "The first [[cc-printing|printing]] was 6,000 copies. They were all sold by Christmas. Today the book is called a classic."
     ]
    },
    "o": {
-    "t": "Social spiders gain new mutations about half as often, study finds",
+    "t": "On this day in 1843: 'A Christmas Carol' is published",
     "b": [
-     "Some spiders live together in groups, while their relatives live alone. Scientists at [[ss-aarhus|Aarhus University]] found that these social spiders pick up new [[ss-mutation|mutations]] about half as often as their relatives. A mutation is a small change in DNA, the instructions inside cells, often a copying error when cells divide. The study appeared in the journal Science on 17 December.",
-     "The team studied seven species, or kinds, of [[ss-stegodyphus|Stegodyphus]] spiders, three of them social. Social living evolved, or came about over many generations, separately three times in this group.",
-     "This was the opposite of what scientists expected. No one is sure why. The authors propose that the way these spiders grow and breed might be behind it, such as smaller body size and fewer but larger eggs."
+     "On 19 December 1843, 183 years ago today, a book called \"A Christmas Carol\" was published, which means it was printed and put on sale. Its author was [[cc-dickens|Charles Dickens]].",
+     "The book is a ghost story. In it, a man called [[cc-scrooge|Scrooge]] has visitors.",
+     "The first [[cc-printing|printing]], meaning the first batch of copies made at one time, was 6,000 copies. They were sold out by Christmas. Today, 183 years later, the book is called a classic. A classic is a book that people go on valuing long after it was written."
     ]
    },
-   "think": "Would you rather live in a big shared home with lots of others, or have a space all to yourself? Why?",
+   "think": "Why do you think some stories are still read many years after they were written?",
    "quiz": {
-    "q": "How often did the spiders that live together get new mutations, compared with their relatives?",
+    "q": "How many copies of \"A Christmas Carol\" were in the first printing?",
     "a": [
-     "About half as often",
-     "About twice as often",
-     "Exactly as often",
-     "Ten times as often"
+     "600",
+     "6,000",
+     "16,000",
+     "60,000"
     ],
-    "c": 0
+    "c": 1
    },
    "src": [
     [
-     "EurekAlert (Aarhus University), 17 Dec",
-     "https://www.eurekalert.org/news-releases/1156410"
+     "History Today",
+     "https://www.historytoday.com/node/56226"
     ],
     [
-     "EurekAlert (AAAS/Science), 17 Dec",
-     "https://www.eurekalert.org/news-releases/1155721"
+     "Oxford University Press blog",
+     "https://blog.oup.com/2011/12/christmas-carol/"
     ],
     [
-     "Science, 17 Dec",
-     "https://www.science.org/doi/10.1126/science.aeb4028"
+     "History.com",
+     "https://www.history.com/this-day-in-history/december-19/a-christmas-carol-is-published"
     ]
-   ],
-   "where": {
-    "n": "Aarhus, Denmark",
-    "lat": 56.2,
-    "lon": 10.2
-   }
+   ]
   }
  ],
  "glossary": {
-  "ms-satellite": [
-   "Satellite",
-   "science",
-   "A machine that circles the Earth.",
-   "A machine that circles the Earth in orbit."
+  "sq-squash": [
+   "Squash",
+   "words",
+   "A sport. Players use rackets to hit a small ball against a wall.",
+   "A racket sport in which players hit a small ball against the walls of an indoor court."
   ],
-  "ms-kourou": [
-   "Kourou",
+  "sq-bronze": [
+   "Bronze medal",
+   "words",
+   "A medal with a brown-gold colour. In sport it comes after gold and silver.",
+   "The medal that ranks after gold and silver in sport. This one is India's first medal at the World Squash Team Championships."
+  ],
+  "sq-semi": [
+   "Semi-final",
+   "words",
+   "A match played by the last four teams. The winners go to the final.",
+   "The round played by the last four teams. The winners go on to the final."
+  ],
+  "sq-tie": [
+   "Tie",
+   "words",
+   "A contest between two teams. Here it was three matches.",
+   "A contest between two teams. At this event a tie is three matches between two countries."
+  ],
+  "sq-cheongju": [
+   "Cheongju",
    "places",
-   "A place in French Guiana. Rockets lift off from there.",
-   "A place in French Guiana. It is home to Europe's spaceport."
+   "A city in South Korea. The World Squash Team Championships are there.",
+   "A city in South Korea where the World Squash Team Championships are being played."
   ],
-  "ms-ariane": [
-   "Ariane 6",
+  "u19-runs": [
+   "Runs",
+   "words",
+   "The points in cricket. The team with more runs wins.",
+   "The points a team scores in cricket. The team with more runs wins the match."
+  ],
+  "u19-toss": [
+   "Toss",
+   "words",
+   "A coin flip before a match. It decides which team chooses to bat or bowl first.",
+   "The coin flip before a cricket match. The team that wins it chooses whether to bat or bowl first."
+  ],
+  "u19-over": [
+   "Over",
+   "words",
+   "Six balls bowled by one bowler.",
+   "A set of six balls bowled by one bowler. India batted for 20 overs in this match."
+  ],
+  "u19-wicket": [
+   "Wicket",
+   "words",
+   "When a batter is out, a wicket falls.",
+   "A wicket falls each time a batter is out. A bowler who gets a batter out takes a wicket."
+  ],
+  "u19-allout": [
+   "All out",
+   "words",
+   "When a team's turn to bat is over. Its batters are out.",
+   "A team is all out when so many of its batters are out that its turn to bat is over."
+  ],
+  "ki-meetrecord": [
+   "Meet record",
+   "words",
+   "The best mark ever made at these Games.",
+   "The best mark ever made at one sports event, here the Khelo India Youth Games."
+  ],
+  "ki-khelo": [
+   "Khelo India Youth Games",
+   "civics",
+   "A sports event where young athletes from India's states win medals.",
+   "A sports event in which young athletes compete for India's states. The 2026 Games are in Telangana."
+  ],
+  "ki-telangana": [
+   "Telangana",
+   "places",
+   "A state in India. The Khelo India Youth Games 2026 are there.",
+   "A state in India where the Khelo India Youth Games 2026 are being held."
+  ],
+  "ki-highjump": [
+   "High jump",
+   "words",
+   "A sport where you jump over a high bar.",
+   "An athletics event in which athletes leap over a raised bar. The highest jump wins."
+  ],
+  "ki-javelin": [
+   "Javelin",
+   "words",
+   "A light spear thrown in sport.",
+   "A light spear thrown for distance in athletics. The longest throw wins."
+  ],
+  "pmi-pmi": [
+   "PMI",
+   "words",
+   "A number that shows if businesses are getting busier. Above 50 means growth.",
+   "Short for Purchasing Managers' Index, a reading of business activity. A reading above 50 indicates growth."
+  ],
+  "pmi-growth": [
+   "Growth",
+   "words",
+   "When businesses do more than before.",
+   "When businesses make, sell or do more than before."
+  ],
+  "pmi-manufacturing": [
+   "Manufacturing",
+   "words",
+   "Making things in factories.",
+   "Making goods in factories."
+  ],
+  "pmi-services": [
+   "Services",
+   "words",
+   "Businesses that do things for people. They do not make goods.",
+   "Businesses that do things for people rather than make goods."
+  ],
+  "pmi-exports": [
+   "Exports",
+   "words",
+   "Things sold to other countries.",
+   "Goods or services sold to other countries."
+  ],
+  "sb-booster": [
+   "Booster",
    "tech",
-   "The rocket that is due to carry the satellite up.",
-   "The rocket that is due to carry the satellite."
+   "The lower part of a rocket.",
+   "The lower, first part of a rocket. Super Heavy is the booster of SpaceX's Starship rocket."
   ],
-  "ms-polar": [
-   "Polar orbit",
-   "science",
-   "A path around the Earth that goes from pole to pole.",
-   "A path around the Earth that goes from pole to pole. This satellite's planned orbit is about 800 km up."
-  ],
-  "ms-eumetsat": [
-   "EUMETSAT",
-   "civics",
-   "A group that looks after weather satellites.",
-   "The organisation that is due to operate the Metop-SGB1 weather satellite."
-  ],
-  "bj-rate": [
-   "Interest rate",
-   "words",
-   "Interest is the little extra you pay back when you borrow money.",
-   "The price of borrowing money. It is the extra a borrower pays back on top of the amount borrowed."
-  ],
-  "bj-central": [
-   "Central bank",
-   "civics",
-   "A special bank that sets a main rate of interest.",
-   "A bank, such as the Bank of Japan, that sets a main interest rate. It can raise the rate to bring price rises down."
-  ],
-  "bj-boj": [
-   "Bank of Japan",
-   "civics",
-   "Japan's central bank. It made its rate higher on Friday.",
-   "Japan's central bank. On 18 December 2026 it raised its key interest rate to 1.5%, the highest in 31 years."
-  ],
-  "bj-bp": [
-   "Basis point",
-   "words",
-   "A very small step used to measure interest rates.",
-   "A hundredth of a percentage point. 25 basis points make a quarter of a percentage point."
-  ],
-  "bj-inflation": [
-   "Inflation",
-   "words",
-   "When prices go up over time.",
-   "The rise in prices over time. The Bank of Japan aims to steady it at its target."
-  ],
-  "gt-gene": [
-   "Gene",
-   "science",
-   "A tiny instruction inside our bodies.",
-   "A set of instructions inside our cells, passed down from parents to children. A change in a gene can cause a condition."
-  ],
-  "gt-lca1": [
-   "Leber congenital amaurosis type 1",
-   "science",
-   "An eye condition that runs in families and leads to blindness.",
-   "An inherited form of blindness, also called LCA1, caused by changes in the GUCY2D gene."
-  ],
-  "pf-stubble": [
-   "Stubble",
-   "words",
-   "The stalks left in a field after a crop is cut.",
-   "The stalks left in fields after a crop is harvested."
-  ],
-  "pf-sentinel": [
-   "Sentinel-2",
+  "sb-pad": [
+   "Launch pad",
    "tech",
-   "Satellites that take pictures of Earth from space. This study used their pictures.",
-   "Satellites whose images the study used to compare fields before and after the burning season."
+   "The place a rocket stands on before it lifts off.",
+   "The place a rocket launches from. Pad 39A is at NASA's Kennedy Space Center in Florida."
   ],
-  "pf-punjab": [
-   "Punjab",
+  "sb-kennedy": [
+   "Kennedy Space Center",
    "places",
-   "A state in north India.",
-   "A state in north India. The study estimates 15,434 to 22,781 square kilometres of its paddy land were burnt this season."
+   "A NASA space centre in Florida. The launch pad in this story is there.",
+   "A NASA space centre in Florida. Launch pad 39A is there."
   ],
-  "kf-kalakshetra": [
-   "Kalakshetra Foundation",
-   "places",
-   "An arts centre in Chennai. It is marking 90 years.",
-   "An arts centre in Chennai, linked with classical dance such as Bharatanatyam. It is marking 90 years."
-  ],
-  "kf-chennai": [
-   "Chennai",
-   "places",
-   "A big city in south India.",
-   "A city in south India, home of the Kalakshetra Foundation."
-  ],
-  "kf-bharatanatyam": [
-   "Bharatanatyam",
-   "words",
-   "A classical Indian dance.",
-   "A classical dance form of India. Kalakshetra has helped preserve and promote it."
-  ],
-  "kf-rukmini": [
-   "Rukmini Devi Arundale",
-   "people",
-   "The person who started Kalakshetra.",
-   "The founder of the Kalakshetra Foundation."
-  ],
-  "kf-softpower": [
-   "Soft power",
-   "civics",
-   "When a country makes friends through its culture, not force.",
-   "The way a country wins friends and respect through its culture and ideas rather than force."
-  ],
-  "eu-union": [
-   "European Union",
-   "civics",
-   "A group of countries in Europe that work together.",
-   "A group of European countries that work together and share some rules."
-  ],
-  "eu-cluster": [
-   "Cluster",
-   "civics",
-   "A group of topics talked about together.",
-   "In talks to join the EU, a group of negotiating topics. There are six clusters, each made up of smaller topics called chapters."
-  ],
-  "eu-igc": [
-   "Intergovernmental Conference",
-   "civics",
-   "A meeting between governments.",
-   "A formal meeting between the governments of EU member states and a country that wants to join, used to open parts of the talks."
-  ],
-  "ss-aarhus": [
-   "Aarhus University",
-   "places",
-   "A university. Its scientists studied spiders.",
-   "A university whose team studied social and solitary spiders."
-  ],
-  "ss-mutation": [
-   "Mutation",
+  "sb-propellant": [
+   "Propellant",
    "science",
-   "A small change in DNA. It often happens when cells copy DNA.",
-   "A small change in DNA, often a copying error made when cells divide."
+   "The fuel and oxygen a rocket burns.",
+   "The fuel and the oxygen a rocket burns. For this booster it is liquid methane and liquid oxygen."
   ],
-  "ss-stegodyphus": [
-   "Stegodyphus",
+  "sb-staticfire": [
+   "Static fire test",
+   "tech",
+   "A test where a rocket's engines are fired but the rocket stays on the ground.",
+   "A test in which a rocket's engines are fired while the rocket stays on the ground."
+  ],
+  "robot": [
+   "Robot",
+   "tech",
+   "A machine that can do jobs. A computer or people far away control it.",
+   "A machine that can do jobs, controlled by a computer or by people from a distance."
+  ],
+  "ni-telescope": [
+   "Telescope",
    "science",
-   "A group of spiders. Some kinds live together and some live alone.",
-   "A group of spider species. Social living evolved separately three times in this group."
+   "A tool for looking at faraway things, like stars.",
+   "An instrument for observing faraway objects such as stars. NICER is an X-ray telescope."
   ],
-  "ot-customs": [
-   "Customs officers",
+  "ni-xray": [
+   "X-rays",
+   "science",
+   "A kind of light our eyes cannot see.",
+   "A kind of light that human eyes cannot see."
+  ],
+  "ni-iss": [
+   "International Space Station",
+   "places",
+   "A station in space. The NICER telescope is on it.",
+   "A station in space. NICER, an X-ray telescope, is on it."
+  ],
+  "ni-atmosphere": [
+   "Atmosphere",
+   "science",
+   "The layer of air around our planet.",
+   "The layer of air around a planet such as Earth."
+  ],
+  "dr-iss": [
+   "International Space Station",
+   "places",
+   "A station in space. Visiting spaceships join it at its docking ports.",
+   "A station in space with docking ports where visiting spacecraft join it. Crew-13 arrived there in October."
+  ],
+  "dr-port": [
+   "Docking port",
+   "tech",
+   "A door where a visiting spaceship joins the space station.",
+   "A door where a visiting spacecraft joins the space station."
+  ],
+  "dr-dragon": [
+   "Dragon",
+   "tech",
+   "The spaceship that the four crew members are due to move.",
+   "The spacecraft of NASA's SpaceX Crew-13."
+  ],
+  "dr-crew13": [
+   "Crew-13",
    "people",
-   "People who check things that come into or leave a country.",
-   "Officials who check goods that cross a country's borders."
+   "Four crew members on the space station.",
+   "The four members of NASA's SpaceX Crew-13 mission. They arrived at the space station in October and are due to return to Earth in spring 2027."
   ],
-  "ot-thunder": [
-   "Operation Thunder",
+  "dr-harmony": [
+   "Harmony module",
+   "places",
+   "A part of the space station with docking ports.",
+   "One section of the International Space Station. It has a forward port and a space-facing port."
+  ],
+  "ma-massachusetts": [
+   "Massachusetts",
+   "places",
+   "A state in the United States.",
+   "A state in the United States. Its governor is Maura Healey."
+  ],
+  "ma-governor": [
+   "Governor",
    "civics",
-   "Teamwork by 139 countries to stop wild animals and plants being moved in secret.",
-   "A worldwide operation against wildlife smuggling, coordinated by the World Customs Organization and INTERPOL. The 2026 edition was its 10th."
+   "The leader of a state. Maura Healey is the governor of Massachusetts.",
+   "The leader of a state's government. In Massachusetts, a bill becomes law when the governor signs it."
   ],
-  "ot-smuggling": [
-   "Smuggling",
+  "ma-social": [
+   "Social media",
+   "tech",
+   "Apps and websites where people share messages, photos and videos.",
+   "Apps and websites where people post and share messages, photos and videos with others."
+  ],
+  "ma-ag": [
+   "Attorney General",
+   "civics",
+   "A state's top law officer.",
+   "A state's top law officer. In Massachusetts this is Andrea Campbell, who must issue regulations on how platforms check users' ages."
+  ],
+  "ma-scroll": [
+   "Infinite scroll",
+   "tech",
+   "A screen that keeps showing more as you move down, with no end.",
+   "A design where a page keeps loading more as you scroll, so it never reaches an end. It is one of the features the law names."
+  ],
+  "jq-jma": [
+   "Japan Meteorological Agency",
+   "civics",
+   "Japan's weather agency. It gave people advice after the earthquake.",
+   "Japan's weather agency, known as the JMA. It reported the earthquake's preliminary magnitude and issued the special advisory."
+  ],
+  "jq-hokkaido": [
+   "Hokkaido",
+   "places",
+   "An area in northern Japan.",
+   "An area in northern Japan. The earthquake on 18 December was centred off its eastern coast."
+  ],
+  "jq-earthquake": [
+   "Earthquake",
+   "science",
+   "When the ground shakes.",
+   "A sudden shaking of the ground. Its size is given as a number called magnitude."
+  ],
+  "jq-magnitude": [
+   "Magnitude",
+   "science",
+   "A number that tells how big an earthquake is.",
+   "A number for the size of an earthquake. This one had a preliminary magnitude of 7.2."
+  ],
+  "jq-tsunami": [
+   "Tsunami",
+   "science",
+   "Big sea waves that an earthquake under the sea can cause.",
+   "A series of large sea waves that an undersea earthquake can cause."
+  ],
+  "saf-saf": [
+   "Sustainable Aviation Fuel (SAF)",
+   "science",
+   "A fuel for planes. Sustainable means meant to be less harmful to the environment.",
+   "A fuel for aircraft described as sustainable, which means meant to be less harmful to the environment. Aviation means flying aircraft."
+  ],
+  "saf-blend": [
+   "Blend",
    "words",
-   "Moving things across borders in secret, against the law.",
-   "Secretly moving things across borders against the law."
+   "A mix of two or more things.",
+   "A mix. A 1 per cent SAF blend is 1 per cent SAF mixed with ordinary jet fuel."
   ],
-  "ot-wco": [
-   "World Customs Organization",
-   "civics",
-   "A world group for customs officers. It helped lead Operation Thunder.",
-   "An international organisation that coordinated Operation Thunder 2026 with INTERPOL. Its Secretary General is Ian Saunders."
+  "saf-jet": [
+   "Jet fuel",
+   "science",
+   "The fuel that jet planes burn to fly.",
+   "The fuel that jet aircraft engines burn."
   ],
-  "ot-interpol": [
-   "INTERPOL",
-   "civics",
-   "A world group for police. It helped lead Operation Thunder.",
-   "An international police organisation that coordinated Operation Thunder 2026 with the World Customs Organization. Its Secretary General is Valdecy Urquiza."
+  "saf-panipat": [
+   "Panipat",
+   "places",
+   "A place in India. The SAF for this flight was made there.",
+   "A place in India where Indian Oil Corporation Ltd (IOCL) produced the SAF used on the flight."
   ],
-  "cricket-century": [
-   "Century",
+  "saf-emissions": [
+   "Emissions",
+   "science",
+   "Gases that go into the air, for example when fuel burns.",
+   "Gases released into the air, for example when engines burn fuel."
+  ],
+  "ok-okapi": [
+   "Okapi",
+   "science",
+   "An Endangered forest animal. A baby okapi is called a calf.",
+   "An Endangered animal found only in the forests of the Democratic Republic of Congo."
+  ],
+  "ok-london-zoo": [
+   "London Zoo",
+   "places",
+   "A zoo in London. A charity called ZSL runs it.",
+   "A zoo in London, run by the conservation charity ZSL."
+  ],
+  "ok-endangered": [
+   "Endangered",
+   "science",
+   "At risk of dying out. A group called the IUCN keeps a list of animals and plants at risk.",
+   "At risk of dying out. The IUCN, the International Union for Conservation of Nature, keeps a list of how threatened species are, and it classifies the okapi as Endangered."
+  ],
+  "ok-drc": [
+   "Democratic Republic of Congo",
+   "places",
+   "A country with forests. Okapi are found only there.",
+   "The only country where okapi are found. They live in its forests."
+  ],
+  "ok-breeding": [
+   "Conservation breeding programme",
+   "science",
+   "A plan that keeps okapi in zoos healthy.",
+   "A global programme that keeps okapi in zoos healthy."
+  ],
+  "sc-estate": [
+   "Estate",
    "words",
-   "In cricket, 100 runs or more made by one batter.",
-   "In cricket, a score of 100 runs or more by one batter in a single innings."
+   "A very large piece of land with one owner.",
+   "Here, a very large piece of land with one owner."
+  ],
+  "sc-trust": [
+   "Scottish Wildlife Trust",
+   "civics",
+   "A charity in Scotland that works to protect nature.",
+   "A conservation charity in Scotland. Its chief executive is Jo Pike."
+  ],
+  "sc-ullapool": [
+   "Ullapool",
+   "places",
+   "A place in Scotland. The gift of land is south of it.",
+   "A place in Scotland. The donated land lies south of it, in the north-west Highlands."
+  ],
+  "sc-hectare": [
+   "Hectare",
+   "science",
+   "A piece of land 100 metres long and 100 metres wide.",
+   "A measure of area: 100 metres by 100 metres."
+  ],
+  "sc-recovery": [
+   "Nature recovery",
+   "science",
+   "Helping damaged land and rivers get healthy again.",
+   "Helping damaged land and rivers get healthy again."
+  ],
+  "cc-dickens": [
+   "Charles Dickens",
+   "people",
+   "The writer of the book \"A Christmas Carol\".",
+   "The author of \"A Christmas Carol\", which was published on 19 December 1843."
+  ],
+  "cc-scrooge": [
+   "Scrooge",
+   "people",
+   "A man in the story \"A Christmas Carol\".",
+   "A man in \"A Christmas Carol\" who has visitors in the story."
+  ],
+  "cc-printing": [
+   "Printing",
+   "words",
+   "One batch of copies of a book, all made at one time.",
+   "One batch of copies of a book made at one time."
+  ],
+  "odi-cricket": [
+   "One-day international (ODI)",
+   "words",
+   "A cricket match between two countries that is played in one day.",
+   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
   ],
   "cricket-target": [
    "Target",
@@ -622,304 +1059,436 @@
    "The number of runs the second team needs to win.",
    "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
   ],
-  "batting-partnership": [
-   "Partnership",
-   "words",
-   "The runs two batters make while batting together.",
-   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
-  ],
   "run-chase": [
    "Chase",
    "words",
    "When the team batting second tries to reach the target.",
    "In cricket, the second team's attempt to reach the target set by the team that batted first."
   ],
-  "odi-cricket": [
-   "One-day international (ODI)",
+  "cricket-century": [
+   "Century",
    "words",
-   "A cricket match between two countries that is played in one day.",
-   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
+   "In cricket, 100 runs or more made by one batter.",
+   "In cricket, a score of 100 runs or more by one batter in a single innings."
+  ],
+  "batting-partnership": [
+   "Partnership",
+   "words",
+   "The runs two batters make while batting together.",
+   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
   ]
  },
  "deep": {
-  "g-metop-sgb1-launch-day": {
-   "ctx": "Metop-SGB1 is Europe's new weather satellite, designed to measure winds, rain, ice clouds and sea ice with the aim of sharper forecasts, and EUMETSAT is due to operate it. The flight, called VA272, had been set for 21:36 Kourou time on 17 December. Arianespace stopped the automatic final part of the countdown after a technical event, and decided to reschedule the launch.",
-   "ask": "Launch teams stop a countdown when a check is not right, even at the very last moment. Is it always better to wait, or could stopping too often cause problems of its own?",
+  "in-squash-bronze": {
+   "ctx": "This was the first time India's men had reached the semi-final of the World Squash Team Championships; their previous result was fifth at the 2024 edition in Hong Kong, China. France, who beat India 2-1, were the bronze medallists at the previous three editions. Egypt are the reigning champions.",
+   "ask": "India's men lost their semi-final but still won their first medal at this event. Should a team's success be judged mainly by medals and results, or by how far it has improved on its own past? What might each way of judging miss?",
    "jobs": [
-    "Rocket engineer",
-    "Launch controller",
-    "Meteorologist (a scientist who studies the weather)"
+    "Squash coach",
+    "Sports physiotherapist",
+    "Sports journalist"
    ]
   },
-  "in-paddy-fires-satellite": {
-   "ctx": "The study used three measures: the number and spread of active fires, the time of day fires peaked, and the total area burnt. For Uttar Pradesh it estimates 16 to 24% of the paddy area was burnt, and for Madhya Pradesh 17 to 25%. Chandra Bhushan of iFOREST said: \"Stubble burning remains widespread in Punjab and Haryana and is growing in states, such as Uttar Pradesh and Madhya Pradesh.\"",
-   "ask": "Satellite studies like this give a range rather than one exact number. Is a range good enough to plan what to do next, or is it worth spending more time and money to measure more exactly?",
+  "g-okapi-calf-london": {
+   "ctx": "The IUCN, which keeps a list of how threatened species are, classifies the okapi as Endangered. Okapi are found only in the forests of the Democratic Republic of Congo, where they are threatened by habitat loss and hunting. ZSL is the conservation charity that runs London Zoo, and ZSL fellow Sir Harry Johnston brought the species to the attention of the western world in 1901.",
+   "ask": "A global programme keeps okapi in zoos healthy, while okapi in the forests are threatened by habitat loss and hunting. How should effort be shared between breeding an Endangered species in zoos and protecting it where it lives? What can each do that the other cannot?",
    "jobs": [
-    "Remote sensing scientist",
-    "Agricultural scientist",
-    "Environmental data analyst"
+    "Zookeeper",
+    "Wildlife veterinarian",
+    "Conservation geneticist"
    ]
   },
-  "g-boj-rate-rise": {
-   "ctx": "The Bank of Japan raised its key rate by 25 basis points, from 1.25% to 1.5%, a level last seen in 1995. It raised the rate to help steady inflation, the rise in prices over time, at its target.",
-   "ask": "Raising rates can slow price rises, but it also makes borrowing cost more for families and businesses. Should a central bank act early to keep prices steady, or wait for more signs that prices are rising too fast?",
+  "g-massachusetts-phone-law": {
+   "ctx": "Governor Maura Healey signed the legislation on 17 December 2026, but its rules start later: the school phone rule in the 2027-28 school year and the social media rules on 1 January 2028. The law also says platforms must limit addictive features and notifications for young users, and companies must report data on young users' activity and on complaints about harms. The state's education department will provide resources to help schools teach about the risks of social media.",
+   "ask": "Should a state make rules about children's phones and social media accounts, or should families and schools decide for themselves? What might someone who likes this law say, and what might someone who dislikes it say?",
+   "jobs": [
+    "Lawyer",
+    "School principal",
+    "Software engineer"
+   ]
+  },
+  "in-saf-flight": {
+   "ctx": "The flight used Sustainable Aviation Fuel produced by Indian Oil Corporation Ltd at Panipat. India's target is 1 per cent SAF blending for international flights in 2027, rising to 2 per cent in 2028. The targets are linked to CORSIA, a scheme of the International Civil Aviation Organization (ICAO) about emissions from international flights.",
+   "ask": "Should a 1 per cent target be seen as real progress, or as too small to matter yet? What would you want to know before deciding?",
+   "jobs": [
+    "Chemical engineer",
+    "Airline pilot",
+    "Environmental scientist"
+   ]
+  },
+  "g-starship-booster-florida": {
+   "ctx": "Super Heavy is the booster, the lower, first part, of SpaceX's Starship rocket, and the Starship upper stage rides on top. This booster, called Booster 24, arrived in Florida by sea without its 33 Raptor engines, and the tests planned on pad 39A try out the pad's propellant systems. The upper stage is finishing its own tests at Starbase, Texas, and will then be shipped to Kennedy.",
+   "ask": "The plan for this booster has several steps: checkouts, a propellant loading test, then a static fire test with the engines fitted. Is it better to test a new rocket and pad slowly, one step at a time, or to move faster and learn from what goes wrong? What could each approach gain and lose?",
+   "jobs": [
+    "Propulsion engineer",
+    "Launch pad technician",
+    "Test engineer"
+   ]
+  },
+  "g-japan-quake-hokkaido": {
+   "ctx": "The Japan Meteorological Agency reported a preliminary magnitude of 7.2 for the earthquake, which was centred off the eastern coast of Hokkaido at a depth of about 40 kilometres. The agency said there was no danger of a tsunami. It issued a special advisory asking people in Hokkaido and, AP reports, six other prefectures on Japan's north-eastern coasts to take extra care for about a week.",
+   "ask": "Should official advice after an earthquake be short and simple so that everyone can follow it, or detailed so that people can judge for themselves? What might each approach get right?",
+   "jobs": [
+    "Seismologist",
+    "Emergency planner",
+    "Science communicator"
+   ]
+  },
+  "in-u19-women-asia-final": {
+   "ctx": "After winning the toss, India made 141 for 4 in 20 overs, with an opening stand of 39. Bangladesh were all out for 86 in 17.3 overs. One India bowler took three wickets and two others took two each.",
+   "ask": "India chose to bat first after winning the toss. In a knockout match, is it better to bat first and set a score, or to bowl first and know exactly how many runs you need? What are the risks of each choice?",
+   "jobs": [
+    "Cricket coach",
+    "Cricket umpire",
+    "Sports performance analyst"
+   ]
+  },
+  "g-scotland-estates-nature": {
+   "ctx": "The three donated estates cover 15,502 hectares, and the neighbouring Inverbroom Estate, which the Trust bought in March 2025 with a private donation, is 7,618 hectares. Together they cover about 23,000 hectares, almost as large as the city of Edinburgh. Ian Turnbull, chair of the Wester Ross Biosphere, called it \"a significant opportunity\", linking nature recovery with local livelihoods, skills and learning.",
+   "ask": "The aim is nature recovery at landscape scale, and Ian Turnbull links it with local livelihoods, skills and learning. When a very large area is looked after mainly for nature, how should the needs of wildlife and of the people who live and work nearby be weighed? Who should have a say in the decisions?",
+   "jobs": [
+    "Ecologist",
+    "Nature reserve ranger",
+    "Land manager"
+   ]
+  },
+  "g-nicer-retired": {
+   "ctx": "NICER stands for Neutron star Interior Composition Explorer, and it observed neutron stars from the International Space Station. It operated for six and a half years beyond its planned mission. Teams in Houston and in Saint-Hubert, Quebec, stowed it using the Canadarm2 robotic arm and the Dextre robot, and it will burn up in Earth's atmosphere along with the Cygnus XL cargo spacecraft.",
+   "ask": "NICER kept operating for six and a half years beyond its planned mission. When a science instrument outlasts its plan, should a space agency keep running it for as long as it works, or set an end date so that people and resources can move to new projects? What would you want to know before deciding?",
+   "jobs": [
+    "Robotics engineer",
+    "Astrophysicist",
+    "Flight controller"
+   ]
+  },
+  "in-pmi-seven-month-high": {
+   "ctx": "The HSBC Flash India Composite PMI Output Index rose to 58.2 in December from 56.6 in November, a seven-month high, and the manufacturing PMI rose to 56.5 from 55.7, a 10-month high. New export orders rose at the fastest pace since April, with buyers including Bangladesh, Brazil, Canada, Nepal and Singapore. At the same time, input costs rose at the fastest pace in three months and selling prices at the fastest pace in four months.",
+   "ask": "Firms passed on higher costs such as energy and transport by raising their selling prices. When its costs go up, should a business raise its prices, or keep them the same and earn less? Who gains and who loses each way?",
    "jobs": [
     "Economist",
-    "Financial journalist",
-    "Bank manager"
+    "Supply chain manager",
+    "Business journalist"
    ]
   },
-  "in-kalakshetra-90": {
-   "ctx": "Kalakshetra was founded by Rukmini Devi Arundale, and this is its 73rd Annual Arts Festival. The foundation has contributed to the preservation and promotion of Indian classical arts, including Bharatanatyam.",
-   "ask": "Should classical arts be taught exactly the way they were passed down, or should each new generation of artists be free to change them?",
+  "in-khelo-india-records": {
+   "ctx": "The high jump meet record rose by 3 cm, from 2.07 m (set in 2022) to 2.10 m, and the javelin record rose by 3.91 m, from 75.40 m (set in 2019) to 79.31 m. In the javelin, silver went to Karnataka with 73.70 m and bronze to Uttar Pradesh with 70.68 m. Maharashtra are first in the medal tally with 45 gold, 17 silver and 30 bronze, ahead of Haryana with 31 gold, 12 silver and 12 bronze.",
+   "ask": "In the medal tally, Rajasthan are third with 12 gold and 27 medals in all, while Telangana are seventh with 7 gold and 29 medals in all. Should a medal table rank teams by gold medals or by total medals? What does each way reward?",
    "jobs": [
-    "Classical dancer",
-    "Music teacher",
-    "Arts festival organiser"
+    "Athletics coach",
+    "Sports scientist",
+    "Physical education teacher"
    ]
   },
-  "g-operation-thunder-wildlife": {
-   "ctx": "Operation Thunder is coordinated by the World Customs Organization and INTERPOL, and 2026 was its 10th edition. It brings together customs, police and other law enforcement agencies, and this year 139 countries took part. They made 3,300 seizures of more than 60,000 wildlife specimens and products.",
-   "ask": "INTERPOL's leader says lasting impact is measured not only by seizures but by stronger institutions. Should an operation like this be judged mainly by what officers find, or by how well countries' teams keep working afterwards? What might each way of judging miss?",
+  "g-dragon-relocation": {
+   "ctx": "Crew-13 arrived at the International Space Station in October and is due to return to Earth in spring 2027. NASA plans for the four crew members to move Dragon from the Harmony module's forward port to its space-facing port. NASA says this frees the forward port for Boeing's upcoming Starliner-1 mission, and flight controllers in Houston and in Hawthorne, California, are due to monitor the move.",
+   "ask": "The crew is due to move Dragon so that a port is free for a later mission. When a station has a limited number of ports, should the ships already there move to make room, or should arriving missions be planned around the ports that are open? What might each choice cost in time and effort?",
    "jobs": [
-    "Customs officer",
-    "Wildlife veterinarian",
-    "Conservation biologist"
+    "Flight controller",
+    "Astronaut",
+    "Spacecraft systems engineer"
    ]
   },
-  "g-gene-therapy-lca1": {
-   "ctx": "The results, from 15 people followed for up to three years, were published in the journal JAMA Ophthalmology. Several of the researchers work for a company, Atsena Therapeutics.",
-   "ask": "Some of the researchers who tested this treatment work for a company. Is it a good idea for companies to help test new treatments, or should more studies be run by people who do not work for one? What are the good points of each?",
+  "g-christmas-carol-1843": {
+   "ctx": "\"A Christmas Carol\" by Charles Dickens was published on 19 December 1843. The first printing of 6,000 copies was sold out by Christmas. It is a ghost story in which a man called Scrooge has visitors, and it is now called a classic.",
+   "ask": "This book is called a classic 183 years after it was published, and its first printing was sold out by Christmas. Is selling fast a good sign that a book will last, or do books last for other reasons, such as their characters or their ideas? How could you tell which of today's books will still be read in 183 years?",
    "jobs": [
-    "Eye doctor (ophthalmologist)",
-    "Gene therapy scientist",
-    "Clinical trial nurse"
-   ]
-  },
-  "g-eu-ukraine-moldova-talks": {
-   "ctx": "Hungary dropped a veto, meaning a 'no' that can stop a decision, which had been holding up the process. After that, EU countries agreed to open clusters 4 and 5. Farming is a sensitive topic for some EU countries, such as Poland, which have worried about Ukraine's farming sector. Joining still needs the talks on every topic to be completed.",
-   "ask": "Talks to join the EU cover many topics and can take years. Is it better to take as long as needed so every topic is fully settled, or to move faster so that countries can join sooner?",
-   "jobs": [
-    "Diplomat",
-    "Interpreter",
-    "International lawyer"
-   ]
-  },
-  "g-social-spiders-mutation": {
-   "ctx": "The paper in Science is titled \"Repeated evolution of sociality is associated with reduced mutation rates in spiders\". Social living evolved separately three times among the Stegodyphus spiders studied. The result was not what an idea called the drift-barrier hypothesis predicted.",
-   "ask": "The scientists found a surprising pattern but do not yet know for sure what causes it. Should researchers share a finding like this right away, or wait until they can explain it? What are the good points of each choice?",
-   "jobs": [
-    "Arachnologist (spider scientist)",
-    "Geneticist",
-    "Evolutionary biologist"
+    "Author",
+    "Book editor",
+    "Librarian"
    ]
   }
  },
  "keys": {
-  "g-metop-sgb1-launch-day": {
+  "in-squash-bronze": {
    "type": "number",
-   "v": "6:06 am",
-   "l": "The planned lift-off time in India on Friday 18 December, before the launch was postponed"
+   "v": "3",
+   "l": "Matches in the semi-final tie: India won one and France won two"
   },
-  "in-paddy-fires-satellite": {
+  "g-okapi-calf-london": {
    "type": "number",
-   "v": "22 to 36%",
-   "l": "Estimated share of paddy area burnt in the four states, 1 October to 9 December"
+   "v": "14",
+   "l": "Months: the okapi pregnancy lasted more than this"
   },
-  "g-boj-rate-rise": {
+  "g-massachusetts-phone-law": {
    "type": "number",
-   "v": "1.5%",
-   "l": "The Bank of Japan's new key interest rate, its highest in 31 years"
+   "v": "14",
+   "l": "Children under this age will not be allowed accounts on some social media platforms from 1 January 2028"
   },
-  "in-kalakshetra-90": {
+  "in-saf-flight": {
    "type": "number",
-   "v": "90",
-   "l": "Years the Kalakshetra Foundation is marking"
+   "v": "1 per cent",
+   "l": "India's SAF blending target for international flights in 2027"
   },
-  "g-operation-thunder-wildlife": {
+  "g-starship-booster-florida": {
    "type": "number",
-   "v": "139",
-   "l": "Countries that took part in Operation Thunder 2026"
+   "v": "33",
+   "l": "Raptor engines the booster is due to get after its first tests on the pad"
   },
-  "g-gene-therapy-lca1": {
+  "g-japan-quake-hokkaido": {
    "type": "number",
-   "v": "about 100x",
-   "l": "How much more sensitive to dim light treated eyes became, on average, in the highest-dose group"
+   "v": "7.2",
+   "l": "Preliminary magnitude of the earthquake off Hokkaido"
   },
-  "g-eu-ukraine-moldova-talks": {
+  "in-u19-women-asia-final": {
    "type": "number",
-   "v": "6",
-   "l": "Clusters (groups of topics) in the talks; the last two were opened"
+   "v": "55",
+   "l": "Runs by which India beat Bangladesh in the semi-final"
   },
-  "g-social-spiders-mutation": {
+  "g-scotland-estates-nature": {
    "type": "number",
-   "v": "7",
-   "l": "Spider species the team studied"
+   "v": "15,502",
+   "l": "Hectares of land donated to the Scottish Wildlife Trust"
+  },
+  "g-nicer-retired": {
+   "type": "number",
+   "v": "6½ years",
+   "l": "How long NICER operated beyond its planned mission"
+  },
+  "in-pmi-seven-month-high": {
+   "type": "number",
+   "v": "58.2",
+   "l": "India's composite PMI reading in December, the highest in seven months"
+  },
+  "in-khelo-india-records": {
+   "type": "number",
+   "v": "2.10 m",
+   "l": "New high jump meet record at the Khelo India Youth Games"
+  },
+  "g-dragon-relocation": {
+   "type": "number",
+   "v": "4",
+   "l": "Crew members due to move their Dragon in the planned relocation"
+  },
+  "g-christmas-carol-1843": {
+   "type": "number",
+   "v": "6,000",
+   "l": "Copies in the first printing, sold out by Christmas"
   }
  },
  "xkeys": {
-  "g-metop-sgb1-launch-day": {
+  "in-squash-bronze": {
    "type": "check",
-   "q": "Are the rocket and the satellite safe?",
+   "q": "Which medal did India's men win?",
    "a": [
-    "Yes, they are safe",
-    "No, they are not"
+    "Bronze",
+    "Gold"
    ],
    "c": 0,
-   "right": "Right! The rocket and the satellite are safe.",
-   "wrong": "Not quite. The rocket and the satellite are safe."
+   "right": "Right! India's men won a bronze medal, their first at this event.",
+   "wrong": "Not quite. India's men won a bronze medal, their first at this event."
   },
-  "in-paddy-fires-satellite": {
+  "g-okapi-calf-london": {
    "type": "check",
-   "q": "What are the stalks left in a field after harvest called?",
+   "q": "Where was the baby okapi born?",
    "a": [
-    "Stubble",
-    "Seeds"
+    "At London Zoo",
+    "In a forest"
    ],
    "c": 0,
-   "right": "Right! The stalks left after harvest are called stubble.",
-   "wrong": "Not quite. The stalks left after harvest are called stubble."
+   "right": "Right! Tai was born at London Zoo on 11 December.",
+   "wrong": "Not quite. Tai was born at London Zoo on 11 December."
   },
-  "g-boj-rate-rise": {
+  "g-massachusetts-phone-law": {
    "type": "check",
-   "q": "What did Japan's central bank do to its rate?",
+   "q": "When does the school phone rule start?",
    "a": [
-    "Made it higher",
-    "Made it lower"
+    "In the 2027-28 school year",
+    "This week"
    ],
    "c": 0,
-   "right": "Right! It made its rate higher, to 1.5%.",
-   "wrong": "Not quite. It made its rate higher, to 1.5%."
+   "right": "Right! It starts in the 2027-28 school year.",
+   "wrong": "Not quite. It starts in the 2027-28 school year."
   },
-  "in-kalakshetra-90": {
+  "in-saf-flight": {
    "type": "check",
-   "q": "Which city is the Kalakshetra arts centre in?",
+   "q": "Where was the flight going?",
    "a": [
-    "Chennai",
-    "Delhi"
+    "London",
+    "Tokyo"
    ],
    "c": 0,
-   "right": "Right! Kalakshetra is in Chennai.",
-   "wrong": "Not quite. Kalakshetra is in Chennai."
+   "right": "Right! The flight was from Delhi to London.",
+   "wrong": "Not quite. The flight was from Delhi to London."
   },
-  "g-operation-thunder-wildlife": {
+  "g-starship-booster-florida": {
    "type": "check",
-   "q": "What did officers find in Paraguay?",
+   "q": "What is a booster?",
    "a": [
-    "Macaw eggs",
-    "Penguins"
+    "The lower part of a rocket",
+    "A launch pad"
    ],
    "c": 0,
-   "right": "Right! They found 44 macaw eggs.",
-   "wrong": "Not quite. They found 44 macaw eggs."
+   "right": "Right! A booster is the lower part of a rocket.",
+   "wrong": "Not quite. A booster is the lower part of a rocket."
   },
-  "g-gene-therapy-lca1": {
+  "g-japan-quake-hokkaido": {
    "type": "check",
-   "q": "What did the treatment help eyes do better?",
+   "q": "What did the weather agency ask people to check?",
    "a": [
-    "Sense dim light",
-    "Read tiny letters"
+    "Their homework",
+    "Their emergency supplies"
    ],
-   "c": 0,
-   "right": "Right! It helped eyes sense dim light.",
-   "wrong": "Not quite. It helped eyes sense dim light."
+   "c": 1,
+   "right": "Right! It asked people to check their emergency supplies.",
+   "wrong": "Not quite. It asked people to check their emergency supplies."
   },
-  "g-eu-ukraine-moldova-talks": {
+  "in-u19-women-asia-final": {
    "type": "check",
-   "q": "Have Ukraine and Moldova joined the EU yet?",
+   "q": "Which team will India play in the final?",
    "a": [
-    "No, not yet",
-    "Yes"
+    "Bangladesh",
+    "Sri Lanka"
    ],
-   "c": 0,
-   "right": "Right! Each topic must still be finished first.",
-   "wrong": "Not quite. Opening these topics does not mean they have joined."
+   "c": 1,
+   "right": "Right! India will play Sri Lanka in the final on Sunday.",
+   "wrong": "Not quite. India will play Sri Lanka in the final on Sunday."
   },
-  "g-social-spiders-mutation": {
+  "g-scotland-estates-nature": {
    "type": "check",
-   "q": "Do the social spiders live together or alone?",
+   "q": "What is a loch?",
    "a": [
-    "Together",
-    "Alone"
+    "A Scottish lake",
+    "A mountain top"
    ],
    "c": 0,
-   "right": "Right! They live together in groups.",
-   "wrong": "Not quite. They live together in groups."
+   "right": "Right! A loch is a Scottish lake.",
+   "wrong": "Not quite. A loch is a Scottish lake."
+  },
+  "g-nicer-retired": {
+   "type": "check",
+   "q": "What did the teams use to pack NICER away?",
+   "a": [
+    "A robot arm and a robot",
+    "A big net"
+   ],
+   "c": 0,
+   "right": "Right! They used a robot arm and a robot called Dextre.",
+   "wrong": "Not quite. They used a robot arm and a robot called Dextre."
+  },
+  "in-pmi-seven-month-high": {
+   "type": "check",
+   "q": "The PMI rose to 58.2. What does a number above 50 mean?",
+   "a": [
+    "Growth",
+    "Nothing at all"
+   ],
+   "c": 0,
+   "right": "Right! A number above 50 means growth.",
+   "wrong": "Not quite. A number above 50 means growth."
+  },
+  "in-khelo-india-records": {
+   "type": "check",
+   "q": "Where are the Khelo India Youth Games being held?",
+   "a": [
+    "Telangana",
+    "Maharashtra"
+   ],
+   "c": 0,
+   "right": "Right! The Games are in Telangana.",
+   "wrong": "Not quite. The Games are in Telangana."
+  },
+  "g-dragon-relocation": {
+   "type": "check",
+   "q": "What is a docking port?",
+   "a": [
+    "A door where spaceships join the station",
+    "A window for looking at stars"
+   ],
+   "c": 0,
+   "right": "Right! A docking port is a door where a visiting spaceship joins the station.",
+   "wrong": "Not quite. A docking port is a door where a visiting spaceship joins the station."
+  },
+  "g-christmas-carol-1843": {
+   "type": "check",
+   "q": "Who wrote \"A Christmas Carol\"?",
+   "a": [
+    "Charles Dickens",
+    "Scrooge"
+   ],
+   "c": 0,
+   "right": "Right! Charles Dickens wrote it. Scrooge is a man in the story.",
+   "wrong": "Not quite. Charles Dickens wrote it. Scrooge is a man in the story."
   }
  },
  "today": {
   "days": [
    {
-    "name": "International Migrants Day",
-    "what": "A United Nations day. The UN General Assembly proclaimed it on 4 December 2000. It is held on 18 December. On that date in 1990 the Assembly adopted an international agreement on the rights of migrant workers and their families."
-   },
-   {
-    "name": "Arabic Language Day",
-    "what": "A United Nations day about the Arabic language. It is held on 18 December because on that date in 1973 the UN General Assembly adopted Arabic as the sixth official language of the United Nations."
+    "name": "Goa Liberation Day",
+    "what": "Goa marks this day on 19 December each year. On 19 December 1961, 451 years of Portuguese rule over Goa came to an end. The operation that ended it was called Operation Vijay.",
+    "where": [
+     "IN"
+    ]
    }
   ],
   "born": [
    {
-    "name": "J. J. Thomson",
-    "year": 1856,
-    "what": "A physicist, born in Manchester in England. He discovered the electron, a very tiny particle. He won the Nobel Prize in Physics in 1906 for his research on how electricity passes through gases."
+    "name": "Pratibha Patil",
+    "year": 1934,
+    "what": "A lawyer, born in Nadgaon village in Jalgaon district, Maharashtra. On 25 July 2007 she became the 12th President of India. She was the first woman to hold the office, and served until 25 July 2012.",
+    "where": [
+     "IN"
+    ]
    },
    {
-    "name": "Paul Klee",
-    "year": 1879,
-    "what": "A painter, born in Münchenbuchsee, near Bern in Switzerland. In 1920, Munich held his first retrospective, a show looking back over his work, with 362 works. In 1921 he started teaching at the Bauhaus art school in Weimar."
+    "name": "Albert A. Michelson",
+    "year": 1852,
+    "what": "A physicist, born in Strelno, Prussia, which is now Strzelno in Poland. He won the Nobel Prize in Physics in 1907."
+   },
+   {
+    "name": "Carter G. Woodson",
+    "year": 1875,
+    "what": "A historian, born in New Canton, Virginia, in the United States. In 1926 he started a history week that later became Black History Month. He is known as the \"Father of Black History\"."
    }
   ]
  },
  "learn": {
   "subject": "Science",
   "cat": "science",
-  "link": "The word vaccine comes from vacca, the Latin word for cow: on 14 May 1796 the English doctor Edward Jenner used cowpox in a test against smallpox",
+  "link": "The December solstice is on 21 December this year at 20:50 by the world's standard clock (UTC), which is 2:20 am on Tuesday 22 December in India. The word solstice comes from Latin and means \"Sun stands still\"",
   "x": {
-   "t": "How does a vaccine work?",
+   "t": "Why is there a shortest day?",
    "b": [
-    "Germs are tiny things, such as bacteria and viruses, that can make you ill. Your body has a way to fight germs. It is called the immune system.",
-    "Many vaccines have a weak or inactive germ in them, or a piece of one. Inactive means it is not working. The vaccine does not give you the illness. But your body can practise fighting it.",
-    "Then your body remembers that germ. If the real germ ever comes, your body can fight back fast. Some vaccines need more than one dose. A dose is one measured amount."
+    "Earth travels around the Sun. Earth is also tilted, a bit like a spinning top that leans. This tilt gives us the seasons.",
+    "In December, the northern half of Earth leans away from the Sun. The day of the December solstice is the shortest day there. It is also the longest night.",
+    "In the southern half of Earth, it is the longest day. After the solstice, days in the north start to get longer again."
    ],
-   "remember": "A vaccine trains your body to fight a germ without giving you the illness.",
-   "q": "What does a vaccine help your body do?",
+   "remember": "Earth's tilt gives the north its shortest day at the December solstice.",
+   "q": "What gives Earth its seasons?",
    "a": [
-    "Grow taller",
-    "Remember how to fight a germ",
-    "Sleep longer"
+    "Earth's tilt",
+    "The Moon",
+    "Clouds"
    ],
-   "c": 1
+   "c": 0
   },
   "o": {
-   "t": "How a vaccine trains the immune system",
+   "t": "The December solstice and Earth's tilt",
    "b": [
-    "A pathogen is a germ, such as a virus or a bacterium, that can cause disease. Each pathogen carries markers called antigens. The immune system is the body's defence against germs. When it meets an antigen, it makes antibodies that target the germ, the World Health Organization (WHO) explains.",
-    "Many vaccines contain a weakened or inactive form of a germ, or a part of one. WHO says this will not cause the disease in the person who receives the vaccine, but it prompts the immune system to respond much as it would to the real pathogen. The European Centre for Disease Prevention and Control puts it this way: vaccines teach the immune system how to fight off a disease in case it ever meets it. Afterwards, memory cells stay in the body. If the real pathogen arrives, the response is much faster.",
-    "Some vaccines need more than one dose, or a later dose called a booster. When many people in a community are vaccinated, the germ spreads less. This also helps to protect people who cannot be vaccinated. It is called herd immunity or community immunity. In 1796 an English doctor, Edward Jenner, tested whether cowpox, an illness caught from cows, could protect people from smallpox. He published his results in 1798. The word vaccine comes from vacca, the Latin word for cow."
+    "Earth orbits the Sun at an angle: its axis, the imaginary line it spins around, is tilted by about 23.5 degrees. It is this tilt, not Earth's distance from the Sun, that causes summer and winter. For part of the year the Northern Hemisphere, the half of Earth north of the equator, leans towards the Sun. For another part it leans away.",
+    "At the December solstice the Northern Hemisphere is tilted away from the Sun and the Southern Hemisphere is tilted towards it. The Sun is then directly over the Tropic of Capricorn, a line around the Earth south of the equator. For the Northern Hemisphere this means the shortest day and the longest night of the year. For the Southern Hemisphere it is the longest day.",
+    "In 2026 the December solstice is on 21 December at 20:50 UTC. UTC is the standard clock time that the world's time zones are set from. India's clocks are five and a half hours ahead of UTC, so in India the moment comes at 2:20 am on Tuesday 22 December. In the Northern Hemisphere the solstice is counted as the start of astronomical winter. After it, the days there begin to get longer. The word solstice comes from Latin and means \"Sun stands still\"."
    ],
-   "remember": "A vaccine lets the immune system train on a weakened or inactive germ, so memory cells are ready if the real one arrives.",
-   "q": "What stays in the body after a vaccine and helps it respond faster next time?",
+   "remember": "Seasons come from Earth's tilt of about 23.5 degrees, not from its distance from the Sun.",
+   "q": "At the December solstice, the Sun is directly over which line?",
    "a": [
-    "Memory cells",
-    "Muscle cells",
-    "Skin cells"
+    "The Tropic of Capricorn",
+    "The equator",
+    "The North Pole"
    ],
    "c": 0
   }
  },
  "hiddenWords": [
   {
-   "k": "ms-satellite",
-   "o": "Satellite comes through French from the Latin word satelles. That meant an attendant: a person who follows and serves someone important. English first used the word for a follower of a powerful person. Later the astronomer Johannes Kepler used the Latin word for the moons of Jupiter."
+   "k": "robot",
+   "o": "Robot comes from the Czech word robota, which means forced labour: work that people are made to do. The Czech writer Karel Čapek used the word robot in his 1920 play R.U.R. His brother Josef helped him come up with it."
   }
  ],
  "backThen": {
-  "y": 1958,
-  "t": "The first communications satellite is launched",
-  "o": "On 18 December 1958 (United States time), the United States launched SCORE, the first communications satellite. A communications satellite is a machine in orbit that passes messages on. Orbit is the path of an object travelling around the Earth. SCORE carried a recorded Christmas message of peace from the US President, Dwight Eisenhower. It was the first human voice heard from space.",
-  "x": "On this day in 1958, the United States launched a satellite called SCORE. It was the first communications satellite. That is a machine in space that passes messages on. It carried a recorded Christmas message of peace from the US President. It was the first human voice heard from space.",
-  "why": "Communications satellites are still used to pass messages over long distances. SCORE, launched on this date, was the first one."
+  "y": 1972,
+  "t": "Apollo 17 comes home from the Moon",
+  "o": "On 19 December 1972, the Apollo 17 spacecraft splashed down in the Pacific Ocean, which means it landed in the sea. On board were three astronauts: Eugene Cernan, Ronald Evans and Harrison Schmitt. Cernan and Schmitt had spent a record 75 hours on the surface of the Moon and had driven a car called the Lunar Roving Vehicle. Apollo 17 was the last mission to land people on the Moon.",
+  "x": "On this day in 1972, a spacecraft called Apollo 17 landed in the Pacific Ocean. Three astronauts were coming home from a trip to the Moon. Two of them had spent 75 hours on the Moon. They drove a Moon car there. It was the last mission to land people on the Moon.",
+  "why": "Its splashdown on this date ended the last journey to land people on the Moon."
  },
  "puzzles": {
   "week": "2026-12-14",

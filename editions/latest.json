@@ -1,796 +1,429 @@
 {
  "schema": 1,
  "date": "2026-12-18",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
-  {
-   "id": "in-squash-world-teams",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏆",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "India's men reach a world squash semi-final for the first time",
-    "b": [
-     "India's men's squash team has reached a [[sq-semi|semi-final]] at the [[sq-champs|world team championships]]. It is the first time ever.",
-     "On Thursday, India beat Switzerland 2-0 in [[sq-cheongju|Cheongju, South Korea]]. Ramit Tandon and Abhay Singh won their matches.",
-     "A semi-final is the round before the final. India's opponents in the semi-final are France."
-    ]
-   },
-   "o": {
-    "t": "India's men reach first World Squash Team Championships semi-final",
-    "b": [
-     "India's men have reached the [[sq-semi|semi-final]] of the [[sq-champs|World Squash Team Championships]] for the first time. A semi-final is the round before the final. On Thursday 17 December they beat Switzerland 2-0 in the quarter-final in [[sq-cheongju|Cheongju, South Korea]].",
-     "A contest between two teams here is called a tie, and it is made up of separate matches. Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8. Abhay Singh beat Dimitri Steinmann 12-10, 12-10, 11-4. With the tie already won, the third match was not played.",
-     "A day earlier, India's men beat Germany 2-0 in the round of 16. India's women lost 0-2 to Hong Kong in their round of 16 and moved on to matches that decide places 9 to 16. In 2024, India's men finished fifth. India's opponents in the semi-final are France."
-    ]
-   },
-   "think": "India's men had never reached this stage before. How do you think it feels to do something your team has never done?",
-   "quiz": {
-    "q": "Which team did India's men beat on Thursday to reach the semi-final?",
-    "a": [
-     "Germany",
-     "France",
-     "Switzerland",
-     "Hong Kong"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "RevSportz, 17 Dec",
-     "https://revsportz.in/indian-men-create-history-reach-maiden-world-squash-team-championships-semi-finals/"
-    ],
-    [
-     "IANS via The Weekend Leader, 17 Dec",
-     "https://www.theweekendleader.com/Headlines/81782/india-beat-switzerland-20-to-reach-first-world-squash-team-championships-semifinal.html"
-    ],
-    [
-     "IndiaSportsHub, 17 Dec",
-     "https://www.indiasportshub.com/articles/india-make-history-at-world-squash-team-championships-secure-first-ever-semi-final-and-assured-medal"
-    ],
-    [
-     "PTI via The Bridge, 16 Dec",
-     "https://thebridge.in/squash/india-men-quarterfinals-world-team-championships-2026-58708"
-    ],
-    [
-     "PTI via Deccan Chronicle, 15 Dec",
-     "https://www.deccanchronicle.com/amp/sports/world-squash-team-championship-indian-mens-womens-teams-enter-pre-quarters-2014155"
-    ],
-    [
-     "ANI via Asianet Newsable, 15 Dec",
-     "https://newsable.asianetnews.com/sports/indian-men-top-pool-e-at-squash-world-championships-2026-in-korea-articleshow-4i3fa2f"
-    ]
-   ],
-   "where": {
-    "n": "Cheongju, South Korea",
-    "lat": 36.6,
-    "lon": 127.5
-   }
-  },
   {
    "id": "g-metop-sgb1-launch-day",
    "scope": "global",
    "cat": "space",
    "emoji": "🛰️",
    "date": "2026-12-18",
-   "kind": "calendar",
+   "kind": "news",
    "x": {
-    "t": "A new weather satellite is made to watch winds and sea ice",
+    "t": "Rocket launch with a new weather satellite is delayed",
     "b": [
-     "Europe has built a new weather [[ms-satellite|satellite]]. When we wrote this, its lift-off was planned for 6:06 am in India today.",
-     "A rocket is planned to carry it up from [[ms-kourou|Kourou, French Guiana]]. A satellite is a machine that circles the Earth. This one is made to watch winds, clouds and sea ice.",
-     "That helps people forecast the weather. Launches are sometimes delayed, so the time may change."
+     "A rocket stood ready at [[ms-kourou|Kourou, French Guiana]], with a new weather [[ms-satellite|satellite]]. The satellite is meant to measure winds, rain and sea ice.",
+     "Just before lift-off, a technical problem stopped the countdown. The launch was put off.",
+     "The rocket and the satellite are safe. A new launch date will be announced as soon as possible."
     ]
    },
    "o": {
-    "t": "Europe's Metop-SGB1 weather satellite and its planned launch",
+    "t": "Ariane 6 launch of Metop-SGB1 weather satellite postponed",
     "b": [
-     "When this edition was written, a European weather [[ms-satellite|satellite]] called Metop-SGB1 was due to lift off at 6:06 am India time on Friday 18 December. It is planned to ride an [[ms-ariane|Ariane 6]] rocket from Europe's Spaceport in [[ms-kourou|Kourou, French Guiana]]. Launches are sometimes delayed, so the time or the day could change.",
-     "If all goes well, the satellite will fly in a [[ms-polar|polar orbit]] about 800 km up. An orbit is a path around the Earth, and a polar one goes from pole to pole. The satellite weighs about four tonnes and carries five instruments.",
-     "They are designed to measure winds, clouds, temperature, soil moisture and sea ice. The aim is to make weather forecasts sharper. Metop-SGB1's partner satellite, Metop-SGA1, launched in August 2025. The two carry different instruments. [[ms-eumetsat|EUMETSAT]], Europe's weather satellite organisation, is due to operate Metop-SGB1."
+     "Europe's weather [[ms-satellite|satellite]] Metop-SGB1 did not lift off as planned. It was due to ride an [[ms-ariane|Ariane 6]] rocket from [[ms-kourou|Kourou, French Guiana]], at 9:36 pm local time on Thursday 17 December, which was 6:06 am on Friday 18 December in India.",
+     "Shortly before lift-off, the countdown was stopped and the launch was postponed. The launch company Arianespace said a \"technical event\" meant the automatic final part of the countdown had to stop, and it decided to reschedule the launch.",
+     "Arianespace said the rocket and satellite are \"in stable and safe conditions\". Metop-SGB1 is planned to fly in a [[ms-polar|polar orbit]], from pole to pole, about 800 km up, measuring winds, rain, ice clouds and sea ice. [[ms-eumetsat|EUMETSAT]] is due to operate it. Arianespace said a new date would be announced as soon as possible."
     ]
    },
-   "think": "How would your day change if nobody could forecast the weather?",
+   "think": "Have you ever stopped to check something before doing it? How did that help?",
    "quiz": {
-    "q": "Where is the rocket planned to lift off from?",
+    "q": "What happens next for the launch?",
     "a": [
-     "Sriharikota, India",
-     "Kourou, French Guiana",
-     "Cheongju, South Korea",
-     "Al Rayyan, Qatar"
+     "It will move to another country",
+     "A new date will be announced",
+     "The satellite will be taken apart",
+     "Nothing, it is cancelled for good"
     ],
     "c": 1
    },
    "src": [
     [
-     "CNES, 15 Dec",
-     "https://cnes.fr/sites/default/files/2026-12/CP040-2026_-_Pre_VA272.pdf"
+     "Arianespace, 18 Dec",
+     "https://newsroom.arianespace.com/flight-va272-launch-update/?lang=eng"
     ],
     [
-     "Airbus, 15 Dec",
+     "Clubic, 18 Dec",
+     "https://www.clubic.com/actualite-645025-ariane-6-et-metop-sgb1-restent-au-sol-le-lancement-est-reporte-apres-une-alerte-de-derniere-seconde.html"
+    ],
+    [
+     "Spaceflight Now, 17 Dec",
+     "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
+    ],
+    [
+     "Arianespace, 25 Nov",
+     "https://newsroom.arianespace.com/?p=51751"
+    ],
+    [
+     "Airbus, 15 Dec (background)",
      "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
-    ],
-    [
-     "Cité de l'espace, 15 Dec",
-     "https://www.cite-espace.com/actualites-spatiales/ariane-6-sapprete-a-lancer-le-satellite-meteo-metop-sgb1/"
-    ],
-    [
-     "European Space Agency, 13 Aug 2025 (background)",
-     "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp-SG_and_Sentinel-5_launched"
     ]
    ],
    "where": {
     "n": "Kourou, French Guiana",
     "lat": 5.2,
     "lon": -52.8
-   },
-   "when": "Friday 18 December"
+   }
   },
   {
-   "id": "g-wildfire-emissions-low",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🌳",
-   "date": "2026-12-15",
-   "kind": "news",
-   "x": {
-    "t": "Wildfires sent less carbon into the air this year",
-    "b": [
-     "When wildfires burn, they send [[wf-carbon|carbon]] into the air. A [[wf-cams|European service]] counts it every year.",
-     "So far this year, the count is the lowest since records began in 2003. One important reason is fewer yearly grass fires in Africa.",
-     "Some places still had big fires, such as Indonesia, Spain and Canada. The count runs to 12 December, so it does not cover the whole year yet."
-    ]
-   },
-   "o": {
-    "t": "Carbon from wildfires is the lowest in 24 years of records",
-    "b": [
-     "The world's wildfires have released less [[wf-carbon|carbon]] this year than in any year since records began in 2003. That is this week's finding from Europe's [[wf-cams|Copernicus Atmosphere Monitoring Service]].",
-     "Up to 12 December, fires had released about 1,320 [[wf-megatonne|megatonnes]] of carbon. A megatonne is a million tonnes. It is the lowest total in the service's 24 years of records. One important reason was Africa, where fewer of the seasonal [[wf-savanna|savanna]] and grassland fires burned in the dry season.",
-     "A low world total does not mean every place had a quiet year. Asia had the biggest rises, linked to drought, a long spell with too little rain. Indonesia's fire emissions, meaning what its fires released, were the third highest in the records. Spain had its second highest year, and Canada had major fires. The count runs only to 12 December, so it does not yet cover the whole year."
-    ]
-   },
-   "think": "A world total can be good news while some places have a hard year. Can you think of another example like that?",
-   "quiz": {
-    "q": "What was one important reason the world total was so low?",
-    "a": [
-     "Heavy rain in Canada all year",
-     "Fewer seasonal fires in Africa",
-     "No fires at all in Asia",
-     "A cold summer in Spain"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "AFP via Kuwait Times, 16 Dec",
-     "https://kuwaittimes.com/article/55645/world/global-wildfire-emissions-hit-lowest-level-in-24-years-eu-monitor-says/"
-    ],
-    [
-     "Lesprom Network, 17 Dec",
-     "https://www.lesprom.com/en/news/Global_wildfire_emissions_fall_to_lowest_in_24_years_of_Copernicus_records_125902"
-    ],
-    [
-     "CCTV News via Beijing Daily, 15 Dec",
-     "https://news.bjd.com.cn/2026/12/15/12068050.shtml"
-    ]
-   ]
-  },
-  {
-   "id": "g-tiktok-eu-fine",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "📱",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Europe gives TikTok a big fine over the way its app works",
-    "b": [
-     "TikTok is an app for watching videos. On Thursday, the [[tk-ec|European Commission]] said it must pay a big fine.",
-     "It said the app's design keeps people scrolling. When one video ends, the next starts by itself. That is called [[tk-autoplay|autoplay]]. It said this can be a risk for young people.",
-     "TikTok must change its design. TikTok says it strongly disagrees. It will ask a court to look again."
-    ]
-   },
-   "o": {
-    "t": "Europe fines TikTok 1.91 billion euros over its app design",
-    "b": [
-     "On Thursday 17 December, the [[tk-ec|European Commission]], a body of the European Union (EU), fined the video app TikTok 1.91 billion euros. It said TikTok broke an EU law called the [[tk-dsa|Digital Services Act]].",
-     "The Commission said TikTok's \"addictive design\" keeps people scrolling, and that the company neglected the harm this does to users' physical and mental well-being. Addictive means very hard to stop. It named several features. Here are two. [[tk-scroll|Infinite scroll]] means the feed never ends: new videos keep appearing as you swipe. [[tk-autoplay|Autoplay]] means the next video starts by itself. The Commission said minors, a word for people who are not yet adults, and vulnerable adults are most at risk.",
-     "TikTok must change its design and set limits and safeguards that work. TikTok said it strongly disagrees with the decision and will [[tk-appeal|appeal]], which means asking the EU courts to look again."
-    ]
-   },
-   "think": "What makes it hard for you to stop a game, a show or an app, and what helps you stop?",
-   "quiz": {
-    "q": "What did TikTok say about the European Commission's decision?",
-    "a": [
-     "It agrees and will pay at once",
-     "It will close its app in Europe",
-     "It strongly disagrees and will ask a court to look again",
-     "It has said nothing at all"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "European Commission, 17 Dec",
-     "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-    ],
-    [
-     "Associated Press via ABC News, 17 Dec",
-     "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
-    ],
-    [
-     "Bloomberg via Insurance Journal, 17 Dec",
-     "https://www.insurancejournal.com/news/international/2026/12/17/896251.htm"
-    ],
-    [
-     "The Next Web, 17 Dec",
-     "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
-    ]
-   ]
-  },
-  {
-   "id": "in-ganga-floodplain-court",
+   "id": "in-paddy-fires-satellite",
    "scope": "IN",
    "cat": "planet",
-   "emoji": "🌊",
+   "emoji": "🌾",
    "date": "2026-12-17",
    "kind": "news",
    "x": {
-    "t": "Court says no building on the Ganga's floodplains",
+    "t": "Satellite pictures help measure burnt rice fields in four states",
     "b": [
-     "India's [[gf-court|Supreme Court]] gave an order on Wednesday. Nobody may build on the [[gf-floodplain|floodplains]] of the Ganga river.",
-     "Floodplains are the plains beside a river that its floods cover. Buildings put up there without permission must be removed. Satellites will watch the land for new building.",
-     "Eleven states must now map and mark these plains. The court will look at the case again in February."
+     "After rice is harvested, stalks called [[pf-stubble|stubble]] are left in the fields. Sometimes they are burnt.",
+     "A new study used [[pf-sentinel|satellite]] pictures from space. It compared fields before and after the burning season in four Indian states, including [[pf-punjab|Punjab]].",
+     "Imagine all their rice land cut into 100 equal parts. The study estimates 22 to 36 of those parts were burnt. Smoke from burning stubble makes the air dirty."
     ]
    },
    "o": {
-    "t": "Supreme Court bars construction on the Ganga's floodplains",
+    "t": "Satellite study estimates burnt paddy land in four Indian states",
     "b": [
-     "India's [[gf-court|Supreme Court]] has ordered that nothing may be built on the [[gf-floodplain|floodplains]] of the Ganga river. Floodplains are the plains beside the river that its floods cover. Two judges gave the order on Wednesday 16 December. Construction put up without valid permission must be removed as soon as possible.",
-     "The order tells governments what to do. Eleven states, including Uttar Pradesh, Bihar and West Bengal, must start work as a priority. They must map the floodplains of the Ganga and the rivers that join it, and mark them on the ground. The court also ordered [[gf-watch|satellite surveillance]]: satellites will keep watch for new building.",
-     "Each state must send a report on its work. A government ministry, the Ministry of Jal Shakti, will put the reports together for the court. The court hears the case again on 24 February 2027."
+     "A new report uses satellite pictures to estimate how much paddy (rice-field) land was burnt after harvest in four Indian states. It was released on Thursday 17 December by the International Forum for Environment, Sustainability and Technology (iFOREST). The burning is of [[pf-stubble|stubble]], the stalks left in fields after a crop is harvested.",
+     "The study estimates that between 37,571 and 58,044 square kilometres were burnt across [[pf-punjab|Punjab]], Haryana, Madhya Pradesh and Uttar Pradesh from 1 October to 9 December, which is 22 to 36% of their paddy area. In Punjab the estimate is 47 to 69% of its paddy area.",
+     "The team compared [[pf-sentinel|Sentinel-2]] images of fields before and after the burning season. Chandra Bhushan, head of iFOREST, said stubble burning is \"a major source of air pollution during October and November\"."
     ]
    },
-   "think": "Why might a court want the land that a river floods to be kept clear of buildings? And what would be fair to people who already live or work there?",
+   "think": "Scientists used pictures from space to measure something happening on the ground. What else could pictures from space help us measure?",
    "quiz": {
-    "q": "When will the Supreme Court hear the Ganga floodplains case again?",
+    "q": "What did the study use to measure how much rice-field land was burnt?",
     "a": [
-     "16 December 2026",
-     "1 January 2027",
-     "24 February 2027",
-     "It will not hear it again"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Bar and Bench, 17 Dec",
-     "https://www.barandbench.com/news/supreme-court-bans-all-construction-across-ganga-floodplains-orders-immediate-removal-of-illegal-structures"
-    ],
-    [
-     "News On AIR, 17 Dec",
-     "https://newsonair.gov.in/supreme-court-bans-construction-work-in-entire-100-year-floodplain-zone-of-river-ganga/"
-    ],
-    [
-     "Business Today, 17 Dec",
-     "https://www.businesstoday.in/india/story/supreme-court-bans-construction-across-ganga-floodplains-tells-states-to-remove-illegal-structures-574117-2026-12-17"
-    ],
-    [
-     "Courtbook, 17 Dec",
-     "https://courtbook.in/posts/supreme-court-bars-all-construction-in-ganga-floodplain-zones-orders-satellite-monitoring-and-state-wide-demarcation"
-    ]
-   ],
-   "where": {
-    "n": "Ganga river, India",
-    "lat": 25.3,
-    "lon": 83.0
-   }
-  },
-  {
-   "id": "g-korea-panda-twins-home",
-   "scope": "global",
-   "cat": "nature",
-   "emoji": "🐼",
-   "date": "2026-12-15",
-   "kind": "news",
-   "x": {
-    "t": "Twin pandas born in South Korea set off for China",
-    "b": [
-     "[[kp-twins|Rui Bao and Hui Bao]] are twin panda sisters. They were born in South Korea in July 2023.",
-     "On Tuesday they said goodbye at their park in Yongin, South Korea. Then they set off for China.",
-     "Their keeper, [[kp-song|Song Young-kwan]], was due to travel with them. Their park says pandas born outside China should go there before they turn four."
-    ]
-   },
-   "o": {
-    "t": "South Korea waves goodbye as twin pandas set off for China",
-    "b": [
-     "Twin giant panda sisters [[kp-twins|Rui Bao and Hui Bao]] set off for China on Tuesday 15 December. They were born in South Korea in July 2023 and lived at [[kp-everland|Everland]], a theme park in Yongin, South Korea.",
-     "A farewell was held that day near the park's Rose Garden, and large numbers of visitors came. The four zookeepers who cared for the twins were there, and keeper [[kp-song|Song Young-kwan]] thanked visitors. The pandas rode in a special shock-absorbing vehicle, made to soften bumps on the road.",
-     "Why leave? Everland says giant pandas born outside China should go to China before the age of four. An estimated 1,900 pandas remain in the wild. The twins were not due to travel alone. Keeper Song Young-kwan was due to go with them to China."
-    ]
-   },
-   "think": "The keepers cared for the twins every day. How do you say goodbye to someone you will miss?",
-   "quiz": {
-    "q": "By what age does the park say pandas born outside China should go to China?",
-    "a": [
-     "Before the age of two",
-     "Before the age of four",
-     "Before the age of six",
-     "Before the age of ten"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Xinhua via UNB, 15 Dec",
-     "https://unb.com.bd/category/Lifestyle/south-korea-bids-emotional-farewell-to-twin-pandas-returning-to-china/202846"
-    ],
-    [
-     "China News Service (ECNS), 15 Dec",
-     "https://www.ecns.cn/cns-wire/2026-12-15/detail-ihfnzsym3211160.shtml"
-    ],
-    [
-     "Global Times, 15 Dec",
-     "https://www.globaltimes.cn/page/202612/1376278.shtml"
-    ],
-    [
-     "Xinhua via The Star, 16 Dec",
-     "https://www.thestar.com.my/news/world/2026/12/16/twin-pandas-relocate-to-china-from-rok"
-    ],
-    [
-     "RFI with AFP via ModernGhana, 2 Dec (background)",
-     "https://www.modernghana.com/news/1550066/beauval-zoo-plans-year-of-the-panda-as-two-new.amp"
-    ]
-   ],
-   "where": {
-    "n": "Yongin, South Korea",
-    "lat": 37.3,
-    "lon": 127.2
-   }
-  },
-  {
-   "id": "in-khelo-india-youth-games",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏅",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "Maharashtra lead the medals at the Khelo India Youth Games",
-    "b": [
-     "A big sports event for young athletes is on in [[ky-telangana|Telangana, India]]. It is the [[ky-games|Khelo India Youth Games]].",
-     "More than 5,000 young athletes are taking part. There are 27 sports with medals. After seven days, Maharashtra were first with 43 gold medals. Haryana were next with 28.",
-     "Telangana's women won gold in basketball. The Games go on until 22 December."
-    ]
-   },
-   "o": {
-    "t": "Khelo India Youth Games: Maharashtra first after seven days",
-    "b": [
-     "The eighth [[ky-games|Khelo India Youth Games]] are being held in [[ky-telangana|Telangana, India]], from 11 to 22 December. More than 5,000 young athletes are taking part, and there are 27 medal sports.",
-     "A [[ky-table|medal table]] lists the gold, silver and bronze medals each state's athletes have won. After seven days of competition (Thursday 17 December), Maharashtra were first with 43 gold, 15 silver and 28 bronze medals. Haryana were second with 28 gold, 10 silver and 11 bronze. Karnataka were third, and the hosts, Telangana, were eighth.",
-     "Telangana's women's basketball team won gold, beating Tamil Nadu 85-52 in the final. Events are held at different venues: swimming, for example, is at Gachibowli. The Games end on 22 December, so there are more medals still to be won."
-    ]
-   },
-   "think": "Athletes at these Games play for their state. What is different about playing for a team or a place, compared with playing just for yourself?",
-   "quiz": {
-    "q": "Which state were second in the medal table after seven days of competition?",
-    "a": [
-     "Maharashtra",
-     "Haryana",
-     "Karnataka",
-     "Telangana"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Khelo India Youth Games official site (Government of Telangana), 17 Dec",
-     "https://kiyg.telangana.gov.in/kimedaltally"
-    ],
-    [
-     "MyKhel, 17 Dec",
-     "https://www.mykhel.com/more-sports/kiyg-2026-telangana-haryana-clinches-10m-air-pistol-golds-on-day-7-462269.html"
-    ],
-    [
-     "Telangana Today, 17 Dec",
-     "https://telanganatoday.com/telangana-women-win-basketball-gold-shreyans-clinches-honours"
-    ],
-    [
-     "Telangana Today, 16 Dec",
-     "https://telanganatoday.com/telangana-win-four-silver-at-kiyg"
-    ],
-    [
-     "Daijiworld, 17 Dec",
-     "https://daijiworld.com/news/newsDisplay?newsID=1338215"
-    ],
-    [
-     "ANI via MENAFN, 16 Dec",
-     "https://menafn.com/1112126171/Khelo-India-Youth-Games-2026-Maharashtra-Leads-Medals-Tally-Day-Six"
-    ],
-    [
-     "IANS via ap7am, 12 Dec",
-     "https://www.ap7am.com/en/141234/khelo-india-youth-games-begin-with-colourful-opening-ceremony-in-hyderabad"
-    ],
-    [
-     "News On AIR, 17 Dec",
-     "https://newsonair.gov.in/maharashtra-leads-khelo-india-youth-games-2026-medal-tally-with-43-gold-haryana-remains-second/"
-    ]
-   ],
-   "where": {
-    "n": "Telangana, India",
-    "lat": 17.4,
-    "lon": 78.5
-   }
-  },
-  {
-   "id": "g-osiris-apex-ocean-glint",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌍",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "A spacecraft saw Earth's oceans sparkle from far away",
-    "b": [
-     "A NASA spacecraft called [[oa-osiris|OSIRIS-APEX]] looked at Earth in 2025 as it flew towards it. It began looking from about 16 million km away.",
-     "It saw a [[oa-glint|glint]]. That is sunlight bouncing off our oceans, like a sparkle.",
-     "Now scientists have a clue to look for. A sparkle on a planet near another star could mean oceans there too. The study came out this week."
-    ]
-   },
-   "o": {
-    "t": "NASA spacecraft spots the glint of Earth's oceans from deep space",
-    "b": [
-     "NASA's [[oa-osiris|OSIRIS-APEX]] spacecraft is on its way to an asteroid called [[oa-apophis|Apophis]]. In 2025 it flew towards Earth for a gravity assist, often called a slingshot. As it came, scientists used it to study our planet as if it were a faraway world. It began collecting data about 16 million km from Earth.",
-     "The spacecraft picked up a [[oa-glint|glint]]: sunlight reflected off Earth's oceans. The results were published this week in the journal Nature.",
-     "An [[oa-exoplanet|exoplanet]] is a planet around another star. A glint like this, seen on an exoplanet, would be a sign of liquid on its surface, such as an ocean, and of a world that may be habitable, meaning fit for life. NASA has a concept for a space telescope, the [[oa-hwo|Habitable Worlds Observatory]], to study rocky, Earth-like exoplanets. Earth's glint gives scientists an example of what to look for."
-    ]
-   },
-   "think": "If you saw Earth from far away for the very first time, what would you want to find out first?",
-   "quiz": {
-    "q": "What is the glint that the spacecraft picked up?",
-    "a": [
-     "Sunlight reflected off Earth's oceans",
-     "Lights from big cities at night",
-     "Lightning inside storm clouds",
-     "Light from the asteroid Apophis"
+     "Satellite pictures",
+     "Weather balloons",
+     "Counting by hand",
+     "Thermometers in the soil"
     ],
     "c": 0
    },
    "src": [
     [
-     "University of Arizona via Astrobiology.com, 17 Dec",
-     "https://astrobiology.com/2026/12/17/habitable-world-search-by-osiris-apex-repurposed-osiris-rex/"
+     "PTI via DT Next, 17 Dec",
+     "https://www.dtnext.in/news/national/env-stubble-burning-analysis"
     ],
     [
-     "Universe Today, 17 Dec",
-     "https://universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search"
-    ],
-    [
-     "NASA, 25 Nov 2025 (background)",
-     "https://science.nasa.gov/blogs/osiris-apex/2025/11/25/nasas-osiris-apex-spacecraft-slingshots-past-earth"
+     "Business Standard, 17 Dec",
+     "https://www.business-standard.com/industry/agriculture/stubble-burning-remains-widespread-across-punjab-and-haryana-study-126121701183_1.html"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Punjab, India",
+    "lat": 30.9,
+    "lon": 75.8
+   }
   },
   {
-   "id": "g-interest-rates-explained",
+   "id": "g-boj-rate-rise",
    "scope": "global",
    "cat": "business",
    "emoji": "🏦",
-   "date": "2026-12-17",
-   "kind": "news",
-   "x": {
-    "t": "What is interest? Two big banks made different choices",
-    "b": [
-     "When you borrow money, you pay back a little extra. That extra is called [[ir-rate|interest]].",
-     "Special banks called [[ir-central|central banks]] set a main rate of interest. On Thursday, two of them made different choices.",
-     "The Bank of England kept its rate the same. The vote was close, 5 to 4. The European Central Bank made its rate a little higher."
-    ]
-   },
-   "o": {
-    "t": "Interest rates explained: two central banks, two decisions",
-    "b": [
-     "An [[ir-rate|interest rate]] is the price of borrowing money. If you borrow, you pay back the amount plus a little extra, called interest. A [[ir-central|central bank]], such as the Bank of England, sets a main interest rate.",
-     "On Thursday 17 December, two central banks decided differently. The [[ir-boe|Bank of England]] kept its main rate unchanged. The vote was close, 5 to 4, and the result was unexpected. The [[ir-ecb|European Central Bank (ECB)]] raised its main rate by a quarter of a percentage point.",
-     "Why change a rate at all? Both banks are watching prices after an energy shock, a sudden jump in the cost of energy. Raising a rate raises the cost of borrowing, and central banks do this to bring price rises down. The Bank of England could still raise its rate in February."
-    ]
-   },
-   "think": "Nine people vote and the result is 5 to 4. Is a close vote a good way to make a big decision? Why?",
-   "quiz": {
-    "q": "How did the Bank of England's vote on its interest rate end?",
-    "a": [
-     "9 to 0",
-     "7 to 2",
-     "5 to 4",
-     "6 to 3"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Reuters via CP24, 17 Dec",
-     "https://www.cp24.com/news/money/2026/12/17/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
-    ],
-    [
-     "Axios, 17 Dec",
-     "https://www.axios.com/2026/12/17/fed-ecb-boe-rates-lagarde-bailey"
-    ]
-   ]
-  },
-  {
-   "id": "g-psg-intercontinental",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "⚽",
-   "date": "2026-12-16",
-   "kind": "news",
-   "x": {
-    "t": "Paris Saint-Germain win the Intercontinental Cup final 2-0",
-    "b": [
-     "Paris Saint-Germain have won a football final. They beat Mamelodi Sundowns 2-0 in [[ps-rayyan|Al Rayyan, Qatar]].",
-     "The match was the final of the [[ps-cup|Intercontinental Cup]]. Champion clubs from different parts of the world play for it. Paris Saint-Germain went straight to the final as champions of Europe.",
-     "Sundowns are a club from Africa. Paris Saint-Germain also won this cup last year."
-    ]
-   },
-   "o": {
-    "t": "PSG beat Mamelodi Sundowns 2-0 to keep the Intercontinental Cup",
-    "b": [
-     "Paris Saint-Germain (PSG) beat Mamelodi Sundowns 2-0 in the final of the [[ps-cup|FIFA Intercontinental Cup]] on Wednesday 16 December. The match was played at the Ahmad bin Ali Stadium in [[ps-rayyan|Al Rayyan, Qatar]]. Ferran Torres scored in the 44th minute. Quentin Ndjantou, a [[ps-sub|substitute]], added the second in the 87th minute.",
-     "The Intercontinental Cup is played every year. Champion clubs from football's confederations, the groups that run the sport in different parts of the world, take part. PSG went straight to the final as champions of Europe. The other champions played earlier rounds to decide who would meet them.",
-     "Sundowns won that place by beating Al Ahli 2-1 in September and Palmeiras on Saturday 12 December. They are the third African club to reach the final of FIFA's yearly intercontinental club competition. PSG, coached by Luis Enrique, have won the trophy two years in a row."
-    ]
-   },
-   "think": "Sundowns lost the final, but they won two matches to get there. Can a team be proud of a competition it did not win? Why?",
-   "quiz": {
-    "q": "Why did PSG go straight to the final of the Intercontinental Cup?",
-    "a": [
-     "They were the champions of Europe",
-     "They won a draw of names",
-     "The final was played in their home stadium",
-     "They beat Palmeiras in an earlier round"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Euronews, 16 Dec",
-     "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title"
-    ],
-    [
-     "ESPN, 16 Dec",
-     "https://global.espn.com/football/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
-    ],
-    [
-     "Al Jazeera, 13 Dec",
-     "https://aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
-    ]
-   ],
-   "where": {
-    "n": "Al Rayyan, Qatar",
-    "lat": 25.3,
-    "lon": 51.3
-   }
-  },
-  {
-   "id": "in-lvm3-care-2014",
-   "scope": "IN",
-   "cat": "history",
-   "emoji": "🚀",
    "date": "2026-12-18",
-   "kind": "calendar",
-   "when": "Friday 18 December",
+   "kind": "news",
    "x": {
-    "t": "On this day: India tested a rocket and a crew capsule",
+    "t": "Japan's central bank makes its interest rate higher",
     "b": [
-     "On this day in 2014, [[lv-isro|ISRO]] flew one of its rockets for the first time. ISRO is India's space agency.",
-     "The rocket lifted off from [[lv-sriharikota|Sriharikota]] in India. It carried a test capsule called [[lv-care|CARE]]. Nobody was inside.",
-     "The rocket carried the capsule 126 km up. Then the capsule came down safely by parachute. It landed in the sea the same day."
+     "When you borrow money, you pay back a little extra. That extra is called [[bj-rate|interest]].",
+     "Japan has a special bank called a [[bj-central|central bank]]. It sets a main rate of interest. On Friday, it made that rate higher, to 1.5%. That is its highest in 31 years.",
+     "A higher rate makes borrowing cost more. This is meant to stop prices rising too fast."
     ]
    },
    "o": {
-    "t": "On this day in 2014: ISRO's first GSLV Mk III test flight",
+    "t": "Bank of Japan raises its interest rate to a 31-year high",
     "b": [
-     "On 18 December 2014, 12 years ago today, [[lv-isro|ISRO]], India's space agency, launched its [[lv-gslv|GSLV Mk III]] rocket for the first time. The test flight, called LVM3-X, lifted off at 9:30 am India time from the Second Launch Pad at the Satish Dhawan Space Centre in [[lv-sriharikota|Sriharikota]].",
-     "The rocket carried a test capsule called [[lv-care|CARE]], short for Crew Module Atmospheric Re-entry Experiment. A crew module is a capsule built to carry astronauts. This one was uncrewed, which means nobody was on board. The rocket took it to a height of 126 km.",
-     "[[lv-reentry|Re-entry]] means coming back down into the atmosphere, the layer of air around Earth. The flight tested whether the capsule could come back through the air and be recovered. CARE came down safely by parachute the same day, in the sea near the Andaman and Nicobar Islands."
+     "On Friday 18 December, the [[bj-boj|Bank of Japan]] raised its key [[bj-rate|interest rate]] from 1.25% to 1.5%. Interest is the extra a borrower pays back on top of the money borrowed. The rise was 25 [[bj-bp|basis points]]. A basis point is a hundredth of a percentage point, so 25 make a quarter of a point.",
+     "The move was widely expected. The new rate is the highest in 31 years, a level last seen in 1995.",
+     "Raising a rate makes borrowing cost more, which is meant to keep price rises in check. The bank wants [[bj-inflation|inflation]], the rise in prices over time, to settle at its target."
     ]
    },
-   "think": "The capsule flew with nobody inside. Why might it be wise to test something carefully before people use it?",
+   "think": "If a friend lends you money, is it fair to pay back a little extra? Why or why not?",
    "quiz": {
-    "q": "How high did the rocket carry the CARE capsule?",
+    "q": "What is the Bank of Japan's new main interest rate?",
     "a": [
-     "12 km",
-     "126 km",
-     "930 km",
-     "2,014 km"
+     "0.5%",
+     "1.5%",
+     "15%",
+     "31%"
     ],
     "c": 1
    },
    "src": [
     [
-     "ISRO (background)",
-     "https://www.isro.gov.in/ISRO_EN/mission_GSLVMkIIILVM3.html"
+     "Euronews via AOL UK, 18 Dec",
+     "https://aol.co.uk/articles/japans-central-bank-raises-benchmark-053225000.html"
     ],
     [
-     "Space.com (background)",
-     "https://www.space.com/28044-india-most-powerful-rocket-crew-capsule-photos.html"
-    ],
-    [
-     "NASASpaceflight.com (background)",
-     "https://www.nasaspaceflight.com/2014/12/india-gslv-mk-iii-prototype-crew-capsule/"
-    ],
-    [
-     "ISRO, GSLV Mk III page (background)",
-     "https://www.isro.gov.in/ISRO_EN/gslvmk3.html"
-    ],
-    [
-     "NPR, 18 Dec 2014 (background)",
-     "https://www.npr.org/sections/thetwo-way/2014/12/18/371660324/india-tests-crew-capsule-new-heavy-lift-rocket"
+     "Reuters via Korea Times, 18 Dec",
+     "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
     ]
    ],
    "where": {
-    "n": "Sriharikota, India",
-    "lat": 13.7,
-    "lon": 80.2
+    "n": "Tokyo, Japan",
+    "lat": 35.7,
+    "lon": 139.7
    }
   },
   {
-   "id": "in-bhikhari-thakur-birthday",
+   "id": "in-kalakshetra-90",
    "scope": "IN",
    "cat": "culture",
-   "emoji": "🎭",
-   "date": "2026-12-18",
-   "kind": "calendar",
-   "when": "Friday 18 December",
+   "emoji": "💃",
+   "date": "2026-12-17",
+   "kind": "news",
    "x": {
-    "t": "Born on this day: Bhikhari Thakur, a playwright from Bihar",
+    "t": "Chennai arts centre celebrates 90 years of dance and music",
     "b": [
-     "[[bt-thakur|Bhikhari Thakur]] was born on this day in 1887. He was born in Kutubpur, a village in [[bt-saran|Saran, Bihar]].",
-     "He wrote plays in the Bhojpuri language. People call him the Shakespeare of Bhojpuri. Shakespeare was a famous writer of plays.",
-     "One of his plays is called [[bt-bidesiya|Bidesiya]]. It is about people who move away from home. Today is also International Migrants Day."
+     "[[kf-kalakshetra|Kalakshetra]] is an arts centre in [[kf-chennai|Chennai]]. It is marking 90 years. It has helped train many dancers, musicians and teachers.",
+     "On Thursday, India's President, Droupadi Murmu, opened its yearly arts festival there.",
+     "Kalakshetra is linked with classical dance such as [[kf-bharatanatyam|Bharatanatyam]]. For 90 years, its teachers have passed these arts on to their students."
     ]
    },
    "o": {
-    "t": "Born on this day in 1887: the \"Shakespeare of Bhojpuri\"",
+    "t": "President opens arts festival as Kalakshetra marks 90 years",
     "b": [
-     "[[bt-thakur|Bhikhari Thakur]] was born on 18 December 1887, 139 years ago today, in Kutubpur village in [[bt-saran|Saran, Bihar]]. He was a playwright, which means a person who writes plays. His language was [[bt-bhojpuri|Bhojpuri]], and he is known as the \"Shakespeare of Bhojpuri\". The name compares him with Shakespeare, a famous writer of plays.",
-     "One of his plays is [[bt-bidesiya|Bidesiya]]. It is about migration, which means people moving away from home to live somewhere else. His other plays include Gabarghichor, Beti Bechwa and Bhai Birodh. He lived from 1887 to 1971.",
-     "Today is also [[bt-migrants|International Migrants Day]]. The United Nations General Assembly proclaimed the day on 4 December 2000. To proclaim is to announce something officially. On 18 December 1990 the Assembly had adopted an international agreement on the rights of migrant workers and their families. To adopt is to agree to something formally."
+     "President Droupadi Murmu spoke at the opening of the 73rd Annual Arts Festival at the [[kf-kalakshetra|Kalakshetra Foundation]] in [[kf-chennai|Chennai]] on Thursday 17 December. The foundation, started by [[kf-rukmini|Rukmini Devi Arundale]], is marking 90 years.",
+     "The foundation, in the words of an official government statement, \"has nurtured generations of dancers, musicians, teachers, researchers and artists\". It has helped preserve and promote Indian classical arts. These include the dance form [[kf-bharatanatyam|Bharatanatyam]].",
+     "The President said India's artistic traditions are \"among the most powerful expressions\" of the country's [[kf-softpower|soft power]]. Soft power is the way a country wins friends and respect through its culture and ideas rather than force. At Kalakshetra, teachers have passed these arts on to students for 90 years, and the President urged young people to look after these traditions."
     ]
    },
-   "think": "Bhikhari Thakur is remembered for plays in the language of his home. What story about your own town or village would make a good play?",
+   "think": "Has an older person ever taught you a song, a dance, a recipe or a skill? Who could you pass it on to?",
    "quiz": {
-    "q": "What is Bhikhari Thakur's play Bidesiya about?",
+    "q": "How many years is the Kalakshetra arts centre marking?",
     "a": [
-     "People moving away from home",
-     "A cricket match",
-     "A journey to the Moon",
-     "A king and his palace"
+     "90 years",
+     "10 years",
+     "50 years",
+     "200 years"
     ],
     "c": 0
    },
    "src": [
     [
-     "Free Press Journal (background)",
-     "https://www.freepressjournal.in/india/bhikhari-thakur-birth-anniversary-all-you-need-to-know-about-shakespeare-from-bihar"
+     "DD News (PIB), 17 Dec",
+     "https://ddnews.gov.in/en/president-murmu-inaugurates-73rd-annual-arts-festival-marks-90-years-of-kalakshetra-foundation/"
     ],
     [
-     "PTI via ThePrint (background)",
-     "https://theprint.in/india/bihar-52nd-death-anniv-of-folk-artiste-bhikhari-thakur-observed/1663887"
+     "DT Next, 17 Dec",
+     "https://www.dtnext.in/news/tamilnadu/true-development-lies-beyond-economic-and-technological-progress-president-droupadi-murmu"
     ],
     [
-     "Aaj Tak (background)",
-     "https://www.aajtak.in/education/story/shakespeare-of-bhojpuri-bhikari-thakur-indian-playwright-tedu-476833-2017-12-18"
-    ],
-    [
-     "United Nations, Department of Economic and Social Affairs (background)",
-     "https://www.un.org/development/desa/pd/node/4267"
-    ],
-    [
-     "Government of South Africa (background)",
-     "https://www.gov.za/InternationalMigrantsDay2026"
-    ],
-    [
-     "Hindustan Times via PressReader, 8 Aug 2021 (background)",
-     "https://www.pressreader.com/india/hindustan-times-st-mumbai/20210808/281960315807470"
+     "Dynamite News, 17 Dec",
+     "https://www.dynamitenews.com/national/president-murmu-attends-kalakshetra-foundations-90th-anniversary-celebrations-inaugurates-nataraja-mandapam"
     ]
    ],
    "where": {
-    "n": "Saran, Bihar",
-    "lat": 25.9,
-    "lon": 84.7
+    "n": "Chennai, India",
+    "lat": 13.1,
+    "lon": 80.3
+   }
+  },
+  {
+   "id": "g-operation-thunder-wildlife",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🦜",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "139 countries team up to protect wild animals",
+    "b": [
+     "Police and [[ot-customs|customs officers]] in 139 countries worked as a team. They looked for wild animals and plants [[ot-smuggling|smuggled]] across borders.",
+     "Nine lions were rescued in Iraq. In Mozambique, they found three pangolins, scaly animals that eat ants. In Paraguay, they found 44 eggs of macaws, a kind of big parrot.",
+     "The work is called [[ot-thunder|Operation Thunder]]. A leader said it shows the power of working together."
+    ]
+   },
+   "o": {
+    "t": "139 countries join forces against wildlife smuggling",
+    "b": [
+     "In 139 countries, police and [[ot-customs|customs officers]], who check goods crossing borders, worked together to stop [[ot-smuggling|wildlife smuggling]]: secretly moving animals and plants across borders against the law. This 10th edition of [[ot-thunder|Operation Thunder]] was coordinated by the [[ot-wco|World Customs Organization (WCO)]] and [[ot-interpol|INTERPOL]].",
+     "Officers made 3,300 seizures, taking away more than 60,000 wildlife specimens and products. A specimen here means an animal or plant, alive or dead, or part of one. Live animals were among them: nine lions rescued in Iraq and three pangolins in Mozambique. In Paraguay, officers found 44 blue-and-yellow macaw eggs.",
+     "Ian Saunders, who leads the WCO, said the operation \"demonstrates the power of coordinated Customs and law enforcement efforts\". INTERPOL's leader, Valdecy Urquiza, said lasting impact is measured \"not only by seizures, but by stronger institutions\", meaning the organisations doing this work."
+    ]
+   },
+   "think": "Why might it help when many countries work on the same problem at the same time?",
+   "quiz": {
+    "q": "How many countries took part in Operation Thunder 2026?",
+    "a": [
+     "39",
+     "99",
+     "139",
+     "193"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "World Customs Organization, 16 Dec",
+     "https://www.wcoomd.org/en/media/newsroom/2026/december/global-wildlife-trafficking-operation-seizes-over-60000-specimens-identifies-1100-suspects.aspx"
+    ],
+    [
+     "Euronews, 18 Dec",
+     "https://www.euronews.com/2026/12/18/live-tigers-and-25-tonnes-of-bushmeat-seized-inside-the-biggest-operation-to-tackle-wildli"
+    ]
+   ]
+  },
+  {
+   "id": "g-gene-therapy-lca1",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "👁️",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Eye treatment helps people sense dim light for three years",
+    "b": [
+     "An eye condition that runs in families leads to blindness. It is caused by changes in one [[gt-gene|gene]].",
+     "Scientists, including a team in Philadelphia, USA, tested a treatment. Fifteen people had it once, as an injection into the eye. It gives the eye a working copy of the gene.",
+     "Eyes that got the most treatment became about 100 times better at sensing dim light. This seemed to last three years."
+    ]
+   },
+   "o": {
+    "t": "Gene treatment boosts dim-light sensing for three years",
+    "b": [
+     "A one-time treatment has made some people with an eye condition much more sensitive to dim light. The condition is [[gt-lca1|Leber congenital amaurosis type 1 (LCA1)]], a form of blindness passed down in families. It is caused by changes in a [[gt-gene|gene]], one of the instructions inside our cells, called GUCY2D.",
+     "The treatment, ATSN-101, delivers a healthy copy of GUCY2D. Each of 15 people had a one-time injection of it into the eye. Researchers, including a team in Philadelphia, USA, followed them for up to three years.",
+     "In the highest-dose group, treated eyes became on average about 100 times more sensitive to dim light, and the gain appeared to last three years. There were no serious side effects."
+    ]
+   },
+   "think": "How do you find your way in a dark room? What helps you most?",
+   "quiz": {
+    "q": "Eyes that got the most treatment became about how much better at sensing dim light?",
+    "a": [
+     "About 2 times",
+     "About 10 times",
+     "About 100 times",
+     "About 1,000 times"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Penn Medicine, 17 Dec",
+     "https://www.pennmedicine.org/news/vision-remains-100x-better-three-years-after-gene-therapy"
+    ],
+    [
+     "JAMA Ophthalmology, 17 Dec",
+     "https://jamanetwork.com/journals/jamaophthalmology/article-abstract/2857537"
+    ]
+   ],
+   "where": {
+    "n": "Philadelphia, USA",
+    "lat": 40.0,
+    "lon": -75.2
+   }
+  },
+  {
+   "id": "g-eu-ukraine-moldova-talks",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "🤝",
+   "date": "2026-12-18",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
+   "x": {
+    "t": "Ukraine and Moldova open the last topics in talks to join the EU",
+    "b": [
+     "The [[eu-union|European Union]] is a group of countries in Europe. A country that wants to join must hold long talks. The talks are split into many topics.",
+     "Ukraine and Moldova are in talks to join. On Friday 18 December, they opened the last [[eu-cluster|groups of topics]]. These include farming and transport.",
+     "Opening these topics does not mean they have joined. Each topic must still be finished."
+    ]
+   },
+   "o": {
+    "t": "Ukraine and Moldova open final groups of EU membership talks",
+    "b": [
+     "Ukraine and Moldova have opened the last two of six [[eu-cluster|clusters]] in their talks to join the [[eu-union|European Union (EU)]]. A cluster is a group of negotiating topics. A country that wants to join must hold talks with the EU on many topics. On Friday 18 December, the two countries celebrated opening the last two, clusters 4 and 5.",
+     "On Thursday 17 December, EU countries formally agreed to unlock the two clusters, after Hungary withdrew its objections. Ireland's minister Thomas Byrne was set to chair the [[eu-igc|Intergovernmental Conference]] that opened them on 18 December. These clusters cover topics such as farming and transport.",
+     "Opening the clusters does not mean the two countries have joined. Inside the six clusters are 33 chapters, the separate topics of the talks, and each one has to be completed."
+    ]
+   },
+   "think": "When a group of people makes a big decision together, should everyone have to agree before it goes ahead? Why or why not?",
+   "quiz": {
+    "q": "Which two countries opened the last groups of topics in their talks to join the EU?",
+    "a": [
+     "Ukraine and Moldova",
+     "Spain and Italy",
+     "Norway and Iceland",
+     "Ireland and Belgium"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Euronews, 18 Dec",
+     "https://euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
+    ],
+    [
+     "Kyiv Independent, 17 Dec",
+     "https://kyivindependent.com/eu-envoys-formally-agree-to-unlock-2-remaining-membership-clusters-for-ukraine-moldova/"
+    ],
+    [
+     "Eunews, 17 Dec",
+     "https://www.eunews.it/en/2026/12/17/ukraine-and-moldova-move-closer-to-the-eu-energy-and-agriculture-clusters-officially-opened/"
+    ]
+   ]
+  },
+  {
+   "id": "g-social-spiders-mutation",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🕷️",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Spiders that live together get fewer new DNA changes",
+    "b": [
+     "Some spiders live together in groups. Their close relatives live alone.",
+     "Every living thing has DNA, a kind of recipe for the body. When it is copied, small mistakes can slip in. These are called [[ss-mutation|mutations]].",
+     "Scientists at [[ss-aarhus|Aarhus University]] studied seven kinds of spiders. Those living together got new mutations about half as often as those living alone. Scientists had expected the opposite."
+    ]
+   },
+   "o": {
+    "t": "Social spiders gain new mutations about half as often, study finds",
+    "b": [
+     "Some spiders live together in groups, while their relatives live alone. Scientists at [[ss-aarhus|Aarhus University]] found that these social spiders pick up new [[ss-mutation|mutations]] about half as often as their relatives. A mutation is a small change in DNA, the instructions inside cells, often a copying error when cells divide. The study appeared in the journal Science on 17 December.",
+     "The team studied seven species, or kinds, of [[ss-stegodyphus|Stegodyphus]] spiders, three of them social. Social living evolved, or came about over many generations, separately three times in this group.",
+     "This was the opposite of what scientists expected. No one is sure why. The authors propose that the way these spiders grow and breed might be behind it, such as smaller body size and fewer but larger eggs."
+    ]
+   },
+   "think": "Would you rather live in a big shared home with lots of others, or have a space all to yourself? Why?",
+   "quiz": {
+    "q": "How often did the spiders that live together get new mutations, compared with their relatives?",
+    "a": [
+     "About half as often",
+     "About twice as often",
+     "Exactly as often",
+     "Ten times as often"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "EurekAlert (Aarhus University), 17 Dec",
+     "https://www.eurekalert.org/news-releases/1156410"
+    ],
+    [
+     "EurekAlert (AAAS/Science), 17 Dec",
+     "https://www.eurekalert.org/news-releases/1155721"
+    ],
+    [
+     "Science, 17 Dec",
+     "https://www.science.org/doi/10.1126/science.aeb4028"
+    ]
+   ],
+   "where": {
+    "n": "Aarhus, Denmark",
+    "lat": 56.2,
+    "lon": 10.2
    }
   }
  ],
  "glossary": {
-  "tk-ec": [
-   "European Commission",
-   "civics",
-   "A group that works for the European Union. It gave TikTok a fine, which is money paid for breaking a rule.",
-   "A body of the European Union (EU). It decided that TikTok broke the EU's Digital Services Act and fined the company."
-  ],
-  "tk-dsa": [
-   "Digital Services Act",
-   "civics",
-   "A law of the European Union with rules for the digital world.",
-   "A European Union law, also called the DSA, that is part of the EU's digital rules. The Commission used it to fine TikTok."
-  ],
-  "tk-scroll": [
-   "Infinite scroll",
-   "tech",
-   "When a page never ends. New things keep coming as you swipe.",
-   "A design where the feed has no end: more videos keep appearing each time you scroll."
-  ],
-  "tk-autoplay": [
-   "Autoplay",
-   "tech",
-   "When the next video starts by itself.",
-   "A feature that starts the next video by itself, without the viewer choosing it."
-  ],
-  "tk-appeal": [
-   "Appeal",
-   "words",
-   "Asking a court to look at a decision again.",
-   "To ask a court to look again at a decision you disagree with. TikTok says it will appeal to the EU courts."
-  ],
-  "ir-rate": [
-   "Interest rate",
-   "words",
-   "Interest is the little extra you pay back when you borrow money.",
-   "The price of borrowing money. It is the extra a borrower pays back on top of the amount borrowed."
-  ],
-  "ir-central": [
-   "Central bank",
-   "civics",
-   "A special bank that sets a main rate of interest.",
-   "A bank, such as the Bank of England or the European Central Bank, that sets a main interest rate. It can raise the rate to bring price rises down."
-  ],
-  "ir-boe": [
-   "Bank of England",
-   "civics",
-   "A central bank. On Thursday it kept its rate the same.",
-   "A central bank. On 17 December 2026 it kept its main interest rate unchanged in a vote of 5 to 4."
-  ],
-  "ir-ecb": [
-   "European Central Bank",
-   "civics",
-   "A central bank. On Thursday it made its rate a little higher.",
-   "A central bank, also called the ECB. On 17 December 2026 it raised its main rate by a quarter of a percentage point."
-  ],
-  "oa-osiris": [
-   "OSIRIS-APEX",
-   "tech",
-   "A NASA spacecraft. It is flying to an asteroid called Apophis.",
-   "A NASA spacecraft on its way to the asteroid Apophis. It is the extended mission of an earlier one called OSIRIS-REx."
-  ],
-  "oa-glint": [
-   "Glint",
-   "science",
-   "A sparkle of sunlight bouncing off the oceans.",
-   "Sunlight reflected off oceans. Seen on a planet around another star, it would be a sign of liquid on the surface, such as an ocean."
-  ],
-  "oa-apophis": [
-   "Apophis",
-   "places",
-   "An asteroid. The spacecraft is on its way to it.",
-   "An asteroid. The OSIRIS-APEX spacecraft is on its way to it."
-  ],
-  "oa-exoplanet": [
-   "Exoplanet",
-   "science",
-   "A planet that goes around another star.",
-   "A planet around another star, not our Sun."
-  ],
-  "oa-hwo": [
-   "Habitable Worlds Observatory",
-   "tech",
-   "An idea from NASA for a telescope in space. It would study planets like Earth.",
-   "A NASA concept for a space telescope that would study rocky, Earth-like exoplanets."
-  ],
   "ms-satellite": [
    "Satellite",
    "science",
@@ -801,13 +434,13 @@
    "Kourou",
    "places",
    "A place in French Guiana. Rockets lift off from there.",
-   "A place in French Guiana. It is home to Europe's Spaceport, also called the Guiana Space Centre."
+   "A place in French Guiana. It is home to Europe's spaceport."
   ],
   "ms-ariane": [
    "Ariane 6",
    "tech",
    "The rocket that is due to carry the satellite up.",
-   "The rocket that is due to carry the satellite. The version with two boosters is called Ariane 62."
+   "The rocket that is due to carry the satellite."
   ],
   "ms-polar": [
    "Polar orbit",
@@ -818,200 +451,164 @@
   "ms-eumetsat": [
    "EUMETSAT",
    "civics",
-   "A European group that looks after weather satellites.",
-   "The European meteorological satellite organisation. Meteorological means to do with the weather. It is due to operate Metop-SGB1."
+   "A group that looks after weather satellites.",
+   "The organisation that is due to operate the Metop-SGB1 weather satellite."
   ],
-  "kp-twins": [
-   "Rui Bao and Hui Bao",
-   "people",
-   "Twin panda sisters. They were born in South Korea in July 2023.",
-   "Twin giant panda sisters born in South Korea in July 2023. They lived at Everland in Yongin."
+  "bj-rate": [
+   "Interest rate",
+   "words",
+   "Interest is the little extra you pay back when you borrow money.",
+   "The price of borrowing money. It is the extra a borrower pays back on top of the amount borrowed."
   ],
-  "kp-everland": [
-   "Everland",
-   "places",
-   "A theme park in Yongin, South Korea. The twins lived there.",
-   "A theme park in Yongin, South Korea, where the panda twins lived."
-  ],
-  "kp-song": [
-   "Song Young-kwan",
-   "people",
-   "A keeper who was due to travel to China with the twins.",
-   "A zookeeper who was due to travel to China with the twins."
-  ],
-  "wf-carbon": [
-   "Carbon",
-   "science",
-   "Something wildfires send into the air as they burn.",
-   "What wildfires release as they burn. This count is of carbon, measured in megatonnes."
-  ],
-  "wf-cams": [
-   "Copernicus Atmosphere Monitoring Service",
+  "bj-central": [
+   "Central bank",
    "civics",
-   "A European service. It counts the carbon that wildfires send out.",
-   "A European service, also called CAMS, that reports how much carbon wildfires release. Its records began in 2003."
+   "A special bank that sets a main rate of interest.",
+   "A bank, such as the Bank of Japan, that sets a main interest rate. It can raise the rate to bring price rises down."
   ],
-  "wf-megatonne": [
-   "Megatonne",
-   "words",
-   "A million tonnes.",
-   "A million tonnes. So 1,320 megatonnes is 1.32 billion tonnes."
-  ],
-  "wf-savanna": [
-   "Savanna",
-   "places",
-   "Grassy land. In Africa, fires burn there each year in the dry season.",
-   "Grassy land. In Africa, savanna and grassland fires burn each year in the dry season."
-  ],
-  "gf-court": [
-   "Supreme Court of India",
+  "bj-boj": [
+   "Bank of Japan",
    "civics",
-   "The court that gave this order. It told 11 states what they must do.",
-   "The court that gave this order. Its orders can tell governments what to do, and it can ask them to report back on their work."
+   "Japan's central bank. It made its rate higher on Friday.",
+   "Japan's central bank. On 18 December 2026 it raised its key interest rate to 1.5%, the highest in 31 years."
   ],
-  "gf-floodplain": [
-   "Floodplain",
+  "bj-bp": [
+   "Basis point",
+   "words",
+   "A very small step used to measure interest rates.",
+   "A hundredth of a percentage point. 25 basis points make a quarter of a percentage point."
+  ],
+  "bj-inflation": [
+   "Inflation",
+   "words",
+   "When prices go up over time.",
+   "The rise in prices over time. The Bank of Japan aims to steady it at its target."
+  ],
+  "gt-gene": [
+   "Gene",
    "science",
-   "The plains beside a river that its floods cover.",
-   "The plains beside a river that its floods cover. The court's order names three zones of the Ganga's floodplain."
+   "A tiny instruction inside our bodies.",
+   "A set of instructions inside our cells, passed down from parents to children. A change in a gene can cause a condition."
   ],
-  "gf-watch": [
-   "Satellite surveillance",
-   "tech",
-   "Watching the land with satellites.",
-   "Surveillance means keeping watch. The court ordered continuous, real-time satellite surveillance, to detect construction on the floodplains as it happens."
-  ],
-  "ky-games": [
-   "Khelo India Youth Games",
-   "words",
-   "A sports event in India for young athletes. This year it is in Telangana.",
-   "A sports event for young athletes in India. The eighth Games are in Telangana from 11 to 22 December 2026, with 27 medal sports."
-  ],
-  "ky-telangana": [
-   "Telangana",
-   "places",
-   "The Indian state where the Games are being held.",
-   "The Indian state hosting the eighth Khelo India Youth Games. Hyderabad and Nizamabad are among its host cities."
-  ],
-  "ky-table": [
-   "Medal table",
-   "words",
-   "A list that shows how many medals each team has won.",
-   "A list that shows how many gold, silver and bronze medals each team has won so far."
-  ],
-  "sq-champs": [
-   "World Squash Team Championships",
-   "words",
-   "A squash contest where countries play as teams.",
-   "A squash event where national teams play each other. The 2026 championships are in Cheongju, South Korea."
-  ],
-  "sq-semi": [
-   "Semi-final",
-   "words",
-   "The round before the final.",
-   "The round before the final. The winner of a semi-final goes on to play in the final."
-  ],
-  "sq-cheongju": [
-   "Cheongju",
-   "places",
-   "A city in South Korea. The championships are being played there.",
-   "The city in South Korea where the 2026 World Squash Team Championships are being held."
-  ],
-  "ps-cup": [
-   "FIFA Intercontinental Cup",
-   "words",
-   "A football contest for champion clubs from different parts of the world.",
-   "A yearly football competition for champion clubs. The champions of Europe go straight to the final, and the other champions play earlier rounds to meet them."
-  ],
-  "ps-rayyan": [
-   "Al Rayyan",
-   "places",
-   "The place in Qatar where the final was played.",
-   "The place in Qatar where the final was played, at the Ahmad bin Ali Stadium."
-  ],
-  "ps-sub": [
-   "Substitute",
-   "words",
-   "A player who comes on during a match in place of a teammate.",
-   "A player who does not start a match but comes on during it in place of a teammate."
-  ],
-  "lv-isro": [
-   "ISRO",
-   "tech",
-   "India's space agency. It launches rockets.",
-   "India's space agency. On 18 December 2014 it launched its GSLV Mk III rocket for the first time."
-  ],
-  "lv-gslv": [
-   "GSLV Mk III",
-   "tech",
-   "A rocket that belongs to India's space agency. It first flew in 2014.",
-   "An ISRO rocket. Its first experimental flight, called LVM3-X, was on 18 December 2014."
-  ],
-  "lv-sriharikota": [
-   "Sriharikota",
-   "places",
-   "A place in India. Rockets lift off from a space centre there.",
-   "The place in India where the Satish Dhawan Space Centre is. The 2014 test flight lifted off from the centre's Second Launch Pad."
-  ],
-  "lv-care": [
-   "CARE",
-   "tech",
-   "A test capsule that flew in 2014 with nobody inside. It was built to test a capsule for astronauts.",
-   "Short for Crew Module Atmospheric Re-entry Experiment. An uncrewed test capsule that an ISRO rocket carried to a height of 126 km on 18 December 2014."
-  ],
-  "lv-reentry": [
-   "Re-entry",
+  "gt-lca1": [
+   "Leber congenital amaurosis type 1",
    "science",
-   "Coming back down into the air around Earth from very high up.",
-   "Coming back down into the atmosphere, the layer of air around Earth, from very high above it."
+   "An eye condition that runs in families and leads to blindness.",
+   "An inherited form of blindness, also called LCA1, caused by changes in the GUCY2D gene."
   ],
-  "bt-thakur": [
-   "Bhikhari Thakur",
+  "pf-stubble": [
+   "Stubble",
+   "words",
+   "The stalks left in a field after a crop is cut.",
+   "The stalks left in fields after a crop is harvested."
+  ],
+  "pf-sentinel": [
+   "Sentinel-2",
+   "tech",
+   "Satellites that take pictures of Earth from space. This study used their pictures.",
+   "Satellites whose images the study used to compare fields before and after the burning season."
+  ],
+  "pf-punjab": [
+   "Punjab",
+   "places",
+   "A state in north India.",
+   "A state in north India. The study estimates 15,434 to 22,781 square kilometres of its paddy land were burnt this season."
+  ],
+  "kf-kalakshetra": [
+   "Kalakshetra Foundation",
+   "places",
+   "An arts centre in Chennai. It is marking 90 years.",
+   "An arts centre in Chennai, linked with classical dance such as Bharatanatyam. It is marking 90 years."
+  ],
+  "kf-chennai": [
+   "Chennai",
+   "places",
+   "A big city in south India.",
+   "A city in south India, home of the Kalakshetra Foundation."
+  ],
+  "kf-bharatanatyam": [
+   "Bharatanatyam",
+   "words",
+   "A classical Indian dance.",
+   "A classical dance form of India. Kalakshetra has helped preserve and promote it."
+  ],
+  "kf-rukmini": [
+   "Rukmini Devi Arundale",
    "people",
-   "A writer of plays from Bihar. He was born in 1887.",
-   "A playwright from Bihar who lived from 1887 to 1971. He is known as the \"Shakespeare of Bhojpuri\"."
+   "The person who started Kalakshetra.",
+   "The founder of the Kalakshetra Foundation."
   ],
-  "bt-saran": [
-   "Saran, Bihar",
-   "places",
-   "The part of Bihar where the village of Kutubpur is. Bhikhari Thakur was born there.",
-   "The part of Bihar, in India, where Kutubpur village is. Bhikhari Thakur was born in Kutubpur on 18 December 1887."
-  ],
-  "bt-bhojpuri": [
-   "Bhojpuri",
-   "words",
-   "The language of Bhikhari Thakur's plays.",
-   "The language of Bhikhari Thakur's plays. He is known as the \"Shakespeare of Bhojpuri\"."
-  ],
-  "bt-bidesiya": [
-   "Bidesiya",
-   "words",
-   "A play by Bhikhari Thakur. It is about people who move away from home.",
-   "A play by Bhikhari Thakur. It is about migration, which means people moving away from home to live somewhere else."
-  ],
-  "bt-migrants": [
-   "International Migrants Day",
+  "kf-softpower": [
+   "Soft power",
    "civics",
-   "A United Nations day held on 18 December.",
-   "A United Nations day held on 18 December. The UN General Assembly proclaimed it on 4 December 2000."
+   "When a country makes friends through its culture, not force.",
+   "The way a country wins friends and respect through its culture and ideas rather than force."
   ],
-  "odi-cricket": [
-   "One-day international (ODI)",
-   "words",
-   "A cricket match between two countries that is played in one day.",
-   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
+  "eu-union": [
+   "European Union",
+   "civics",
+   "A group of countries in Europe that work together.",
+   "A group of European countries that work together and share some rules."
   ],
-  "cricket-target": [
-   "Target",
-   "words",
-   "The number of runs the second team needs to win.",
-   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  "eu-cluster": [
+   "Cluster",
+   "civics",
+   "A group of topics talked about together.",
+   "In talks to join the EU, a group of negotiating topics. There are six clusters, each made up of smaller topics called chapters."
   ],
-  "run-chase": [
-   "Chase",
+  "eu-igc": [
+   "Intergovernmental Conference",
+   "civics",
+   "A meeting between governments.",
+   "A formal meeting between the governments of EU member states and a country that wants to join, used to open parts of the talks."
+  ],
+  "ss-aarhus": [
+   "Aarhus University",
+   "places",
+   "A university. Its scientists studied spiders.",
+   "A university whose team studied social and solitary spiders."
+  ],
+  "ss-mutation": [
+   "Mutation",
+   "science",
+   "A small change in DNA. It often happens when cells copy DNA.",
+   "A small change in DNA, often a copying error made when cells divide."
+  ],
+  "ss-stegodyphus": [
+   "Stegodyphus",
+   "science",
+   "A group of spiders. Some kinds live together and some live alone.",
+   "A group of spider species. Social living evolved separately three times in this group."
+  ],
+  "ot-customs": [
+   "Customs officers",
+   "people",
+   "People who check things that come into or leave a country.",
+   "Officials who check goods that cross a country's borders."
+  ],
+  "ot-thunder": [
+   "Operation Thunder",
+   "civics",
+   "Teamwork by 139 countries to stop wild animals and plants being moved in secret.",
+   "A worldwide operation against wildlife smuggling, coordinated by the World Customs Organization and INTERPOL. The 2026 edition was its 10th."
+  ],
+  "ot-smuggling": [
+   "Smuggling",
    "words",
-   "When the team batting second tries to reach the target.",
-   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+   "Moving things across borders in secret, against the law.",
+   "Secretly moving things across borders against the law."
+  ],
+  "ot-wco": [
+   "World Customs Organization",
+   "civics",
+   "A world group for customs officers. It helped lead Operation Thunder.",
+   "An international organisation that coordinated Operation Thunder 2026 with INTERPOL. Its Secretary General is Ian Saunders."
+  ],
+  "ot-interpol": [
+   "INTERPOL",
+   "civics",
+   "A world group for police. It helped lead Operation Thunder.",
+   "An international police organisation that coordinated Operation Thunder 2026 with the World Customs Organization. Its Secretary General is Valdecy Urquiza."
   ],
   "cricket-century": [
    "Century",
@@ -1019,317 +616,235 @@
    "In cricket, 100 runs or more made by one batter.",
    "In cricket, a score of 100 runs or more by one batter in a single innings."
   ],
+  "cricket-target": [
+   "Target",
+   "words",
+   "The number of runs the second team needs to win.",
+   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  ],
   "batting-partnership": [
    "Partnership",
    "words",
    "The runs two batters make while batting together.",
    "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
+  ],
+  "run-chase": [
+   "Chase",
+   "words",
+   "When the team batting second tries to reach the target.",
+   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+  ],
+  "odi-cricket": [
+   "One-day international (ODI)",
+   "words",
+   "A cricket match between two countries that is played in one day.",
+   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
   ]
  },
  "deep": {
-  "g-tiktok-eu-fine": {
-   "ctx": "The fine was made under the Digital Services Act, part of the European Union's digital rules. The Commission said minors and vulnerable adults are most at risk from the app's design, and Henna Virkkunen, an Executive Vice-President of the Commission, said the design poses \"serious well-being risks\". TikTok said it strongly disagrees and will appeal to the EU courts.",
-   "ask": "Who should decide how an app is designed for young users: the company that makes it, governments, parents, or the young people themselves?",
+  "g-metop-sgb1-launch-day": {
+   "ctx": "Metop-SGB1 is Europe's new weather satellite, designed to measure winds, rain, ice clouds and sea ice with the aim of sharper forecasts, and EUMETSAT is due to operate it. The flight, called VA272, had been set for 21:36 Kourou time on 17 December. Arianespace stopped the automatic final part of the countdown after a technical event, and decided to reschedule the launch.",
+   "ask": "Launch teams stop a countdown when a check is not right, even at the very last moment. Is it always better to wait, or could stopping too often cause problems of its own?",
    "jobs": [
-    "App designer",
-    "Technology lawyer",
-    "Child psychologist"
+    "Rocket engineer",
+    "Launch controller",
+    "Meteorologist (a scientist who studies the weather)"
    ]
   },
-  "g-interest-rates-explained": {
-   "ctx": "The Bank of England's decision to keep its rate steady was unexpected, and a rise is possible in February. Both the Bank of England and the European Central Bank are watching how an energy shock affects prices.",
-   "ask": "When prices are rising, should a central bank raise its rate quickly to slow them, even though borrowing then costs more for families and businesses, or wait for more evidence?",
+  "in-paddy-fires-satellite": {
+   "ctx": "The study used three measures: the number and spread of active fires, the time of day fires peaked, and the total area burnt. For Uttar Pradesh it estimates 16 to 24% of the paddy area was burnt, and for Madhya Pradesh 17 to 25%. Chandra Bhushan of iFOREST said: \"Stubble burning remains widespread in Punjab and Haryana and is growing in states, such as Uttar Pradesh and Madhya Pradesh.\"",
+   "ask": "Satellite studies like this give a range rather than one exact number. Is a range good enough to plan what to do next, or is it worth spending more time and money to measure more exactly?",
+   "jobs": [
+    "Remote sensing scientist",
+    "Agricultural scientist",
+    "Environmental data analyst"
+   ]
+  },
+  "g-boj-rate-rise": {
+   "ctx": "The Bank of Japan raised its key rate by 25 basis points, from 1.25% to 1.5%, a level last seen in 1995. It raised the rate to help steady inflation, the rise in prices over time, at its target.",
+   "ask": "Raising rates can slow price rises, but it also makes borrowing cost more for families and businesses. Should a central bank act early to keep prices steady, or wait for more signs that prices are rising too fast?",
    "jobs": [
     "Economist",
     "Financial journalist",
     "Bank manager"
    ]
   },
-  "g-osiris-apex-ocean-glint": {
-   "ctx": "OSIRIS-APEX is the extended mission of NASA's OSIRIS-REx spacecraft. The study in Nature is titled \"Spectral observations of Earth as a habitable exoplanet analogue\". On 24 September 2025 one of the spacecraft's cameras took an image of Earth from about 59,600 km away.",
-   "ask": "Should space agencies put more effort into searching for oceans on faraway planets, or into studying the oceans of the one planet we already know has them?",
+  "in-kalakshetra-90": {
+   "ctx": "Kalakshetra was founded by Rukmini Devi Arundale, and this is its 73rd Annual Arts Festival. The foundation has contributed to the preservation and promotion of Indian classical arts, including Bharatanatyam.",
+   "ask": "Should classical arts be taught exactly the way they were passed down, or should each new generation of artists be free to change them?",
    "jobs": [
-    "Planetary scientist",
-    "Spacecraft engineer",
-    "Astronomer"
+    "Classical dancer",
+    "Music teacher",
+    "Arts festival organiser"
    ]
   },
-  "g-korea-panda-twins-home": {
-   "ctx": "The IUCN lists the giant panda as \"vulnerable\". An estimated 1,900 pandas remain in the wild. Everland says giant pandas born outside China should be returned before the age of four.",
-   "ask": "Is it kinder for a young panda to stay with the keepers it knows, or right for it to move to China as the rule requires? What should matter most in that choice?",
+  "g-operation-thunder-wildlife": {
+   "ctx": "Operation Thunder is coordinated by the World Customs Organization and INTERPOL, and 2026 was its 10th edition. It brings together customs, police and other law enforcement agencies, and this year 139 countries took part. They made 3,300 seizures of more than 60,000 wildlife specimens and products.",
+   "ask": "INTERPOL's leader says lasting impact is measured not only by seizures but by stronger institutions. Should an operation like this be judged mainly by what officers find, or by how well countries' teams keep working afterwards? What might each way of judging miss?",
    "jobs": [
-    "Zookeeper",
+    "Customs officer",
     "Wildlife veterinarian",
     "Conservation biologist"
    ]
   },
-  "g-wildfire-emissions-low": {
-   "ctx": "The Copernicus Atmosphere Monitoring Service is also called CAMS, and its fire records run from 2003 to 2026. Indonesia's fire emissions this year were behind only 2015 and 2006, and its West Kalimantan region had its highest on record. France had its third highest year, behind 2003 and 2022, while Spain's 3.5 megatonnes was second only to 2025.",
-   "ask": "When a world total gets better but some regions get worse, which should leaders look at first: the big picture or the places having the hardest time?",
+  "g-gene-therapy-lca1": {
+   "ctx": "The results, from 15 people followed for up to three years, were published in the journal JAMA Ophthalmology. Several of the researchers work for a company, Atsena Therapeutics.",
+   "ask": "Some of the researchers who tested this treatment work for a company. Is it a good idea for companies to help test new treatments, or should more studies be run by people who do not work for one? What are the good points of each?",
    "jobs": [
-    "Atmospheric scientist",
-    "Wildland firefighter",
-    "Climate data analyst"
+    "Eye doctor (ophthalmologist)",
+    "Gene therapy scientist",
+    "Clinical trial nurse"
    ]
   },
-  "in-ganga-floodplain-court": {
-   "ctx": "The court asked three centres to help with the satellite watching: the Space Applications Centre of ISRO, the National Remote Sensing Centre and the Remote Sensing Application Centre in Lucknow. States may make the boundary of the active floodplain wider, but the court said they must not reduce it. The Central Pollution Control Board was also told to make sure the Ganga is not polluted, especially by sewage.",
-   "ask": "Some people live or work on land beside a river. When a court says buildings put up without permission must be removed, what would be fair both to those people and to the river?",
+  "g-eu-ukraine-moldova-talks": {
+   "ctx": "Hungary dropped a veto, meaning a 'no' that can stop a decision, which had been holding up the process. After that, EU countries agreed to open clusters 4 and 5. Farming is a sensitive topic for some EU countries, such as Poland, which have worried about Ukraine's farming sector. Joining still needs the talks on every topic to be completed.",
+   "ask": "Talks to join the EU cover many topics and can take years. Is it better to take as long as needed so every topic is fully settled, or to move faster so that countries can join sooner?",
    "jobs": [
-    "Judge",
-    "Remote sensing scientist (studies land using pictures from satellites)",
-    "Surveyor (measures and maps land)"
+    "Diplomat",
+    "Interpreter",
+    "International lawyer"
    ]
   },
-  "in-khelo-india-youth-games": {
-   "ctx": "After six days of competition, Maharashtra had 43 gold medals and Haryana had 26. So on the seventh day Haryana added two gold medals, while Maharashtra's gold count stayed the same.",
-   "ask": "Should a youth games keep a medal table of states? Some people say it adds excitement and pride. Others say young athletes should think about their own progress, not a ranking. What do you think, and why?",
+  "g-social-spiders-mutation": {
+   "ctx": "The paper in Science is titled \"Repeated evolution of sociality is associated with reduced mutation rates in spiders\". Social living evolved separately three times among the Stegodyphus spiders studied. The result was not what an idea called the drift-barrier hypothesis predicted.",
+   "ask": "The scientists found a surprising pattern but do not yet know for sure what causes it. Should researchers share a finding like this right away, or wait until they can explain it? What are the good points of each choice?",
    "jobs": [
-    "Sports coach",
-    "Sports physiotherapist",
-    "Referee or umpire"
-   ]
-  },
-  "in-squash-world-teams": {
-   "ctx": "Before the round of 16, India's men beat Spain 3-0 and finished top of Pool E. In 2024, India's men finished fifth and the women seventh, and Egypt won both titles.",
-   "ask": "In the quarter-final, the third match was not played because India had already won the tie. Is that fair to the player who was waiting and to the people watching, or is it sensible to save players' energy for the next round?",
-   "jobs": [
-    "Squash coach",
-    "Sports physiotherapist",
-    "Referee"
-   ]
-  },
-  "g-psg-intercontinental": {
-   "ctx": "Sundowns' win over Al Ahli in September gave them a trophy called the African-Asian-Pacific Cup, and they then beat Palmeiras on penalties to reach the final. They are the third African club to reach the final of FIFA's yearly intercontinental club competition; an earlier one was Raja Casablanca in 2013.",
-   "ask": "PSG went straight to the final while the other champions had to win earlier rounds. Is that a fair reward for the champions of Europe, or should every champion start at the same stage?",
-   "jobs": [
-    "Football coach",
-    "Referee",
-    "Sports journalist"
-   ]
-  },
-  "in-lvm3-care-2014": {
-   "ctx": "ISRO says the mission tested the rocket during the critical atmospheric phase of its flight, which is the part spent passing through the air. The specialist news site NASASpaceflight says the aim was to validate the re-entry and recovery of the prototype capsule. To validate is to show that something works as planned.",
-   "ask": "Should a space agency run many uncrewed test flights before it lets people fly, or can too much testing use up time and money that are needed elsewhere?",
-   "jobs": [
-    "Rocket engineer",
-    "Parachute systems engineer",
-    "Flight test engineer"
-   ]
-  },
-  "in-bhikhari-thakur-birthday": {
-   "ctx": "The United Nations General Assembly proclaimed International Migrants Day in resolution 55/93 on 4 December 2000. On 18 December 1990, the Assembly adopted the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families. A convention is a formal agreement between countries.",
-   "ask": "Should a writer use the language of their own home region, which their neighbours know best, or a language that more people across a country can read?",
-   "jobs": [
-    "Playwright",
-    "Theatre director",
-    "Translator (a person who turns writing from one language into another)"
-   ]
-  },
-  "g-metop-sgb1-launch-day": {
-   "ctx": "Metop-SGB1 was built by Airbus Defence and Space for the European Space Agency and is designed to work for 7.5 years. The launch is planned as the 11th flight of Ariane 6, in the version with two boosters called Ariane 62. As well as sharper forecasts, the satellite is meant to strengthen the monitoring of climate.",
-   "ask": "Weather satellites cost a great deal to build and launch. Should their data be shared freely with every country, or should the countries that paid get more say over it?",
-   "jobs": [
-    "Meteorologist (a scientist who studies the weather)",
-    "Rocket engineer",
-    "Satellite operator"
+    "Arachnologist (spider scientist)",
+    "Geneticist",
+    "Evolutionary biologist"
    ]
   }
  },
  "keys": {
-  "g-tiktok-eu-fine": {
-   "type": "number",
-   "v": "€1.91 billion",
-   "l": "The fine the European Commission gave TikTok on 17 December"
-  },
-  "g-interest-rates-explained": {
-   "type": "number",
-   "v": "5 to 4",
-   "l": "The vote by which the Bank of England kept its interest rate unchanged"
-  },
-  "g-osiris-apex-ocean-glint": {
-   "type": "number",
-   "v": "16 million km",
-   "l": "About how far from Earth the spacecraft was when it began collecting data"
-  },
-  "g-korea-panda-twins-home": {
-   "type": "number",
-   "v": "4",
-   "l": "The park says pandas born outside China should go there before this age"
-  },
-  "g-wildfire-emissions-low": {
-   "type": "number",
-   "v": "1,320",
-   "l": "About this many megatonnes of carbon came from wildfires up to 12 December, the lowest since 2003"
-  },
-  "in-ganga-floodplain-court": {
-   "type": "number",
-   "v": "11",
-   "l": "States told to map and mark the floodplains of the Ganga and the rivers that join it"
-  },
-  "in-khelo-india-youth-games": {
-   "type": "number",
-   "v": "43",
-   "l": "Gold medals won by Maharashtra after seven days of competition"
-  },
-  "in-squash-world-teams": {
-   "type": "number",
-   "v": "2-0",
-   "l": "India's winning score against Switzerland in the quarter-final"
-  },
-  "g-psg-intercontinental": {
-   "type": "number",
-   "v": "2-0",
-   "l": "The score in the final: PSG 2, Mamelodi Sundowns 0"
-  },
-  "in-lvm3-care-2014": {
-   "type": "number",
-   "v": "126 km",
-   "l": "The height the rocket carried the CARE test capsule to on 18 December 2014"
-  },
-  "in-bhikhari-thakur-birthday": {
-   "type": "number",
-   "v": "1887",
-   "l": "The year Bhikhari Thakur was born, in Kutubpur village in Bihar"
-  },
   "g-metop-sgb1-launch-day": {
    "type": "number",
-   "v": "800 km",
-   "l": "About how high above the Earth the satellite is planned to fly"
+   "v": "6:06 am",
+   "l": "The planned lift-off time in India on Friday 18 December, before the launch was postponed"
+  },
+  "in-paddy-fires-satellite": {
+   "type": "number",
+   "v": "22 to 36%",
+   "l": "Estimated share of paddy area burnt in the four states, 1 October to 9 December"
+  },
+  "g-boj-rate-rise": {
+   "type": "number",
+   "v": "1.5%",
+   "l": "The Bank of Japan's new key interest rate, its highest in 31 years"
+  },
+  "in-kalakshetra-90": {
+   "type": "number",
+   "v": "90",
+   "l": "Years the Kalakshetra Foundation is marking"
+  },
+  "g-operation-thunder-wildlife": {
+   "type": "number",
+   "v": "139",
+   "l": "Countries that took part in Operation Thunder 2026"
+  },
+  "g-gene-therapy-lca1": {
+   "type": "number",
+   "v": "about 100x",
+   "l": "How much more sensitive to dim light treated eyes became, on average, in the highest-dose group"
+  },
+  "g-eu-ukraine-moldova-talks": {
+   "type": "number",
+   "v": "6",
+   "l": "Clusters (groups of topics) in the talks; the last two were opened"
+  },
+  "g-social-spiders-mutation": {
+   "type": "number",
+   "v": "7",
+   "l": "Spider species the team studied"
   }
  },
  "xkeys": {
-  "g-tiktok-eu-fine": {
-   "type": "check",
-   "q": "What does autoplay do?",
-   "a": [
-    "Starts the next video by itself",
-    "Turns the app off"
-   ],
-   "c": 0,
-   "right": "Right! With autoplay, the next video starts by itself.",
-   "wrong": "Not quite. With autoplay, the next video starts by itself."
-  },
-  "g-interest-rates-explained": {
-   "type": "check",
-   "q": "What did the Bank of England do with its rate?",
-   "a": [
-    "Made it higher",
-    "Kept it the same"
-   ],
-   "c": 1,
-   "right": "Right! The Bank of England kept its rate the same.",
-   "wrong": "Not quite. The Bank of England kept its rate the same."
-  },
-  "g-osiris-apex-ocean-glint": {
-   "type": "check",
-   "q": "What made the glint the spacecraft saw?",
-   "a": [
-    "Sunlight on the oceans",
-    "City lights"
-   ],
-   "c": 0,
-   "right": "Right! The glint is sunlight bouncing off our oceans.",
-   "wrong": "Not quite. The glint is sunlight bouncing off our oceans."
-  },
-  "g-korea-panda-twins-home": {
-   "type": "check",
-   "q": "Where did the panda twins set off for?",
-   "a": [
-    "Japan",
-    "China"
-   ],
-   "c": 1,
-   "right": "Right! The twins set off for China.",
-   "wrong": "Not quite. The twins set off for China."
-  },
-  "g-wildfire-emissions-low": {
-   "type": "check",
-   "q": "When did the records begin?",
-   "a": [
-    "2003",
-    "1903"
-   ],
-   "c": 0,
-   "right": "Right! The records began in 2003.",
-   "wrong": "Not quite. The records began in 2003."
-  },
-  "in-ganga-floodplain-court": {
-   "type": "check",
-   "q": "How many states must map and mark the floodplains?",
-   "a": [
-    "Eleven",
-    "Two"
-   ],
-   "c": 0,
-   "right": "Right! Eleven states must map and mark them.",
-   "wrong": "Not quite. Eleven states must map and mark them."
-  },
-  "in-khelo-india-youth-games": {
-   "type": "check",
-   "q": "Which state had 43 gold medals after seven days?",
-   "a": [
-    "Haryana",
-    "Maharashtra"
-   ],
-   "c": 1,
-   "right": "Right! Maharashtra had 43 gold medals.",
-   "wrong": "Not quite. Maharashtra had 43 gold medals."
-  },
-  "in-squash-world-teams": {
-   "type": "check",
-   "q": "Which team did India beat on Thursday?",
-   "a": [
-    "Switzerland",
-    "France"
-   ],
-   "c": 0,
-   "right": "Right! India beat Switzerland 2-0.",
-   "wrong": "Not quite. India beat Switzerland 2-0."
-  },
-  "g-psg-intercontinental": {
-   "type": "check",
-   "q": "What was the score in the final?",
-   "a": [
-    "5-0",
-    "2-0"
-   ],
-   "c": 1,
-   "right": "Right! Paris Saint-Germain won 2-0.",
-   "wrong": "Not quite. Paris Saint-Germain won 2-0."
-  },
-  "in-lvm3-care-2014": {
-   "type": "check",
-   "q": "Was anybody inside the CARE capsule?",
-   "a": [
-    "No, nobody was inside",
-    "Yes, three astronauts"
-   ],
-   "c": 0,
-   "right": "Right! It was a test, and nobody was inside.",
-   "wrong": "Not quite. Nobody was inside. It was a test."
-  },
-  "in-bhikhari-thakur-birthday": {
-   "type": "check",
-   "q": "What did Bhikhari Thakur write?",
-   "a": [
-    "Plays",
-    "Computer games"
-   ],
-   "c": 0,
-   "right": "Right! He wrote plays in the Bhojpuri language.",
-   "wrong": "Not quite. He wrote plays in the Bhojpuri language."
-  },
   "g-metop-sgb1-launch-day": {
    "type": "check",
-   "q": "What is the new satellite made to watch?",
+   "q": "Are the rocket and the satellite safe?",
    "a": [
-    "Winds, clouds and sea ice",
-    "Cars and trains"
+    "Yes, they are safe",
+    "No, they are not"
    ],
    "c": 0,
-   "right": "Right! It is made to watch winds, clouds and sea ice.",
-   "wrong": "Not quite. It is made to watch winds, clouds and sea ice."
+   "right": "Right! The rocket and the satellite are safe.",
+   "wrong": "Not quite. The rocket and the satellite are safe."
+  },
+  "in-paddy-fires-satellite": {
+   "type": "check",
+   "q": "What are the stalks left in a field after harvest called?",
+   "a": [
+    "Stubble",
+    "Seeds"
+   ],
+   "c": 0,
+   "right": "Right! The stalks left after harvest are called stubble.",
+   "wrong": "Not quite. The stalks left after harvest are called stubble."
+  },
+  "g-boj-rate-rise": {
+   "type": "check",
+   "q": "What did Japan's central bank do to its rate?",
+   "a": [
+    "Made it higher",
+    "Made it lower"
+   ],
+   "c": 0,
+   "right": "Right! It made its rate higher, to 1.5%.",
+   "wrong": "Not quite. It made its rate higher, to 1.5%."
+  },
+  "in-kalakshetra-90": {
+   "type": "check",
+   "q": "Which city is the Kalakshetra arts centre in?",
+   "a": [
+    "Chennai",
+    "Delhi"
+   ],
+   "c": 0,
+   "right": "Right! Kalakshetra is in Chennai.",
+   "wrong": "Not quite. Kalakshetra is in Chennai."
+  },
+  "g-operation-thunder-wildlife": {
+   "type": "check",
+   "q": "What did officers find in Paraguay?",
+   "a": [
+    "Macaw eggs",
+    "Penguins"
+   ],
+   "c": 0,
+   "right": "Right! They found 44 macaw eggs.",
+   "wrong": "Not quite. They found 44 macaw eggs."
+  },
+  "g-gene-therapy-lca1": {
+   "type": "check",
+   "q": "What did the treatment help eyes do better?",
+   "a": [
+    "Sense dim light",
+    "Read tiny letters"
+   ],
+   "c": 0,
+   "right": "Right! It helped eyes sense dim light.",
+   "wrong": "Not quite. It helped eyes sense dim light."
+  },
+  "g-eu-ukraine-moldova-talks": {
+   "type": "check",
+   "q": "Have Ukraine and Moldova joined the EU yet?",
+   "a": [
+    "No, not yet",
+    "Yes"
+   ],
+   "c": 0,
+   "right": "Right! Each topic must still be finished first.",
+   "wrong": "Not quite. Opening these topics does not mean they have joined."
+  },
+  "g-social-spiders-mutation": {
+   "type": "check",
+   "q": "Do the social spiders live together or alone?",
+   "a": [
+    "Together",
+    "Alone"
+   ],
+   "c": 0,
+   "right": "Right! They live together in groups.",
+   "wrong": "Not quite. They live together in groups."
   }
  },
  "today": {
@@ -1340,19 +855,19 @@
    },
    {
     "name": "Arabic Language Day",
-    "what": "A United Nations day about the Arabic language. It is held on 18 December because on that date in 1973 the UN General Assembly included Arabic among the official and working languages of the United Nations."
+    "what": "A United Nations day about the Arabic language. It is held on 18 December because on that date in 1973 the UN General Assembly adopted Arabic as the sixth official language of the United Nations."
    }
   ],
   "born": [
    {
     "name": "J. J. Thomson",
     "year": 1856,
-    "what": "A physicist, born in Cheetham Hill, a suburb of Manchester in England. He discovered the electron, a very tiny particle. He won the Nobel Prize in Physics in 1906 for his work on how electricity passes through gases."
+    "what": "A physicist, born in Manchester in England. He discovered the electron, a very tiny particle. He won the Nobel Prize in Physics in 1906 for his research on how electricity passes through gases."
    },
    {
     "name": "Paul Klee",
     "year": 1879,
-    "what": "A painter, born in Münchenbuchsee, near Bern in Switzerland. His first big solo show, in Munich in 1920, had 362 works. In 1921 he started teaching at the Bauhaus art school in Weimar."
+    "what": "A painter, born in Münchenbuchsee, near Bern in Switzerland. In 1920, Munich held his first retrospective, a show looking back over his work, with 362 works. In 1921 he started teaching at the Bauhaus art school in Weimar."
    }
   ]
  },
@@ -1883,7 +1398,7 @@
    {
     "d": "2026-12-16",
     "h": "Match day in Bengaluru",
-    "o": "Today, Wednesday 16 December, India and Sri Lanka meet in the second one-day international, or ODI, at the M. Chinnaswamy Stadium in Bengaluru. The match was due to start at 2:00 pm. Sri Lanka lead the three-match series 1-0 after chasing 341 at Visakhapatnam on Sunday. A series is a set of matches between the same two sides, and the side that wins more matches wins the series. So today matters a great deal. If Sri Lanka win, they will lead 2-0 and take the series with a match to spare. If India win, the series will be level at 1-1 and the third match will decide it. Shubman Gill captains India and Kusal Mendis captains Sri Lanka. Mendis is also their wicketkeeper. Both sides named squads of 15 players before the series. Reports describe the Bengaluru pitch as friendly to batters, with a fast outfield and short boundaries. That means the ball runs quickly across the grass and the edge of the field is not far away, so both sides may score heavily again. The third and last ODI is on Saturday 19 December in Ahmedabad. Update at about 5 pm: India batted first, and Rohit Sharma made 179 runs.",
+    "o": "Today, Wednesday 16 December, India and Sri Lanka meet in the second one-day international, or ODI, at the M. Chinnaswamy Stadium in Bengaluru. The match was due to start at 2:00 pm. Sri Lanka lead the three-match series 1-0 after chasing 341 at Visakhapatnam on Sunday. A series is a set of matches between the same two sides, and the side that wins more matches wins the series. So today matters a great deal. If Sri Lanka win, they will lead 2-0 and take the series with a match to spare. If India win, the series will be level at 1-1 and the third match will decide it. Shubman Gill captains India and Kusal Mendis captains Sri Lanka. The third and last ODI is on Saturday 19 December in Ahmedabad. Update at about 5 pm: India batted first, and Rohit Sharma made 179 runs.",
     "x": "Today is match day. India play Sri Lanka in Bengaluru. The match was due to start at 2 pm. Sri Lanka won the first match. So they lead 1-0. There are three matches in all. If Sri Lanka win today, they win the series. If India win, it will be 1-1. Then the last match on Saturday will decide it. Shubman Gill is India's captain. Kusal Mendis is Sri Lanka's captain."
    },
    {

@@ -1,0 +1,1447 @@
+{
+ "schema": 1,
+ "date": "2026-12-18",
+ "edition": "pm",
+ "countries": [
+  "IN"
+ ],
+ "stories": [
+  {
+   "id": "g-metop-sgb1-launch-day",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🛰️",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "Rocket launch with a new weather satellite is delayed",
+    "b": [
+     "A rocket stood ready at [[ms-kourou|Kourou, French Guiana]], with a new weather [[ms-satellite|satellite]]. The satellite is meant to measure winds, rain and sea ice.",
+     "Just before lift-off, a technical problem stopped the countdown. The launch was put off.",
+     "The rocket and the satellite are safe. A new launch date will be announced as soon as possible."
+    ]
+   },
+   "o": {
+    "t": "Ariane 6 launch of Metop-SGB1 weather satellite postponed",
+    "b": [
+     "Europe's weather [[ms-satellite|satellite]] Metop-SGB1 did not lift off as planned. It was due to ride an [[ms-ariane|Ariane 6]] rocket from [[ms-kourou|Kourou, French Guiana]], at 9:36 pm local time on Thursday 17 December, which was 6:06 am on Friday 18 December in India.",
+     "Shortly before lift-off, the countdown was stopped and the launch was postponed. The launch company Arianespace said a \"technical event\" meant the automatic final part of the countdown had to stop, and it decided to reschedule the launch.",
+     "Arianespace said the rocket and satellite are \"in stable and safe conditions\". Metop-SGB1 is planned to fly in a [[ms-polar|polar orbit]], from pole to pole, about 800 km up, measuring winds, rain, ice clouds and sea ice. [[ms-eumetsat|EUMETSAT]] is due to operate it. Arianespace said a new date would be announced as soon as possible."
+    ]
+   },
+   "think": "Have you ever stopped to check something before doing it? How did that help?",
+   "quiz": {
+    "q": "What happens next for the launch?",
+    "a": [
+     "It will move to another country",
+     "A new date will be announced",
+     "The satellite will be taken apart",
+     "Nothing, it is cancelled for good"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Arianespace, 18 Dec",
+     "https://newsroom.arianespace.com/flight-va272-launch-update/?lang=eng"
+    ],
+    [
+     "Clubic, 18 Dec",
+     "https://www.clubic.com/actualite-645025-ariane-6-et-metop-sgb1-restent-au-sol-le-lancement-est-reporte-apres-une-alerte-de-derniere-seconde.html"
+    ],
+    [
+     "Spaceflight Now, 17 Dec",
+     "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
+    ],
+    [
+     "Arianespace, 25 Nov",
+     "https://newsroom.arianespace.com/?p=51751"
+    ],
+    [
+     "Airbus, 15 Dec (background)",
+     "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
+    ]
+   ],
+   "where": {
+    "n": "Kourou, French Guiana",
+    "lat": 5.2,
+    "lon": -52.8
+   }
+  },
+  {
+   "id": "in-paddy-fires-satellite",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌾",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Satellite pictures help measure burnt rice fields in four states",
+    "b": [
+     "After rice is harvested, stalks called [[pf-stubble|stubble]] are left in the fields. Sometimes they are burnt.",
+     "A new study used [[pf-sentinel|satellite]] pictures from space. It compared fields before and after the burning season in four Indian states, including [[pf-punjab|Punjab]].",
+     "Imagine all their rice land cut into 100 equal parts. The study estimates 22 to 36 of those parts were burnt. Smoke from burning stubble makes the air dirty."
+    ]
+   },
+   "o": {
+    "t": "Satellite study estimates burnt paddy land in four Indian states",
+    "b": [
+     "A new report uses satellite pictures to estimate how much paddy (rice-field) land was burnt after harvest in four Indian states. It was released on Thursday 17 December by the International Forum for Environment, Sustainability and Technology (iFOREST). The burning is of [[pf-stubble|stubble]], the stalks left in fields after a crop is harvested.",
+     "The study estimates that between 37,571 and 58,044 square kilometres were burnt across [[pf-punjab|Punjab]], Haryana, Madhya Pradesh and Uttar Pradesh from 1 October to 9 December, which is 22 to 36% of their paddy area. In Punjab the estimate is 47 to 69% of its paddy area.",
+     "The team compared [[pf-sentinel|Sentinel-2]] images of fields before and after the burning season. Chandra Bhushan, head of iFOREST, said stubble burning is \"a major source of air pollution during October and November\"."
+    ]
+   },
+   "think": "Scientists used pictures from space to measure something happening on the ground. What else could pictures from space help us measure?",
+   "quiz": {
+    "q": "What did the study use to measure how much rice-field land was burnt?",
+    "a": [
+     "Satellite pictures",
+     "Weather balloons",
+     "Counting by hand",
+     "Thermometers in the soil"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "PTI via DT Next, 17 Dec",
+     "https://www.dtnext.in/news/national/env-stubble-burning-analysis"
+    ],
+    [
+     "Business Standard, 17 Dec",
+     "https://www.business-standard.com/industry/agriculture/stubble-burning-remains-widespread-across-punjab-and-haryana-study-126121701183_1.html"
+    ]
+   ],
+   "where": {
+    "n": "Punjab, India",
+    "lat": 30.9,
+    "lon": 75.8
+   }
+  },
+  {
+   "id": "g-boj-rate-rise",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🏦",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "Japan's central bank makes its interest rate higher",
+    "b": [
+     "When you borrow money, you pay back a little extra. That extra is called [[bj-rate|interest]].",
+     "Japan has a special bank called a [[bj-central|central bank]]. It sets a main rate of interest. On Friday, it made that rate higher, to 1.5%. That is its highest in 31 years.",
+     "A higher rate makes borrowing cost more. This is meant to stop prices rising too fast."
+    ]
+   },
+   "o": {
+    "t": "Bank of Japan raises its interest rate to a 31-year high",
+    "b": [
+     "On Friday 18 December, the [[bj-boj|Bank of Japan]] raised its key [[bj-rate|interest rate]] from 1.25% to 1.5%. Interest is the extra a borrower pays back on top of the money borrowed. The rise was 25 [[bj-bp|basis points]]. A basis point is a hundredth of a percentage point, so 25 make a quarter of a point.",
+     "The move was widely expected. The new rate is the highest in 31 years, a level last seen in 1995.",
+     "Raising a rate makes borrowing cost more, which is meant to keep price rises in check. The bank wants [[bj-inflation|inflation]], the rise in prices over time, to settle at its target."
+    ]
+   },
+   "think": "If a friend lends you money, is it fair to pay back a little extra? Why or why not?",
+   "quiz": {
+    "q": "What is the Bank of Japan's new main interest rate?",
+    "a": [
+     "0.5%",
+     "1.5%",
+     "15%",
+     "31%"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Euronews via AOL UK, 18 Dec",
+     "https://aol.co.uk/articles/japans-central-bank-raises-benchmark-053225000.html"
+    ],
+    [
+     "Reuters via Korea Times, 18 Dec",
+     "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes"
+    ]
+   ],
+   "where": {
+    "n": "Tokyo, Japan",
+    "lat": 35.7,
+    "lon": 139.7
+   }
+  },
+  {
+   "id": "in-kalakshetra-90",
+   "scope": "IN",
+   "cat": "culture",
+   "emoji": "💃",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Chennai arts centre celebrates 90 years of dance and music",
+    "b": [
+     "[[kf-kalakshetra|Kalakshetra]] is an arts centre in [[kf-chennai|Chennai]]. It is marking 90 years. It has helped train many dancers, musicians and teachers.",
+     "On Thursday, India's President, Droupadi Murmu, opened its yearly arts festival there.",
+     "Kalakshetra is linked with classical dance such as [[kf-bharatanatyam|Bharatanatyam]]. For 90 years, its teachers have passed these arts on to their students."
+    ]
+   },
+   "o": {
+    "t": "President opens arts festival as Kalakshetra marks 90 years",
+    "b": [
+     "President Droupadi Murmu spoke at the opening of the 73rd Annual Arts Festival at the [[kf-kalakshetra|Kalakshetra Foundation]] in [[kf-chennai|Chennai]] on Thursday 17 December. The foundation, started by [[kf-rukmini|Rukmini Devi Arundale]], is marking 90 years.",
+     "The foundation, in the words of an official government statement, \"has nurtured generations of dancers, musicians, teachers, researchers and artists\". It has helped preserve and promote Indian classical arts. These include the dance form [[kf-bharatanatyam|Bharatanatyam]].",
+     "The President said India's artistic traditions are \"among the most powerful expressions\" of the country's [[kf-softpower|soft power]]. Soft power is the way a country wins friends and respect through its culture and ideas rather than force. At Kalakshetra, teachers have passed these arts on to students for 90 years, and the President urged young people to look after these traditions."
+    ]
+   },
+   "think": "Has an older person ever taught you a song, a dance, a recipe or a skill? Who could you pass it on to?",
+   "quiz": {
+    "q": "How many years is the Kalakshetra arts centre marking?",
+    "a": [
+     "90 years",
+     "10 years",
+     "50 years",
+     "200 years"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "DD News (PIB), 17 Dec",
+     "https://ddnews.gov.in/en/president-murmu-inaugurates-73rd-annual-arts-festival-marks-90-years-of-kalakshetra-foundation/"
+    ],
+    [
+     "DT Next, 17 Dec",
+     "https://www.dtnext.in/news/tamilnadu/true-development-lies-beyond-economic-and-technological-progress-president-droupadi-murmu"
+    ],
+    [
+     "Dynamite News, 17 Dec",
+     "https://www.dynamitenews.com/national/president-murmu-attends-kalakshetra-foundations-90th-anniversary-celebrations-inaugurates-nataraja-mandapam"
+    ]
+   ],
+   "where": {
+    "n": "Chennai, India",
+    "lat": 13.1,
+    "lon": 80.3
+   }
+  },
+  {
+   "id": "g-operation-thunder-wildlife",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🦜",
+   "date": "2026-12-16",
+   "kind": "news",
+   "x": {
+    "t": "139 countries team up to protect wild animals",
+    "b": [
+     "Police and [[ot-customs|customs officers]] in 139 countries worked as a team. They looked for wild animals and plants [[ot-smuggling|smuggled]] across borders.",
+     "Nine lions were rescued in Iraq. In Mozambique, they found three pangolins, scaly animals that eat ants. In Paraguay, they found 44 eggs of macaws, a kind of big parrot.",
+     "The work is called [[ot-thunder|Operation Thunder]]. A leader said it shows the power of working together."
+    ]
+   },
+   "o": {
+    "t": "139 countries join forces against wildlife smuggling",
+    "b": [
+     "In 139 countries, police and [[ot-customs|customs officers]], who check goods crossing borders, worked together to stop [[ot-smuggling|wildlife smuggling]]: secretly moving animals and plants across borders against the law. This 10th edition of [[ot-thunder|Operation Thunder]] was coordinated by the [[ot-wco|World Customs Organization (WCO)]] and [[ot-interpol|INTERPOL]].",
+     "Officers made 3,300 seizures, taking away more than 60,000 wildlife specimens and products. A specimen here means an animal or plant, alive or dead, or part of one. Live animals were among them: nine lions rescued in Iraq and three pangolins in Mozambique. In Paraguay, officers found 44 blue-and-yellow macaw eggs.",
+     "Ian Saunders, who leads the WCO, said the operation \"demonstrates the power of coordinated Customs and law enforcement efforts\". INTERPOL's leader, Valdecy Urquiza, said lasting impact is measured \"not only by seizures, but by stronger institutions\", meaning the organisations doing this work."
+    ]
+   },
+   "think": "Why might it help when many countries work on the same problem at the same time?",
+   "quiz": {
+    "q": "How many countries took part in Operation Thunder 2026?",
+    "a": [
+     "39",
+     "99",
+     "139",
+     "193"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "World Customs Organization, 16 Dec",
+     "https://www.wcoomd.org/en/media/newsroom/2026/december/global-wildlife-trafficking-operation-seizes-over-60000-specimens-identifies-1100-suspects.aspx"
+    ],
+    [
+     "Euronews, 18 Dec",
+     "https://www.euronews.com/2026/12/18/live-tigers-and-25-tonnes-of-bushmeat-seized-inside-the-biggest-operation-to-tackle-wildli"
+    ]
+   ]
+  },
+  {
+   "id": "g-gene-therapy-lca1",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "👁️",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Eye treatment helps people sense dim light for three years",
+    "b": [
+     "An eye condition that runs in families leads to blindness. It is caused by changes in one [[gt-gene|gene]].",
+     "Scientists, including a team in Philadelphia, USA, tested a treatment. Fifteen people had it once, as an injection into the eye. It gives the eye a working copy of the gene.",
+     "Eyes that got the most treatment became about 100 times better at sensing dim light. This seemed to last three years."
+    ]
+   },
+   "o": {
+    "t": "Gene treatment boosts dim-light sensing for three years",
+    "b": [
+     "A one-time treatment has made some people with an eye condition much more sensitive to dim light. The condition is [[gt-lca1|Leber congenital amaurosis type 1 (LCA1)]], a form of blindness passed down in families. It is caused by changes in a [[gt-gene|gene]], one of the instructions inside our cells, called GUCY2D.",
+     "The treatment, ATSN-101, delivers a healthy copy of GUCY2D. Each of 15 people had a one-time injection of it into the eye. Researchers, including a team in Philadelphia, USA, followed them for up to three years.",
+     "In the highest-dose group, treated eyes became on average about 100 times more sensitive to dim light, and the gain appeared to last three years. There were no serious side effects."
+    ]
+   },
+   "think": "How do you find your way in a dark room? What helps you most?",
+   "quiz": {
+    "q": "Eyes that got the most treatment became about how much better at sensing dim light?",
+    "a": [
+     "About 2 times",
+     "About 10 times",
+     "About 100 times",
+     "About 1,000 times"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Penn Medicine, 17 Dec",
+     "https://www.pennmedicine.org/news/vision-remains-100x-better-three-years-after-gene-therapy"
+    ],
+    [
+     "JAMA Ophthalmology, 17 Dec",
+     "https://jamanetwork.com/journals/jamaophthalmology/article-abstract/2857537"
+    ]
+   ],
+   "where": {
+    "n": "Philadelphia, USA",
+    "lat": 40.0,
+    "lon": -75.2
+   }
+  },
+  {
+   "id": "g-eu-ukraine-moldova-talks",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "🤝",
+   "date": "2026-12-18",
+   "kind": "news",
+   "olderOnly": true,
+   "sensitive": "politics",
+   "x": {
+    "t": "Ukraine and Moldova open the last topics in talks to join the EU",
+    "b": [
+     "The [[eu-union|European Union]] is a group of countries in Europe. A country that wants to join must hold long talks. The talks are split into many topics.",
+     "Ukraine and Moldova are in talks to join. On Friday 18 December, they opened the last [[eu-cluster|groups of topics]]. These include farming and transport.",
+     "Opening these topics does not mean they have joined. Each topic must still be finished."
+    ]
+   },
+   "o": {
+    "t": "Ukraine and Moldova open final groups of EU membership talks",
+    "b": [
+     "Ukraine and Moldova have opened the last two of six [[eu-cluster|clusters]] in their talks to join the [[eu-union|European Union (EU)]]. A cluster is a group of negotiating topics. A country that wants to join must hold talks with the EU on many topics. On Friday 18 December, the two countries celebrated opening the last two, clusters 4 and 5.",
+     "On Thursday 17 December, EU countries formally agreed to unlock the two clusters, after Hungary withdrew its objections. Ireland's minister Thomas Byrne was set to chair the [[eu-igc|Intergovernmental Conference]] that opened them on 18 December. These clusters cover topics such as farming and transport.",
+     "Opening the clusters does not mean the two countries have joined. Inside the six clusters are 33 chapters, the separate topics of the talks, and each one has to be completed."
+    ]
+   },
+   "think": "When a group of people makes a big decision together, should everyone have to agree before it goes ahead? Why or why not?",
+   "quiz": {
+    "q": "Which two countries opened the last groups of topics in their talks to join the EU?",
+    "a": [
+     "Ukraine and Moldova",
+     "Spain and Italy",
+     "Norway and Iceland",
+     "Ireland and Belgium"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Euronews, 18 Dec",
+     "https://euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
+    ],
+    [
+     "Kyiv Independent, 17 Dec",
+     "https://kyivindependent.com/eu-envoys-formally-agree-to-unlock-2-remaining-membership-clusters-for-ukraine-moldova/"
+    ],
+    [
+     "Eunews, 17 Dec",
+     "https://www.eunews.it/en/2026/12/17/ukraine-and-moldova-move-closer-to-the-eu-energy-and-agriculture-clusters-officially-opened/"
+    ]
+   ]
+  },
+  {
+   "id": "g-social-spiders-mutation",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🕷️",
+   "date": "2026-12-17",
+   "kind": "news",
+   "x": {
+    "t": "Spiders that live together get fewer new DNA changes",
+    "b": [
+     "Some spiders live together in groups. Their close relatives live alone.",
+     "Every living thing has DNA, a kind of recipe for the body. When it is copied, small mistakes can slip in. These are called [[ss-mutation|mutations]].",
+     "Scientists at [[ss-aarhus|Aarhus University]] studied seven kinds of spiders. Those living together got new mutations about half as often as those living alone. Scientists had expected the opposite."
+    ]
+   },
+   "o": {
+    "t": "Social spiders gain new mutations about half as often, study finds",
+    "b": [
+     "Some spiders live together in groups, while their relatives live alone. Scientists at [[ss-aarhus|Aarhus University]] found that these social spiders pick up new [[ss-mutation|mutations]] about half as often as their relatives. A mutation is a small change in DNA, the instructions inside cells, often a copying error when cells divide. The study appeared in the journal Science on 17 December.",
+     "The team studied seven species, or kinds, of [[ss-stegodyphus|Stegodyphus]] spiders, three of them social. Social living evolved, or came about over many generations, separately three times in this group.",
+     "This was the opposite of what scientists expected. No one is sure why. The authors propose that the way these spiders grow and breed might be behind it, such as smaller body size and fewer but larger eggs."
+    ]
+   },
+   "think": "Would you rather live in a big shared home with lots of others, or have a space all to yourself? Why?",
+   "quiz": {
+    "q": "How often did the spiders that live together get new mutations, compared with their relatives?",
+    "a": [
+     "About half as often",
+     "About twice as often",
+     "Exactly as often",
+     "Ten times as often"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "EurekAlert (Aarhus University), 17 Dec",
+     "https://www.eurekalert.org/news-releases/1156410"
+    ],
+    [
+     "EurekAlert (AAAS/Science), 17 Dec",
+     "https://www.eurekalert.org/news-releases/1155721"
+    ],
+    [
+     "Science, 17 Dec",
+     "https://www.science.org/doi/10.1126/science.aeb4028"
+    ]
+   ],
+   "where": {
+    "n": "Aarhus, Denmark",
+    "lat": 56.2,
+    "lon": 10.2
+   }
+  }
+ ],
+ "glossary": {
+  "ms-satellite": [
+   "Satellite",
+   "science",
+   "A machine that circles the Earth.",
+   "A machine that circles the Earth in orbit."
+  ],
+  "ms-kourou": [
+   "Kourou",
+   "places",
+   "A place in French Guiana. Rockets lift off from there.",
+   "A place in French Guiana. It is home to Europe's spaceport."
+  ],
+  "ms-ariane": [
+   "Ariane 6",
+   "tech",
+   "The rocket that is due to carry the satellite up.",
+   "The rocket that is due to carry the satellite."
+  ],
+  "ms-polar": [
+   "Polar orbit",
+   "science",
+   "A path around the Earth that goes from pole to pole.",
+   "A path around the Earth that goes from pole to pole. This satellite's planned orbit is about 800 km up."
+  ],
+  "ms-eumetsat": [
+   "EUMETSAT",
+   "civics",
+   "A group that looks after weather satellites.",
+   "The organisation that is due to operate the Metop-SGB1 weather satellite."
+  ],
+  "bj-rate": [
+   "Interest rate",
+   "words",
+   "Interest is the little extra you pay back when you borrow money.",
+   "The price of borrowing money. It is the extra a borrower pays back on top of the amount borrowed."
+  ],
+  "bj-central": [
+   "Central bank",
+   "civics",
+   "A special bank that sets a main rate of interest.",
+   "A bank, such as the Bank of Japan, that sets a main interest rate. It can raise the rate to bring price rises down."
+  ],
+  "bj-boj": [
+   "Bank of Japan",
+   "civics",
+   "Japan's central bank. It made its rate higher on Friday.",
+   "Japan's central bank. On 18 December 2026 it raised its key interest rate to 1.5%, the highest in 31 years."
+  ],
+  "bj-bp": [
+   "Basis point",
+   "words",
+   "A very small step used to measure interest rates.",
+   "A hundredth of a percentage point. 25 basis points make a quarter of a percentage point."
+  ],
+  "bj-inflation": [
+   "Inflation",
+   "words",
+   "When prices go up over time.",
+   "The rise in prices over time. The Bank of Japan aims to steady it at its target."
+  ],
+  "gt-gene": [
+   "Gene",
+   "science",
+   "A tiny instruction inside our bodies.",
+   "A set of instructions inside our cells, passed down from parents to children. A change in a gene can cause a condition."
+  ],
+  "gt-lca1": [
+   "Leber congenital amaurosis type 1",
+   "science",
+   "An eye condition that runs in families and leads to blindness.",
+   "An inherited form of blindness, also called LCA1, caused by changes in the GUCY2D gene."
+  ],
+  "pf-stubble": [
+   "Stubble",
+   "words",
+   "The stalks left in a field after a crop is cut.",
+   "The stalks left in fields after a crop is harvested."
+  ],
+  "pf-sentinel": [
+   "Sentinel-2",
+   "tech",
+   "Satellites that take pictures of Earth from space. This study used their pictures.",
+   "Satellites whose images the study used to compare fields before and after the burning season."
+  ],
+  "pf-punjab": [
+   "Punjab",
+   "places",
+   "A state in north India.",
+   "A state in north India. The study estimates 15,434 to 22,781 square kilometres of its paddy land were burnt this season."
+  ],
+  "kf-kalakshetra": [
+   "Kalakshetra Foundation",
+   "places",
+   "An arts centre in Chennai. It is marking 90 years.",
+   "An arts centre in Chennai, linked with classical dance such as Bharatanatyam. It is marking 90 years."
+  ],
+  "kf-chennai": [
+   "Chennai",
+   "places",
+   "A big city in south India.",
+   "A city in south India, home of the Kalakshetra Foundation."
+  ],
+  "kf-bharatanatyam": [
+   "Bharatanatyam",
+   "words",
+   "A classical Indian dance.",
+   "A classical dance form of India. Kalakshetra has helped preserve and promote it."
+  ],
+  "kf-rukmini": [
+   "Rukmini Devi Arundale",
+   "people",
+   "The person who started Kalakshetra.",
+   "The founder of the Kalakshetra Foundation."
+  ],
+  "kf-softpower": [
+   "Soft power",
+   "civics",
+   "When a country makes friends through its culture, not force.",
+   "The way a country wins friends and respect through its culture and ideas rather than force."
+  ],
+  "eu-union": [
+   "European Union",
+   "civics",
+   "A group of countries in Europe that work together.",
+   "A group of European countries that work together and share some rules."
+  ],
+  "eu-cluster": [
+   "Cluster",
+   "civics",
+   "A group of topics talked about together.",
+   "In talks to join the EU, a group of negotiating topics. There are six clusters, each made up of smaller topics called chapters."
+  ],
+  "eu-igc": [
+   "Intergovernmental Conference",
+   "civics",
+   "A meeting between governments.",
+   "A formal meeting between the governments of EU member states and a country that wants to join, used to open parts of the talks."
+  ],
+  "ss-aarhus": [
+   "Aarhus University",
+   "places",
+   "A university. Its scientists studied spiders.",
+   "A university whose team studied social and solitary spiders."
+  ],
+  "ss-mutation": [
+   "Mutation",
+   "science",
+   "A small change in DNA. It often happens when cells copy DNA.",
+   "A small change in DNA, often a copying error made when cells divide."
+  ],
+  "ss-stegodyphus": [
+   "Stegodyphus",
+   "science",
+   "A group of spiders. Some kinds live together and some live alone.",
+   "A group of spider species. Social living evolved separately three times in this group."
+  ],
+  "ot-customs": [
+   "Customs officers",
+   "people",
+   "People who check things that come into or leave a country.",
+   "Officials who check goods that cross a country's borders."
+  ],
+  "ot-thunder": [
+   "Operation Thunder",
+   "civics",
+   "Teamwork by 139 countries to stop wild animals and plants being moved in secret.",
+   "A worldwide operation against wildlife smuggling, coordinated by the World Customs Organization and INTERPOL. The 2026 edition was its 10th."
+  ],
+  "ot-smuggling": [
+   "Smuggling",
+   "words",
+   "Moving things across borders in secret, against the law.",
+   "Secretly moving things across borders against the law."
+  ],
+  "ot-wco": [
+   "World Customs Organization",
+   "civics",
+   "A world group for customs officers. It helped lead Operation Thunder.",
+   "An international organisation that coordinated Operation Thunder 2026 with INTERPOL. Its Secretary General is Ian Saunders."
+  ],
+  "ot-interpol": [
+   "INTERPOL",
+   "civics",
+   "A world group for police. It helped lead Operation Thunder.",
+   "An international police organisation that coordinated Operation Thunder 2026 with the World Customs Organization. Its Secretary General is Valdecy Urquiza."
+  ],
+  "cricket-century": [
+   "Century",
+   "words",
+   "In cricket, 100 runs or more made by one batter.",
+   "In cricket, a score of 100 runs or more by one batter in a single innings."
+  ],
+  "cricket-target": [
+   "Target",
+   "words",
+   "The number of runs the second team needs to win.",
+   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  ],
+  "batting-partnership": [
+   "Partnership",
+   "words",
+   "The runs two batters make while batting together.",
+   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
+  ],
+  "run-chase": [
+   "Chase",
+   "words",
+   "When the team batting second tries to reach the target.",
+   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+  ],
+  "odi-cricket": [
+   "One-day international (ODI)",
+   "words",
+   "A cricket match between two countries that is played in one day.",
+   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
+  ]
+ },
+ "deep": {
+  "g-metop-sgb1-launch-day": {
+   "ctx": "Metop-SGB1 is Europe's new weather satellite, designed to measure winds, rain, ice clouds and sea ice with the aim of sharper forecasts, and EUMETSAT is due to operate it. The flight, called VA272, had been set for 21:36 Kourou time on 17 December. Arianespace stopped the automatic final part of the countdown after a technical event, and decided to reschedule the launch.",
+   "ask": "Launch teams stop a countdown when a check is not right, even at the very last moment. Is it always better to wait, or could stopping too often cause problems of its own?",
+   "jobs": [
+    "Rocket engineer",
+    "Launch controller",
+    "Meteorologist (a scientist who studies the weather)"
+   ]
+  },
+  "in-paddy-fires-satellite": {
+   "ctx": "The study used three measures: the number and spread of active fires, the time of day fires peaked, and the total area burnt. For Uttar Pradesh it estimates 16 to 24% of the paddy area was burnt, and for Madhya Pradesh 17 to 25%. Chandra Bhushan of iFOREST said: \"Stubble burning remains widespread in Punjab and Haryana and is growing in states, such as Uttar Pradesh and Madhya Pradesh.\"",
+   "ask": "Satellite studies like this give a range rather than one exact number. Is a range good enough to plan what to do next, or is it worth spending more time and money to measure more exactly?",
+   "jobs": [
+    "Remote sensing scientist",
+    "Agricultural scientist",
+    "Environmental data analyst"
+   ]
+  },
+  "g-boj-rate-rise": {
+   "ctx": "The Bank of Japan raised its key rate by 25 basis points, from 1.25% to 1.5%, a level last seen in 1995. It raised the rate to help steady inflation, the rise in prices over time, at its target.",
+   "ask": "Raising rates can slow price rises, but it also makes borrowing cost more for families and businesses. Should a central bank act early to keep prices steady, or wait for more signs that prices are rising too fast?",
+   "jobs": [
+    "Economist",
+    "Financial journalist",
+    "Bank manager"
+   ]
+  },
+  "in-kalakshetra-90": {
+   "ctx": "Kalakshetra was founded by Rukmini Devi Arundale, and this is its 73rd Annual Arts Festival. The foundation has contributed to the preservation and promotion of Indian classical arts, including Bharatanatyam.",
+   "ask": "Should classical arts be taught exactly the way they were passed down, or should each new generation of artists be free to change them?",
+   "jobs": [
+    "Classical dancer",
+    "Music teacher",
+    "Arts festival organiser"
+   ]
+  },
+  "g-operation-thunder-wildlife": {
+   "ctx": "Operation Thunder is coordinated by the World Customs Organization and INTERPOL, and 2026 was its 10th edition. It brings together customs, police and other law enforcement agencies, and this year 139 countries took part. They made 3,300 seizures of more than 60,000 wildlife specimens and products.",
+   "ask": "INTERPOL's leader says lasting impact is measured not only by seizures but by stronger institutions. Should an operation like this be judged mainly by what officers find, or by how well countries' teams keep working afterwards? What might each way of judging miss?",
+   "jobs": [
+    "Customs officer",
+    "Wildlife veterinarian",
+    "Conservation biologist"
+   ]
+  },
+  "g-gene-therapy-lca1": {
+   "ctx": "The results, from 15 people followed for up to three years, were published in the journal JAMA Ophthalmology. Several of the researchers work for a company, Atsena Therapeutics.",
+   "ask": "Some of the researchers who tested this treatment work for a company. Is it a good idea for companies to help test new treatments, or should more studies be run by people who do not work for one? What are the good points of each?",
+   "jobs": [
+    "Eye doctor (ophthalmologist)",
+    "Gene therapy scientist",
+    "Clinical trial nurse"
+   ]
+  },
+  "g-eu-ukraine-moldova-talks": {
+   "ctx": "Hungary dropped a veto, meaning a 'no' that can stop a decision, which had been holding up the process. After that, EU countries agreed to open clusters 4 and 5. Farming is a sensitive topic for some EU countries, such as Poland, which have worried about Ukraine's farming sector. Joining still needs the talks on every topic to be completed.",
+   "ask": "Talks to join the EU cover many topics and can take years. Is it better to take as long as needed so every topic is fully settled, or to move faster so that countries can join sooner?",
+   "jobs": [
+    "Diplomat",
+    "Interpreter",
+    "International lawyer"
+   ]
+  },
+  "g-social-spiders-mutation": {
+   "ctx": "The paper in Science is titled \"Repeated evolution of sociality is associated with reduced mutation rates in spiders\". Social living evolved separately three times among the Stegodyphus spiders studied. The result was not what an idea called the drift-barrier hypothesis predicted.",
+   "ask": "The scientists found a surprising pattern but do not yet know for sure what causes it. Should researchers share a finding like this right away, or wait until they can explain it? What are the good points of each choice?",
+   "jobs": [
+    "Arachnologist (spider scientist)",
+    "Geneticist",
+    "Evolutionary biologist"
+   ]
+  }
+ },
+ "keys": {
+  "g-metop-sgb1-launch-day": {
+   "type": "number",
+   "v": "6:06 am",
+   "l": "The planned lift-off time in India on Friday 18 December, before the launch was postponed"
+  },
+  "in-paddy-fires-satellite": {
+   "type": "number",
+   "v": "22 to 36%",
+   "l": "Estimated share of paddy area burnt in the four states, 1 October to 9 December"
+  },
+  "g-boj-rate-rise": {
+   "type": "number",
+   "v": "1.5%",
+   "l": "The Bank of Japan's new key interest rate, its highest in 31 years"
+  },
+  "in-kalakshetra-90": {
+   "type": "number",
+   "v": "90",
+   "l": "Years the Kalakshetra Foundation is marking"
+  },
+  "g-operation-thunder-wildlife": {
+   "type": "number",
+   "v": "139",
+   "l": "Countries that took part in Operation Thunder 2026"
+  },
+  "g-gene-therapy-lca1": {
+   "type": "number",
+   "v": "about 100x",
+   "l": "How much more sensitive to dim light treated eyes became, on average, in the highest-dose group"
+  },
+  "g-eu-ukraine-moldova-talks": {
+   "type": "number",
+   "v": "6",
+   "l": "Clusters (groups of topics) in the talks; the last two were opened"
+  },
+  "g-social-spiders-mutation": {
+   "type": "number",
+   "v": "7",
+   "l": "Spider species the team studied"
+  }
+ },
+ "xkeys": {
+  "g-metop-sgb1-launch-day": {
+   "type": "check",
+   "q": "Are the rocket and the satellite safe?",
+   "a": [
+    "Yes, they are safe",
+    "No, they are not"
+   ],
+   "c": 0,
+   "right": "Right! The rocket and the satellite are safe.",
+   "wrong": "Not quite. The rocket and the satellite are safe."
+  },
+  "in-paddy-fires-satellite": {
+   "type": "check",
+   "q": "What are the stalks left in a field after harvest called?",
+   "a": [
+    "Stubble",
+    "Seeds"
+   ],
+   "c": 0,
+   "right": "Right! The stalks left after harvest are called stubble.",
+   "wrong": "Not quite. The stalks left after harvest are called stubble."
+  },
+  "g-boj-rate-rise": {
+   "type": "check",
+   "q": "What did Japan's central bank do to its rate?",
+   "a": [
+    "Made it higher",
+    "Made it lower"
+   ],
+   "c": 0,
+   "right": "Right! It made its rate higher, to 1.5%.",
+   "wrong": "Not quite. It made its rate higher, to 1.5%."
+  },
+  "in-kalakshetra-90": {
+   "type": "check",
+   "q": "Which city is the Kalakshetra arts centre in?",
+   "a": [
+    "Chennai",
+    "Delhi"
+   ],
+   "c": 0,
+   "right": "Right! Kalakshetra is in Chennai.",
+   "wrong": "Not quite. Kalakshetra is in Chennai."
+  },
+  "g-operation-thunder-wildlife": {
+   "type": "check",
+   "q": "What did officers find in Paraguay?",
+   "a": [
+    "Macaw eggs",
+    "Penguins"
+   ],
+   "c": 0,
+   "right": "Right! They found 44 macaw eggs.",
+   "wrong": "Not quite. They found 44 macaw eggs."
+  },
+  "g-gene-therapy-lca1": {
+   "type": "check",
+   "q": "What did the treatment help eyes do better?",
+   "a": [
+    "Sense dim light",
+    "Read tiny letters"
+   ],
+   "c": 0,
+   "right": "Right! It helped eyes sense dim light.",
+   "wrong": "Not quite. It helped eyes sense dim light."
+  },
+  "g-eu-ukraine-moldova-talks": {
+   "type": "check",
+   "q": "Have Ukraine and Moldova joined the EU yet?",
+   "a": [
+    "No, not yet",
+    "Yes"
+   ],
+   "c": 0,
+   "right": "Right! Each topic must still be finished first.",
+   "wrong": "Not quite. Opening these topics does not mean they have joined."
+  },
+  "g-social-spiders-mutation": {
+   "type": "check",
+   "q": "Do the social spiders live together or alone?",
+   "a": [
+    "Together",
+    "Alone"
+   ],
+   "c": 0,
+   "right": "Right! They live together in groups.",
+   "wrong": "Not quite. They live together in groups."
+  }
+ },
+ "today": {
+  "days": [
+   {
+    "name": "International Migrants Day",
+    "what": "A United Nations day. The UN General Assembly proclaimed it on 4 December 2000. It is held on 18 December. On that date in 1990 the Assembly adopted an international agreement on the rights of migrant workers and their families."
+   },
+   {
+    "name": "Arabic Language Day",
+    "what": "A United Nations day about the Arabic language. It is held on 18 December because on that date in 1973 the UN General Assembly adopted Arabic as the sixth official language of the United Nations."
+   }
+  ],
+  "born": [
+   {
+    "name": "J. J. Thomson",
+    "year": 1856,
+    "what": "A physicist, born in Manchester in England. He discovered the electron, a very tiny particle. He won the Nobel Prize in Physics in 1906 for his research on how electricity passes through gases."
+   },
+   {
+    "name": "Paul Klee",
+    "year": 1879,
+    "what": "A painter, born in Münchenbuchsee, near Bern in Switzerland. In 1920, Munich held his first retrospective, a show looking back over his work, with 362 works. In 1921 he started teaching at the Bauhaus art school in Weimar."
+   }
+  ]
+ },
+ "learn": {
+  "subject": "Science",
+  "cat": "science",
+  "link": "The word vaccine comes from vacca, the Latin word for cow: on 14 May 1796 the English doctor Edward Jenner used cowpox in a test against smallpox",
+  "x": {
+   "t": "How does a vaccine work?",
+   "b": [
+    "Germs are tiny things, such as bacteria and viruses, that can make you ill. Your body has a way to fight germs. It is called the immune system.",
+    "Many vaccines have a weak or inactive germ in them, or a piece of one. Inactive means it is not working. The vaccine does not give you the illness. But your body can practise fighting it.",
+    "Then your body remembers that germ. If the real germ ever comes, your body can fight back fast. Some vaccines need more than one dose. A dose is one measured amount."
+   ],
+   "remember": "A vaccine trains your body to fight a germ without giving you the illness.",
+   "q": "What does a vaccine help your body do?",
+   "a": [
+    "Grow taller",
+    "Remember how to fight a germ",
+    "Sleep longer"
+   ],
+   "c": 1
+  },
+  "o": {
+   "t": "How a vaccine trains the immune system",
+   "b": [
+    "A pathogen is a germ, such as a virus or a bacterium, that can cause disease. Each pathogen carries markers called antigens. The immune system is the body's defence against germs. When it meets an antigen, it makes antibodies that target the germ, the World Health Organization (WHO) explains.",
+    "Many vaccines contain a weakened or inactive form of a germ, or a part of one. WHO says this will not cause the disease in the person who receives the vaccine, but it prompts the immune system to respond much as it would to the real pathogen. The European Centre for Disease Prevention and Control puts it this way: vaccines teach the immune system how to fight off a disease in case it ever meets it. Afterwards, memory cells stay in the body. If the real pathogen arrives, the response is much faster.",
+    "Some vaccines need more than one dose, or a later dose called a booster. When many people in a community are vaccinated, the germ spreads less. This also helps to protect people who cannot be vaccinated. It is called herd immunity or community immunity. In 1796 an English doctor, Edward Jenner, tested whether cowpox, an illness caught from cows, could protect people from smallpox. He published his results in 1798. The word vaccine comes from vacca, the Latin word for cow."
+   ],
+   "remember": "A vaccine lets the immune system train on a weakened or inactive germ, so memory cells are ready if the real one arrives.",
+   "q": "What stays in the body after a vaccine and helps it respond faster next time?",
+   "a": [
+    "Memory cells",
+    "Muscle cells",
+    "Skin cells"
+   ],
+   "c": 0
+  }
+ },
+ "hiddenWords": [
+  {
+   "k": "ms-satellite",
+   "o": "Satellite comes through French from the Latin word satelles. That meant an attendant: a person who follows and serves someone important. English first used the word for a follower of a powerful person. Later the astronomer Johannes Kepler used the Latin word for the moons of Jupiter."
+  }
+ ],
+ "backThen": {
+  "y": 1958,
+  "t": "The first communications satellite is launched",
+  "o": "On 18 December 1958 (United States time), the United States launched SCORE, the first communications satellite. A communications satellite is a machine in orbit that passes messages on. Orbit is the path of an object travelling around the Earth. SCORE carried a recorded Christmas message of peace from the US President, Dwight Eisenhower. It was the first human voice heard from space.",
+  "x": "On this day in 1958, the United States launched a satellite called SCORE. It was the first communications satellite. That is a machine in space that passes messages on. It carried a recorded Christmas message of peace from the US President. It was the first human voice heard from space.",
+  "why": "Communications satellites are still used to pass messages over long distances. SCORE, launched on this date, was the first one."
+ },
+ "puzzles": {
+  "week": "2026-12-14",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      0,
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      0,
+      3,
+      4
+     ],
+     [
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      4,
+      0
+     ]
+    ],
+    "s": [
+     [
+      4,
+      3,
+      2,
+      1
+     ],
+     [
+      2,
+      1,
+      3,
+      4
+     ],
+     [
+      3,
+      4,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      4,
+      3
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      6,
+      2,
+      0,
+      4,
+      0,
+      1
+     ],
+     [
+      0,
+      6,
+      3,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      5,
+      0,
+      6,
+      0,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    ],
+    "s": [
+     [
+      3,
+      1,
+      4,
+      2,
+      6,
+      5
+     ],
+     [
+      6,
+      2,
+      5,
+      4,
+      3,
+      1
+     ],
+     [
+      4,
+      6,
+      3,
+      1,
+      5,
+      2
+     ],
+     [
+      1,
+      5,
+      2,
+      6,
+      4,
+      3
+     ],
+     [
+      2,
+      3,
+      6,
+      5,
+      1,
+      4
+     ],
+     [
+      5,
+      4,
+      1,
+      3,
+      2,
+      6
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      8,
+      0,
+      0,
+      4,
+      1,
+      5,
+      6,
+      0,
+      0
+     ],
+     [
+      5,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      3,
+      4,
+      2,
+      7,
+      9,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      7,
+      4,
+      0,
+      0,
+      6,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      6,
+      0,
+      0,
+      7,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      5,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      2,
+      0,
+      9,
+      7,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      8
+     ],
+     [
+      0,
+      7,
+      9,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3
+     ]
+    ],
+    "s": [
+     [
+      8,
+      2,
+      7,
+      4,
+      1,
+      5,
+      6,
+      3,
+      9
+     ],
+     [
+      5,
+      9,
+      1,
+      8,
+      3,
+      6,
+      2,
+      4,
+      7
+     ],
+     [
+      6,
+      3,
+      4,
+      2,
+      7,
+      9,
+      1,
+      8,
+      5
+     ],
+     [
+      9,
+      5,
+      3,
+      7,
+      4,
+      2,
+      8,
+      6,
+      1
+     ],
+     [
+      4,
+      1,
+      8,
+      6,
+      5,
+      3,
+      7,
+      9,
+      2
+     ],
+     [
+      7,
+      6,
+      2,
+      9,
+      8,
+      1,
+      3,
+      5,
+      4
+     ],
+     [
+      1,
+      8,
+      5,
+      3,
+      2,
+      4,
+      9,
+      7,
+      6
+     ],
+     [
+      3,
+      4,
+      6,
+      1,
+      9,
+      7,
+      5,
+      2,
+      8
+     ],
+     [
+      2,
+      7,
+      9,
+      5,
+      6,
+      8,
+      4,
+      1,
+      3
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "BATS",
+     "160 chilled ones were rescued in Krakow, Poland"
+    ],
+    [
+     "ROBOT",
+     "A French one that is shaped like a person is called Calvin"
+    ],
+    [
+     "METEOR",
+     "The Geminid shower is made of these"
+    ],
+    [
+     "CRICKET",
+     "The sport Sri Lanka and India played at Visakhapatnam"
+    ],
+    [
+     "DANCE",
+     "Aizawl in Mizoram had a festival of music and this"
+    ]
+   ],
+   "o": [
+    [
+     "HUMANOID",
+     "Shaped like a human; a French robot of this kind is called Calvin"
+    ],
+    [
+     "GEMINID",
+     "The name of a meteor shower seen each December"
+    ],
+    [
+     "NORWAY",
+     "Roald Amundsen's team raised this country's flag at the South Pole in 1911"
+    ],
+    [
+     "ENERGY",
+     "India has a National Conservation Day for this on 14 December"
+    ],
+    [
+     "FORECAST",
+     "A statement of what the weather is expected to do; weather satellites help people make one"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-14",
+  "t": "Be an energy detective",
+  "why": "Monday 14 December was National Energy Conservation Day in India. Energy is part of your day too, and finding out where it is used, and where it is wasted, is real reporting.",
+  "tips": [
+   "For one day, list everything at your home or school that uses electricity. Count the things and see which one surprises you most.",
+   "With a grown-up's permission, walk through your home or school and count the lights and fans left on in empty rooms. Only look and count, and never touch plugs, sockets or wires.",
+   "Ask a grown-up to name one way your family or class already saves energy. Check it with a second person, and leave names and addresses out of your report."
+  ],
+  "sample": []
+ },
+ "bigStory": {
+  "week": "2026-12-14",
+  "story": "in-sl-chase-341",
+  "cat": "sports",
+  "t": "Can India fight back in the one-day series?",
+  "sub": "India won the second match by 96 runs in Bengaluru, so the three-match series is level at 1-1",
+  "x": {
+   "why": "India and Sri Lanka are playing three one-day cricket matches. Sri Lanka won the first one on Sunday. India won the second one on Wednesday. So it is 1-1. One match is left."
+  },
+  "o": {
+   "why": "India and Sri Lanka are playing a series of three one-day internationals, or ODIs. An ODI is a one-day cricket match in which each side bats for up to 50 overs. On Sunday 13 December, Sri Lanka chased 341 at Visakhapatnam to win the first match by six wickets. On Wednesday 16 December, India won the second match in Bengaluru by 96 runs. The series is level at 1-1, and the deciding match is on Saturday 19 December in Ahmedabad."
+  },
+  "facts": [
+   [
+    "341",
+    "runs Sri Lanka needed to win the first match"
+   ],
+   [
+    "4",
+    "hundreds scored in the first match"
+   ],
+   [
+    "96",
+    "runs India won the second match by"
+   ],
+   [
+    "1-1",
+    "the series score after two matches"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-14",
+    "h": "The big chase",
+    "o": "India and Sri Lanka played the first one-day international, or ODI, at Visakhapatnam on Sunday 13 December. In an ODI each side bats for up to 50 overs, and an over is six balls. India batted first and were all out for 340 in 49.5 overs, which means 49 overs and five balls. Virat Kohli made 136 and Rohit Sharma made 116. A score of 100 runs or more by one batter is called a century, or a hundred. Sri Lanka's Asitha Fernando took four wickets. Sri Lanka then had to chase, which means batting second and trying to pass the other side's score. They needed 341. Kusal Mendis made 123 and Pavan Rathnayake made 119, and the two added 243 runs together for the third wicket. The runs two batters make while batting together are called a partnership. Sri Lanka reached 345 for 4 in 42.1 overs. They had lost only four of their ten wickets, so they won by six wickets. Sri Lanka lead the three-match series 1-0. The second ODI is on Wednesday 16 December in Bengaluru, and the third is on Saturday 19 December in Ahmedabad.",
+    "x": "India played Sri Lanka at cricket on Sunday. The match was in Visakhapatnam. India batted first and made 340 runs. Virat Kohli made 136. Rohit Sharma made 116. Then Sri Lanka had to chase. That means they needed more runs than India. Kusal Mendis made 123. Pavan Rathnayake made 119. Sri Lanka reached 345 and won. They lead the series 1-0. The next match is on Wednesday in Bengaluru."
+   },
+   {
+    "d": "2026-12-15",
+    "h": "How does a run chase work?",
+    "o": "In a one-day international, or ODI, each side bats once for up to 50 overs. The side that bats second must score more runs than the first side to win. The number it needs is called the target, and trying to reach it is called a run chase. On Sunday India were all out for 340, so Sri Lanka needed 341. The run rate is the average number of runs a side scores in each over. The required run rate is the number of runs still needed, divided by the number of overs left. A chase can fail in two ways: the side can be all out, which means it has lost 10 wickets, or its overs can run out. If both sides have batted and the scores are equal, the result is a tie. When the side batting last wins, the result is given as the number of wickets it still had left. Sri Lanka had lost only four of their ten wickets, so they won by six wickets. When the side that batted first wins, the result is given in runs. Sri Lanka lead the series 1-0, and the second ODI is on Wednesday 16 December in Bengaluru.",
+    "x": "In cricket, the side batting second must score more runs to win. The number of runs it needs is called the target. Trying to reach it is called a chase. On Sunday India made 340. So Sri Lanka needed 341. A chase can fail in two ways. The side can lose all its wickets. Or its overs can run out. If the scores are equal, it is a tie. The next match is on Wednesday in Bengaluru."
+   },
+   {
+    "d": "2026-12-16",
+    "h": "Match day in Bengaluru",
+    "o": "Today, Wednesday 16 December, India and Sri Lanka meet in the second one-day international, or ODI, at the M. Chinnaswamy Stadium in Bengaluru. The match was due to start at 2:00 pm. Sri Lanka lead the three-match series 1-0 after chasing 341 at Visakhapatnam on Sunday. A series is a set of matches between the same two sides, and the side that wins more matches wins the series. So today matters a great deal. If Sri Lanka win, they will lead 2-0 and take the series with a match to spare. If India win, the series will be level at 1-1 and the third match will decide it. Shubman Gill captains India and Kusal Mendis captains Sri Lanka. The third and last ODI is on Saturday 19 December in Ahmedabad. Update at about 5 pm: India batted first, and Rohit Sharma made 179 runs.",
+    "x": "Today is match day. India play Sri Lanka in Bengaluru. The match was due to start at 2 pm. Sri Lanka won the first match. So they lead 1-0. There are three matches in all. If Sri Lanka win today, they win the series. If India win, it will be 1-1. Then the last match on Saturday will decide it. Shubman Gill is India's captain. Kusal Mendis is Sri Lanka's captain."
+   },
+   {
+    "d": "2026-12-17",
+    "h": "What happened in the second match?",
+    "o": "India won the second one-day international, or ODI, by 96 runs in Bengaluru on Wednesday 16 December, so the three-match series is level at 1-1. Sri Lanka won the toss and chose to bowl. The toss is a coin flip before the match, and the captain who wins it chooses whether to bat or bowl first. India batted first and made 397 for 8, which means 397 runs with eight batters out. Rohit Sharma made 179 from 122 balls and hit 11 sixes. A six is a hit that goes over the edge of the field without bouncing, and it scores six runs. Shubman Gill made 52 and Ishan Kishan made 64. Sri Lanka needed 398 to win. Dunith Wellalage made 94 from 65 balls and Wanindu Hasaranga made 58 from 39, but Wellalage was the last man out, six short of a century. Sri Lanka were all out for 301 in 39.4 overs, which means 39 overs and four balls. Mohammed Siraj took three wickets for India and Jasprit Bumrah took two. Because India batted first and won, the result is given in runs: 397 minus 301 is 96. On Tuesday we explained that a chase can fail when a side is all out, and that is what happened here. Each side has now won one match. The third and deciding ODI is on Saturday 19 December in Ahmedabad.",
+    "x": "India won the second match on Wednesday. It was in Bengaluru. India batted first and made 397 runs. Rohit Sharma made 179. He hit 11 sixes. Then Sri Lanka had to chase. Dunith Wellalage made 94 for Sri Lanka. But Sri Lanka were all out for 301. India won by 96 runs. Now each side has won one match. It is 1-1. The last match is on Saturday in Ahmedabad."
+   },
+   {
+    "d": "2026-12-18",
+    "h": "The series so far, and Saturday's match",
+    "o": "The one-day series between India and Sri Lanka is level at 1-1, and the third match on Saturday will decide it. Here is the story so far. On Sunday 13 December at Visakhapatnam, India made 340 and Sri Lanka chased the target, reaching 345 for 4 to win by six wickets. Kusal Mendis made 123 and Pavan Rathnayake made 119, in a partnership of 243. On Wednesday 16 December in Bengaluru, India batted first again and made 397 for 8. Rohit Sharma made 179. Sri Lanka were all out for 301, so India won by 96 runs. Rohit Sharma has made a century in both matches: 116 and 179, which add up to 295 runs. The two matches also show the two ways a result is written. Sri Lanka won the first while batting second, so their win is given in wickets. India won the second after batting first, so their win is given in runs. The third and last one-day international, or ODI, is on Saturday 19 December at the Narendra Modi Stadium in Ahmedabad, and it is due to start at 2:00 pm India time. A match that settles a level series is often called a decider. If one side wins it, that side wins the series 2-1.",
+    "x": "The series is level. India and Sri Lanka have won one match each. Sri Lanka won the first match on Sunday. They chased 341 and won by six wickets. India won the second match on Wednesday. Rohit Sharma made 179, and India won by 96 runs. The last match is on Saturday. It is in Ahmedabad, at the Narendra Modi Stadium. It is due to start at 2 pm. If one side wins on Saturday, it wins the series."
+   }
+  ],
+  "words": [
+   "odi-cricket",
+   "cricket-target",
+   "run-chase",
+   "cricket-century",
+   "batting-partnership"
+  ],
+  "poll": {
+   "q": "What matters most when a team chases a big score?",
+   "a": [
+    [
+     "Staying calm",
+     "A calm mind can make it easier to choose the next shot."
+    ],
+    [
+     "Batting together",
+     "Two batters who stay in together can add many runs."
+    ],
+    [
+     "A fast start",
+     "Early runs can make the target feel smaller."
+    ],
+    [
+     "Not giving up",
+     "A big target can look far away at first."
+    ]
+   ]
+  },
+  "talk": "Think of a job that looked too big at first, like a long project or a tough match. How did you, or how could you, break it into smaller steps?"
+ }
+}

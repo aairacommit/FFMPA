@@ -440,7 +440,7 @@
    "Ariane 6",
    "tech",
    "The rocket that is due to carry the satellite up.",
-   "The rocket that is due to carry the satellite. The version with two boosters is called Ariane 62."
+   "The rocket that is due to carry the satellite."
   ],
   "ms-polar": [
    "Polar orbit",
@@ -694,8 +694,8 @@
    ]
   },
   "g-gene-therapy-lca1": {
-   "ctx": "Results were published in JAMA Ophthalmology: in high-dose treated eyes, sensitivity to dim light rose by about 20 decibels after one year and about 19 after three, where 20 decibels means 100 times, while untreated eyes changed by only about 1 to 2. Several of the researchers work for Atsena Therapeutics, the company that makes the treatment.",
-   "ask": "The company that makes a treatment often pays for the study that tests it. Is that a sensible way to get new treatments tested, or should more studies be paid for by others who do not sell the treatment?",
+   "ctx": "Results were published in JAMA Ophthalmology: in high-dose treated eyes, sensitivity to dim light rose by about 20 decibels after one year and about 19 after three, where 20 decibels means 100 times, while untreated eyes changed by only about 1 to 2. Several of the researchers work for a company, Atsena Therapeutics.",
+   "ask": "Some of the researchers who tested this treatment work for a company. Is it a good idea for companies to help test new treatments, or should more studies be run by people who do not work for one? What are the good points of each?",
    "jobs": [
     "Eye doctor (ophthalmologist)",
     "Gene therapy scientist",

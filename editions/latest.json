@@ -1,796 +1,1285 @@
 {
  "schema": 1,
- "date": "2026-12-20",
- "edition": "pm",
+ "date": "2026-12-21",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-u19-women-asia-cup-win",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏆",
+   "id": "g-starship-flight16-scrub",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🚀",
    "date": "2026-12-20",
    "kind": "news",
    "x": {
-    "t": "India's Under-19 women win the cricket Asia Cup again",
+    "t": "Starship countdown stops after a leak at the launch pad",
     "b": [
-     "India's Under-19 women won the cricket Asia Cup final on Sunday. They beat Sri Lanka in Dubai.",
-     "India batted first and made 172 [[u19w-runs|runs]]. Runs are the points in cricket. Sri Lanka made 107 runs. India won by 65 runs.",
-     "India also won the cup in 2024. Now they have [[u19w-retain|kept the title]]. That means they are still the champions."
+     "The company SpaceX planned to launch its giant [[rocket|rocket]], Starship, on Sunday. Starship is 124 metres tall.",
+     "The [[sf-countdown|countdown]] stopped about 21 minutes before launch. Ground equipment at the launch pad had a leak. The problem was not in the rocket. Stopping to check keeps people safe.",
+     "SpaceX wants the [[sf-launch-tower|launch tower]]'s giant arms to catch the rocket's two parts. SpaceX plans to try again on Monday."
     ]
    },
    "o": {
-    "t": "India beat Sri Lanka to win the Under-19 Women's Asia Cup again",
+    "t": "SpaceX stops Starship Flight 16 countdown after launch pad leak",
     "b": [
-     "India have won the Under-19 Women's T20 Asia Cup for a second time. They beat Sri Lanka by 65 [[u19w-runs|runs]] in the final in Dubai on Sunday 20 December. In [[u19w-t20|T20]] cricket, each team bats for up to 20 overs of six balls each.",
-     "India batted first and made 172 for 4, meaning four of their batters were out. An opening batter, one of the two who bat first, made 50 off 41 balls. Sri Lanka needed 173 to win.",
-     "Sri Lanka finished on 107 for 9. India have [[u19w-retain|retained]] the title, which means they won it again while already holding it. They also won the first edition in 2024, beating Bangladesh in the final in Kuala Lumpur."
+     "On Sunday 20 December, the company SpaceX stopped the [[sf-countdown|countdown]] for Starship Flight 16 about 21 minutes before the planned launch. Starship is a giant [[rocket|rocket]], 124 metres tall. It was due to launch from Starbase, a launch site in Texas, in the United States.",
+     "The problem was a leak in ground equipment at the launch pad, not in the rocket. This equipment loads [[sf-propellant|propellant]], the liquids a rocket burns, into the rocket. Stopping a countdown when something is not right is safety working as planned.",
+     "Flight 16 has a big aim. SpaceX wants the [[sf-launch-tower|launch tower]]'s giant mechanical arms to catch both parts of the rocket: the [[sf-booster|booster]], the lower part, and the ship, the upper part. SpaceX caught a ship for the first time on Flight 15 in November. The company plans to try again on Monday, US time."
     ]
    },
-   "think": "India have won this cup both times it has been played. What do you think helps a team keep doing well?",
+   "think": "Stopping to check can be the safe choice. When have you stopped something to make sure it was right before carrying on?",
    "quiz": {
-    "q": "By how many runs did India win the final?",
+    "q": "What does SpaceX want the launch tower's giant arms to do?",
     "a": [
-     "50 runs",
-     "65 runs",
-     "107 runs",
-     "172 runs"
+     "Fill the rocket with fuel",
+     "Catch the rocket's two parts",
+     "Lift the rocket into space",
+     "Count down to the launch"
     ],
     "c": 1
    },
    "src": [
     [
-     "Ada Derana, 20 Dec",
-     "https://adaderana.lk/news/253646"
+     "AP via KMTV 3 News Now, 20 Dec",
+     "https://www.3newsnow.com/science-and-tech/space/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship"
     ],
     [
-     "Aaj Tak, 20 Dec",
-     "https://www.aajtak.in/sports/cricket/story/u-19-asia-cup-final-india-defeats-sri-lanka-by-65-runs-defends-title-aksp-dskc-2726684-2026-12-20"
+     "ABC News, 19 Dec",
+     "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353"
     ],
     [
-     "Daily Thanthi, 20 Dec",
-     "https://www.dailythanthi.com/sports/cricket/u19-womens-asia-cup-india-beats-sri-lanka-to-retain-championship-title"
+     "Forbes, 20 Dec",
+     "https://www.forbes.com/sites/jamiecartereurope/2026/12/20/spacex-starship-flight-16-when-to-watch-todays-historic-double-catch/"
     ],
     [
-     "Geo News, 2024 final",
-     "https://www.geo.tv/latest/580970-india-trump-bangladesh-to-clinch-inaugural-u19-womens-asia-cup/"
+     "Business Upturn, 21 Dec",
+     "https://businessupturn.com/technology/spacex-scrubbed-starship-flight-16-at-t-20-54-with-a-ground-side-propellant-leak/"
     ],
     [
-     "Outlook India, 2024 final",
-     "https://www.outlookindia.com/sports/cricket/india-vs-bangladesh-match-report-result-toss-update-under-19-womens-t20-asia-cup-2024-final-ind-w-v-ban-w-playing-xis-kuala-lumpur-malaysia"
+     "US News America, 20 Dec",
+     "https://usnewsamerica.com/spacex-scrubs-starship-flight-16-in-texas-after-propellant-loading-leak/"
+    ],
+    [
+     "Scientific American, Starship V3 explainer",
+     "https://www.scientificamerican.com/article/spacex-launches-starship-v3-the-worlds-most-powerful-and-tallest-rocket-ever/"
     ]
    ],
    "where": {
-    "n": "Dubai, UAE",
-    "lat": 25.2,
-    "lon": 55.3
+    "n": "Starbase, Texas",
+    "lat": 26.0,
+    "lon": -97.2
    }
   },
   {
-   "id": "g-army-ant-first-aid",
+   "id": "in-kashmir-chillai-kalan",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "❄️",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "Kashmir's hardest winter days begin",
+    "b": [
+     "The hardest part of winter in [[ck-kashmir|Kashmir]] begins on Monday 21 December. People call these 40 days [[ck-chillai-kalan|Chillai Kalan]].",
+     "On Sunday, fresh snow fell high in the mountains. Water [[ck-freezing|freezes]] at zero degrees Celsius. The city of Srinagar was colder than zero on a recent night.",
+     "Weather experts say more mountain snow is coming. Travellers were told to plan ahead."
+    ]
+   },
+   "o": {
+    "t": "Kashmir's 40-day Chillai Kalan begins with fresh mountain snow",
+    "b": [
+     "[[ck-chillai-kalan|Chillai Kalan]], the 40-day period that is the harshest part of winter in [[ck-kashmir|Kashmir]], begins on Monday 21 December. On Sunday 20 December, fresh snow fell in the higher reaches, meaning the high mountain areas.",
+     "Nights have been below [[ck-freezing|freezing point]]. Water freezes at 0 degrees Celsius. On a recent night, the lowest temperature was minus 5.8 degrees Celsius in Gulmarg and minus 2.5 degrees Celsius in Srinagar, two places in Kashmir. A minus number means colder than zero.",
+     "The [[ck-met-centre|Meteorological Centre]] in Srinagar, Jammu and Kashmir, is an office that forecasts the weather. It forecast moderate to heavy snow over the higher reaches on 20 and 21 December. Another spell of rain and snow is expected from about 24 December. Travellers were advised to plan ahead."
+    ]
+   },
+   "think": "What is the coldest weather you have known? What did you do to get ready for it?",
+   "quiz": {
+    "q": "How many days does Chillai Kalan last?",
+    "a": [
+     "10 days",
+     "21 days",
+     "40 days",
+     "100 days"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "The Tribune, 20 Dec",
+     "https://www.tribuneindia.com/news/j-k/kashmir-braces-for-chillai-kalan-as-gulmarg-records-minus-5-8c-fresh-snow-forecast/"
+    ],
+    [
+     "Kashmir Life, 20 Dec",
+     "https://kashmirlife.net/western-disturbance-triggers-rain-snow-across-jammu-kashmir-ahead-of-chillai-kalan-466169/"
+    ],
+    [
+     "Daily Excelsior, 21 Dec",
+     "https://www.dailyexcelsior.com/cold-wave-intensifies-in-j-more-rain-snow-forecast-till-dec-26"
+    ],
+    [
+     "Rising Kashmir, 20 Dec",
+     "https://risingkashmir.com/weather/kashmir-braces-for-chillai-e-kalan-as-wet-spells-threaten-to-bring-fresh-snow-12929641"
+    ]
+   ],
+   "where": {
+    "n": "Srinagar, Jammu and Kashmir",
+    "lat": 34.1,
+    "lon": 74.8
+   }
+  },
+  {
+   "id": "g-zootampa-giraffe-calf",
    "scope": "global",
    "cat": "nature",
-   "emoji": "🐜",
+   "emoji": "🦒",
    "date": "2026-12-18",
    "kind": "news",
    "x": {
-    "t": "Small army ants help hurt ants during food hunts",
+    "t": "A baby giraffe is born 6 feet 1 inch tall",
     "b": [
-     "Scientists studied [[ant-army|army ants]] in Costa Rica. One [[ant-colony|colony]] can have more than a million ants. They hunt for food on trips called [[ant-raid|raids]].",
-     "On a raid, about one in nine ants gets hurt. Small worker ants help them on the spot.",
-     "The smallest ants do most of this care. Scientists think it helps the whole colony grow."
+     "A baby giraffe has been born at ZooTampa, a zoo in Florida, USA. He was born on Monday 14 December.",
+     "The [[gc-calf|calf]] was already 6 feet 1 inch tall at birth.",
+     "[[gc-masai-giraffe|Masai giraffes]] are [[gc-endangered|endangered]]. That means they are at risk of dying out. The zoo is celebrating its first Masai giraffe calf."
     ]
    },
    "o": {
-    "t": "Small army ants care for hurt nestmates during raids, study finds",
+    "t": "ZooTampa's first Masai giraffe calf is 6 feet 1 inch at birth",
     "b": [
-     "[[ant-army|Army ants]] of a [[ant-species|species]], or kind, called Eciton burchellii care for hurt nestmates. Nestmates are ants from the same [[ant-colony|colony]], a group living together. The study was led by Juan José Lagos-Oviedo, with Erik Frank, both of the University of Würzburg in Germany. The fieldwork was in Costa Rica, and the study is in the journal PNAS.",
-     "A colony can have more than a million ants. They hunt for food on trips called [[ant-raid|raids]], and about one in nine raiders gets hurt. Small worker ants treat them on the spot. The smallest ants are about 20 per cent of the raiders but do about 80 per cent of the care.",
-     "Erik Frank said: \"We are the first to describe this on-site care in animals.\" Using a [[ant-model|model]], a set of calculations, the scientists estimate that without this care, a colony would grow about a third more slowly."
+     "A male [[gc-masai-giraffe|Masai giraffe]] [[gc-calf|calf]], a baby giraffe, was born on Monday 14 December at ZooTampa, a zoo in Tampa, Florida, USA. The birth was reported on 18 December. At birth, the calf was 6 feet 1 inch tall and weighed 128 pounds.",
+     "He is the zoo's first Masai giraffe calf. His mother, Lilleeanne, is 8 years old and about 13 feet tall. His father, Sekani, is 18 and about 16 feet tall. They are first-time parents.",
+     "Masai giraffes are listed as [[gc-endangered|endangered]], which means at risk of dying out, by the [[gc-iucn|IUCN]], a worldwide group that keeps a list of animals and plants at risk. \"We are excited to celebrate this important conservation birth,\" said Chris Massaro, the zoo's senior vice president and chief zoological officer, one of its leaders. [[gc-conservation|Conservation]] means protecting animals, plants and nature."
     ]
    },
-   "think": "Why might a whole group do better when its members look after each other?",
+   "think": "The calf was 6 feet 1 inch tall at birth. Ask a grown-up at home how tall they are. Who is taller, the grown-up or the newborn giraffe?",
    "quiz": {
-    "q": "About what share of the care do the smallest ants do?",
+    "q": "How tall was the giraffe calf at birth?",
     "a": [
-     "About 20 per cent",
-     "About 80 per cent",
-     "About a third",
-     "About one in nine"
+     "3 feet 1 inch",
+     "6 feet 1 inch",
+     "8 feet 1 inch",
+     "10 feet 1 inch"
     ],
     "c": 1
    },
    "src": [
     [
-     "University of Würzburg on EurekAlert, 18 Dec",
-     "https://www.eurekalert.org/news-releases/1156702"
+     "Fox 13 Tampa Bay, 18 Dec",
+     "https://www.fox13news.com/news/meet-zootampas-historic-new-arrival-endangered-giraffe-calf"
     ],
     [
-     "Popular Science, 18 Dec",
-     "https://www.popsci.com/environment/army-ants-perform-first-aid/"
-    ],
-    [
-     "bioRxiv, the scientists' preprint",
-     "https://www.biorxiv.org/content/10.1101/2025.09.22.677721.full.pdf"
+     "WFTV, 18 Dec",
+     "https://www.wftv.com/news/local/zootampa-celebrates-birth-its-first-masai-giraffe-calf/NWMV26GFMREMZBCY4DO2DDJ7DE/"
     ]
    ],
    "where": {
-    "n": "Costa Rica",
-    "lat": 9.9,
-    "lon": -84.1
+    "n": "Tampa, Florida, USA",
+    "lat": 28.0,
+    "lon": -82.5
    }
   },
   {
-   "id": "g-australia-heatwave",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "☀️",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "How to keep cool in southern Australia's heatwave",
-    "b": [
-     "Southern Australia is having a [[heat-wave|heatwave]], several very hot days in a row. It is summer there now. [[heat-bom|Australia's weather service]] has sent out warnings.",
-     "Find a cool place, like home or a library. Close the blinds early in the day. Drink plenty of water. Check on people who may need help.",
-     "Parts of Victoria may reach about 40 degrees Celsius on Tuesday. It should cool down before Christmas."
-    ]
-   },
-   "o": {
-    "t": "Southern Australia's pre-Christmas heatwave: how to keep cool",
-    "b": [
-     "A severe [[heat-wave|heatwave]], several days in a row of unusually hot weather, is affecting southern Australia, including South Australia and Victoria. The [[heat-bom|Bureau of Meteorology]], Australia's weather service, has issued heatwave warnings.",
-     "The warnings advise finding a cool place, such as your home, a library or a community centre, and closing windows and blinds early in the day. Severe heatwaves are dangerous for older people, babies, children and people with medical conditions. Victoria's health department advises drinking plenty of water and checking on people who may be at risk.",
-     "The heat peaks in Victoria on Tuesday, with highs in the high 30s to low 40s, in degrees Celsius. Strong northerly winds will raise the [[heat-fire|fire danger]] on Tuesday. A cooler change arrives by Wednesday. It is summer in the [[heat-south|southern half of the world]], and Melbourne is forecast to reach about 24 degrees on Christmas Day."
-    ]
-   },
-   "think": "What could you and your family do to help a neighbour stay cool on a very hot day?",
-   "quiz": {
-    "q": "On which day does the heat peak in Victoria?",
-    "a": [
-     "Monday",
-     "Tuesday",
-     "Wednesday",
-     "Christmas Day"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "ABC News, 19 Dec",
-     "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"
-    ],
-    [
-     "Weatherzone, 20 Dec",
-     "https://www.weatherzone.com/au/news/hot-start-to-the-week-for-southern-states-but-will-it-cool-down-in-time-for-christmas--/1891714"
-    ],
-    [
-     "Bureau of Meteorology Victoria heatwave warning, via The Weather Chaser, 20 Dec",
-     "https://theweatherchaser.com/warnings/vic/IDV21013"
-    ],
-    [
-     "Bureau of Meteorology South Australia heatwave warning, via Weatherzone",
-     "https://www.weatherzone.com/au/warning/IDS21013"
-    ],
-    [
-     "SBS News, 18 Dec",
-     "https://www.sbs.com.au/news/article/christmas-day-2026-weather-forecast-australia/9m4ap5akq"
-    ],
-    [
-     "Victorian Department of Health, heat health advisory",
-     "https://health.vic.gov.au/health-advisories/increased-heat-related-health-risks"
-    ],
-    [
-     "Better Health Channel, extreme heat fact sheet",
-     "https://www.betterhealth.vic.gov.au/sites/default/files/2025-10/extreme-heat-fact-sheet-english.pdf"
-    ]
-   ],
-   "where": {
-    "n": "Victoria, Australia",
-    "lat": -37.0,
-    "lon": 144.0
-   }
-  },
-  {
-   "id": "in-archery-youth-asia",
+   "id": "in-fencing-asian-cadet-cup",
    "scope": "IN",
    "cat": "sports",
-   "emoji": "🏹",
+   "emoji": "🤺",
    "date": "2026-12-20",
    "kind": "news",
    "x": {
-    "t": "India's young archers win three gold medals on Saturday",
+    "t": "India's young fencers come first in Chennai",
     "b": [
-     "Young archers from India won three gold medals on Saturday. Archers shoot arrows from a bow. The event is in Sharjah, in the United Arab Emirates.",
-     "Each gold was for a [[arch-mixed|mixed team]] of one boy and one girl. India also won a silver medal.",
-     "Earlier this week, three young women scored 2,104 points. It will be a [[arch-record|world record]] once approved. The event ends on Monday."
+     "India's young fencers have come first at a contest in [[fc-chennai|Chennai]]. The contest is called the Asian Cadet Cup.",
+     "[[fc-fencing|Fencing]] is a sport played with swords. Fencers use three kinds of sword. They are the [[fc-weapons|foil, the epee and the sabre]].",
+     "India won 25 medals in three days. India was top for boys and top for girls. The fencers won at home, in India."
     ]
    },
    "o": {
-    "t": "India win three mixed team golds at Asian Youth Archery meet",
+    "t": "India tops the Asian Cadet Cup fencing with 25 medals",
     "b": [
-     "India won three gold medals on Saturday 19 December at the Asian Youth Archery Championships in Khorfakkan, Sharjah, United Arab Emirates. All three came in [[arch-mixed|mixed team]] events, for one boy and one girl.",
-     "They came in the Under-21 [[arch-compound|compound]], Under-18 compound and Under-18 [[arch-recurve|recurve]] events. A compound bow has small wheels called cams. Recurve has been the Olympic bow since 1972. India also won silver in the Under-21 recurve mixed team after losing a [[arch-shootoff|shoot-off]] to Chinese Taipei.",
-     "In qualifying, the first round, on Wednesday 16 December, India's Under-21 women's compound team scored 2,104 points. World Archery says this beats the [[arch-record|world record]] of 2,101, set at the 2025 Asia Cup, and will become the record once officially approved. More finals were held on Sunday, and the championships end on Monday 21 December."
+     "India has finished first overall at the Asian Cadet Cup, an Asian [[fc-fencing|fencing]] competition for young fencers. Fencing is a sport in which two people compete using swords. The three-day event was held at the Jawaharlal Nehru Indoor Stadium in [[fc-chennai|Chennai]], a city in India. The result was reported on Sunday 20 December.",
+     "India won 25 medals in total. India was also top of the [[fc-standings|standings]], the lists that show each team's place, for both boys and girls. The reports call these the men's and women's categories.",
+     "Fencing has three weapons: the [[fc-weapons|foil, the epee and the sabre]]. They are the three kinds of sword used in the sport. India's young fencers won their medals at home, in an event that India hosted."
     ]
    },
-   "think": "In a mixed team, a boy and a girl compete side by side. Why might it be good for a sport to have events like this?",
+   "think": "India's young fencers competed at home. Would you rather play an important match at home or far away? Why?",
    "quiz": {
-    "q": "How many points did India's Under-21 women's compound team score?",
+    "q": "How many medals did India win at the Asian Cadet Cup?",
     "a": [
-     "2,101",
-     "2,104",
-     "2,021",
-     "2,140"
+     "15",
+     "20",
+     "25",
+     "30"
     ],
-    "c": 1
+    "c": 2
    },
    "src": [
     [
-     "indiasportshub, 20 Dec",
-     "https://www.indiasportshub.com/articles/india-win-three-gold-medals-and-silver-in-mixed-team-events-at-asian-youth-archery-championships-2026"
+     "DT Next, 20 Dec",
+     "https://www.dtnext.in/news/sports/india-emerges-as-overall-champion-in-asian-cadet-cup-2026"
     ],
     [
-     "PTI via ThePrint, 20 Dec",
-     "https://theprint.in/sport/nishtha-devansh-win-hat-tricks-of-gold-as-india-add-five-titles-at-asian-youth-meet/3131820/"
+     "Alive News, 20 Dec",
+     "https://alivenews.co.in/india-tops-asian-cadet-fencing-cup-and-youth-archery-championship/"
     ],
     [
-     "World Archery, Dec",
-     "https://www.worldarchery.sport/news/202753/sharjah-2026-india-sets-pace-asian-youth-archery-championships"
-    ],
-    [
-     "The Bridge, Dec",
-     "https://thebridge.in/archery/asian-youth-cships-india-world-records-58710"
-    ],
-    [
-     "Olympics.com, recurve and compound",
-     "https://olympics.com/en/news/recurve-vs-compound-archery-difference"
-    ],
-    [
-     "World Archery, 9 Apr 2025",
-     "https://www.worldarchery.sport/news/201942/compound-archery-make-olympic-debut-la28"
+     "ANI in NewKerala, 18 Dec",
+     "https://www.newkerala.com/news/a/chennai-set-host-asian-cadet-cup-2026-over-333.htm"
     ]
    ],
    "where": {
-    "n": "Khorfakkan, Sharjah, UAE",
-    "lat": 25.3,
-    "lon": 56.3
+    "n": "Chennai, India",
+    "lat": 13.1,
+    "lon": 80.3
    }
   },
   {
-   "id": "g-metop-winds-delay",
+   "id": "g-december-solstice-2026",
    "scope": "global",
-   "cat": "space",
-   "emoji": "🛰️",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "Strong winds high in the sky delay a weather satellite launch",
-    "b": [
-     "A rocket was meant to carry a new [[satellite|weather satellite]] into space. Strong winds high in the sky stopped the launch.",
-     "On a calm day, winds can blow hard far above the ground. A rocket flies through those winds. They push hard on it.",
-     "The rocket is at [[mtg-kourou|Kourou]], in South America. The rocket and the satellite are safe. The next try is early on Tuesday 22 December, India time."
-    ]
-   },
-   "o": {
-    "t": "High winds delay Ariane 6 launch of the Metop-SGB1 satellite",
-    "b": [
-     "The launch of Metop-SGB1, a European [[satellite|weather satellite]], is delayed again. Europe's [[mtg-ariane|Ariane 6]] rocket was due to lift off at 6:06 am India time on 20 December. It was postponed because of high-altitude winds, strong winds high in the atmosphere. An earlier attempt was also called off.",
-     "Even when the ground is calm, winds far above it can be strong. As a rocket climbs, it passes through those winds, and they push hard on it.",
-     "Arianespace, the launch company, says the rocket and satellite are safe and stable. The new target is 6:06 am India time on Tuesday 22 December, from Europe's Spaceport at [[mtg-kourou|Kourou]] in French Guiana. Metop-SGB1 will travel in a [[mtg-polar|polar orbit]], about 800 km up, measuring winds, rain, ice clouds and sea ice. With its partner Metop-SG-A1, it will help [[mtg-forecast|weather forecasting]] and climate research."
-    ]
-   },
-   "think": "Why might it be wise to wait, even when everything looks fine from the ground?",
-   "quiz": {
-    "q": "Why was the launch on 20 December put off?",
-    "a": [
-     "A problem with the satellite",
-     "Strong winds high in the atmosphere",
-     "Heavy rain at the launch pad",
-     "The rocket ran out of fuel"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Arianespace, 19 Dec",
-     "https://newsroom.arianespace.com/vol-va272-lancement-reprogramme/"
-    ],
-    [
-     "ESA, 20 Dec",
-     "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
-    ],
-    [
-     "3News, 20 Dec",
-     "https://3news.com/tech/ariane-6-metop-sgb1-launch-scrubbed-winds"
-    ],
-    [
-     "Arianespace, 25 Nov",
-     "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/"
-    ],
-    [
-     "Beyond Tomorrow, 18 Dec",
-     "https://beyondtmrw.org/article/why-did-ariane-6-scrub-its-weather-satellite-launch-a-busy-week-for-european-spa"
-    ]
-   ],
-   "where": {
-    "n": "Kourou, French Guiana",
-    "lat": 5.2,
-    "lon": -52.7
-   }
-  },
-  {
-   "id": "g-ursids-2026",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌠",
-   "date": "2026-12-20",
+   "cat": "science",
+   "emoji": "🌞",
+   "date": "2026-12-21",
    "kind": "calendar",
-   "when": "22 December 2026",
+   "when": "Monday 21 December",
    "x": {
-    "t": "Look up for the Ursid meteor shower around 22 December",
+    "t": "The December solstice arrives tonight",
     "b": [
-     "The [[urs-shower|Ursid meteor shower]] peaks around 22 December. A [[urs-meteor|meteor]] is a streak of light from space dust burning up in the air.",
-     "The dust was left by a [[urs-comet|comet]]. The meteors seem to come from stars called Ursa Minor.",
-     "You may see up to about 10 meteors an hour. A bright Moon will make them harder to see. Go somewhere dark with a grown-up. Dress warmly."
+     "The December [[solstice|solstice]] arrives tonight. In India, that is 2:20 on Tuesday morning, in the middle of the night.",
+     "It marks the shortest day of the year in the [[so-northern-half|northern half]] of the world. India is in that half. The southern half has its longest day.",
+     "Solstice comes from [[so-latin|Latin]] words meaning 'Sun stands still'. After tonight, days in the north slowly get longer."
     ]
    },
    "o": {
-    "t": "The Ursid meteor shower peaks around 22 December",
+    "t": "December solstice tonight: the north's shortest day of the year",
     "b": [
-     "The [[urs-shower|Ursid meteor shower]] peaks around 22 December 2026. A [[urs-meteor|meteor]] is a streak of light made when a tiny bit of space dust burns up as it rushes into Earth's air.",
-     "The Ursids come from dust left by a [[urs-comet|comet]] called 8P/Tuttle. A comet is an icy object that travels around the Sun. The meteors seem to come from near the star Kochab, in Ursa Minor. This is a [[urs-constellation|constellation]], or named pattern of stars.",
-     "At the peak, you may see up to about 10 meteors an hour under dark skies. It is easier to see from the northern half of the world, where India is. This year, a bright Moon will make the meteors harder to see. You do not need binoculars or a telescope. Find a dark place, go with an adult and dress warmly."
+     "The December [[solstice|solstice]] arrives tonight, at 20:50 UTC on Monday 21 December. [[so-utc|UTC]] is the standard time that the world's clocks are set from. In India, that moment is 2:20 am on Tuesday 22 December.",
+     "The solstice marks the shortest day and longest night of the year for the [[so-northern-half|Northern Hemisphere]], the half of the world north of the equator, which includes India. For the southern half, it marks the longest day. Earth is [[so-tilt|tilted]] by about 23.4 degrees, say Royal Museums Greenwich in Britain and the website timeanddate. In December, the North Pole is tilted away from the Sun, timeanddate says.",
+     "The word solstice comes from [[so-latin|Latin]], the language of ancient Rome. It joins 'sol', meaning Sun, and 'sistere', meaning to stand still: 'Sun stands still'. After tonight, days in the north slowly get longer."
     ]
    },
-   "think": "Why do you think people long ago gave names to patterns of stars?",
+   "think": "Tonight is one of the longest nights of the year in India. What do you like doing on long, dark evenings, and what do you miss about long summer days?",
    "quiz": {
-    "q": "What left the dust that makes the Ursid meteors?",
+    "q": "What do the Latin words behind 'solstice' mean?",
     "a": [
-     "The Moon",
-     "A comet called 8P/Tuttle",
-     "The star Kochab",
-     "A space rocket"
+     "Sun stands still",
+     "Longest night",
+     "Winter begins",
+     "Half of the world"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "EarthSky, December solstice guide",
+     "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/"
+    ],
+    [
+     "Royal Museums Greenwich, winter solstice",
+     "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
+    ],
+    [
+     "timeanddate, December solstice",
+     "https://www.timeanddate.com/calendar/december-solstice.html"
+    ],
+    [
+     "Business Today, 30 Nov",
+     "https://www.businesstoday.in/latest/trends/photo/shortest-day-of-2026-sun-sets-at-420-pm-in-dibrugarh-and-605-pm-in-mumbai-on-dec-21-570315-2026-11-30"
+    ]
+   ]
+  },
+  {
+   "id": "g-athens-santa-run",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎅",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "Santas from 50 countries run through Athens",
+    "b": [
+     "On Sunday, people dressed as [[as-santa|Santa Claus]] ran through Athens, in Greece.",
+     "The runners came from 50 countries. The youngest Santa was 4 months old. The oldest was 93.",
+     "The mayor said there were no [[as-stopwatch|stopwatches]] and no records. Every finisher got a [[as-medal|medal]]. Part of the entry money is due to help people in need."
+    ]
+   },
+   "o": {
+    "t": "Santas from 50 countries run through the centre of Athens",
+    "b": [
+     "On Sunday 20 December, people dressed as [[as-santa|Santa Claus]] ran through the centre of Athens, in Greece. It was the city's second Santa Run. The runners came from 50 countries and were aged from 4 months to 93 years.",
+     "The route was 2.8 km long. It started at City Hall and finished at Kotzia Square. On the way, the [[as-philharmonic|Municipal Philharmonic]], the city's band, played at Omonia Square.",
+     "Every finisher received a [[as-medal|medal]]. The mayor of Athens, Haris Doukas, who leads the city's government, said there were no [[as-stopwatch|stopwatches]], which are clocks that time a race, and no records. Part of the entry money is due to go to a centre run by the city that supports people in need. Part is due to pay for new sports equipment."
+    ]
+   },
+   "think": "The Athens run had no stopwatches and no records. Would you rather run a race to win, or run just for fun with friends? Why?",
+   "quiz": {
+    "q": "How many countries did the Santa runners come from?",
+    "a": [
+     "4",
+     "20",
+     "50",
+     "93"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "City of Athens, 20 Dec",
+     "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-perissoteroi-apo-2-000-ai-vasilides-etrexan-sto-2o-athens-santa-run/"
+    ],
+    [
+     "ERT News, 20 Dec",
+     "https://www.ertnews.gr/athlitismos/i-athina-gemise-apo-ai-vasilides-apo-50-xores-sto-2o-athens-santa-run-gia-filanthropiko-skopo/"
+    ],
+    [
+     "Euronews, 20 Dec",
+     "https://www.euronews.com/2026/12/20/athens-santa-run-brings-festive-cheer-to-greek-capital"
+    ]
+   ],
+   "where": {
+    "n": "Athens, Greece",
+    "lat": 38.0,
+    "lon": 23.7
+   }
+  },
+  {
+   "id": "in-khelo-softball-records",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🥎",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "Softball's first finals and two new records",
+    "b": [
+     "On Sunday, [[kh-softball|softball]] held its first finals at the Khelo India Youth Games. Softball is a bat and ball game.",
+     "Two more [[kh-meet-record|meet records]] were broken in Telangana. A meet record is the best mark ever at these Games. In a walking race, one athlete beat the old record by almost a minute.",
+     "The state of Maharashtra tops the [[kh-medal-table|medal table]] with 48 golds. Two more days are left."
+    ]
+   },
+   "o": {
+    "t": "Khelo India: softball's first finals and eight records in three days",
+    "b": [
+     "[[kh-softball|Softball]], a bat and ball game, is in the Khelo India Youth Games, where young athletes compete for their states, for the first time. In the softball finals on Sunday, Rajasthan's girls beat Punjab 10-5 and Punjab's boys beat Rajasthan 5-4.",
+     "In Telangana, two more athletics [[kh-meet-record|meet records]] were broken. A meet record is the best mark ever at these Games. A Madhya Pradesh athlete won the women's 3 km [[kh-race-walk|race walk]], a walking race, in 13 minutes 48.19 seconds. The old record, 14 minutes 44.44 seconds, was from 2018. A Haryana athlete threw 63.69 m in the women's [[kh-hammer|hammer throw]]. The old record, 58.53 m, was from 2018. Eight athletics meet records were broken in three days.",
+     "Maharashtra lead the [[kh-medal-table|medal table]], the list that ranks states by medals won, with 48 golds. Haryana have 43. Two more days were left after Sunday."
+    ]
+   },
+   "think": "A record is a best mark that nobody has beaten yet. What is a personal best of yours that you would like to beat?",
+   "quiz": {
+    "q": "How many golds do Maharashtra have at the top of the medal table?",
+    "a": [
+     "38",
+     "43",
+     "48",
+     "53"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "PTI in Deccan Chronicle, 20 Dec",
+     "https://www.deccanchronicle.com/sports/ranjana-sakshi-rewrite-kiyg-records-as-haryana-close-in-on-table-toppers-maharashtra-2015812"
+    ],
+    [
+     "ANI in Daily Prabhat, 20 Dec",
+     "https://www.dailyprabhat.com/kiyg-2026-telangana-ranjana-yadav-sakshi-set-new-meet-records-in-track-and-field-haryana-close-in-on-table-toppers-maharashtra/"
+    ],
+    [
+     "myKhel, 20 Dec",
+     "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+    ]
+   ],
+   "where": {
+    "n": "Telangana, India",
+    "lat": 18.1,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "g-england-sa-first-test",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "England win the first cricket Test in South Africa",
+    "b": [
+     "England's cricket team beat South Africa on Sunday. England won by 218 runs in Johannesburg, South Africa.",
+     "The match was a [[et-test|Test]]. A Test can last five days. This one ended on day four. Each team can have two [[et-innings|innings]], or turns to bat.",
+     "It was the first of three Tests. The second is due to start on 26 December."
+    ]
+   },
+   "o": {
+    "t": "England beat South Africa by 218 runs in the first Test",
+    "b": [
+     "England beat South Africa by 218 runs in Johannesburg on Sunday 20 December. The match was a [[et-test|Test]], a cricket match between two national teams that can last five days. This one ended on the fourth day. England now lead the [[et-series|series]], a set of three Tests, 1-0.",
+     "In a Test, each team can bat twice. Each turn to bat is called an [[et-innings|innings]], and runs from both innings count. England scored 372 runs in their first innings and South Africa scored 150. England then added 328 more runs and [[et-declared|declared]], which means their captain chose to stop batting.",
+     "South Africa then needed 551 runs to win and could not reach that target. Joe Root, England's captain, scored 148 runs in England's second innings and was not out, which means he was still batting when the innings ended. The second Test is due to start on 26 December."
+    ]
+   },
+   "think": "A Test can last five days. What helps you keep going at something that takes a long time?",
+   "quiz": {
+    "q": "By how many runs did England win?",
+    "a": [
+     "150 runs",
+     "218 runs",
+     "372 runs",
+     "551 runs"
     ],
     "c": 1
    },
    "src": [
     [
-     "EarthSky",
-     "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+     "Sky Sports, 20 Dec",
+     "https://www.skysports.com/cricket/news/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series"
     ],
     [
-     "Royal Museums Greenwich",
-     "https://www.rmg.co.uk/stories/space-astronomy/ursid-meteor-shower-when-where-see-it-uk"
+     "BBC Sport via Yahoo Sports, 20 Dec",
+     "https://sports.yahoo.com/cricket/articles/england-begin-fleming-era-statement-143909442.html"
+    ],
+    [
+     "ESPN scorecard, 20 Dec",
+     "https://www.espn.co.uk/cricket/series/19430/scorecard/1525671/south-africa-vs-england-1st-test-icc-world-test-championship-2025-2027"
+    ],
+    [
+     "NationPress, 20 Dec",
+     "https://www.nationpress.com/sports/atkinson-robinson-sink-sa-by-218-runs"
+    ]
+   ],
+   "where": {
+    "n": "Johannesburg, South Africa",
+    "lat": -26.2,
+    "lon": 28.0
+   }
+  },
+  {
+   "id": "in-parliament-winter-session",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "🏛️",
+   "date": "2026-12-18",
+   "kind": "news",
+   "x": {
+    "t": "Parliament's Winter Session is due to open",
+    "b": [
+     "[[pw-parliament|Parliament]] in New Delhi is where India's laws are made. Its Winter [[pw-session|Session]] is due to open on Monday 21 December.",
+     "Six new [[pw-bill|bills]] are listed. A bill is an idea for a new law. Parliament must talk about a bill and pass it.",
+     "One bill is about [[pw-doping|doping]]. Doping means taking banned things to do better in sport. The session is expected to run to 30 December."
+    ]
+   },
+   "o": {
+    "t": "Parliament's Winter Session due to open with six new bills listed",
+    "b": [
+     "India's [[pw-parliament|Parliament]], the body in New Delhi that makes the country's laws, is due to open its Winter [[pw-session|Session]] on Monday 21 December. A session is a period when Parliament meets. This one is expected to run to 30 December.",
+     "Six new [[pw-bill|bills]] are listed for the session. A bill is a proposal for a law. It becomes law only after Parliament debates it and passes it.",
+     "One of the six is the National Anti-Doping (Amendment) Bill, 2026. [[pw-doping|Doping]] means taking banned substances to do better in sport. To amend means to change, and this bill would change India's anti-doping law of 2022. It would add a new chapter on offences and penalties. An offence is an act that breaks a law, and a penalty is a punishment for it. Whether a listed bill becomes law is for Parliament to decide."
+    ]
+   },
+   "think": "Why do you think a new law is debated before it is passed? What could go wrong if nobody discussed it first?",
+   "quiz": {
+    "q": "How many new bills are listed for Parliament's Winter Session?",
+    "a": [
+     "Two",
+     "Six",
+     "Ten",
+     "Twenty"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "AIR News, 18 Dec",
+     "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/"
+    ],
+    [
+     "Outlook (PTI), 18 Dec",
+     "https://www.outlookindia.com/national/parliament-winter-session-2026-six-new-bills-anti-doping-and-gst-amendments"
+    ]
+   ],
+   "where": {
+    "n": "New Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   },
+   "olderOnly": true,
+   "sensitive": "politics"
+  },
+  {
+   "id": "g-first-crossword-1913",
+   "scope": "global",
+   "cat": "history",
+   "emoji": "🧩",
+   "date": "2026-12-21",
+   "kind": "calendar",
+   "when": "21 December 1913",
+   "x": {
+    "t": "On this day in 1913: the first crossword puzzle is printed",
+    "b": [
+     "The first [[cw-crossword|crossword puzzle]] was printed on this day in 1913. It was in a [[cw-newspaper|newspaper]] called the New York World.",
+     "Arthur Wynne made the puzzle. He was born in Liverpool, England. He called it a 'Word-Cross Puzzle'.",
+     "The puzzle was shaped like a diamond, with an empty middle. You can try this week's FFMPA puzzles too."
+    ]
+   },
+   "o": {
+    "t": "On this day in 1913: the first crossword puzzle is printed",
+    "b": [
+     "On 21 December 1913, the first [[cw-crossword|crossword puzzle]] was printed in the New York World, a [[cw-newspaper|newspaper]] in New York, USA. It appeared in the 'Fun' section of the paper's Sunday edition, the copy printed on Sundays.",
+     "The puzzle was made by Arthur Wynne, who was born in Liverpool, England. He did not call it a crossword. He called it a 'Word-Cross Puzzle'.",
+     "The puzzle was shaped like a diamond with a hollow centre, which means the middle was left empty. Guinness World Records says its [[cw-clue|clues]], the hints that help a solver find each word, were simple. If you enjoy word puzzles, you can try this week's FFMPA puzzles next."
+    ]
+   },
+   "think": "Arthur Wynne made a new kind of puzzle for his newspaper. If you invented a puzzle, what shape would it be and what would you call it?",
+   "quiz": {
+    "q": "What did Arthur Wynne call his puzzle?",
+    "a": [
+     "A 'Diamond Puzzle'",
+     "A 'Word-Cross Puzzle'",
+     "A 'Sunday Puzzle'",
+     "A 'Fun Square'"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Guinness World Records, First crossword puzzle",
+     "https://www.guinnessworldrecords.com/world-records/first-crossword-puzzle"
+    ],
+    [
+     "Wikipedia, Arthur Wynne",
+     "https://en.wikipedia.org/wiki/Arthur_Wynne"
+    ],
+    [
+     "Biography.com, Arthur Wynne",
+     "https://www.biography.com/inventors/a63252668/arthur-wynne-crossword-puzzle-inventor"
+    ],
+    [
+     "PBS, crossword puzzle history",
+     "https://www.pbs.org/wgbh/masterpiece/specialfeatures/crossword-puzzle-trivia-surprising-facts-and-history"
+    ]
+   ],
+   "where": {
+    "n": "New York, USA",
+    "lat": 40.7,
+    "lon": -74.0
+   }
+  },
+  {
+   "id": "g-world-basketball-day",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏀",
+   "date": "2026-12-21",
+   "kind": "calendar",
+   "when": "Monday 21 December",
+   "x": {
+    "t": "Today is World Basketball Day",
+    "b": [
+     "Today, 21 December, is World Basketball Day.",
+     "The [[bb-un|United Nations]] named the day in 2023. The United Nations is a group where countries work together.",
+     "The first game of [[bb-basketball|basketball]] was played on 21 December 1891. It was played in Springfield, in the United States. The United Nations says sport can bring people together."
+    ]
+   },
+   "o": {
+    "t": "Today is World Basketball Day, proclaimed by the UN in 2023",
+    "b": [
+     "Today, 21 December, is World Basketball Day. The [[bb-general-assembly|General Assembly]] of the [[bb-un|United Nations]], or UN, proclaimed the day on 25 August 2023. The UN is an organisation where countries work together, and the General Assembly is its meeting of member countries. To [[bb-proclaim|proclaim]] something is to announce it officially.",
+     "The date has a link to the sport's history. FIBA, the international basketball federation, says the first game of [[bb-basketball|basketball]] took place on 21 December 1891. It was played in Springfield, in the state of Massachusetts in the United States.",
+     "The UN says the day is a chance to promote sport, including sport for people with disabilities, as a way to support peace and bring people together. It invites countries and groups to mark the day, including with activities that teach people about the benefits of basketball."
+    ]
+   },
+   "think": "Which game or sport has helped you make a friend? How did playing together help?",
+   "quiz": {
+    "q": "On what date was the first game of basketball played?",
+    "a": [
+     "25 August 2023",
+     "21 December 2023",
+     "21 December 1891",
+     "25 August 1891"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "United Nations, World Basketball Day",
+     "https://www.un.org/en/observances/world-basketball-day"
+    ],
+    [
+     "UN DESA, World Basketball Day",
+     "https://social.desa.un.org/issues/sport-for-development-and-peace/world-basketball-day"
+    ],
+    [
+     "FIBA, World Basketball Day",
+     "https://www.fiba.basketball/en/news/fiba-proud-to-celebrate-a-very-special-first-world-basketball-day"
     ]
    ]
   }
  ],
  "glossary": {
-  "u19w-runs": [
-   "Runs",
-   "words",
-   "The points in cricket. The team with more runs wins.",
-   "The points a team scores in cricket. The team with more runs wins the match."
-  ],
-  "u19w-t20": [
-   "T20",
-   "words",
-   "A short kind of cricket match. Each team bats for up to 20 overs.",
-   "A short form of cricket in which each team bats for up to 20 overs. An over is six balls."
-  ],
-  "u19w-retain": [
-   "Retain a title",
-   "words",
-   "To win a cup again when you already hold it.",
-   "To win a title again as the team that already holds it, so you stay the champions."
-  ],
-  "arch-mixed": [
-   "Mixed team",
-   "words",
-   "A team of one boy and one girl.",
-   "A team of one boy and one girl who shoot together as a pair."
-  ],
-  "arch-compound": [
-   "Compound bow",
+  "rocket": [
+   "Rocket",
    "tech",
-   "A bow with small wheels called cams.",
-   "A bow with small wheels called cams, which make it easier to hold when it is fully pulled back."
+   "A machine that shoots up into the sky by pushing hot gas out behind it.",
+   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
   ],
-  "arch-recurve": [
-   "Recurve bow",
+  "sf-countdown": [
+   "Countdown",
+   "words",
+   "Counting backwards to the moment a rocket launches.",
+   "The timed steps before a launch, counted backwards to zero. A countdown can be stopped if something is not right."
+  ],
+  "sf-launch-tower": [
+   "Launch tower",
    "tech",
-   "A kind of bow. It has been used at the Olympics since 1972.",
-   "A bow whose tips curve away from the archer. It has been the Olympic bow since 1972."
+   "The tall tower that stands next to a rocket before it launches.",
+   "The tall structure that stands beside a rocket at its launch pad."
   ],
-  "arch-shootoff": [
-   "Shoot-off",
-   "words",
-   "A tie-breaker. Each archer shoots one more arrow.",
-   "A tie-breaker in which each archer shoots one more arrow to decide the winner."
+  "sf-propellant": [
+   "Propellant",
+   "science",
+   "What a rocket burns to push itself up.",
+   "The fuel, and the substance that helps the fuel burn, which a rocket uses to push itself along."
   ],
-  "arch-record": [
-   "World record",
-   "words",
-   "The best score ever made in the world.",
-   "The best result ever recorded anywhere in the world."
-  ],
-  "mtg-kourou": [
-   "Kourou",
-   "places",
-   "A place in French Guiana, in South America. Rockets lift off from there.",
-   "A place in French Guiana, in South America. Europe's Spaceport, where Ariane 6 rockets lift off, is there."
-  ],
-  "mtg-ariane": [
-   "Ariane 6",
+  "sf-booster": [
+   "Booster",
    "tech",
-   "Europe's big rocket. It is due to carry the satellite up.",
-   "Europe's rocket that is due to carry Metop-SGB1 into space. This will be its 11th flight."
+   "The lower part of a rocket. It gives the first big push.",
+   "The lower part of a rocket, also called the first stage, which gives the first push at launch."
   ],
-  "mtg-polar": [
-   "Polar orbit",
-   "science",
-   "A path around the Earth that goes from pole to pole.",
-   "A path around the Earth that passes over both poles. Metop-SGB1's will be about 800 km up."
-  ],
-  "mtg-forecast": [
-   "Weather forecast",
-   "science",
-   "Telling people what the weather will be like soon.",
-   "A prediction of the weather to come, made by scientists using measurements such as those from weather satellites."
-  ],
-  "ant-army": [
-   "Army ants",
-   "science",
-   "Ants that go out together to hunt for food.",
-   "Ants that hunt for food on raids. This study looked at the species Eciton burchellii."
-  ],
-  "ant-colony": [
-   "Colony",
-   "science",
-   "A big group of ants that live together.",
-   "A group of animals of one kind, such as ants, that live and work together. An army ant colony can have more than a million ants."
-  ],
-  "ant-raid": [
-   "Raid",
+  "et-test": [
+   "Test",
    "words",
-   "A hunt for food by many ants at once.",
-   "A hunt for food in which many ants of a colony go out together."
+   "A cricket match that can last five days.",
+   "A cricket match between two national teams that can last up to five days. Each team can bat twice."
   ],
-  "ant-species": [
-   "Species",
-   "science",
-   "One kind of animal or plant.",
-   "A group of living things of the same kind that can breed with each other."
+  "et-innings": [
+   "Innings",
+   "words",
+   "A team's turn to bat in cricket.",
+   "A team's turn to bat in cricket. In a Test, each team can have two innings."
   ],
-  "ant-model": [
-   "Model",
-   "science",
-   "A way to use numbers to work out what might happen.",
-   "A set of calculations that scientists use to estimate what would happen in a situation they cannot easily test."
+  "et-series": [
+   "Series",
+   "words",
+   "A set of matches between the same two teams.",
+   "A set of matches played between the same two teams."
   ],
-  "heat-wave": [
-   "Heatwave",
-   "science",
-   "Several very hot days in a row.",
-   "Several days in a row of unusually hot weather for a place."
+  "et-declared": [
+   "Declared",
+   "words",
+   "When a cricket captain chooses to stop batting.",
+   "In cricket, a captain declares by choosing to end the team's innings before all the batters are out."
   ],
-  "heat-bom": [
-   "Bureau of Meteorology",
+  "bb-un": [
+   "United Nations",
    "civics",
-   "Australia's weather service.",
-   "Australia's weather service, which forecasts the weather and issues warnings such as heatwave warnings."
+   "A group where the world's countries meet and work together.",
+   "An organisation of countries that work together on peace and other shared problems. It is often called the UN."
   ],
-  "heat-fire": [
-   "Fire danger",
+  "bb-general-assembly": [
+   "General Assembly",
+   "civics",
+   "A big meeting of the countries in the United Nations.",
+   "The part of the United Nations where all the member countries meet."
+  ],
+  "bb-proclaim": [
+   "Proclaim",
    "words",
-   "A warning about how easily fires could start.",
-   "A forecast of how risky the weather makes conditions for fires to start and spread."
+   "To announce something in an official way.",
+   "To announce something officially and publicly."
   ],
-  "heat-south": [
-   "Southern Hemisphere",
+  "bb-basketball": [
+   "Basketball",
+   "words",
+   "A team game. Players score by throwing a ball through a high hoop.",
+   "A team sport in which players score points by throwing a ball through a raised hoop."
+  ],
+  "pw-parliament": [
+   "Parliament",
+   "civics",
+   "The place where a country's laws are made.",
+   "A country's law-making body. Its members debate proposed laws and vote on them."
+  ],
+  "pw-session": [
+   "Session",
+   "civics",
+   "A stretch of days when Parliament meets.",
+   "A period during which a parliament meets to do its work."
+  ],
+  "pw-bill": [
+   "Bill",
+   "civics",
+   "An idea for a new law. A bill is not a law yet.",
+   "A proposal for a law. It becomes law only after it is debated and passed."
+  ],
+  "pw-doping": [
+   "Doping",
+   "words",
+   "Taking banned things to do better in sport.",
+   "Taking banned substances to perform better in sport."
+  ],
+  "fc-fencing": [
+   "Fencing",
+   "words",
+   "A sport played with swords.",
+   "A sport in which two people compete using swords."
+  ],
+  "fc-chennai": [
+   "Chennai",
    "places",
-   "The half of the world south of the equator.",
-   "The half of Earth south of the equator. Its seasons are the opposite of the north's, so December is summer there."
+   "A city in India.",
+   "A city in India."
   ],
-  "urs-shower": [
-   "Meteor shower",
+  "fc-weapons": [
+   "Foil, epee and sabre",
+   "words",
+   "The three kinds of sword used in fencing.",
+   "The three weapons of fencing. Each is a kind of sword."
+  ],
+  "fc-standings": [
+   "Standings",
+   "words",
+   "A list that shows who is first, second and so on.",
+   "A list that shows the place of each team or player in a competition."
+  ],
+  "kh-softball": [
+   "Softball",
+   "words",
+   "A team game played with a bat and a ball.",
+   "A team game played with a bat and a ball."
+  ],
+  "kh-meet-record": [
+   "Meet record",
+   "words",
+   "The best mark ever at one sports event.",
+   "The best time, distance or score ever achieved at a particular sports event."
+  ],
+  "kh-medal-table": [
+   "Medal table",
+   "words",
+   "A list that shows who has won the most medals.",
+   "A list that ranks teams, states or countries by the medals they have won."
+  ],
+  "kh-race-walk": [
+   "Race walk",
+   "words",
+   "A race in which people must walk, not run.",
+   "A race in which athletes must walk and not run."
+  ],
+  "kh-hammer": [
+   "Hammer throw",
+   "words",
+   "A sport in which people throw a heavy ball on a wire.",
+   "An athletics event in which athletes throw a heavy ball on a wire as far as they can."
+  ],
+  "ck-chillai-kalan": [
+   "Chillai Kalan",
+   "words",
+   "The 40 days that are the hardest part of winter in Kashmir.",
+   "The 40-day period that is the harshest part of Kashmir's winter."
+  ],
+  "ck-kashmir": [
+   "Kashmir",
+   "places",
+   "A place in India with high mountains.",
+   "A region in Jammu and Kashmir, India, with plains and high mountains."
+  ],
+  "ck-freezing": [
+   "Freezing point",
    "science",
-   "A time when you can see more shooting stars than usual.",
-   "A time when more meteors than usual can be seen, as Earth passes through dust left behind, usually by a comet."
+   "How cold it must be for water to turn to ice. That is zero degrees Celsius.",
+   "The temperature at which a liquid turns solid. Water freezes at 0 degrees Celsius."
   ],
-  "urs-meteor": [
-   "Meteor",
+  "ck-met-centre": [
+   "Meteorological Centre",
    "science",
-   "A streak of light made when a tiny bit of space dust burns up in Earth's air.",
-   "A streak of light made when a tiny bit of space dust burns up as it rushes into Earth's air. People sometimes call it a shooting star."
+   "An office where experts study the weather.",
+   "An office where experts study the weather and forecast what it will do."
   ],
-  "urs-comet": [
-   "Comet",
+  "solstice": [
+   "Solstice",
    "science",
-   "An icy object that travels around the Sun.",
-   "A small, icy object that travels around the Sun and leaves a trail of dust behind it."
+   "The time of year with the longest day or the shortest day.",
+   "The moment in the year that marks the longest day in one half of the world and the shortest day in the other half."
   ],
-  "urs-constellation": [
-   "Constellation",
+  "so-northern-half": [
+   "Northern Hemisphere",
+   "places",
+   "The top half of the world, north of the middle line.",
+   "The half of Earth that lies north of the equator, the imaginary line around the middle of the planet."
+  ],
+  "so-latin": [
+   "Latin",
+   "words",
+   "A very old language.",
+   "The language of ancient Rome."
+  ],
+  "so-utc": [
+   "UTC",
    "science",
-   "A group of stars that people see as a picture.",
-   "A pattern of stars in the sky that people have named, such as Ursa Minor."
+   "The clock time that the whole world uses to set its clocks.",
+   "The standard clock time that the world's clocks and time zones are set from."
   ],
-  "odi-cricket": [
-   "One-day international (ODI)",
+  "so-tilt": [
+   "Tilt",
+   "science",
+   "A lean to one side.",
+   "A lean to one side. Earth is tilted: it does not sit upright."
+  ],
+  "gc-calf": [
+   "Calf",
    "words",
-   "A cricket match between two countries that is played in one day.",
-   "A one-day cricket match between two national teams. Each team bats once, for up to 50 overs."
+   "A young animal, such as a baby giraffe, cow or elephant.",
+   "The young of a cow or of some other large animals, such as a giraffe or an elephant."
   ],
-  "cricket-target": [
-   "Target",
-   "words",
-   "The number of runs the second team needs to win.",
-   "In cricket, the number of runs the team batting second needs to win: one more than the other team's total."
+  "gc-masai-giraffe": [
+   "Masai giraffe",
+   "science",
+   "One kind of giraffe.",
+   "One kind of giraffe. It is listed as endangered."
   ],
-  "run-chase": [
-   "Chase",
-   "words",
-   "When the team batting second tries to reach the target.",
-   "In cricket, the second team's attempt to reach the target set by the team that batted first."
+  "gc-endangered": [
+   "Endangered",
+   "science",
+   "At risk of dying out.",
+   "Describes a kind of animal or plant that is at risk of disappearing completely."
   ],
-  "cricket-century": [
-   "Century",
-   "words",
-   "In cricket, 100 runs or more made by one batter.",
-   "In cricket, a score of 100 runs or more by one batter in a single innings."
+  "gc-iucn": [
+   "IUCN",
+   "science",
+   "A world group that keeps a list of animals and plants that are at risk.",
+   "A worldwide group that keeps a list of animals and plants at risk of dying out."
   ],
-  "batting-partnership": [
-   "Partnership",
-   "words",
-   "The runs two batters make while batting together.",
-   "In cricket, the runs scored while the same two batters are batting together, before one of them is out."
+  "gc-conservation": [
+   "Conservation",
+   "science",
+   "Looking after animals, plants and nature.",
+   "The work of protecting animals, plants and the places where they live."
   ],
-  "satellite": [
-   "Satellite",
+  "as-santa": [
+   "Santa Claus",
+   "people",
+   "A jolly man in a red suit who is part of Christmas.",
+   "A well-known Christmas figure, shown as a jolly man in a red suit who brings presents."
+  ],
+  "as-stopwatch": [
+   "Stopwatch",
    "tech",
-   "A machine that travels around the Earth in space.",
-   "An object that travels around a planet. Human-made satellites circle the Earth and can carry signals for television, phones and the internet, or measure the weather."
+   "A small clock that shows how long something takes.",
+   "A clock that can be started and stopped to measure how long something takes, such as a race."
   ],
-  "fossil": [
-   "Fossil",
-   "science",
-   "What is left of a plant or animal from long ago, kept in rock.",
-   "The remains or traces of a living thing from long ago, preserved in rock."
+  "as-medal": [
+   "Medal",
+   "words",
+   "A small metal disc given as a prize or a keepsake.",
+   "A small metal disc given to someone for taking part in or winning an event."
+  ],
+  "as-philharmonic": [
+   "Municipal Philharmonic",
+   "words",
+   "A band that belongs to a city.",
+   "A band of musicians run by a city. Municipal means belonging to a town or city."
+  ],
+  "cw-crossword": [
+   "Crossword puzzle",
+   "words",
+   "A word game. You use clues to fill squares with letters.",
+   "A word puzzle in which the solver uses clues to fill a grid of squares with words that cross each other."
+  ],
+  "cw-newspaper": [
+   "Newspaper",
+   "words",
+   "Printed pages that tell people the news.",
+   "A set of printed pages, usually published every day or every week, with news and other items."
+  ],
+  "cw-clue": [
+   "Clue",
+   "words",
+   "A hint that helps you find an answer.",
+   "A hint that helps a solver find the answer, for example a word in a crossword."
+  ],
+  "bs-booster": [
+   "booster",
+   "tech",
+   "The bottom part of a rocket. It lifts the rocket off the ground.",
+   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
+  ],
+  "bs-countdown": [
+   "countdown",
+   "tech",
+   "Counting backwards to zero before a rocket lifts off.",
+   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
+  ],
+  "bs-scrub": [
+   "scrub",
+   "words",
+   "To call off a rocket launch and try again another time.",
+   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
+  ],
+  "bs-launch-window": [
+   "launch window",
+   "tech",
+   "The time when a rocket is allowed to lift off.",
+   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
   ]
  },
  "deep": {
-  "in-u19-women-asia-cup-win": {
-   "ctx": "This was the second edition of the Under-19 Women's T20 Asia Cup, and India also won the first in 2024 by beating Bangladesh in the final in Kuala Lumpur. In the final in Dubai, India batted first and made 172 for 4 and Sri Lanka finished on 107 for 9 in their 20 overs.",
-   "ask": "Youth tournaments like this give young players experience of playing other countries. Should youth sport focus mostly on winning titles, or mostly on helping every player learn and improve? What are the best arguments on each side?",
+  "g-starship-flight16-scrub": {
+   "ctx": "Flight 16 aims to catch both the Super Heavy booster and the Starship upper stage with the launch tower's mechanical arms at Starbase, Texas. The booster is due to return about six and a half minutes after liftoff, and the ship after a mission of about 22.5 hours. SpaceX caught a ship for the first time on Flight 15 in November.",
+   "ask": "SpaceX stopped a countdown about 21 minutes before the planned launch because ground equipment was leaking. Stopping protects people and equipment, but a delay also has costs for a team that has prepared for a launch day. How should a launch team decide when a problem is serious enough to stop, and who should make that call?",
+   "jobs": [
+    "Launch engineer",
+    "Ground systems technician",
+    "Flight safety officer"
+   ]
+  },
+  "g-england-sa-first-test": {
+   "ctx": "This was the first of three Tests between South Africa and England, and England's first Test with Stephen Fleming as head coach. England made 372 and then 328 for 8 declared, South Africa made 150 in their first innings, and South Africa were set a target of 551. The second Test is due to start on 26 December.",
+   "ask": "A captain can declare, which means choosing to stop batting before all the batters are out. Declaring early leaves more time to bowl the other team out, but it also leaves a smaller target to chase. How should a captain weigh those two risks?",
    "jobs": [
     "Cricket coach",
-    "Cricket umpire",
-    "Cricket statistician"
+    "Sports journalist",
+    "Cricket scorer"
    ]
   },
-  "g-army-ant-first-aid": {
-   "ctx": "The study of the army ant species Eciton burchellii was led by Juan José Lagos-Oviedo and Erik Frank of the University of Würzburg in Germany, with fieldwork in Costa Rica, and is published in the journal PNAS. About one in nine ants on a raid gets hurt, and the smallest workers, about 20 per cent of the raiders, do about 80 per cent of the care. The scientists' model estimates that without this care, the colony would grow about a third more slowly.",
-   "ask": "On a raid, the smallest ants do most of the care, while larger soldiers can be up to about four times their size. In a team, is it better for each member to have one special job, or for everyone to be able to do a bit of everything? What are the strengths of each way?",
+  "g-world-basketball-day": {
+   "ctx": "The United Nations General Assembly proclaimed 21 December as World Basketball Day on 25 August 2023. FIBA, the international basketball federation, says the first game of basketball took place on 21 December 1891 in Springfield, Massachusetts. The UN describes the day as a way to promote sport, including sport for persons with disabilities, in support of peace, development, human rights and gender equality.",
+   "ask": "The United Nations has given basketball its own world day. Does an official day help a sport bring people together, or does that depend on what schools, clubs and players actually do? What would make such a day worth having?",
    "jobs": [
-    "Entomologist",
-    "Behavioural ecologist",
-    "Field biologist"
+    "Sports coach",
+    "Physical education teacher",
+    "Sports development officer"
    ]
   },
-  "g-australia-heatwave": {
-   "ctx": "The Bureau of Meteorology has issued heatwave warnings for South Australia, where the heat peaks on Monday in the west and on Tuesday in the south-east, and for Victoria, where it peaks on Tuesday. Strong northerly winds will raise the fire danger on Tuesday. A cooler change reaches South Australia on Tuesday afternoon and Victoria by Wednesday, and Melbourne is forecast to reach about 24 degrees on Christmas Day.",
-   "ask": "In a heatwave, who should do the most to keep people safe: each family, neighbours and local communities, or the government and its services? What can each one do best, and where might each fall short?",
+  "in-parliament-winter-session": {
+   "ctx": "Parliament's Winter Session is due to begin on 21 December and is expected to end on 30 December, with six new bills listed. The National Anti-Doping (Amendment) Bill, 2026 would amend the anti-doping law of 2022, add a new Chapter 6A on offences and penalties, and bring the law in line with the revised World Anti-Doping Code of 2027. The other listed bills are the Banking Corporate Governance Reforms Bill, three bills to amend tax laws, and a bill on Delhi laws.",
+   "ask": "Some people think fair play in sport is best protected by a country's laws, with penalties set by Parliament. Others think sports bodies should set and enforce their own rules. Who should make the rules against doping: lawmakers, sports bodies, or both together? What could each do well?",
+   "jobs": [
+    "Parliamentary researcher",
+    "Sports lawyer",
+    "Anti-doping officer"
+   ]
+  },
+  "in-fencing-asian-cadet-cup": {
+   "ctx": "India finished first overall at the Asian Cadet Cup, a three-day fencing event held at the Jawaharlal Nehru Indoor Stadium in Chennai. India won 25 medals and was top in both the men's and women's categories. Fencing has three weapons: foil, epee and sabre.",
+   "ask": "India hosted this event and also finished first. Some people think competing at home helps, because athletes know the place and have support nearby. Others think it adds pressure, because more people at home are watching. Does playing at home help young athletes or make things harder? What would you want as an athlete?",
+   "jobs": [
+    "Fencing coach",
+    "Sports physiotherapist",
+    "Fencing referee"
+   ]
+  },
+  "in-khelo-softball-records": {
+   "ctx": "Softball is in the Khelo India Youth Games for the first time, and Telangana are the hosts. Haryana won eight golds on Sunday and Maharashtra won two. After Sunday, Maharashtra had 48 golds, 26 silvers and 34 bronzes, and Haryana had 43 golds, 17 silvers and 20 bronzes.",
+   "ask": "The medal table shows which states have won the most medals. Some people think this is a fair way to see who is doing best. Others point out that states differ in size and in how many athletes they send. Is a medal table a fair way to compare states? What else could you count?",
+   "jobs": [
+    "Athletics coach",
+    "Sports statistician",
+    "Sports journalist"
+   ]
+  },
+  "in-kashmir-chillai-kalan": {
+   "ctx": "Chillai Kalan is the 40-day period described as the harshest part of Kashmir's winter, and it begins on 21 December. Reports gave other minimum night temperatures too: minus 3.4 degrees Celsius in Kupwara and minus 2.5 in Qazigund, while Jammu city recorded 8.2 degrees Celsius. The Meteorological Centre in Srinagar said snow over the higher reaches may disrupt traffic on mountain passes and hill roads.",
+   "ask": "Forecasters said snow may disrupt traffic on mountain roads, and travellers were advised to plan ahead. When a forecast says hard weather may be coming, should people cancel a trip to be safe, or wait and see because forecasts can change? How would you decide?",
    "jobs": [
     "Meteorologist",
-    "Firefighter",
-    "Community health nurse"
+    "Highway engineer",
+    "Climate scientist"
    ]
   },
-  "in-archery-youth-asia": {
-   "ctx": "The Asian Youth Archery Championships 2026 are being held in Khorfakkan, in Sharjah, with finals from 19 to 21 December. On Saturday India won mixed team gold in the Under-21 compound, Under-18 compound and Under-18 recurve events, plus silver in the Under-21 recurve mixed team after a shoot-off with Chinese Taipei. In qualifying on 16 December, India's Under-21 women's compound team scored 2,104, beating the 2,101 set at the 2025 Asia Cup, a new world record once it is officially approved.",
-   "ask": "Should young athletes focus early on one event, such as one kind of bow, or try many events while they are young? What are the best arguments on each side?",
-   "jobs": [
-    "Archery coach",
-    "Sports physiotherapist",
-    "Sports equipment engineer"
-   ]
-  },
-  "g-metop-winds-delay": {
-   "ctx": "This is flight VA272, the 11th flight of Ariane 6, from Europe's Spaceport at Kourou in French Guiana. The new target is 00:36 UTC, the world's standard time, on Tuesday 22 December, which is 21:36 on Monday 21 December at the launch site. Metop-SGB1 will work alongside its partner Metop-SG-A1, launched in August 2025, to help weather forecasting and climate research.",
-   "ask": "Each delay means more waiting for a satellite that will help weather forecasts. Should launch teams always wait for the best conditions, or is it sometimes worth accepting more risk to get an important satellite working sooner? What are the strongest arguments on each side?",
-   "jobs": [
-    "Satellite engineer",
-    "Launch controller",
-    "Aerospace engineer"
-   ]
-  },
-  "g-ursids-2026": {
-   "ctx": "The Ursid meteor shower peaks around 22 December 2026, with up to about 10 meteors an hour under dark skies. Its meteors come from dust left by the comet 8P/Tuttle and seem to come from near the star Kochab, in the constellation Ursa Minor. This year a bright, nearly full Moon will make the meteors harder to see.",
-   "ask": "You can watch the Ursids with just your eyes, but telescopes and space missions show far more of the sky. Is it more valuable for young people to learn about space by looking up themselves, or by studying images from telescopes? What can each give that the other cannot?",
+  "g-december-solstice-2026": {
+   "ctx": "The solstice is one moment for the whole planet: 20:50 UTC on Monday 21 December 2026, which is 2:20 am on Tuesday 22 December in India. The December solstice marks the shortest day north of the equator and the longest day in the south. Earth is tilted about 23.4 degrees on its axis, according to Royal Museums Greenwich.",
+   "ask": "The solstice happens at one moment, but clocks around the world show different times, and in India even a different date. Would one shared clock time for the whole world be simpler and fairer, or do local time zones serve people better? Who would gain and who would lose from a change?",
    "jobs": [
     "Astronomer",
     "Planetarium educator",
-    "Astrophotographer"
+    "Science writer"
+   ]
+  },
+  "g-zootampa-giraffe-calf": {
+   "ctx": "The birth was reported on 18 December. The mother, Lilleeanne, came to ZooTampa from the Phoenix Zoo in 2020, and the father, Sekani, has been at the zoo since 2012. The IUCN lists Masai giraffes as endangered, and the zoo's chief zoological officer called this an important conservation birth.",
+   "ask": "ZooTampa calls this an important conservation birth. Some people say zoo births help protect endangered animals. Others say the effort should go into protecting animals in the wild instead. Which do you find more convincing, and what facts would you want before deciding?",
+   "jobs": [
+    "Zookeeper",
+    "Wildlife veterinarian",
+    "Conservation biologist"
+   ]
+  },
+  "g-athens-santa-run": {
+   "ctx": "This was the second Athens Santa Run. The City of Athens organised it with the support of Greece's Ministry of Tourism and the Greek National Tourism Organisation. Part of the entry money is to go to a centre run by the city that supports vulnerable residents and to new sports equipment.",
+   "ask": "The mayor said this run had no stopwatches and no records. Are sports events better when nobody is timed and nobody wins, or does competition make people try harder and enjoy sport more? Could one event offer both?",
+   "jobs": [
+    "Event organiser",
+    "Charity fundraiser",
+    "Musician"
+   ]
+  },
+  "g-first-crossword-1913": {
+   "ctx": "Guinness World Records lists Arthur Wynne's puzzle in the New York World of 21 December 1913 as the first crossword puzzle. It was based on a diamond shaped grid and used simple clues that were not cryptic. Wynne called it a 'Word-Cross Puzzle'.",
+   "ask": "The first crossword was printed in a newspaper's 'Fun' section. Should newspapers and news apps give space to puzzles and games, or should they keep that space for news? What do puzzles add for readers, and what might be lost?",
+   "jobs": [
+    "Puzzle setter",
+    "Newspaper editor",
+    "Graphic designer"
    ]
   }
  },
  "keys": {
-  "in-u19-women-asia-cup-win": {
+  "g-starship-flight16-scrub": {
    "type": "number",
-   "v": "65",
-   "l": "Runs by which India beat Sri Lanka in the Under-19 Women's Asia Cup final"
+   "v": "124 metres",
+   "l": "How tall the Starship rocket is"
   },
-  "g-army-ant-first-aid": {
+  "g-england-sa-first-test": {
    "type": "number",
-   "v": "80",
-   "l": "Per cent of the care done by the smallest ants, who are about 20 per cent of the raiders"
+   "v": "218",
+   "l": "Runs by which England won the first Test"
   },
-  "in-archery-youth-asia": {
+  "g-world-basketball-day": {
    "type": "number",
-   "v": "2,104",
-   "l": "Points scored by India's Under-21 women's compound team in qualifying, a world record waiting for official approval"
+   "v": "1891",
+   "l": "The year the first game of basketball was played, on 21 December"
   },
-  "g-metop-winds-delay": {
+  "in-parliament-winter-session": {
    "type": "number",
-   "v": "22",
-   "l": "The December date of the next launch try, at 6:06 am India time"
+   "v": "6",
+   "l": "New bills listed for Parliament's Winter Session"
   },
-  "g-ursids-2026": {
+  "in-fencing-asian-cadet-cup": {
    "type": "number",
-   "v": "10",
-   "l": "About how many meteors an hour you may see at the peak, under dark skies"
+   "v": "25",
+   "l": "Medals won by India at the Asian Cadet Cup in Chennai"
+  },
+  "in-khelo-softball-records": {
+   "type": "number",
+   "v": "8",
+   "l": "Athletics meet records broken in three days at the Khelo India Youth Games"
+  },
+  "in-kashmir-chillai-kalan": {
+   "type": "number",
+   "v": "40",
+   "l": "Days in Chillai Kalan, the harshest part of Kashmir's winter"
+  },
+  "g-december-solstice-2026": {
+   "type": "number",
+   "v": "2:20 am",
+   "l": "The time in India on Tuesday 22 December when the solstice arrives"
+  },
+  "g-zootampa-giraffe-calf": {
+   "type": "number",
+   "v": "6 feet 1 inch",
+   "l": "The giraffe calf's height at birth"
+  },
+  "g-athens-santa-run": {
+   "type": "number",
+   "v": "50",
+   "l": "Countries the Santa runners came from"
+  },
+  "g-first-crossword-1913": {
+   "type": "number",
+   "v": "1913",
+   "l": "The year the first crossword puzzle was printed, on 21 December"
   }
  },
  "xkeys": {
-  "in-u19-women-asia-cup-win": {
+  "g-starship-flight16-scrub": {
    "type": "check",
-   "q": "Which team did India beat in the final?",
+   "q": "Where was the leak?",
    "a": [
-    "Sri Lanka",
-    "Bangladesh"
+    "In equipment on the ground",
+    "Inside the rocket"
    ],
    "c": 0,
-   "right": "Right! India beat Sri Lanka in the final in Dubai.",
-   "wrong": "Not quite. India beat Sri Lanka in the final in Dubai."
+   "right": "Right! Ground equipment at the launch pad had the leak. The problem was not in the rocket.",
+   "wrong": "Not quite. Ground equipment at the launch pad had the leak. The problem was not in the rocket."
   },
-  "g-army-ant-first-aid": {
+  "g-england-sa-first-test": {
    "type": "check",
-   "q": "Which ants do most of the care?",
+   "q": "How many days can a Test last?",
    "a": [
-    "The smallest ants",
-    "The biggest ants"
+    "Five days",
+    "Five minutes"
    ],
    "c": 0,
-   "right": "Right! The smallest ants do most of the care for hurt ants.",
-   "wrong": "Not quite. The smallest ants do most of the care for hurt ants."
+   "right": "Right! A Test can last five days. This one ended on day four.",
+   "wrong": "Not quite. A Test can last five days. This one ended on day four."
   },
-  "g-australia-heatwave": {
+  "g-world-basketball-day": {
    "type": "check",
-   "q": "What is one way to keep cool in a heatwave?",
+   "q": "Who named 21 December as World Basketball Day?",
    "a": [
-    "Find a cool place, like a library",
-    "Wear lots of warm clothes"
+    "The United Nations",
+    "A shoe shop"
    ],
    "c": 0,
-   "right": "Right! Find a cool place, like your home or a library.",
-   "wrong": "Not quite. Find a cool place, like your home or a library."
+   "right": "Right! The United Nations named the day in 2023.",
+   "wrong": "Not quite. The United Nations named the day in 2023."
   },
-  "in-archery-youth-asia": {
+  "in-parliament-winter-session": {
    "type": "check",
-   "q": "How many gold medals did India win on Saturday?",
+   "q": "What is a bill?",
+   "a": [
+    "An idea for a new law",
+    "A law that has already passed"
+   ],
+   "c": 0,
+   "right": "Right! A bill is an idea for a new law. Parliament must talk about a bill and pass it first.",
+   "wrong": "Not quite. A bill is an idea for a new law. Parliament must talk about a bill and pass it first."
+  },
+  "in-fencing-asian-cadet-cup": {
+   "type": "check",
+   "q": "How many kinds of sword do fencers use?",
    "a": [
     "Three",
-    "One"
+    "Ten"
    ],
    "c": 0,
-   "right": "Right! India won three gold medals, all in mixed team events.",
-   "wrong": "Not quite. India won three gold medals, all in mixed team events."
+   "right": "Right! Fencers use three kinds of sword: the foil, the epee and the sabre.",
+   "wrong": "Not quite. Fencers use three kinds of sword: the foil, the epee and the sabre."
   },
-  "g-metop-winds-delay": {
+  "in-khelo-softball-records": {
    "type": "check",
-   "q": "What stopped the launch?",
+   "q": "What is a meet record?",
    "a": [
-    "Strong winds high in the sky",
-    "A storm at sea"
+    "The best mark ever at these Games",
+    "The first race of the day"
    ],
    "c": 0,
-   "right": "Right! Strong winds high in the sky stopped the launch.",
-   "wrong": "Not quite. Strong winds high in the sky stopped the launch."
+   "right": "Right! A meet record is the best mark ever at these Games. Two more fell on Sunday.",
+   "wrong": "Not quite. A meet record is the best mark ever at these Games. Two more fell on Sunday."
   },
-  "g-ursids-2026": {
+  "in-kashmir-chillai-kalan": {
    "type": "check",
-   "q": "What will make the meteors harder to see this year?",
+   "q": "At what temperature does water freeze?",
    "a": [
-    "A bright Moon",
-    "A big comet"
+    "Zero degrees Celsius",
+    "Forty degrees Celsius"
    ],
    "c": 0,
-   "right": "Right! A bright Moon will make the meteors harder to see.",
-   "wrong": "Not quite. A bright Moon will make the meteors harder to see."
+   "right": "Right! Water freezes at zero degrees Celsius. Srinagar was colder than zero on a recent night.",
+   "wrong": "Not quite. Water freezes at zero degrees Celsius. Srinagar was colder than zero on a recent night."
+  },
+  "g-december-solstice-2026": {
+   "type": "check",
+   "q": "What happens to days in the north after the December solstice?",
+   "a": [
+    "They slowly get longer",
+    "They slowly get shorter"
+   ],
+   "c": 0,
+   "right": "Right! After tonight, days in the north slowly get longer.",
+   "wrong": "Not quite. After tonight, days in the north slowly get longer."
+  },
+  "g-zootampa-giraffe-calf": {
+   "type": "check",
+   "q": "Where was the baby giraffe born?",
+   "a": [
+    "At a farm in India",
+    "At ZooTampa in Florida"
+   ],
+   "c": 1,
+   "right": "Right! He was born at ZooTampa, a zoo in Florida, USA.",
+   "wrong": "Not quite. He was born at ZooTampa, a zoo in Florida, USA."
+  },
+  "g-athens-santa-run": {
+   "type": "check",
+   "q": "What did every finisher get?",
+   "a": [
+    "A medal",
+    "A stopwatch"
+   ],
+   "c": 0,
+   "right": "Right! Every finisher got a medal.",
+   "wrong": "Not quite. Every finisher got a medal. The mayor said there were no stopwatches."
+  },
+  "g-first-crossword-1913": {
+   "type": "check",
+   "q": "What shape was the first crossword puzzle?",
+   "a": [
+    "A circle",
+    "A diamond"
+   ],
+   "c": 1,
+   "right": "Right! It was shaped like a diamond, with an empty middle.",
+   "wrong": "Not quite. It was shaped like a diamond, with an empty middle."
   }
  },
  "today": {
   "days": [
    {
-    "name": "International Human Solidarity Day",
-    "what": "The United Nations marks this day on 20 December each year. Solidarity means standing together and helping one another. The UN General Assembly proclaimed it, or officially announced it, on 22 December 2005. The UN calls it \"a day to celebrate our unity in diversity\"."
+    "name": "World Meditation Day",
+    "what": "The United Nations marks World Meditation Day on 21 December each year. Meditation means focusing the mind. The UN General Assembly proclaimed the day, or officially announced it, to raise awareness about meditation and its benefits. The decision was adopted on 6 December 2024, and the day was first observed on 21 December 2024."
    }
   ],
   "born": [
    {
-    "name": "Yamini Krishnamurthy",
-    "year": 1940,
-    "what": "A classical dancer, born in Madanapalle in Andhra Pradesh. She danced Bharatanatyam and Kuchipudi. She received the Padma Shri in 1968, the Padma Bhushan in 2001 and the Padma Vibhushan in 2016.",
+    "name": "Krishnamachari Srikkanth",
+    "year": 1959,
+    "what": "An Indian cricketer, born in Madras, now called Chennai. He was an opening batter. In the 1983 World Cup final he made 38, the highest score of the match, and India made 183. He played 43 Tests and made 2,062 runs, and played 146 one-day internationals and made 4,091 runs.",
     "where": [
      "IN"
     ]
    },
    {
-    "name": "Robert J. Van de Graaff",
-    "year": 1901,
-    "what": "A scientist, born in Tuscaloosa, Alabama, in the United States. He developed a high-voltage machine that carries his name, the Van de Graaff generator, and received a patent for it in 1935."
+    "name": "Robert Brown",
+    "year": 1773,
+    "what": "A Scottish botanist, which means a plant scientist, born in Montrose in Scotland. Brownian motion, the random movement of tiny particles in a liquid, is named after him. In 1831 he gave the nucleus of a cell its name."
    }
   ]
  },
  "learn": {
-  "subject": "Technology",
-  "cat": "tech",
-  "link": "The world's first web page went live on 20 December 1990 at CERN, a research centre in Switzerland. That is 36 years ago today.",
+  "subject": "Science",
+  "cat": "science",
+  "link": "From the Starship story: SpaceX stopped the countdown for its Starship rocket in Texas on Sunday",
   "x": {
-   "t": "Is the internet the same as the Web?",
+   "t": "How does a rocket work?",
    "b": [
-    "The internet is a huge network of computers. The computers are joined together. They can send messages to each other.",
-    "The Web is something that runs on the internet. It is made of web pages. Links join the pages together.",
-    "You look at web pages with a browser. The Web is one of many things built on the internet."
+    "A rocket burns fuel. This makes hot gas. The gas is pushed out of the back. That makes the rocket move forward.",
+    "Space has no air. A rocket still works there. That is because a rocket carries everything it needs.",
+    "A rocket gets lighter as its fuel burns. It starts off slowly. Then it goes faster and faster as it climbs. Many rockets drop the parts they have used up. These parts are called stages."
    ],
-   "remember": "The internet is the network. The Web is the linked pages you reach through it.",
-   "q": "What is the Web made of?",
+   "remember": "A rocket pushes hot gas out of the back. That makes the rocket move forward.",
+   "q": "What makes a rocket move forward?",
    "a": [
-    "Linked web pages",
-    "Only wires",
-    "Radio stations"
+    "Wings that flap",
+    "Hot gas pushed out of the back",
+    "Wind from behind"
    ],
-   "c": 0
+   "c": 1
   },
   "o": {
-   "t": "The internet and the World Wide Web",
+   "t": "How does a rocket work, and why does it drop parts?",
    "b": [
-    "The internet and the World Wide Web are two different things. The internet is a large network of computers that communicate with each other. One description calls it a global network of networks. It is the technical base that makes the Web possible.",
-    "The World Wide Web, or the Web for short, is a system of connected public web pages that people reach through the internet. It is one of many applications, or services, built on top of the internet. A browser is the software people use to read web pages. A web server is a computer that sends web pages to browsers. A web address is also called a URL, which stands for uniform resource locator.",
-    "Tim Berners-Lee, a British scientist, invented the Web in 1989 while working at CERN, a research centre in Switzerland. It was designed so that scientists in universities and institutes around the world could share information automatically. By the end of 1990 he had the first web server and browser running at CERN. So the internet is the network, and the Web is one service that runs on it."
+    "A rocket produces thrust, the force that pushes it along, by burning fuel. Burning makes hot gas, and pushing the gas out of the back of the engine makes the rocket move forward. This follows Newton's third law of motion, which says that for every action there is an equal and opposite reaction. The rocket pushes on the gas, and the gas in turn pushes on the rocket.",
+    "A rocket engine carries everything it needs, which is why it works in space, where there is no air. The things a rocket carries to burn are called propellants. There are two kinds: the fuel, and the oxidizer, which is the substance the fuel needs in order to burn. In a liquid rocket the two are stored separately as liquids. Other rockets use solid fuels.",
+    "Most of the weight of a rocket is the weight of its propellants. As they burn, the rocket gets lighter, so it starts off moving slowly and goes faster and faster as it climbs into space. Rockets also drop used parts to get lighter, which is called staging."
    ],
-   "remember": "The internet is the network; the Web is a service built on top of it.",
-   "q": "Who invented the World Wide Web?",
+   "remember": "A rocket pushes gas out of the back and the gas pushes the rocket forward. That is Newton's third law of motion.",
+   "q": "Why does a rocket engine work in space, where there is no air?",
    "a": [
-    "Tim Berners-Lee",
-    "A team of astronauts",
-    "Nobody knows"
+    "It carries everything it needs",
+    "It uses propellers",
+    "It stops burning fuel"
    ],
    "c": 0
   }
  },
  "hiddenWords": [
   {
-   "k": "satellite",
-   "o": "Satellite comes from the Latin word satelles, which means an attendant: someone who follows or serves another person."
-  },
-  {
-   "k": "fossil",
-   "o": "Fossil comes from the Latin word fossilis, which means \"dug up\". It comes from fodere, the Latin word for \"to dig\"."
+   "k": "as-medal",
+   "o": "Medal comes from the French word médaille, which came from the Italian word medaglia."
   }
  ],
  "backThen": {
-  "y": 1951,
-  "t": "A reactor lights four light bulbs",
-  "o": "On 20 December 1951, a reactor called Experimental Breeder Reactor-I, or EBR-I, became the first power plant to produce usable electricity through atomic fission, which means splitting atoms. EBR-I stood in the desert of south-eastern Idaho, in the United States. That day its electricity powered four 200-watt light bulbs.",
-  "x": "On this day in 1951, a machine called EBR-I made electricity in a new way. It was in Idaho, in the United States. It got its power from splitting atoms, the tiny bits that everything is made of. The electricity lit four light bulbs.",
-  "why": "It was the first time a power plant produced usable electricity by splitting atoms."
+  "y": 1968,
+  "t": "Apollo 8 lifts off for the Moon",
+  "o": "On 21 December 1968, a spacecraft called Apollo 8 lifted off with three astronauts on board: Frank Borman, James Lovell and William Anders. It was the first crewed launch, which means a launch with people on board, of the Saturn V rocket. The three became the first humans to orbit the Moon, which means to travel around it. They made 10 orbits and spent about 20 hours in lunar orbit. On 24 December, Anders took a photo of Earth that is known as \"Earthrise\". Apollo 8 returned to Earth on 27 December 1968.",
+  "x": "On this day in 1968, a spacecraft called Apollo 8 lifted off. Three astronauts were on board. They were Frank Borman, James Lovell and William Anders. They flew around the Moon 10 times. No humans had done that before. William Anders took a photo of Earth called \"Earthrise\". The three came home on 27 December.",
+  "why": "Apollo 8 carried the first humans ever to orbit the Moon, and it was the first time people had flown on the Saturn V rocket."
  },
  "puzzles": {
-  "week": "2026-12-14",
+  "week": "2026-12-21",
   "sudoku": {
    "x": {
     "n": 4,
@@ -800,14 +1289,14 @@
      [
       0,
       0,
-      2,
+      0,
       1
      ],
      [
-      0,
-      0,
+      1,
       3,
-      4
+      2,
+      0
      ],
      [
       3,
@@ -818,33 +1307,33 @@
      [
       0,
       2,
-      4,
-      0
+      0,
+      3
      ]
     ],
     "s": [
      [
+      2,
       4,
       3,
-      2,
       1
      ],
      [
-      2,
       1,
       3,
+      2,
       4
      ],
      [
       3,
-      4,
       1,
+      4,
       2
      ],
      [
-      1,
-      2,
       4,
+      2,
+      1,
       3
      ]
     ]
@@ -855,102 +1344,102 @@
     "bc": 3,
     "p": [
      [
-      0,
+      5,
       1,
-      0,
+      3,
       2,
+      0,
+      4
+     ],
+     [
+      4,
+      6,
+      0,
+      0,
       0,
       0
      ],
      [
-      6,
       2,
-      0,
-      4,
-      0,
-      1
-     ],
-     [
-      0,
-      6,
       3,
       0,
       0,
-      2
+      5,
+      0
+     ],
+     [
+      6,
+      4,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
      ],
      [
       0,
       5,
-      0,
       6,
       0,
-      0
-     ],
-     [
-      2,
-      3,
-      0,
-      0,
-      1,
-      0
-     ],
-     [
-      0,
-      0,
-      0,
-      3,
       0,
       0
      ]
     ],
     "s": [
      [
-      3,
-      1,
-      4,
-      2,
-      6,
-      5
-     ],
-     [
-      6,
-      2,
       5,
-      4,
+      1,
       3,
-      1
+      2,
+      6,
+      4
      ],
      [
       4,
       6,
-      3,
-      1,
-      5,
-      2
-     ],
-     [
-      1,
-      5,
       2,
-      6,
-      4,
+      5,
+      1,
       3
      ],
      [
       2,
       3,
-      6,
-      5,
       1,
-      4
+      4,
+      5,
+      6
      ],
      [
-      5,
+      6,
       4,
-      1,
+      5,
       3,
       2,
-      6
+      1
+     ],
+     [
+      1,
+      2,
+      4,
+      6,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      6,
+      1,
+      4,
+      2
      ]
     ]
    },
@@ -960,203 +1449,203 @@
     "bc": 3,
     "p": [
      [
+      7,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      6
+     ],
+     [
+      0,
+      0,
+      5,
+      7,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      6,
+      4,
+      0,
+      9,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0,
       8,
       0,
       0,
+      0,
+      0
+     ],
+     [
+      0,
+      8,
+      0,
+      0,
+      0,
       4,
-      1,
-      5,
-      6,
-      0,
-      0
-     ],
-     [
-      5,
-      9,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ],
-     [
       0,
       3,
-      4,
-      2,
-      7,
-      9,
-      0,
-      0,
       0
      ],
      [
       0,
-      5,
-      0,
       7,
-      4,
+      0,
+      0,
       0,
       0,
       6,
+      4,
       0
      ],
      [
-      4,
-      0,
-      0,
-      6,
-      0,
-      0,
-      7,
-      0,
-      2
-     ],
-     [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      3,
-      5,
-      4
-     ],
-     [
-      0,
-      0,
-      0,
-      3,
-      2,
-      0,
-      9,
-      7,
-      0
-     ],
-     [
-      0,
-      4,
-      0,
-      0,
-      9,
-      0,
-      0,
-      0,
-      8
-     ],
-     [
-      0,
-      7,
-      9,
-      0,
-      0,
       0,
       0,
       1,
-      3
+      0,
+      2,
+      8,
+      0,
+      7,
+      0
+     ],
+     [
+      5,
+      4,
+      0,
+      1,
+      6,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      0,
+      5,
+      1,
+      6,
+      0
      ]
     ],
     "s": [
      [
-      8,
-      2,
       7,
-      4,
-      1,
-      5,
-      6,
-      3,
-      9
-     ],
-     [
-      5,
-      9,
-      1,
-      8,
-      3,
-      6,
-      2,
-      4,
-      7
-     ],
-     [
-      6,
-      3,
-      4,
-      2,
-      7,
-      9,
-      1,
-      8,
-      5
-     ],
-     [
-      9,
-      5,
-      3,
-      7,
-      4,
-      2,
-      8,
-      6,
-      1
-     ],
-     [
-      4,
-      1,
-      8,
-      6,
-      5,
-      3,
-      7,
-      9,
-      2
-     ],
-     [
-      7,
-      6,
-      2,
-      9,
-      8,
-      1,
-      3,
-      5,
-      4
-     ],
-     [
       1,
       8,
       5,
-      3,
-      2,
       4,
+      2,
+      3,
       9,
-      7,
       6
      ],
      [
-      3,
-      4,
-      6,
-      1,
       9,
+      2,
+      5,
+      7,
+      3,
+      6,
+      8,
+      1,
+      4
+     ],
+     [
+      3,
+      6,
+      4,
+      8,
+      9,
+      1,
       7,
       5,
+      2
+     ],
+     [
+      4,
+      5,
+      6,
+      3,
+      8,
+      7,
+      9,
       2,
-      8
+      1
      ],
      [
       2,
-      7,
+      8,
       9,
-      5,
       6,
+      1,
+      4,
+      5,
+      3,
+      7
+     ],
+     [
+      1,
+      7,
+      3,
+      2,
+      5,
+      9,
+      6,
+      4,
+      8
+     ],
+     [
+      6,
+      3,
+      1,
+      9,
+      2,
       8,
       4,
+      7,
+      5
+     ],
+     [
+      5,
+      4,
+      7,
       1,
+      6,
+      3,
+      2,
+      8,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      7,
+      5,
+      1,
+      6,
       3
      ]
     ]
@@ -1165,151 +1654,147 @@
   "words": {
    "x": [
     [
-     "BATS",
-     "160 chilled ones were rescued in Krakow, Poland"
+     "SWORD",
+     "Fencers use three kinds of this"
     ],
     [
-     "ROBOT",
-     "A French one that is shaped like a person is called Calvin"
+     "GIRAFFE",
+     "A tall calf of this animal was born at ZooTampa in Florida"
     ],
     [
-     "METEOR",
-     "The Geminid shower is made of these"
+     "SANTA",
+     "Runners from 50 countries dressed as him ran in Athens"
     ],
     [
-     "CRICKET",
-     "The sport Sri Lanka and India played at Visakhapatnam"
+     "SNOW",
+     "It fell in Kashmir's mountains on Sunday"
     ],
     [
-     "DANCE",
-     "Aizawl in Mizoram had a festival of music and this"
+     "BILL",
+     "An idea for a new law"
     ]
    ],
    "o": [
     [
-     "HUMANOID",
-     "Shaped like a human; a French robot of this kind is called Calvin"
+     "STARSHIP",
+     "The SpaceX rocket whose countdown was stopped in Texas on Sunday"
     ],
     [
-     "GEMINID",
-     "The name of a meteor shower seen each December"
+     "SOLSTICE",
+     "In December it marks the shortest day of the year in the northern half of the world"
     ],
     [
-     "NORWAY",
-     "Roald Amundsen's team raised this country's flag at the South Pole in 1911"
+     "CROSSWORD",
+     "The first one was printed in a New York newspaper on 21 December 1913"
     ],
     [
-     "ENERGY",
-     "India has a National Conservation Day for this on 14 December"
+     "FENCING",
+     "India won 25 medals in this sport at the Asian Cadet Cup in Chennai"
     ],
     [
-     "FORECAST",
-     "A statement of what the weather is expected to do; weather satellites help people make one"
+     "SOFTBALL",
+     "This sport held its first finals at the Khelo India Youth Games"
     ]
    ]
   }
  },
  "reporters": {
-  "week": "2026-12-14",
-  "t": "Be an energy detective",
-  "why": "Monday 14 December was National Energy Conservation Day in India. Energy is part of your day too, and finding out where it is used, and where it is wasted, is real reporting.",
+  "week": "2026-12-21",
+  "t": "Shadow reporters",
+  "why": "This week brings the December solstice, the shortest day of the year in the northern half of the world, which includes India. At this time of year the midday Sun is at its lowest in the sky. What does that do to your midday shadow? Measuring it yourself and writing down what you find is real reporting.",
   "tips": [
-   "For one day, list everything at your home or school that uses electricity. Count the things and see which one surprises you most.",
-   "With a grown-up's permission, walk through your home or school and count the lights and fans left on in empty rooms. Only look and count, and never touch plugs, sockets or wires.",
-   "Ask a grown-up to name one way your family or class already saves energy. Check it with a second person, and leave names and addresses out of your report."
+   "On a sunny day, stand a stick or a bottle upright on flat ground around the middle of the day. Measure how tall it is and how long its shadow is. Do it again at the same clock time on two or three days.",
+   "Write down what you see each day, and what changed. Ask a grown-up what time the Sun set where you live, and what time it sets in June.",
+   "Never look straight at the Sun. Do your measuring with a grown-up nearby, and leave names and addresses out of your report."
   ],
   "sample": []
  },
  "bigStory": {
-  "week": "2026-12-14",
-  "story": "in-sl-chase-341",
-  "cat": "sports",
-  "t": "How India came back to win the one-day series",
-  "sub": "India won the third match by nine wickets in Ahmedabad and took the three-match series 2-1",
+  "week": "2026-12-21",
+  "story": "g-starship-flight16-scrub",
+  "cat": "space",
+  "t": "Catching a rocket: Starship Flight 16",
+  "sub": "SpaceX plans to catch both parts of its 124-metre Starship rocket; Sunday's countdown in Texas was stopped by a leak on the ground",
   "x": {
-   "why": "India and Sri Lanka played three one-day cricket matches. Sri Lanka won the first one. India won the second one. On Saturday India won the last one too. So India won the series 2-1."
+   "why": "A company called SpaceX has a very tall rocket called Starship. It wants to catch both parts of the rocket when they come back. On Sunday the countdown was stopped. SpaceX plans to try again."
   },
   "o": {
-   "why": "India and Sri Lanka played a series of three one-day internationals, or ODIs. An ODI is a one-day cricket match in which each side bats for up to 50 overs. On Sunday 13 December, Sri Lanka chased 341 at Visakhapatnam to win the first match by six wickets. On Wednesday 16 December, India won the second match in Bengaluru by 96 runs. On Saturday 19 December, India chased 312 in Ahmedabad to win the deciding match by nine wickets. India won the series 2-1."
+   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped about 21 minutes before liftoff. This week we follow the plan, step by step, whenever the rocket flies."
   },
   "facts": [
    [
-    "341",
-    "runs Sri Lanka needed to win the first match"
+    "124 m",
+    "height of the Starship rocket"
    ],
    [
-    "96",
-    "runs India won the second match by"
+    "22.5",
+    "hours the ship is due to fly before it comes back"
    ],
    [
-    "273",
-    "runs Shubman Gill and Virat Kohli added together in the third match"
+    "24",
+    "Starlink satellites the ship is due to deploy"
    ],
    [
-    "2-1",
-    "the final series score: India won two matches and Sri Lanka one"
+    "21",
+    "minutes before liftoff when Sunday's countdown was stopped"
    ]
   ],
   "days": [
    {
-    "d": "2026-12-14",
-    "h": "The big chase",
-    "o": "India and Sri Lanka played the first one-day international, or ODI, at Visakhapatnam on Sunday 13 December. In an ODI each side bats for up to 50 overs, and an over is six balls. India batted first and were all out for 340 in 49.5 overs, which means 49 overs and five balls. Virat Kohli made 136 and Rohit Sharma made 116. A score of 100 runs or more by one batter is called a century, or a hundred. Sri Lanka's Asitha Fernando took four wickets. Sri Lanka then had to chase, which means batting second and trying to pass the other side's score. They needed 341. Kusal Mendis made 123 and Pavan Rathnayake made 119, and the two added 243 runs together for the third wicket. The runs two batters make while batting together are called a partnership. Sri Lanka reached 345 for 4 in 42.1 overs. They had lost only four of their ten wickets, so they won by six wickets. Sri Lanka lead the three-match series 1-0. The second ODI is on Wednesday 16 December in Bengaluru, and the third is on Saturday 19 December in Ahmedabad.",
-    "x": "India played Sri Lanka at cricket on Sunday. The match was in Visakhapatnam. India batted first and made 340 runs. Virat Kohli made 136. Rohit Sharma made 116. Then Sri Lanka had to chase. That means they needed more runs than India. Kusal Mendis made 123. Pavan Rathnayake made 119. Sri Lanka reached 345 and won. They lead the series 1-0. The next match is on Wednesday in Bengaluru."
+    "d": "2026-12-21",
+    "h": "The plan: catch both halves of a giant rocket",
+    "o": "Starship is a rocket built by SpaceX, a United States company. It is 124 metres tall and has two parts. The lower part is the booster, called Super Heavy, which lifts the rocket off the ground. The upper part, or upper stage, is the ship, also called Starship. On Flight 16, SpaceX plans to catch both parts with the launch tower's giant mechanical arms, commonly called \"chopsticks\". SpaceX caught a ship for the first time on Flight 15 in November 2026. On this flight the booster is due back about six and a half minutes after liftoff, the moment a rocket leaves the ground, and the ship after about 22.5 hours. The ship is also due to deploy, or release, 24 Starlink satellites. On Sunday 20 December the countdown, the timed list of steps before a launch, was stopped about 21 minutes before liftoff. The cause was a leak in ground equipment at the launch pad in Texas, not in the rocket. Calling off a launch like this is known as a scrub. SpaceX plans to try again on Monday 21 December. Sunday's launch window, the period when the rocket is allowed to lift off, lasted 75 minutes and opened at 3 pm Central Time in Texas. Tuesday 22 December is the last backup day. After that, SpaceX would stand down and resume attempts on 4 January. NASA, the United States space agency, is working with SpaceX on a version of Starship to carry astronauts to the Moon's surface for its Artemis programme.",
+    "x": "Starship is a very tall rocket. It is 124 metres tall. A company called SpaceX built it. The rocket has two parts. The bottom part is called the booster. The top part is called the ship. SpaceX wants to catch both parts when they come back. A tall tower has giant arms to catch them. People call the arms \"chopsticks\". SpaceX caught a ship for the first time in November. On Sunday the rocket was ready in Texas. Then the countdown was stopped. There was a leak in equipment on the ground. The leak was not in the rocket. SpaceX plans to try again on Monday. Tuesday is the last backup day. After that, the next try would be on 4 January."
    },
    {
-    "d": "2026-12-15",
-    "h": "How does a run chase work?",
-    "o": "In a one-day international, or ODI, each side bats once for up to 50 overs. The side that bats second must score more runs than the first side to win. The number it needs is called the target, and trying to reach it is called a run chase. On Sunday India were all out for 340, so Sri Lanka needed 341. The run rate is the average number of runs a side scores in each over. The required run rate is the number of runs still needed, divided by the number of overs left. A chase can fail in two ways: the side can be all out, which means it has lost 10 wickets, or its overs can run out. If both sides have batted and the scores are equal, the result is a tie. When the side batting last wins, the result is given as the number of wickets it still had left. Sri Lanka had lost only four of their ten wickets, so they won by six wickets. When the side that batted first wins, the result is given in runs. Sri Lanka lead the series 1-0, and the second ODI is on Wednesday 16 December in Bengaluru.",
-    "x": "In cricket, the side batting second must score more runs to win. The number of runs it needs is called the target. Trying to reach it is called a chase. On Sunday India made 340. So Sri Lanka needed 341. A chase can fail in two ways. The side can lose all its wickets. Or its overs can run out. If the scores are equal, it is a tie. The next match is on Wednesday in Bengaluru."
+    "d": "2026-12-22",
+    "h": "Why do countdowns stop?",
+    "lock": "Tuesday: why do countdowns stop? Leaks, weather and launch windows."
    },
    {
-    "d": "2026-12-16",
-    "h": "Match day in Bengaluru",
-    "o": "Today, Wednesday 16 December, India and Sri Lanka meet in the second one-day international, or ODI, at the M. Chinnaswamy Stadium in Bengaluru. The match was due to start at 2:00 pm. Sri Lanka lead the three-match series 1-0 after chasing 341 at Visakhapatnam on Sunday. A series is a set of matches between the same two sides, and the side that wins more matches wins the series. So today matters a great deal. If Sri Lanka win, they will lead 2-0 and take the series with a match to spare. If India win, the series will be level at 1-1 and the third match will decide it. Shubman Gill captains India and Kusal Mendis captains Sri Lanka. The third and last ODI is on Saturday 19 December in Ahmedabad. Update at about 5 pm: India batted first, and Rohit Sharma made 179 runs.",
-    "x": "Today is match day. India play Sri Lanka in Bengaluru. The match was due to start at 2 pm. Sri Lanka won the first match. So they lead 1-0. There are three matches in all. If Sri Lanka win today, they win the series. If India win, it will be 1-1. Then the last match on Saturday will decide it. Shubman Gill is India's captain. Kusal Mendis is Sri Lanka's captain."
+    "d": "2026-12-23",
+    "h": "How do you catch a rocket?",
+    "lock": "Wednesday: how do you catch a rocket? A closer look at the tower's giant arms."
    },
    {
-    "d": "2026-12-17",
-    "h": "What happened in the second match?",
-    "o": "India won the second one-day international, or ODI, by 96 runs in Bengaluru on Wednesday 16 December, so the three-match series is level at 1-1. Sri Lanka won the toss and chose to bowl. The toss is a coin flip before the match, and the captain who wins it chooses whether to bat or bowl first. India batted first and made 397 for 8, which means 397 runs with eight batters out. Rohit Sharma made 179 from 122 balls and hit 11 sixes. A six is a hit that goes over the edge of the field without bouncing, and it scores six runs. Shubman Gill made 52 and Ishan Kishan made 64. Sri Lanka needed 398 to win. Dunith Wellalage made 94 from 65 balls and Wanindu Hasaranga made 58 from 39, but Wellalage was the last man out, six short of a century. Sri Lanka were all out for 301 in 39.4 overs, which means 39 overs and four balls. Mohammed Siraj took three wickets for India and Jasprit Bumrah took two. Because India batted first and won, the result is given in runs: 397 minus 301 is 96. On Tuesday we explained that a chase can fail when a side is all out, and that is what happened here. Each side has now won one match. The third and deciding ODI is on Saturday 19 December in Ahmedabad.",
-    "x": "India won the second match on Wednesday. It was in Bengaluru. India batted first and made 397 runs. Rohit Sharma made 179. He hit 11 sixes. Then Sri Lanka had to chase. Dunith Wellalage made 94 for Sri Lanka. But Sri Lanka were all out for 301. India won by 96 runs. Now each side has won one match. It is 1-1. The last match is on Saturday in Ahmedabad."
+    "d": "2026-12-24",
+    "h": "Why reuse a rocket?",
+    "lock": "Thursday: why reuse matters, from rockets that are thrown away to rockets that fly again."
    },
    {
-    "d": "2026-12-18",
-    "h": "The series so far, and Saturday's match",
-    "o": "The one-day series between India and Sri Lanka is level at 1-1, and the third match on Saturday will decide it. Here is the story so far. On Sunday 13 December at Visakhapatnam, India made 340 and Sri Lanka chased the target, reaching 345 for 4 to win by six wickets. Kusal Mendis made 123 and Pavan Rathnayake made 119, in a partnership of 243. On Wednesday 16 December in Bengaluru, India batted first again and made 397 for 8. Rohit Sharma made 179. Sri Lanka were all out for 301, so India won by 96 runs. Rohit Sharma has made a century in both matches: 116 and 179, which add up to 295 runs. The two matches also show the two ways a result is written. Sri Lanka won the first while batting second, so their win is given in wickets. India won the second after batting first, so their win is given in runs. The third and last one-day international, or ODI, is on Saturday 19 December at the Narendra Modi Stadium in Ahmedabad, and it is due to start at 2:00 pm India time. A match that settles a level series is often called a decider. If one side wins it, that side wins the series 2-1. Update on Saturday 19 December: India chose to bowl, so Sri Lanka batted first in Ahmedabad. Update on Sunday 20 December: India won the third match by nine wickets on Saturday and took the series 2-1. Sri Lanka made 311 for 5. India reached 314 for 1 in 47.2 overs, which means 47 overs and two balls. Shubman Gill made 172 not out and Virat Kohli made 107 not out, and the two added 273 runs together.",
-    "x": "The series is level. India and Sri Lanka have won one match each. Sri Lanka won the first match on Sunday. They chased 341 and won by six wickets. India won the second match on Wednesday. Rohit Sharma made 179, and India won by 96 runs. The last match is on Saturday. It is in Ahmedabad, at the Narendra Modi Stadium. It is due to start at 2 pm. If one side wins on Saturday, it wins the series. Update on Saturday: India chose to bowl first. So Sri Lanka batted first. Update on Sunday: India won the last match by nine wickets. Shubman Gill made 172. Virat Kohli made 107. India won the series 2-1."
+    "d": "2026-12-25",
+    "h": "What happens next?",
+    "lock": "Friday: what happens next for Starship, and why waiting is a normal part of spaceflight."
    }
   ],
   "words": [
-   "odi-cricket",
-   "cricket-target",
-   "run-chase",
-   "cricket-century",
-   "batting-partnership"
+   "rocket",
+   "bs-booster",
+   "bs-countdown",
+   "bs-scrub",
+   "bs-launch-window"
   ],
   "poll": {
-   "q": "What matters most when a team chases a big score?",
+   "q": "What matters most when a launch has to be stopped?",
    "a": [
     [
-     "Staying calm",
-     "A calm mind can make it easier to choose the next shot."
+     "Staying patient",
+     "A launch can wait until a problem is fixed."
     ],
     [
-     "Batting together",
-     "Two batters who stay in together can add many runs."
+     "Checking again",
+     "A second look can find a small problem early."
     ],
     [
-     "A fast start",
-     "Early runs can make the target feel smaller."
+     "Working as a team",
+     "Many people share the work of a countdown."
     ],
     [
-     "Not giving up",
-     "A big target can look far away at first."
+     "Learning from it",
+     "A stopped countdown can teach a team something new."
     ]
    ]
   },
-  "talk": "Think of a job that looked too big at first, like a long project or a tough match. How did you, or how could you, break it into smaller steps?"
+  "talk": "Think of a time you had to stop and start again, like a game, a drawing or a school project. What did you check before your second try?"
  }
 }

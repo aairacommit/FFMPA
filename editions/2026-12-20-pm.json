@@ -134,7 +134,7 @@
     "b": [
      "Southern Australia is having a [[heat-wave|heatwave]], several very hot days in a row. It is summer there now. [[heat-bom|Australia's weather service]] has sent out warnings.",
      "Find a cool place, like home or a library. Close the blinds early in the day. Drink plenty of water. Check on people who may need help.",
-     "Parts of Victoria may reach the low 40s on Tuesday. It should cool down before Christmas."
+     "Parts of Victoria may reach about 40 degrees Celsius on Tuesday. It should cool down before Christmas."
     ]
    },
    "o": {
@@ -142,7 +142,7 @@
     "b": [
      "A severe [[heat-wave|heatwave]], several days in a row of unusually hot weather, is affecting southern Australia, including South Australia and Victoria. The [[heat-bom|Bureau of Meteorology]], Australia's weather service, has issued heatwave warnings.",
      "The warnings advise finding a cool place, such as your home, a library or a community centre, and closing windows and blinds early in the day. Severe heatwaves are dangerous for older people, babies, children and people with medical conditions. Victoria's health department advises drinking plenty of water and checking on people who may be at risk.",
-     "The heat peaks in Victoria on Tuesday, with highs of up to the low 40s degrees Celsius. [[heat-fire|Fire danger]] is forecast to be \"Extreme\" in the state's north-west on Tuesday. A cooler change arrives by Wednesday. It is summer in the [[heat-south|southern half of the world]], and Melbourne is forecast to reach about 24 degrees on Christmas Day."
+     "The heat peaks in Victoria on Tuesday, with highs in the high 30s to low 40s, in degrees Celsius. [[heat-fire|Fire danger]] is forecast to be \"Extreme\" in the state's north-west on Tuesday. A cooler change arrives by Wednesday. It is summer in the [[heat-south|southern half of the world]], and Melbourne is forecast to reach about 24 degrees on Christmas Day."
     ]
    },
    "think": "What could you and your family do to help a neighbour stay cool on a very hot day?",
@@ -200,19 +200,19 @@
    "date": "2026-12-20",
    "kind": "news",
    "x": {
-    "t": "India's young archers win three gold medals",
+    "t": "India's young archers win three gold medals on Saturday",
     "b": [
      "Young archers from India won three gold medals on Saturday. Archers shoot arrows from a bow. The event is in Sharjah, in the United Arab Emirates.",
      "Each gold was for a [[arch-mixed|mixed team]] of one boy and one girl. India also won a silver medal.",
-     "Earlier this week, three young women set a [[arch-record|world record]] of 2,104 points. The event ends on Monday."
+     "Earlier this week, three young women scored 2,104 points. It will be a [[arch-record|world record]] once approved. The event ends on Monday."
     ]
    },
    "o": {
     "t": "India win three mixed team golds at Asian Youth Archery meet",
     "b": [
      "India won three gold medals on Saturday 19 December at the Asian Youth Archery Championships in Khorfakkan, Sharjah, United Arab Emirates. All three came in [[arch-mixed|mixed team]] events, for one boy and one girl together.",
-     "They came in the Under-21 [[arch-compound|compound]], Under-18 compound and Under-18 [[arch-recurve|recurve]] events. A compound bow has small wheels called cams, and the recurve bow is the kind used at the Olympics. India also won silver in the Under-21 recurve mixed team after losing a [[arch-shootoff|shoot-off]], a tie-breaker where each archer shoots one more arrow, to Chinese Taipei.",
-     "In qualifying, the first round of shooting, on Wednesday 16 December, India's Under-21 women's compound team of three archers scored 2,104 points, beating the [[arch-record|world record]] of 2,101 set at the 2025 Asia Cup. The championships end on Monday 21 December."
+     "They came in the Under-21 [[arch-compound|compound]], Under-18 compound and Under-18 [[arch-recurve|recurve]] events. A compound bow has small wheels called cams, and the recurve bow is the kind used at the Olympics. India also won silver in the Under-21 recurve mixed team after losing a [[arch-shootoff|shoot-off]], to Chinese Taipei.",
+     "In qualifying, the first round of shooting, on Wednesday 16 December, India's Under-21 women's compound team scored 2,104 points. World Archery says this beats the Under-21 [[arch-record|world record]] of 2,101 set at the 2025 Asia Cup, once it is officially approved. More finals took place on Sunday 20 December, and the championships end on Monday 21 December."
     ]
    },
    "think": "In a mixed team, a boy and a girl compete side by side. Why might it be good for a sport to have events like this?",
@@ -573,7 +573,7 @@
    ]
   },
   "g-australia-heatwave": {
-   "ctx": "The Bureau of Meteorology has issued heatwave warnings for South Australia, where the heat peaks on Monday in the west and on Tuesday in the south-east and for Victoria, where it peaks on Tuesday. Fire danger is forecast to be \"Extreme\" in the Mallee and Wimmera, in north-west Victoria, on Tuesday. A cooler change reaches South Australia on Tuesday afternoon and Victoria by Wednesday, and Melbourne is forecast to reach about 24 degrees on Christmas Day.",
+   "ctx": "The Bureau of Meteorology has issued heatwave warnings for South Australia, where the heat peaks on Monday in the west and on Tuesday in the south-east, and for Victoria, where it peaks on Tuesday. Fire danger is forecast to be \"Extreme\" in the Mallee and Wimmera, in north-west Victoria, on Tuesday. A cooler change reaches South Australia on Tuesday afternoon and Victoria by Wednesday, and Melbourne is forecast to reach about 24 degrees on Christmas Day.",
    "ask": "In a heatwave, who should do the most to keep people safe: each family, neighbours and local communities, or the government and its services? What can each one do best, and where might each fall short?",
    "jobs": [
     "Meteorologist",
@@ -582,7 +582,7 @@
    ]
   },
   "in-archery-youth-asia": {
-   "ctx": "The Asian Youth Archery Championships 2026 are being held in Khorfakkan, in Sharjah, with finals from 19 to 21 December. On Saturday India won mixed team gold in the Under-21 compound, Under-18 compound and Under-18 recurve events, plus silver in the Under-21 recurve mixed team after a shoot-off with Chinese Taipei. In qualifying on 16 December, India's Under-21 women's compound team scored 2,104, beating the 2,101 set at the 2025 Asia Cup, a new world record.",
+   "ctx": "The Asian Youth Archery Championships 2026 are being held in Khorfakkan, in Sharjah, with finals from 19 to 21 December. On Saturday India won mixed team gold in the Under-21 compound, Under-18 compound and Under-18 recurve events, plus silver in the Under-21 recurve mixed team after a shoot-off with Chinese Taipei. In qualifying on 16 December, India's Under-21 women's compound team scored 2,104, beating the 2,101 set at the 2025 Asia Cup, a new world record once it is officially approved.",
    "ask": "Should young athletes focus early on one event, such as one kind of bow, or try many events while they are young? What are the best arguments on each side?",
    "jobs": [
     "Archery coach",
@@ -623,7 +623,7 @@
   "in-archery-youth-asia": {
    "type": "number",
    "v": "2,104",
-   "l": "Points scored by India's Under-21 women's compound team in qualifying, a new world record"
+   "l": "Points scored by India's Under-21 women's compound team in qualifying, a world record waiting for official approval"
   },
   "g-metop-winds-delay": {
    "type": "number",

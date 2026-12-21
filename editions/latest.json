@@ -1,501 +1,61 @@
 {
  "schema": 1,
  "date": "2026-12-21",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-starship-flight16-scrub",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🚀",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "Starship countdown stops after a leak at the launch pad",
-    "b": [
-     "The company SpaceX planned to launch its giant [[rocket|rocket]], Starship, on Sunday. Starship is 124 metres tall.",
-     "The [[sf-countdown|countdown]] stopped about 21 minutes before launch. Ground equipment at the launch pad had a leak. The problem was not in the rocket. Stopping to check keeps people safe.",
-     "SpaceX wants the [[sf-launch-tower|launch tower]]'s giant arms to catch the rocket's two parts. SpaceX plans to try again on Monday."
-    ]
-   },
-   "o": {
-    "t": "SpaceX stops Starship Flight 16 countdown after launch pad leak",
-    "b": [
-     "On Sunday 20 December, the company SpaceX stopped the [[sf-countdown|countdown]] for Starship Flight 16 about 21 minutes before the planned launch. Starship is a giant [[rocket|rocket]], 124 metres tall. It was due to launch from Starbase, a launch site in Texas, in the United States.",
-     "The problem was a leak in ground equipment at the launch pad, not in the rocket. This equipment loads [[sf-propellant|propellant]], the liquids a rocket burns, into the rocket. Stopping a countdown when something is not right is safety working as planned.",
-     "Flight 16 has a big aim. SpaceX wants the [[sf-launch-tower|launch tower]]'s giant mechanical arms to catch both parts of the rocket: the [[sf-booster|booster]], the lower part, and the ship, the upper part. SpaceX caught a ship for the first time on Flight 15 in November. The company plans to try again on Monday, US time."
-    ]
-   },
-   "think": "Stopping to check can be the safe choice. When have you stopped something to make sure it was right before carrying on?",
-   "quiz": {
-    "q": "What does SpaceX want the launch tower's giant arms to do?",
-    "a": [
-     "Fill the rocket with fuel",
-     "Catch the rocket's two parts",
-     "Lift the rocket into space",
-     "Count down to the launch"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "AP via KMTV 3 News Now, 20 Dec",
-     "https://www.3newsnow.com/science-and-tech/space/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship"
-    ],
-    [
-     "ABC News, 19 Dec",
-     "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353"
-    ],
-    [
-     "Forbes, 20 Dec",
-     "https://www.forbes.com/sites/jamiecartereurope/2026/12/20/spacex-starship-flight-16-when-to-watch-todays-historic-double-catch/"
-    ],
-    [
-     "Business Upturn, 21 Dec",
-     "https://businessupturn.com/technology/spacex-scrubbed-starship-flight-16-at-t-20-54-with-a-ground-side-propellant-leak/"
-    ],
-    [
-     "US News America, 20 Dec",
-     "https://usnewsamerica.com/spacex-scrubs-starship-flight-16-in-texas-after-propellant-loading-leak/"
-    ],
-    [
-     "Scientific American, Starship V3 explainer",
-     "https://www.scientificamerican.com/article/spacex-launches-starship-v3-the-worlds-most-powerful-and-tallest-rocket-ever/"
-    ]
-   ],
-   "where": {
-    "n": "Starbase, Texas",
-    "lat": 26.0,
-    "lon": -97.2
-   }
-  },
-  {
-   "id": "in-kashmir-chillai-kalan",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "❄️",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "Kashmir's hardest winter days begin",
-    "b": [
-     "The hardest part of winter in [[ck-kashmir|Kashmir]] begins on Monday 21 December. People call these 40 days [[ck-chillai-kalan|Chillai Kalan]].",
-     "On Sunday, fresh snow fell high in the mountains. Water [[ck-freezing|freezes]] at zero degrees Celsius. The city of Srinagar was colder than zero on a recent night.",
-     "Weather experts say more mountain snow is coming. Travellers were told to plan ahead."
-    ]
-   },
-   "o": {
-    "t": "Kashmir's 40-day Chillai Kalan begins with fresh mountain snow",
-    "b": [
-     "[[ck-chillai-kalan|Chillai Kalan]], the 40-day period that is the harshest part of winter in [[ck-kashmir|Kashmir]], begins on Monday 21 December. On Sunday 20 December, fresh snow fell in the higher reaches, meaning the high mountain areas.",
-     "Nights have been below [[ck-freezing|freezing point]]. Water freezes at 0 degrees Celsius. On a recent night, the lowest temperature was minus 5.8 degrees Celsius in Gulmarg and minus 2.5 degrees Celsius in Srinagar, two places in Kashmir. A minus number means colder than zero.",
-     "The [[ck-met-centre|Meteorological Centre]] in Srinagar, Jammu and Kashmir, is an office that forecasts the weather. It forecast moderate to heavy snow over the higher reaches on 20 and 21 December. Another spell of rain and snow is expected from about 24 December. Travellers were advised to plan ahead."
-    ]
-   },
-   "think": "What is the coldest weather you have known? What did you do to get ready for it?",
-   "quiz": {
-    "q": "How many days does Chillai Kalan last?",
-    "a": [
-     "10 days",
-     "21 days",
-     "40 days",
-     "100 days"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "The Tribune, 20 Dec",
-     "https://www.tribuneindia.com/news/j-k/kashmir-braces-for-chillai-kalan-as-gulmarg-records-minus-5-8c-fresh-snow-forecast/"
-    ],
-    [
-     "Kashmir Life, 20 Dec",
-     "https://kashmirlife.net/western-disturbance-triggers-rain-snow-across-jammu-kashmir-ahead-of-chillai-kalan-466169/"
-    ],
-    [
-     "Daily Excelsior, 21 Dec",
-     "https://www.dailyexcelsior.com/cold-wave-intensifies-in-j-more-rain-snow-forecast-till-dec-26"
-    ],
-    [
-     "Rising Kashmir, 20 Dec",
-     "https://risingkashmir.com/weather/kashmir-braces-for-chillai-e-kalan-as-wet-spells-threaten-to-bring-fresh-snow-12929641"
-    ]
-   ],
-   "where": {
-    "n": "Srinagar, Jammu and Kashmir",
-    "lat": 34.1,
-    "lon": 74.8
-   }
-  },
-  {
-   "id": "g-zootampa-giraffe-calf",
-   "scope": "global",
-   "cat": "nature",
-   "emoji": "🦒",
-   "date": "2026-12-18",
-   "kind": "news",
-   "x": {
-    "t": "A baby giraffe is born 6 feet 1 inch tall",
-    "b": [
-     "A baby giraffe has been born at ZooTampa, a zoo in Florida, USA. He was born on Monday 14 December.",
-     "The [[gc-calf|calf]] was already 6 feet 1 inch tall at birth.",
-     "[[gc-masai-giraffe|Masai giraffes]] are [[gc-endangered|endangered]]. That means they are at risk of dying out. The zoo is celebrating its first Masai giraffe calf."
-    ]
-   },
-   "o": {
-    "t": "ZooTampa's first Masai giraffe calf is 6 feet 1 inch at birth",
-    "b": [
-     "A male [[gc-masai-giraffe|Masai giraffe]] [[gc-calf|calf]], a baby giraffe, was born on Monday 14 December at ZooTampa, a zoo in Tampa, Florida, USA. The birth was reported on 18 December. At birth, the calf was 6 feet 1 inch tall and weighed 128 pounds.",
-     "He is the zoo's first Masai giraffe calf. His mother, Lilleeanne, is 8 years old and about 13 feet tall. His father, Sekani, is 18 and about 16 feet tall. They are first-time parents.",
-     "Masai giraffes are listed as [[gc-endangered|endangered]], which means at risk of dying out, by the [[gc-iucn|IUCN]], a worldwide group that keeps a list of animals and plants at risk. \"We are excited to celebrate this important conservation birth,\" said Chris Massaro, the zoo's senior vice president and chief zoological officer, one of its leaders. [[gc-conservation|Conservation]] means protecting animals, plants and nature."
-    ]
-   },
-   "think": "The calf was 6 feet 1 inch tall at birth. Ask a grown-up at home how tall they are. Who is taller, the grown-up or the newborn giraffe?",
-   "quiz": {
-    "q": "How tall was the giraffe calf at birth?",
-    "a": [
-     "3 feet 1 inch",
-     "6 feet 1 inch",
-     "8 feet 1 inch",
-     "10 feet 1 inch"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Fox 13 Tampa Bay, 18 Dec",
-     "https://www.fox13news.com/news/meet-zootampas-historic-new-arrival-endangered-giraffe-calf"
-    ],
-    [
-     "WFTV, 18 Dec",
-     "https://www.wftv.com/news/local/zootampa-celebrates-birth-its-first-masai-giraffe-calf/NWMV26GFMREMZBCY4DO2DDJ7DE/"
-    ]
-   ],
-   "where": {
-    "n": "Tampa, Florida, USA",
-    "lat": 28.0,
-    "lon": -82.5
-   }
-  },
-  {
-   "id": "in-fencing-asian-cadet-cup",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🤺",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "India's young fencers come first in Chennai",
-    "b": [
-     "India's young fencers have come first at a contest in [[fc-chennai|Chennai]]. The contest is called the Asian Cadet Cup.",
-     "[[fc-fencing|Fencing]] is a sport played with swords. Fencers use three kinds of sword. They are the [[fc-weapons|foil, the epee and the sabre]].",
-     "India won 25 medals in three days. India was top for boys and top for girls. The fencers won at home, in India."
-    ]
-   },
-   "o": {
-    "t": "India tops the Asian Cadet Cup fencing with 25 medals",
-    "b": [
-     "India has finished first overall at the Asian Cadet Cup, an Asian [[fc-fencing|fencing]] competition for young fencers. Fencing is a sport in which two people compete using swords. The three-day event was held at the Jawaharlal Nehru Indoor Stadium in [[fc-chennai|Chennai]], a city in India. The result was reported on Sunday 20 December.",
-     "India won 25 medals in total. India was also top of the [[fc-standings|standings]], the lists that show each team's place, for both boys and girls. The reports call these the men's and women's categories.",
-     "Fencing has three weapons: the [[fc-weapons|foil, the epee and the sabre]]. They are the three kinds of sword used in the sport. India's young fencers won their medals at home, in an event that India hosted."
-    ]
-   },
-   "think": "India's young fencers competed at home. Would you rather play an important match at home or far away? Why?",
-   "quiz": {
-    "q": "How many medals did India win at the Asian Cadet Cup?",
-    "a": [
-     "15",
-     "20",
-     "25",
-     "30"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "DT Next, 20 Dec",
-     "https://www.dtnext.in/news/sports/india-emerges-as-overall-champion-in-asian-cadet-cup-2026"
-    ],
-    [
-     "Alive News, 20 Dec",
-     "https://alivenews.co.in/india-tops-asian-cadet-fencing-cup-and-youth-archery-championship/"
-    ],
-    [
-     "ANI in NewKerala, 18 Dec",
-     "https://www.newkerala.com/news/a/chennai-set-host-asian-cadet-cup-2026-over-333.htm"
-    ]
-   ],
-   "where": {
-    "n": "Chennai, India",
-    "lat": 13.1,
-    "lon": 80.3
-   }
-  },
-  {
-   "id": "g-december-solstice-2026",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🌞",
-   "date": "2026-12-21",
-   "kind": "calendar",
-   "when": "Monday 21 December",
-   "x": {
-    "t": "The December solstice arrives tonight",
-    "b": [
-     "The December [[solstice|solstice]] arrives tonight. In India, that is 2:20 on Tuesday morning, in the middle of the night.",
-     "It marks the shortest day of the year in the [[so-northern-half|northern half]] of the world. India is in that half. The southern half has its longest day.",
-     "Solstice comes from [[so-latin|Latin]] words meaning 'Sun stands still'. After tonight, days in the north slowly get longer."
-    ]
-   },
-   "o": {
-    "t": "December solstice tonight: the north's shortest day of the year",
-    "b": [
-     "The December [[solstice|solstice]] arrives tonight, at 20:50 UTC on Monday 21 December. [[so-utc|UTC]] is the standard time that the world's clocks are set from. In India, that moment is 2:20 am on Tuesday 22 December.",
-     "The solstice marks the shortest day and longest night of the year for the [[so-northern-half|Northern Hemisphere]], the half of the world north of the equator, which includes India. For the southern half, it marks the longest day. Earth is [[so-tilt|tilted]] by about 23.4 degrees, say Royal Museums Greenwich in Britain and the website timeanddate. In December, the North Pole is tilted away from the Sun, timeanddate says.",
-     "The word solstice comes from [[so-latin|Latin]], the language of ancient Rome. It joins 'sol', meaning Sun, and 'sistere', meaning to stand still: 'Sun stands still'. After tonight, days in the north slowly get longer."
-    ]
-   },
-   "think": "Tonight is one of the longest nights of the year in India. What do you like doing on long, dark evenings, and what do you miss about long summer days?",
-   "quiz": {
-    "q": "What do the Latin words behind 'solstice' mean?",
-    "a": [
-     "Sun stands still",
-     "Longest night",
-     "Winter begins",
-     "Half of the world"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "EarthSky, December solstice guide",
-     "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/"
-    ],
-    [
-     "Royal Museums Greenwich, winter solstice",
-     "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
-    ],
-    [
-     "timeanddate, December solstice",
-     "https://www.timeanddate.com/calendar/december-solstice.html"
-    ],
-    [
-     "Business Today, 30 Nov",
-     "https://www.businesstoday.in/latest/trends/photo/shortest-day-of-2026-sun-sets-at-420-pm-in-dibrugarh-and-605-pm-in-mumbai-on-dec-21-570315-2026-11-30"
-    ]
-   ]
-  },
-  {
-   "id": "g-athens-santa-run",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🎅",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "Santas from 50 countries run through Athens",
-    "b": [
-     "On Sunday, people dressed as [[as-santa|Santa Claus]] ran through Athens, in Greece.",
-     "The runners came from 50 countries. The youngest Santa was 4 months old. The oldest was 93.",
-     "The mayor said there were no [[as-stopwatch|stopwatches]] and no records. Every finisher got a [[as-medal|medal]]. Part of the entry money is due to help people in need."
-    ]
-   },
-   "o": {
-    "t": "Santas from 50 countries run through the centre of Athens",
-    "b": [
-     "On Sunday 20 December, people dressed as [[as-santa|Santa Claus]] ran through the centre of Athens, in Greece. It was the city's second Santa Run. The runners came from 50 countries and were aged from 4 months to 93 years.",
-     "The route was 2.8 km long. It started at City Hall and finished at Kotzia Square. On the way, the [[as-philharmonic|Municipal Philharmonic]], the city's band, played at Omonia Square.",
-     "Every finisher received a [[as-medal|medal]]. The mayor of Athens, Haris Doukas, who leads the city's government, said there were no [[as-stopwatch|stopwatches]], which are clocks that time a race, and no records. Part of the entry money is due to go to a centre run by the city that supports people in need. Part is due to pay for new sports equipment."
-    ]
-   },
-   "think": "The Athens run had no stopwatches and no records. Would you rather run a race to win, or run just for fun with friends? Why?",
-   "quiz": {
-    "q": "How many countries did the Santa runners come from?",
-    "a": [
-     "4",
-     "20",
-     "50",
-     "93"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "City of Athens, 20 Dec",
-     "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-perissoteroi-apo-2-000-ai-vasilides-etrexan-sto-2o-athens-santa-run/"
-    ],
-    [
-     "ERT News, 20 Dec",
-     "https://www.ertnews.gr/athlitismos/i-athina-gemise-apo-ai-vasilides-apo-50-xores-sto-2o-athens-santa-run-gia-filanthropiko-skopo/"
-    ],
-    [
-     "Euronews, 20 Dec",
-     "https://www.euronews.com/2026/12/20/athens-santa-run-brings-festive-cheer-to-greek-capital"
-    ]
-   ],
-   "where": {
-    "n": "Athens, Greece",
-    "lat": 38.0,
-    "lon": 23.7
-   }
-  },
-  {
-   "id": "in-khelo-softball-records",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🥎",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "Softball's first finals and two new records",
-    "b": [
-     "On Sunday, [[kh-softball|softball]] held its first finals at the Khelo India Youth Games. Softball is a bat and ball game.",
-     "Two more [[kh-meet-record|meet records]] were broken in Telangana. A meet record is the best mark ever at these Games. In a walking race, one athlete beat the old record by almost a minute.",
-     "The state of Maharashtra tops the [[kh-medal-table|medal table]] with 48 golds. Two more days are left."
-    ]
-   },
-   "o": {
-    "t": "Khelo India: softball's first finals and eight records in three days",
-    "b": [
-     "[[kh-softball|Softball]], a bat and ball game, is in the Khelo India Youth Games, where young athletes compete for their states, for the first time. In the softball finals on Sunday, Rajasthan's girls beat Punjab 10-5 and Punjab's boys beat Rajasthan 5-4.",
-     "In Telangana, two more athletics [[kh-meet-record|meet records]] were broken. A meet record is the best mark ever at these Games. A Madhya Pradesh athlete won the women's 3 km [[kh-race-walk|race walk]], a walking race, in 13 minutes 48.19 seconds. The old record, 14 minutes 44.44 seconds, was from 2018. A Haryana athlete threw 63.69 m in the women's [[kh-hammer|hammer throw]]. The old record, 58.53 m, was from 2018. Eight athletics meet records were broken in three days.",
-     "Maharashtra lead the [[kh-medal-table|medal table]], the list that ranks states by medals won, with 48 golds. Haryana have 43. Two more days were left after Sunday."
-    ]
-   },
-   "think": "A record is a best mark that nobody has beaten yet. What is a personal best of yours that you would like to beat?",
-   "quiz": {
-    "q": "How many golds do Maharashtra have at the top of the medal table?",
-    "a": [
-     "38",
-     "43",
-     "48",
-     "53"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "PTI in Deccan Chronicle, 20 Dec",
-     "https://www.deccanchronicle.com/sports/ranjana-sakshi-rewrite-kiyg-records-as-haryana-close-in-on-table-toppers-maharashtra-2015812"
-    ],
-    [
-     "ANI in Daily Prabhat, 20 Dec",
-     "https://www.dailyprabhat.com/kiyg-2026-telangana-ranjana-yadav-sakshi-set-new-meet-records-in-track-and-field-haryana-close-in-on-table-toppers-maharashtra/"
-    ],
-    [
-     "myKhel, 20 Dec",
-     "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
-    ]
-   ],
-   "where": {
-    "n": "Telangana, India",
-    "lat": 18.1,
-    "lon": 79.0
-   }
-  },
-  {
-   "id": "g-england-sa-first-test",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-20",
-   "kind": "news",
-   "x": {
-    "t": "England win the first cricket Test in South Africa",
-    "b": [
-     "England's cricket team beat South Africa on Sunday. England won by 218 runs in Johannesburg, South Africa.",
-     "The match was a [[et-test|Test]]. A Test can last five days. This one ended on day four. Each team can have two [[et-innings|innings]], or turns to bat.",
-     "It was the first of three Tests. The second is due to start on 26 December."
-    ]
-   },
-   "o": {
-    "t": "England beat South Africa by 218 runs in the first Test",
-    "b": [
-     "England beat South Africa by 218 runs in Johannesburg on Sunday 20 December. The match was a [[et-test|Test]], a cricket match between two national teams that can last five days. This one ended on the fourth day. England now lead the [[et-series|series]], a set of three Tests, 1-0.",
-     "In a Test, each team can bat twice. Each turn to bat is called an [[et-innings|innings]], and runs from both innings count. England scored 372 runs in their first innings and South Africa scored 150. England then added 328 more runs and [[et-declared|declared]], which means their captain chose to stop batting.",
-     "South Africa then needed 551 runs to win and could not reach that target. Joe Root, England's captain, scored 148 runs in England's second innings and was not out, which means he was still batting when the innings ended. The second Test is due to start on 26 December."
-    ]
-   },
-   "think": "A Test can last five days. What helps you keep going at something that takes a long time?",
-   "quiz": {
-    "q": "By how many runs did England win?",
-    "a": [
-     "150 runs",
-     "218 runs",
-     "372 runs",
-     "551 runs"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Sky Sports, 20 Dec",
-     "https://www.skysports.com/cricket/news/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series"
-    ],
-    [
-     "BBC Sport via Yahoo Sports, 20 Dec",
-     "https://sports.yahoo.com/cricket/articles/england-begin-fleming-era-statement-143909442.html"
-    ],
-    [
-     "ESPN scorecard, 20 Dec",
-     "https://www.espn.co.uk/cricket/series/19430/scorecard/1525671/south-africa-vs-england-1st-test-icc-world-test-championship-2025-2027"
-    ],
-    [
-     "NationPress, 20 Dec",
-     "https://www.nationpress.com/sports/atkinson-robinson-sink-sa-by-218-runs"
-    ]
-   ],
-   "where": {
-    "n": "Johannesburg, South Africa",
-    "lat": -26.2,
-    "lon": 28.0
-   }
-  },
-  {
    "id": "in-parliament-winter-session",
    "scope": "IN",
    "cat": "civics",
    "emoji": "🏛️",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "kind": "news",
    "x": {
-    "t": "Parliament's Winter Session is due to open",
+    "t": "Parliament's Winter Session opens with protests",
     "b": [
-     "[[pw-parliament|Parliament]] in New Delhi is where India's laws are made. Its Winter [[pw-session|Session]] is due to open on Monday 21 December.",
-     "Six new [[pw-bill|bills]] are listed. A bill is an idea for a new law. Parliament must talk about a bill and pass it.",
-     "One bill is about [[pw-doping|doping]]. Doping means taking banned things to do better in sport. The session is expected to run to 30 December."
+     "[[pw-parliament|Parliament]] in New Delhi makes India's laws. Its Winter [[pw-session|Session]] opened on Monday 21 December.",
+     "Some MPs held up signs and called out slogans. They wanted to talk about tribal rights and voter lists. Parliament has two Houses. Both were [[pw-adjourn|adjourned]] until 2 pm. That means their meetings were paused.",
+     "The [[pw-speaker|Speaker]], Om Birla, asked MPs to keep order. The session is due to end on 30 December."
     ]
    },
    "o": {
-    "t": "Parliament's Winter Session due to open with six new bills listed",
+    "t": "Winter Session opens and both Houses are adjourned until 2 pm",
     "b": [
-     "India's [[pw-parliament|Parliament]], the body in New Delhi that makes the country's laws, is due to open its Winter [[pw-session|Session]] on Monday 21 December. A session is a period when Parliament meets. This one is expected to run to 30 December.",
-     "Six new [[pw-bill|bills]] are listed for the session. A bill is a proposal for a law. It becomes law only after Parliament debates it and passes it.",
-     "One of the six is the National Anti-Doping (Amendment) Bill, 2026. [[pw-doping|Doping]] means taking banned substances to do better in sport. To amend means to change, and this bill would change India's anti-doping law of 2022. It would add a new chapter on offences and penalties. An offence is an act that breaks a law, and a penalty is a punishment for it. Whether a listed bill becomes law is for Parliament to decide."
+     "India's [[pw-parliament|Parliament]], the body in New Delhi that makes the country's laws, opened its Winter [[pw-session|Session]] on Monday 21 December. A session is a period when Parliament meets. Parliament has two Houses, the Lok Sabha and the Rajya Sabha.",
+     "On the first day, opposition MPs, from parties that are not in the government, raised slogans and showed placards, signs held up to share a message. They raised issues including tribal rights and the Special Intensive Revision of electoral rolls, a check of the official lists of voters. The protests came during Question Hour, a time when MPs can ask ministers questions. Both Houses were [[pw-adjourn|adjourned]], or paused, until 2 pm.",
+     "The [[pw-speaker|Speaker]] of the Lok Sabha, Om Birla, urged decorum, which means calm and orderly behaviour. The Speaker runs the meetings of the House and keeps order. The session is set to end on 30 December."
     ]
    },
-   "think": "Why do you think a new law is debated before it is passed? What could go wrong if nobody discussed it first?",
+   "think": "MPs sometimes protest to make sure an issue is heard. How can people who disagree strongly still find a way to talk and work together?",
    "quiz": {
-    "q": "How many new bills are listed for Parliament's Winter Session?",
+    "q": "Until what time were both Houses adjourned on the first day?",
     "a": [
-     "Two",
-     "Six",
-     "Ten",
-     "Twenty"
+     "11 am",
+     "2 pm",
+     "5 pm",
+     "The next morning"
     ],
     "c": 1
    },
    "src": [
     [
-     "AIR News, 18 Dec",
-     "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/"
+     "NewsBytes, 21 Dec",
+     "https://www.newsbytesapp.com/news/politics/parliament-winter-session-begins-with-protests/story"
     ],
     [
-     "Outlook (PTI), 18 Dec",
-     "https://www.outlookindia.com/national/parliament-winter-session-2026-six-new-bills-anti-doping-and-gst-amendments"
+     "News Today, 21 Dec",
+     "https://newstodaynet.com/2026/12/21/winter-session-opens-to-uproar-both-houses-adjourned/"
+    ],
+    [
+     "NationPress, 21 Dec",
+     "https://www.nationpress.com/all/om-birlas-decorum-call-as-winter-session-opens"
+    ],
+    [
+     "DD India, 21 Dec",
+     "https://ddindia.co.in/2026/12/winter-session-lok-sabha-rajya-sabha-adjourned-till-2-pm/"
     ]
    ],
    "where": {
@@ -507,194 +67,276 @@
    "sensitive": "politics"
   },
   {
-   "id": "g-first-crossword-1913",
+   "id": "g-australia-heatwave",
    "scope": "global",
-   "cat": "history",
-   "emoji": "🧩",
+   "cat": "planet",
+   "emoji": "☀️",
    "date": "2026-12-21",
-   "kind": "calendar",
-   "when": "21 December 1913",
+   "kind": "news",
    "x": {
-    "t": "On this day in 1913: the first crossword puzzle is printed",
+    "t": "Helpers get ready as Australia's heatwave moves east",
     "b": [
-     "The first [[cw-crossword|crossword puzzle]] was printed on this day in 1913. It was in a [[cw-newspaper|newspaper]] called the New York World.",
-     "Arthur Wynne made the puzzle. He was born in Liverpool, England. He called it a 'Word-Cross Puzzle'.",
-     "The puzzle was shaped like a diamond, with an empty middle. You can try this week's FFMPA puzzles too."
+     "In South Australia, the government is helping people who have no home. Shelters stay open for longer. There are cool places to rest.",
+     "Five Australian states have [[heat-wave|heatwave]] warnings. Melbourne may reach about 40 degrees Celsius on Tuesday. Some places have the highest [[heat-fire|fire danger]] warning for Tuesday.",
+     "Forecasters say it will be cooler by Christmas Day. Adelaide may reach 29 degrees then."
     ]
    },
    "o": {
-    "t": "On this day in 1913: the first crossword puzzle is printed",
+    "t": "Australia's heatwave moves east as fire danger reaches top level",
     "b": [
-     "On 21 December 1913, the first [[cw-crossword|crossword puzzle]] was printed in the New York World, a [[cw-newspaper|newspaper]] in New York, USA. It appeared in the 'Fun' section of the paper's Sunday edition, the copy printed on Sundays.",
-     "The puzzle was made by Arthur Wynne, who was born in Liverpool, England. He did not call it a crossword. He called it a 'Word-Cross Puzzle'.",
-     "The puzzle was shaped like a diamond with a hollow centre, which means the middle was left empty. Guinness World Records says its [[cw-clue|clues]], the hints that help a solver find each word, were simple. If you enjoy word puzzles, you can try this week's FFMPA puzzles next."
+     "During a [[heat-wave|heatwave]], a run of very hot days, South Australia's government is offering \"Code Red\" support for people [[heat-rough|sleeping rough]], meaning people with no home. It offers longer shelter hours and cool places. Heatwave warnings from the [[heat-bom|Bureau of Meteorology]], Australia's weather service, cover five states: New South Wales, Victoria, Tasmania, South Australia and Western Australia.",
+     "The [[heat-fire|fire danger]] rating for Tuesday 22 December is \"catastrophic\", the highest level, on the Yorke Peninsula and parts of the Eyre Peninsula in South Australia. This rating forecasts how easily fires could start and spread. Much of South Australia and western Victoria faces extreme fire danger.",
+     "Adelaide was forecast to reach 40 degrees Celsius on Monday. Melbourne is forecast to reach about 40 degrees on Tuesday, which would be its first 40 degree day this summer. Next, Adelaide's Christmas Day forecast is a cooler 29 degrees, and the southeast should be milder."
     ]
    },
-   "think": "Arthur Wynne made a new kind of puzzle for his newspaper. If you invented a puzzle, what shape would it be and what would you call it?",
+   "think": "Why do you think helpers open cool places for people who have no home during a heatwave?",
    "quiz": {
-    "q": "What did Arthur Wynne call his puzzle?",
+    "q": "What is the highest level of fire danger in the story?",
     "a": [
-     "A 'Diamond Puzzle'",
-     "A 'Word-Cross Puzzle'",
-     "A 'Sunday Puzzle'",
-     "A 'Fun Square'"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Guinness World Records, First crossword puzzle",
-     "https://www.guinnessworldrecords.com/world-records/first-crossword-puzzle"
-    ],
-    [
-     "Wikipedia, Arthur Wynne",
-     "https://en.wikipedia.org/wiki/Arthur_Wynne"
-    ],
-    [
-     "Biography.com, Arthur Wynne",
-     "https://www.biography.com/inventors/a63252668/arthur-wynne-crossword-puzzle-inventor"
-    ],
-    [
-     "PBS, crossword puzzle history",
-     "https://www.pbs.org/wgbh/masterpiece/specialfeatures/crossword-puzzle-trivia-surprising-facts-and-history"
-    ]
-   ],
-   "where": {
-    "n": "New York, USA",
-    "lat": 40.7,
-    "lon": -74.0
-   }
-  },
-  {
-   "id": "g-world-basketball-day",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏀",
-   "date": "2026-12-21",
-   "kind": "calendar",
-   "when": "Monday 21 December",
-   "x": {
-    "t": "Today is World Basketball Day",
-    "b": [
-     "Today, 21 December, is World Basketball Day.",
-     "The [[bb-un|United Nations]] named the day in 2023. The United Nations is a group where countries work together.",
-     "The first game of [[bb-basketball|basketball]] was played on 21 December 1891. It was played in Springfield, in the United States. The United Nations says sport can bring people together."
-    ]
-   },
-   "o": {
-    "t": "Today is World Basketball Day, proclaimed by the UN in 2023",
-    "b": [
-     "Today, 21 December, is World Basketball Day. The [[bb-general-assembly|General Assembly]] of the [[bb-un|United Nations]], or UN, proclaimed the day on 25 August 2023. The UN is an organisation where countries work together, and the General Assembly is its meeting of member countries. To [[bb-proclaim|proclaim]] something is to announce it officially.",
-     "The date has a link to the sport's history. FIBA, the international basketball federation, says the first game of [[bb-basketball|basketball]] took place on 21 December 1891. It was played in Springfield, in the state of Massachusetts in the United States.",
-     "The UN says the day is a chance to promote sport, including sport for people with disabilities, as a way to support peace and bring people together. It invites countries and groups to mark the day, including with activities that teach people about the benefits of basketball."
-    ]
-   },
-   "think": "Which game or sport has helped you make a friend? How did playing together help?",
-   "quiz": {
-    "q": "On what date was the first game of basketball played?",
-    "a": [
-     "25 August 2023",
-     "21 December 2023",
-     "21 December 1891",
-     "25 August 1891"
+     "Extreme",
+     "High",
+     "Catastrophic",
+     "Moderate"
     ],
     "c": 2
    },
    "src": [
     [
-     "United Nations, World Basketball Day",
-     "https://www.un.org/en/observances/world-basketball-day"
+     "ABC News, 21 Dec",
+     "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708"
     ],
     [
-     "UN DESA, World Basketball Day",
-     "https://social.desa.un.org/issues/sport-for-development-and-peace/world-basketball-day"
+     "AAP",
+     "https://aapnews.aap.com.au/news/states-facing-pre-christmas-heatwave-amid-warnings"
     ],
     [
-     "FIBA, World Basketball Day",
-     "https://www.fiba.basketball/en/news/fiba-proud-to-celebrate-a-very-special-first-world-basketball-day"
+     "Weatherzone",
+     "https://www.weatherzone.com/au/news/catastrophic-fire-danger-as-extreme-sa-heat-moves-east/1891715"
+    ],
+    [
+     "Yahoo News Australia, 20 Dec",
+     "https://au.news.yahoo.com/bureau-of-meteorology-warns-aussies-face-hottest-night-in-eight-years-as-heatwave-sweeps-five-states-230146233.html"
+    ]
+   ],
+   "where": {
+    "n": "South Australia, Australia",
+    "lat": -30.0,
+    "lon": 135.0
+   }
+  },
+  {
+   "id": "in-archery-youth-asia",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏹",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "Indian archer wins the same gold medal again",
+    "b": [
+     "Ganesh Mani Ratnam Thirumuru is a young archer from India. He won a gold [[as-medal|medal]] on Sunday. He also won this event in 2024.",
+     "The event is in Sharjah, in the United Arab Emirates. Prithika Pradeep from India won a silver medal. An Indian men's team won silver too.",
+     "Silver means second place. Both lost their finals to archers from Chinese Taipei."
+    ]
+   },
+   "o": {
+    "t": "India's Thirumuru keeps his Asian youth compound archery title",
+    "b": [
+     "Ganesh Mani Ratnam Thirumuru won gold in the Under-21 men's individual [[arch-compound|compound]] event at the Asian Youth Archery Championships on Sunday 20 December. A compound bow has small wheels called cams. The championships are in Khorfakkan, Sharjah, in the United Arab Emirates.",
+     "Thirumuru also won this title in 2024, so he has [[arch-defend|defended]] it. That means he stayed champion by winning again. India also won two silver [[as-medal|medals]] in Under-21 compound events. Prithika Pradeep lost the women's individual final 125-118 to Chen Fang-yi of Chinese Taipei. The men's team lost its final 203-194 to Chinese Taipei.",
+     "Under-21 events are for archers younger than 21. Winning a title twice is hard, because a new group of rivals tries to beat the champion. More finals were still to come after Sunday."
+    ]
+   },
+   "think": "Thirumuru won the same title twice. Why might winning again be just as hard as winning the first time?",
+   "quiz": {
+    "q": "In which year did Thirumuru first win this title?",
+    "a": [
+     "2020",
+     "2022",
+     "2024",
+     "2026"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "PTI via Daily Pioneer, 20 Dec",
+     "https://dailypioneer.com/sports/nishtha-devansh-win-hat-tricks-of-gold-as-india-add-five-titles"
+    ],
+    [
+     "Focus Taiwan (CNA), 21 Dec",
+     "https://focustaiwan.tw/sports/202612210007"
+    ],
+    [
+     "UNI, 21 Dec",
+     "https://www.uniindia.com/sports/sports-india-medals-asian-youth-archery/284653"
+    ],
+    [
+     "World Archery, 14 Dec",
+     "https://www.worldarchery.sport/news/202748/preview-sharjah-hosts-second-asian-youth-archery-championships"
+    ]
+   ],
+   "where": {
+    "n": "Khorfakkan, Sharjah, UAE",
+    "lat": 25.3,
+    "lon": 56.3
+   }
+  },
+  {
+   "id": "g-alta-badia-braathen",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "⛷️",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "Skier from Brazil wins a race in the rain in Italy",
+    "b": [
+     "Lucas Pinheiro Braathen skis for Brazil. On Sunday he won a [[ski-gs|giant slalom]] race in Alta Badia, Italy. It rained during the race.",
+     "Each skier goes down the course two times. The two times are added together. Lucas won by less than one fifth of a second!",
+     "He has won four of the five giant slalom races this season. He is top of the giant slalom table."
+    ]
+   },
+   "o": {
+    "t": "Pinheiro Braathen wins rainy Alta Badia giant slalom for Brazil",
+    "b": [
+     "Lucas Pinheiro Braathen of Brazil won the men's [[ski-worldcup|World Cup]] [[ski-gs|giant slalom]] in Alta Badia, Italy, on Sunday 20 December. The World Cup is a series of races held through the winter season. It rained during the race.",
+     "In a giant slalom, each skier makes two runs down the course, and the two times are added together. Pinheiro Braathen's combined time was 1 minute 48.28 seconds. Loic Meillard of Switzerland was second, 0.17 seconds behind, and Stefan Brennsteiner of Austria was third, 0.29 seconds behind.",
+     "It was his fourth win in five giant slaloms this season, and he leads the giant slalom standings, the points table for the season. He is also the reigning [[ski-olympic|Olympic]] giant slalom champion, which means he won that gold at Milano Cortina 2026. He will try to stay in front in the races still to come."
+    ]
+   },
+   "think": "Races can be won by less than a fifth of a second. Why do you think tiny gaps matter so much in some sports?",
+   "quiz": {
+    "q": "How far behind the winner was Loic Meillard?",
+    "a": [
+     "0.17 seconds",
+     "1.7 seconds",
+     "0.29 seconds",
+     "17 seconds"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Reuters via The Star, 21 Dec",
+     "https://www.thestar.com.my/sport/others/2026/12/21/alpine-skiing-dominant-pinheiro-braathen-beats-meillard-to-take-alta-badia-giant-slalom"
+    ],
+    [
+     "Ski Racing, 20 Dec",
+     "https://skiracing.com/alta-badia-gs-2026-pinheiro-braathen-wins/"
+    ]
+   ],
+   "where": {
+    "n": "Alta Badia, Italy",
+    "lat": 46.6,
+    "lon": 11.9
+   }
+  },
+  {
+   "id": "g-ecuador-floods-el-nino",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌧️",
+   "date": "2026-12-19",
+   "kind": "news",
+   "x": {
+    "t": "Helpers keep families safe after floods in Ecuador",
+    "b": [
+     "Firefighters, police and soldiers are helping families on the coast of [[ec-ecuador|Ecuador]]. They are helping people move away from risky places.",
+     "Very heavy rain fell on Friday. It caused floods and [[ec-slide|landslides]]. The rain is linked to [[ec-nino|El Niño]]. That is a natural pattern in the Pacific Ocean. It changes weather in many places.",
+     "The whole country is under a [[ec-emerg|state of emergency]]. Helpers keep working to keep people safe."
+    ]
+   },
+   "o": {
+    "t": "Rescuers help families after El Niño rains flood Ecuador's coast",
+    "b": [
+     "Firefighters, police and the military have been searching and helping people leave risky areas on the coast of [[ec-ecuador|Ecuador]], a country in South America. The worst-hit places are San Vicente and the port city of Manta, in [[ec-manabi|Manabí province]]. A port city has a harbour where ships load and unload.",
+     "Torrential rain, meaning extremely heavy rain, fell on Friday 18 December. It caused floods and [[ec-slide|landslides]], when soil and rock slide down a slope. Ecuador now has a nationwide [[ec-emerg|state of emergency]], a special order that lets a government act faster in a crisis.",
+     "The rain is linked to a powerful [[ec-nino|El Niño]], a natural pattern in the Pacific Ocean that changes the weather in many places. Peru, Uruguay, Argentina and Brazil are also having weather linked to El Niño. In Ecuador, rescue teams have been helping people move away from danger and reach safer places."
+    ]
+   },
+   "think": "How can neighbours and communities help each other after a flood?",
+   "quiz": {
+    "q": "El Niño is a natural pattern in which ocean?",
+    "a": [
+     "The Atlantic Ocean",
+     "The Pacific Ocean",
+     "The Indian Ocean",
+     "The Arctic Ocean"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "PBS NewsHour (AP), 19 Dec",
+     "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding"
+    ],
+    [
+     "Al Jazeera, 21 Dec",
+     "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    ]
+   ],
+   "where": {
+    "n": "Manabí, Ecuador",
+    "lat": -1.0,
+    "lon": -80.3
+   }
+  },
+  {
+   "id": "g-avengers-box-office",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🎟️",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "How cinemas count the money from a big new film",
+    "b": [
+     "A new film called Avengers: Doomsday made $180 million on its first day. That is a record in the United States and Canada.",
+     "The money comes from selling tickets. Film companies share their first counts quickly. These careful guesses are called [[bo-est|estimates]]. The final numbers come later.",
+     "The film also opened in 52 [[bo-market|markets]] outside the United States and Canada."
+    ]
+   },
+   "o": {
+    "t": "How cinemas count ticket money for a record-breaking film",
+    "b": [
+     "Avengers: Doomsday took a record $180 million in cinema ticket sales, known as the [[bo-box|box office]], in the United States and Canada on its opening day. That figure includes a record $75 million from Thursday preview shows, which are early screenings held before a film's main opening day.",
+     "These figures come from studios, the companies that make and release films, and they are [[bo-est|estimates]]: careful early figures that can still change. Final figures come later, once all the ticket sales have been counted. That is why early records are checked again when the final numbers arrive.",
+     "The film also opened in 52 [[bo-market|markets]] abroad. A market is a country or area where a film is shown and sold. On its first day abroad, it made $101.3 million across 28 markets. Next, the final figures will show exactly how much it earned."
+    ]
+   },
+   "think": "Why might a film company want to share its ticket numbers quickly, before the final count?",
+   "quiz": {
+    "q": "How much did the film make from Thursday preview shows?",
+    "a": [
+     "$180 million",
+     "$101.3 million",
+     "$75 million",
+     "$52 million"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "The Numbers, 20 Dec",
+     "https://www.the-numbers.com/news/261980830-Weekend-projections-Avengers-Doomsday-set-for-a-record-365-million-Dune-set-for-78-million"
+    ],
+    [
+     "Boxoffice Pro",
+     "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
+    ],
+    [
+     "Gulf News, 18 Dec",
+     "https://gulfnews.com/entertainment/avengers-doomsday-box-office-silences-the-fatigue-talk-1.500788165"
+    ],
+    [
+     "The Numbers, 17 Dec",
+     "https://www.the-numbers.com/news/261950830-Dunesday-weekend-sweeps-across-North-American-theaters"
     ]
    ]
   }
  ],
  "glossary": {
-  "rocket": [
-   "Rocket",
-   "tech",
-   "A machine that shoots up into the sky by pushing hot gas out behind it.",
-   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
-  ],
-  "sf-countdown": [
-   "Countdown",
-   "words",
-   "Counting backwards to the moment a rocket launches.",
-   "The timed steps before a launch, counted backwards to zero. A countdown can be stopped if something is not right."
-  ],
-  "sf-launch-tower": [
-   "Launch tower",
-   "tech",
-   "The tall tower that stands next to a rocket before it launches.",
-   "The tall structure that stands beside a rocket at its launch pad."
-  ],
-  "sf-propellant": [
-   "Propellant",
-   "science",
-   "What a rocket burns to push itself up.",
-   "The fuel, and the substance that helps the fuel burn, which a rocket uses to push itself along."
-  ],
-  "sf-booster": [
-   "Booster",
-   "tech",
-   "The lower part of a rocket. It gives the first big push.",
-   "The lower part of a rocket, also called the first stage, which gives the first push at launch."
-  ],
-  "et-test": [
-   "Test",
-   "words",
-   "A cricket match that can last five days.",
-   "A cricket match between two national teams that can last up to five days. Each team can bat twice."
-  ],
-  "et-innings": [
-   "Innings",
-   "words",
-   "A team's turn to bat in cricket.",
-   "A team's turn to bat in cricket. In a Test, each team can have two innings."
-  ],
-  "et-series": [
-   "Series",
-   "words",
-   "A set of matches between the same two teams.",
-   "A set of matches played between the same two teams."
-  ],
-  "et-declared": [
-   "Declared",
-   "words",
-   "When a cricket captain chooses to stop batting.",
-   "In cricket, a captain declares by choosing to end the team's innings before all the batters are out."
-  ],
-  "bb-un": [
-   "United Nations",
-   "civics",
-   "A group where the world's countries meet and work together.",
-   "An organisation of countries that work together on peace and other shared problems. It is often called the UN."
-  ],
-  "bb-general-assembly": [
-   "General Assembly",
-   "civics",
-   "A big meeting of the countries in the United Nations.",
-   "The part of the United Nations where all the member countries meet."
-  ],
-  "bb-proclaim": [
-   "Proclaim",
-   "words",
-   "To announce something in an official way.",
-   "To announce something officially and publicly."
-  ],
-  "bb-basketball": [
-   "Basketball",
-   "words",
-   "A team game. Players score by throwing a ball through a high hoop.",
-   "A team sport in which players score points by throwing a ball through a raised hoop."
-  ],
   "pw-parliament": [
    "Parliament",
    "civics",
@@ -707,167 +349,17 @@
    "A stretch of days when Parliament meets.",
    "A period during which a parliament meets to do its work."
   ],
-  "pw-bill": [
-   "Bill",
+  "pw-adjourn": [
+   "Adjourned",
    "civics",
-   "An idea for a new law. A bill is not a law yet.",
-   "A proposal for a law. It becomes law only after it is debated and passed."
+   "Paused, to start again later.",
+   "Stopped for now and set to meet again at a later time."
   ],
-  "pw-doping": [
-   "Doping",
-   "words",
-   "Taking banned things to do better in sport.",
-   "Taking banned substances to perform better in sport."
-  ],
-  "fc-fencing": [
-   "Fencing",
-   "words",
-   "A sport played with swords.",
-   "A sport in which two people compete using swords."
-  ],
-  "fc-chennai": [
-   "Chennai",
-   "places",
-   "A city in India.",
-   "A city in India."
-  ],
-  "fc-weapons": [
-   "Foil, epee and sabre",
-   "words",
-   "The three kinds of sword used in fencing.",
-   "The three weapons of fencing. Each is a kind of sword."
-  ],
-  "fc-standings": [
-   "Standings",
-   "words",
-   "A list that shows who is first, second and so on.",
-   "A list that shows the place of each team or player in a competition."
-  ],
-  "kh-softball": [
-   "Softball",
-   "words",
-   "A team game played with a bat and a ball.",
-   "A team game played with a bat and a ball."
-  ],
-  "kh-meet-record": [
-   "Meet record",
-   "words",
-   "The best mark ever at one sports event.",
-   "The best time, distance or score ever achieved at a particular sports event."
-  ],
-  "kh-medal-table": [
-   "Medal table",
-   "words",
-   "A list that shows who has won the most medals.",
-   "A list that ranks teams, states or countries by the medals they have won."
-  ],
-  "kh-race-walk": [
-   "Race walk",
-   "words",
-   "A race in which people must walk, not run.",
-   "A race in which athletes must walk and not run."
-  ],
-  "kh-hammer": [
-   "Hammer throw",
-   "words",
-   "A sport in which people throw a heavy ball on a wire.",
-   "An athletics event in which athletes throw a heavy ball on a wire as far as they can."
-  ],
-  "ck-chillai-kalan": [
-   "Chillai Kalan",
-   "words",
-   "The 40 days that are the hardest part of winter in Kashmir.",
-   "The 40-day period that is the harshest part of Kashmir's winter."
-  ],
-  "ck-kashmir": [
-   "Kashmir",
-   "places",
-   "A place in India with high mountains.",
-   "A region in Jammu and Kashmir, India, with plains and high mountains."
-  ],
-  "ck-freezing": [
-   "Freezing point",
-   "science",
-   "How cold it must be for water to turn to ice. That is zero degrees Celsius.",
-   "The temperature at which a liquid turns solid. Water freezes at 0 degrees Celsius."
-  ],
-  "ck-met-centre": [
-   "Meteorological Centre",
-   "science",
-   "An office where experts study the weather.",
-   "An office where experts study the weather and forecast what it will do."
-  ],
-  "solstice": [
-   "Solstice",
-   "science",
-   "The time of year with the longest day or the shortest day.",
-   "The moment in the year that marks the longest day in one half of the world and the shortest day in the other half."
-  ],
-  "so-northern-half": [
-   "Northern Hemisphere",
-   "places",
-   "The top half of the world, north of the middle line.",
-   "The half of Earth that lies north of the equator, the imaginary line around the middle of the planet."
-  ],
-  "so-latin": [
-   "Latin",
-   "words",
-   "A very old language.",
-   "The language of ancient Rome."
-  ],
-  "so-utc": [
-   "UTC",
-   "science",
-   "The clock time that the whole world uses to set its clocks.",
-   "The standard clock time that the world's clocks and time zones are set from."
-  ],
-  "so-tilt": [
-   "Tilt",
-   "science",
-   "A lean to one side.",
-   "A lean to one side. Earth is tilted: it does not sit upright."
-  ],
-  "gc-calf": [
-   "Calf",
-   "words",
-   "A young animal, such as a baby giraffe, cow or elephant.",
-   "The young of a cow or of some other large animals, such as a giraffe or an elephant."
-  ],
-  "gc-masai-giraffe": [
-   "Masai giraffe",
-   "science",
-   "One kind of giraffe.",
-   "One kind of giraffe. It is listed as endangered."
-  ],
-  "gc-endangered": [
-   "Endangered",
-   "science",
-   "At risk of dying out.",
-   "Describes a kind of animal or plant that is at risk of disappearing completely."
-  ],
-  "gc-iucn": [
-   "IUCN",
-   "science",
-   "A world group that keeps a list of animals and plants that are at risk.",
-   "A worldwide group that keeps a list of animals and plants at risk of dying out."
-  ],
-  "gc-conservation": [
-   "Conservation",
-   "science",
-   "Looking after animals, plants and nature.",
-   "The work of protecting animals, plants and the places where they live."
-  ],
-  "as-santa": [
-   "Santa Claus",
-   "people",
-   "A jolly man in a red suit who is part of Christmas.",
-   "A well-known Christmas figure, shown as a jolly man in a red suit who brings presents."
-  ],
-  "as-stopwatch": [
-   "Stopwatch",
-   "tech",
-   "A small clock that shows how long something takes.",
-   "A clock that can be started and stopped to measure how long something takes, such as a race."
+  "pw-speaker": [
+   "Speaker",
+   "civics",
+   "The person who runs meetings in the Lok Sabha and keeps order.",
+   "The presiding officer of the Lok Sabha, who runs its meetings and keeps order during debates."
   ],
   "as-medal": [
    "Medal",
@@ -875,29 +367,113 @@
    "A small metal disc given as a prize or a keepsake.",
    "A small metal disc given to someone for taking part in or winning an event."
   ],
-  "as-philharmonic": [
-   "Municipal Philharmonic",
-   "words",
-   "A band that belongs to a city.",
-   "A band of musicians run by a city. Municipal means belonging to a town or city."
+  "arch-compound": [
+   "Compound bow",
+   "tech",
+   "A bow with small wheels called cams.",
+   "A bow with small wheels called cams, which make it easier to hold when it is fully pulled back."
   ],
-  "cw-crossword": [
-   "Crossword puzzle",
+  "arch-defend": [
+   "Defend a title",
    "words",
-   "A word game. You use clues to fill squares with letters.",
-   "A word puzzle in which the solver uses clues to fill a grid of squares with words that cross each other."
+   "To win a prize again after winning it last time.",
+   "To win a championship again after being the champion from the last time it was held."
   ],
-  "cw-newspaper": [
-   "Newspaper",
+  "ski-gs": [
+   "Giant slalom",
    "words",
-   "Printed pages that tell people the news.",
-   "A set of printed pages, usually published every day or every week, with news and other items."
+   "A ski race where skiers turn around flags called gates.",
+   "A ski race in which skiers turn through gates, pairs of poles with flags, on the way down. Times from two runs are added together."
   ],
-  "cw-clue": [
-   "Clue",
+  "ski-worldcup": [
+   "World Cup",
    "words",
-   "A hint that helps you find an answer.",
-   "A hint that helps a solver find the answer, for example a word in a crossword."
+   "A set of races held over the winter.",
+   "A series of races held at different places through the season, where skiers earn points."
+  ],
+  "ski-olympic": [
+   "Olympic Games",
+   "words",
+   "A big sports event for athletes from many countries.",
+   "A major international sports event, with Summer Games and Winter Games."
+  ],
+  "heat-wave": [
+   "Heatwave",
+   "science",
+   "Several very hot days in a row.",
+   "Several days in a row of unusually hot weather for a place."
+  ],
+  "heat-bom": [
+   "Bureau of Meteorology",
+   "civics",
+   "Australia's weather service.",
+   "Australia's weather service, which forecasts the weather and issues warnings such as heatwave warnings."
+  ],
+  "heat-fire": [
+   "Fire danger",
+   "words",
+   "A warning about how easily fires could start.",
+   "A forecast of how risky the weather makes conditions for fires to start and spread."
+  ],
+  "heat-rough": [
+   "Sleeping rough",
+   "words",
+   "Sleeping outside because you have no home.",
+   "Sleeping outdoors or in places not meant for living, because a person has no home."
+  ],
+  "ec-ecuador": [
+   "Ecuador",
+   "places",
+   "A country in South America, next to the Pacific Ocean.",
+   "A country on the west coast of South America, with a coastline on the Pacific Ocean."
+  ],
+  "ec-manabi": [
+   "Manabí province",
+   "places",
+   "A part of Ecuador by the sea.",
+   "A province, or region, on Ecuador's Pacific coast. San Vicente and the port city of Manta are there."
+  ],
+  "ec-slide": [
+   "Landslide",
+   "science",
+   "When mud and rocks slide down a hill.",
+   "When soil, mud and rock slide down a slope."
+  ],
+  "ec-nino": [
+   "El Niño",
+   "science",
+   "A natural pattern in the Pacific Ocean that changes the weather.",
+   "A natural pattern in the Pacific Ocean that changes weather in many places."
+  ],
+  "ec-emerg": [
+   "State of emergency",
+   "civics",
+   "A special order a country uses to deal with a big problem.",
+   "A special order that lets a government act faster and use extra powers to respond to a crisis."
+  ],
+  "bo-box": [
+   "Box office",
+   "words",
+   "The money a film makes from cinema tickets.",
+   "The money a film earns from cinema ticket sales."
+  ],
+  "bo-est": [
+   "Estimate",
+   "words",
+   "A careful guess of a number.",
+   "A careful early calculation of a number, made before all the facts are in. It can change when the final count arrives."
+  ],
+  "bo-market": [
+   "Market",
+   "words",
+   "A place where something is sold.",
+   "In the film business, a country or area where a film is shown and sold."
+  ],
+  "rocket": [
+   "Rocket",
+   "tech",
+   "A machine that shoots up into the sky by pushing hot gas out behind it.",
+   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
   ],
   "bs-booster": [
    "booster",
@@ -925,284 +501,154 @@
   ]
  },
  "deep": {
-  "g-starship-flight16-scrub": {
-   "ctx": "Flight 16 aims to catch both the Super Heavy booster and the Starship upper stage with the launch tower's mechanical arms at Starbase, Texas. The booster is due to return about six and a half minutes after liftoff, and the ship after a mission of about 22.5 hours. SpaceX caught a ship for the first time on Flight 15 in November.",
-   "ask": "SpaceX stopped a countdown about 21 minutes before the planned launch because ground equipment was leaking. Stopping protects people and equipment, but a delay also has costs for a team that has prepared for a launch day. How should a launch team decide when a problem is serious enough to stop, and who should make that call?",
-   "jobs": [
-    "Launch engineer",
-    "Ground systems technician",
-    "Flight safety officer"
-   ]
-  },
-  "g-england-sa-first-test": {
-   "ctx": "This was the first of three Tests between South Africa and England, and England's first Test with Stephen Fleming as head coach. England made 372 and then 328 for 8 declared, South Africa made 150 in their first innings, and South Africa were set a target of 551. The second Test is due to start on 26 December.",
-   "ask": "A captain can declare, which means choosing to stop batting before all the batters are out. Declaring early leaves more time to bowl the other team out, but it also leaves a smaller target to chase. How should a captain weigh those two risks?",
-   "jobs": [
-    "Cricket coach",
-    "Sports journalist",
-    "Cricket scorer"
-   ]
-  },
-  "g-world-basketball-day": {
-   "ctx": "The United Nations General Assembly proclaimed 21 December as World Basketball Day on 25 August 2023. FIBA, the international basketball federation, says the first game of basketball took place on 21 December 1891 in Springfield, Massachusetts. The UN describes the day as a way to promote sport, including sport for persons with disabilities, in support of peace, development, human rights and gender equality.",
-   "ask": "The United Nations has given basketball its own world day. Does an official day help a sport bring people together, or does that depend on what schools, clubs and players actually do? What would make such a day worth having?",
-   "jobs": [
-    "Sports coach",
-    "Physical education teacher",
-    "Sports development officer"
-   ]
-  },
   "in-parliament-winter-session": {
-   "ctx": "Parliament's Winter Session is due to begin on 21 December and is expected to end on 30 December, with six new bills listed. The National Anti-Doping (Amendment) Bill, 2026 would amend the anti-doping law of 2022, add a new Chapter 6A on offences and penalties, and bring the law in line with the revised World Anti-Doping Code of 2027. The other listed bills are the Banking Corporate Governance Reforms Bill, three bills to amend tax laws, and a bill on Delhi laws.",
-   "ask": "Some people think fair play in sport is best protected by a country's laws, with penalties set by Parliament. Others think sports bodies should set and enforce their own rules. Who should make the rules against doping: lawmakers, sports bodies, or both together? What could each do well?",
+   "ctx": "India's Parliament has two Houses, the Lok Sabha and the Rajya Sabha. The Winter Session opened on 21 December and is set to end on 30 December. On the first day both Houses were adjourned until 2 pm after opposition MPs protested over issues including tribal rights and the Special Intensive Revision of electoral rolls, and Speaker Om Birla urged decorum.",
+   "ask": "Some people say protests in the House are a fair way for MPs to make sure an issue is heard. Others say they stop Parliament from doing its other work, such as questions and debates. When MPs strongly disagree, what is the best way for them to raise an issue, and what could each approach achieve?",
    "jobs": [
+    "Parliamentary reporter",
     "Parliamentary researcher",
-    "Sports lawyer",
-    "Anti-doping officer"
+    "Constitutional lawyer"
    ]
   },
-  "in-fencing-asian-cadet-cup": {
-   "ctx": "India finished first overall at the Asian Cadet Cup, a three-day fencing event held at the Jawaharlal Nehru Indoor Stadium in Chennai. India won 25 medals and was top in both the men's and women's categories. Fencing has three weapons: foil, epee and sabre.",
-   "ask": "India hosted this event and also finished first. Some people think competing at home helps, because athletes know the place and have support nearby. Others think it adds pressure, because more people at home are watching. Does playing at home help young athletes or make things harder? What would you want as an athlete?",
+  "in-archery-youth-asia": {
+   "ctx": "The Asian Youth Archery Championships 2026 are being held in Khorfakkan, Sharjah, for archers in Under-18 and Under-21 age groups. On Sunday Ganesh Mani Ratnam Thirumuru kept the Under-21 men's compound title he won in 2024, while Prithika Pradeep and the Under-21 men's compound team won silver after losing finals to Chinese Taipei.",
+   "ask": "Some people think youth competitions should focus on winning, because it teaches young athletes to perform under pressure. Others think they should be mainly about learning and enjoying the sport. What should matter most at this age, and why?",
    "jobs": [
-    "Fencing coach",
-    "Sports physiotherapist",
-    "Fencing referee"
-   ]
-  },
-  "in-khelo-softball-records": {
-   "ctx": "Softball is in the Khelo India Youth Games for the first time, and Telangana are the hosts. Haryana won eight golds on Sunday and Maharashtra won two. After Sunday, Maharashtra had 48 golds, 26 silvers and 34 bronzes, and Haryana had 43 golds, 17 silvers and 20 bronzes.",
-   "ask": "The medal table shows which states have won the most medals. Some people think this is a fair way to see who is doing best. Others point out that states differ in size and in how many athletes they send. Is a medal table a fair way to compare states? What else could you count?",
-   "jobs": [
-    "Athletics coach",
-    "Sports statistician",
+    "Archery coach",
+    "Sports scientist",
     "Sports journalist"
    ]
   },
-  "in-kashmir-chillai-kalan": {
-   "ctx": "Chillai Kalan is the 40-day period described as the harshest part of Kashmir's winter, and it begins on 21 December. Reports gave other minimum night temperatures too: minus 3.4 degrees Celsius in Kupwara and minus 2.5 in Qazigund, while Jammu city recorded 8.2 degrees Celsius. The Meteorological Centre in Srinagar said snow over the higher reaches may disrupt traffic on mountain passes and hill roads.",
-   "ask": "Forecasters said snow may disrupt traffic on mountain roads, and travellers were advised to plan ahead. When a forecast says hard weather may be coming, should people cancel a trip to be safe, or wait and see because forecasts can change? How would you decide?",
+  "g-alta-badia-braathen": {
+   "ctx": "Lucas Pinheiro Braathen, who races for Brazil, is the reigning Olympic giant slalom champion from Milano Cortina 2026. His win at Alta Badia on 20 December was his fourth in five World Cup giant slaloms this season, and he leads the giant slalom standings. Loic Meillard of Switzerland was second and Stefan Brennsteiner of Austria third.",
+   "ask": "Ski races can be decided by fractions of a second, and weather such as rain can change the snow during a race. Is it fair to compare skiers who race at different moments in changing weather, or is coping with the conditions part of the sport?",
+   "jobs": [
+    "Ski coach",
+    "Meteorologist",
+    "Sports timing technician"
+   ]
+  },
+  "g-australia-heatwave": {
+   "ctx": "Australia's fire danger ratings have several levels, and \"catastrophic\" is the highest. On Tuesday 22 December it applies to the Yorke Peninsula and parts of the Eyre Peninsula, while extreme fire danger covers much of South Australia and western Victoria. It is summer in the Southern Hemisphere, and cooler weather is forecast before Christmas, with Adelaide forecast to reach 29 degrees on Christmas Day.",
+   "ask": "On days with the highest fire danger, should governments close parks, roads and events to keep people safe, or should people be trusted to make their own choices? What are the costs and benefits of each approach?",
    "jobs": [
     "Meteorologist",
-    "Highway engineer",
-    "Climate scientist"
+    "Firefighter",
+    "Homelessness support worker"
    ]
   },
-  "g-december-solstice-2026": {
-   "ctx": "The solstice is one moment for the whole planet: 20:50 UTC on Monday 21 December 2026, which is 2:20 am on Tuesday 22 December in India. The December solstice marks the shortest day north of the equator and the longest day in the south. Earth is tilted about 23.4 degrees on its axis, according to Royal Museums Greenwich.",
-   "ask": "The solstice happens at one moment, but clocks around the world show different times, and in India even a different date. Would one shared clock time for the whole world be simpler and fairer, or do local time zones serve people better? Who would gain and who would lose from a change?",
+  "g-ecuador-floods-el-nino": {
+   "ctx": "El Niño is a natural pattern in the Pacific Ocean that changes weather in many places. This time it has been linked to the heavy rain in Ecuador and to unusual weather in Peru, Uruguay, Argentina and Brazil. In Ecuador, the coastal province of Manabí, including San Vicente and the port city of Manta, was hit hardest by floods and landslides after torrential rain on 18 December.",
+   "ask": "When a country knows a weather pattern like El Niño may bring heavy rain, should it spend more on preparing in advance, or keep more money ready to help people after floods happen? What are the trade-offs of each choice?",
    "jobs": [
-    "Astronomer",
-    "Planetarium educator",
-    "Science writer"
+    "Oceanographer",
+    "Firefighter",
+    "Emergency management planner"
    ]
   },
-  "g-zootampa-giraffe-calf": {
-   "ctx": "The birth was reported on 18 December. The mother, Lilleeanne, came to ZooTampa from the Phoenix Zoo in 2020, and the father, Sekani, has been at the zoo since 2012. The IUCN lists Masai giraffes as endangered, and the zoo's chief zoological officer called this an important conservation birth.",
-   "ask": "ZooTampa calls this an important conservation birth. Some people say zoo births help protect endangered animals. Others say the effort should go into protecting animals in the wild instead. Which do you find more convincing, and what facts would you want before deciding?",
+  "g-avengers-box-office": {
+   "ctx": "The box office is the money cinemas take from ticket sales, and it is one way the film business measures how well a film is doing. Studios share estimates quickly, and final figures follow once all ticket sales are counted. Avengers: Doomsday opened in 52 markets abroad as well as in the United States and Canada.",
+   "ask": "Should news reports wait for final figures before calling something a record, or are early estimates good enough to report quickly? What is gained and what is lost each way?",
    "jobs": [
-    "Zookeeper",
-    "Wildlife veterinarian",
-    "Conservation biologist"
-   ]
-  },
-  "g-athens-santa-run": {
-   "ctx": "This was the second Athens Santa Run. The City of Athens organised it with the support of Greece's Ministry of Tourism and the Greek National Tourism Organisation. Part of the entry money is to go to a centre run by the city that supports vulnerable residents and to new sports equipment.",
-   "ask": "The mayor said this run had no stopwatches and no records. Are sports events better when nobody is timed and nobody wins, or does competition make people try harder and enjoy sport more? Could one event offer both?",
-   "jobs": [
-    "Event organiser",
-    "Charity fundraiser",
-    "Musician"
-   ]
-  },
-  "g-first-crossword-1913": {
-   "ctx": "Guinness World Records lists Arthur Wynne's puzzle in the New York World of 21 December 1913 as the first crossword puzzle. It was based on a diamond shaped grid and used simple clues that were not cryptic. Wynne called it a 'Word-Cross Puzzle'.",
-   "ask": "The first crossword was printed in a newspaper's 'Fun' section. Should newspapers and news apps give space to puzzles and games, or should they keep that space for news? What do puzzles add for readers, and what might be lost?",
-   "jobs": [
-    "Puzzle setter",
-    "Newspaper editor",
-    "Graphic designer"
+    "Data analyst at a film studio",
+    "Cinema manager",
+    "Business journalist"
    ]
   }
  },
  "keys": {
-  "g-starship-flight16-scrub": {
-   "type": "number",
-   "v": "124 metres",
-   "l": "How tall the Starship rocket is"
-  },
-  "g-england-sa-first-test": {
-   "type": "number",
-   "v": "218",
-   "l": "Runs by which England won the first Test"
-  },
-  "g-world-basketball-day": {
-   "type": "number",
-   "v": "1891",
-   "l": "The year the first game of basketball was played, on 21 December"
-  },
   "in-parliament-winter-session": {
    "type": "number",
-   "v": "6",
-   "l": "New bills listed for Parliament's Winter Session"
+   "v": "2 pm",
+   "l": "Time until which both Houses were adjourned on the first day"
   },
-  "in-fencing-asian-cadet-cup": {
+  "in-archery-youth-asia": {
    "type": "number",
-   "v": "25",
-   "l": "Medals won by India at the Asian Cadet Cup in Chennai"
+   "v": "125-118",
+   "l": "Score in the Under-21 women's compound final, won by Chen Fang-yi of Chinese Taipei against India's Prithika Pradeep"
   },
-  "in-khelo-softball-records": {
+  "g-alta-badia-braathen": {
    "type": "number",
-   "v": "8",
-   "l": "Athletics meet records broken in three days at the Khelo India Youth Games"
+   "v": "0.17 s",
+   "l": "Gap between winner Lucas Pinheiro Braathen and second-placed Loic Meillard"
   },
-  "in-kashmir-chillai-kalan": {
+  "g-australia-heatwave": {
    "type": "number",
-   "v": "40",
-   "l": "Days in Chillai Kalan, the harshest part of Kashmir's winter"
+   "v": "40°C",
+   "l": "Melbourne's forecast high for Tuesday, about 40 degrees Celsius, which would be its first 40 degree day this summer"
   },
-  "g-december-solstice-2026": {
+  "g-avengers-box-office": {
    "type": "number",
-   "v": "2:20 am",
-   "l": "The time in India on Tuesday 22 December when the solstice arrives"
-  },
-  "g-zootampa-giraffe-calf": {
-   "type": "number",
-   "v": "6 feet 1 inch",
-   "l": "The giraffe calf's height at birth"
-  },
-  "g-athens-santa-run": {
-   "type": "number",
-   "v": "50",
-   "l": "Countries the Santa runners came from"
-  },
-  "g-first-crossword-1913": {
-   "type": "number",
-   "v": "1913",
-   "l": "The year the first crossword puzzle was printed, on 21 December"
+   "v": "$180 million",
+   "l": "Record opening-day ticket sales in US and Canadian cinemas, a studio estimate"
   }
  },
  "xkeys": {
-  "g-starship-flight16-scrub": {
-   "type": "check",
-   "q": "Where was the leak?",
-   "a": [
-    "In equipment on the ground",
-    "Inside the rocket"
-   ],
-   "c": 0,
-   "right": "Right! Ground equipment at the launch pad had the leak. The problem was not in the rocket.",
-   "wrong": "Not quite. Ground equipment at the launch pad had the leak. The problem was not in the rocket."
-  },
-  "g-england-sa-first-test": {
-   "type": "check",
-   "q": "How many days can a Test last?",
-   "a": [
-    "Five days",
-    "Five minutes"
-   ],
-   "c": 0,
-   "right": "Right! A Test can last five days. This one ended on day four.",
-   "wrong": "Not quite. A Test can last five days. This one ended on day four."
-  },
-  "g-world-basketball-day": {
-   "type": "check",
-   "q": "Who named 21 December as World Basketball Day?",
-   "a": [
-    "The United Nations",
-    "A shoe shop"
-   ],
-   "c": 0,
-   "right": "Right! The United Nations named the day in 2023.",
-   "wrong": "Not quite. The United Nations named the day in 2023."
-  },
   "in-parliament-winter-session": {
    "type": "check",
-   "q": "What is a bill?",
+   "q": "What does adjourned mean?",
    "a": [
-    "An idea for a new law",
-    "A law that has already passed"
+    "Paused until later",
+    "Finished for good"
    ],
    "c": 0,
-   "right": "Right! A bill is an idea for a new law. Parliament must talk about a bill and pass it first.",
-   "wrong": "Not quite. A bill is an idea for a new law. Parliament must talk about a bill and pass it first."
+   "right": "Right! Adjourned means paused. Both Houses were paused until 2 pm.",
+   "wrong": "Not quite. Adjourned means paused. Both Houses were paused until 2 pm."
   },
-  "in-fencing-asian-cadet-cup": {
+  "in-archery-youth-asia": {
    "type": "check",
-   "q": "How many kinds of sword do fencers use?",
+   "q": "What colour medal did Thirumuru win?",
    "a": [
-    "Three",
+    "Gold",
+    "Silver"
+   ],
+   "c": 0,
+   "right": "Right! He won gold, just like he did in 2024.",
+   "wrong": "Not quite. He won gold, just like he did in 2024."
+  },
+  "g-alta-badia-braathen": {
+   "type": "check",
+   "q": "How many times does each skier race down in a giant slalom?",
+   "a": [
+    "Two",
     "Ten"
    ],
    "c": 0,
-   "right": "Right! Fencers use three kinds of sword: the foil, the epee and the sabre.",
-   "wrong": "Not quite. Fencers use three kinds of sword: the foil, the epee and the sabre."
+   "right": "Right! Each skier races down two times, and the times are added together.",
+   "wrong": "Not quite. Each skier races down two times, and the times are added together."
   },
-  "in-khelo-softball-records": {
+  "g-australia-heatwave": {
    "type": "check",
-   "q": "What is a meet record?",
+   "q": "Where can people go to stay safe in very hot weather?",
    "a": [
-    "The best mark ever at these Games",
-    "The first race of the day"
+    "A cool place to rest",
+    "Out in the hot sun"
    ],
    "c": 0,
-   "right": "Right! A meet record is the best mark ever at these Games. Two more fell on Sunday.",
-   "wrong": "Not quite. A meet record is the best mark ever at these Games. Two more fell on Sunday."
+   "right": "Right! Helpers are opening cool places for people to rest.",
+   "wrong": "Not quite. Helpers are opening cool places for people to rest."
   },
-  "in-kashmir-chillai-kalan": {
+  "g-ecuador-floods-el-nino": {
    "type": "check",
-   "q": "At what temperature does water freeze?",
+   "q": "Who is helping families in Ecuador?",
    "a": [
-    "Zero degrees Celsius",
-    "Forty degrees Celsius"
+    "Firefighters, police and soldiers",
+    "Nobody yet"
    ],
    "c": 0,
-   "right": "Right! Water freezes at zero degrees Celsius. Srinagar was colder than zero on a recent night.",
-   "wrong": "Not quite. Water freezes at zero degrees Celsius. Srinagar was colder than zero on a recent night."
+   "right": "Right! Firefighters, police and soldiers are helping families.",
+   "wrong": "Not quite. Firefighters, police and soldiers are helping families."
   },
-  "g-december-solstice-2026": {
+  "g-avengers-box-office": {
    "type": "check",
-   "q": "What happens to days in the north after the December solstice?",
+   "q": "Are the first ticket numbers final?",
    "a": [
-    "They slowly get longer",
-    "They slowly get shorter"
+    "No, they are estimates",
+    "Yes, they never change"
    ],
    "c": 0,
-   "right": "Right! After tonight, days in the north slowly get longer.",
-   "wrong": "Not quite. After tonight, days in the north slowly get longer."
-  },
-  "g-zootampa-giraffe-calf": {
-   "type": "check",
-   "q": "Where was the baby giraffe born?",
-   "a": [
-    "At a farm in India",
-    "At ZooTampa in Florida"
-   ],
-   "c": 1,
-   "right": "Right! He was born at ZooTampa, a zoo in Florida, USA.",
-   "wrong": "Not quite. He was born at ZooTampa, a zoo in Florida, USA."
-  },
-  "g-athens-santa-run": {
-   "type": "check",
-   "q": "What did every finisher get?",
-   "a": [
-    "A medal",
-    "A stopwatch"
-   ],
-   "c": 0,
-   "right": "Right! Every finisher got a medal.",
-   "wrong": "Not quite. Every finisher got a medal. The mayor said there were no stopwatches."
-  },
-  "g-first-crossword-1913": {
-   "type": "check",
-   "q": "What shape was the first crossword puzzle?",
-   "a": [
-    "A circle",
-    "A diamond"
-   ],
-   "c": 1,
-   "right": "Right! It was shaped like a diamond, with an empty middle.",
-   "wrong": "Not quite. It was shaped like a diamond, with an empty middle."
+   "right": "Right! The first numbers are estimates. Final numbers come later.",
+   "wrong": "Not quite. The first numbers are estimates. Final numbers come later."
   }
  },
  "today": {

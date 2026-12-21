@@ -26,7 +26,7 @@
     "b": [
      "SpaceX launched its giant [[rocket|rocket]] Starship on Monday 21 December from Starbase, Texas, in the afternoon, Texas time. It was the 16th test flight. A first try on Sunday was stopped because of a problem with equipment on the ground.",
      "The lower part, the [[bs-booster|booster]], flew back after separating. The giant arms of the [[ss-tower|launch tower]] caught it about six and a half minutes after liftoff. It was the first catch of a third-generation, or V3, booster. A caught booster can be used again.",
-     "The upper part, called the ship, reached [[ss-orbit|orbit]], a path around Earth. It carries 24 Starlink [[ss-satellite|satellites]] and had started releasing them. SpaceX plans to try to catch the ship with the tower too, about 22 and a half hours after liftoff, if its systems are healthy. SpaceX said that would be the first full recovery of an orbital launch system."
+     "The upper part, called the ship, reached [[ss-orbit|orbit]], a path around Earth. It carried 24 Starlink [[ss-satellite|satellites]] and began releasing them in orbit. SpaceX plans to try to catch the ship with the tower too, about 22 and a half hours after liftoff, if its systems are healthy. SpaceX said that would be the first full recovery of an orbital launch system."
     ]
    },
    "think": "Most rockets are used only once. What things in your home are used once, and which could be used again?",
@@ -562,7 +562,7 @@
     "b": [
      "Avengers: Doomsday had a huge first weekend. It made about $365 million in the United States and Canada. If the early count is right, that is the biggest [[bo2-opening|opening weekend]] ever there.",
      "Around the world, it made about $975 million. That is the second biggest opening. The biggest was Avengers: Endgame, with $1.2 billion.",
-     "So a record depends on which list you mean. These numbers are still [[bo2-est|estimates]], or careful guesses."
+     "A record depends on which list you mean. These numbers are still [[bo2-est|estimates]], or careful guesses."
     ]
    },
    "o": {
@@ -594,6 +594,57 @@
      "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
     ]
    ]
+  },
+  {
+   "id": "g-beethoven-fifth-1808",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎼",
+   "date": "2026-12-22",
+   "kind": "calendar",
+   "when": "22 December 1808",
+   "x": {
+    "t": "On this day in 1808: a famous piece of music is first heard",
+    "b": [
+     "On this day in 1808, [[bee-beethoven|Ludwig van Beethoven]] gave a big concert in Vienna. He was a [[bee-composer|composer]], a person who writes music.",
+     "The concert lasted four hours. The theatre was very cold!",
+     "People heard his Fifth [[bee-symphony|Symphony]] for the first time. A symphony is a long piece of music. A first performance is called a [[bee-premiere|premiere]]. Today, this music is very famous."
+    ]
+   },
+   "o": {
+    "t": "On this day in 1808: Beethoven's Fifth Symphony is first heard",
+    "b": [
+     "On 22 December 1808, [[bee-beethoven|Ludwig van Beethoven]] presented a grand concert at the Theater an der Wien in Vienna. Beethoven was a [[bee-composer|composer]], a person who writes music. He also played the piano that night.",
+     "The concert lasted four hours, and the theatre was freezing cold. That night, his Fifth [[bee-symphony|Symphony]] was performed for the first time. A symphony is a long piece of music written for an orchestra, a large group of musicians playing together. The first public performance of a work is called its [[bee-premiere|premiere]].",
+     "Two more of his works had their premieres that same evening: his Sixth Symphony and his Fourth Piano Concerto, a piece for a solo piano with an orchestra. It still matters: the Fifth Symphony is now one of the best-known pieces of classical music in the world. One long, cold evening gave listeners music that is still played more than 200 years later."
+    ]
+   },
+   "think": "Beethoven's Fifth Symphony is still played more than 200 years after it was first heard. Which song or tune that you know today might people still listen to in 200 years, and why?",
+   "quiz": {
+    "q": "How long did Beethoven's concert on 22 December 1808 last?",
+    "a": [
+     "One hour",
+     "Two hours",
+     "Four hours",
+     "Eight hours"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "History.com, Beethoven's Fifth Symphony given world premiere in Vienna",
+     "https://www.history.com/this-day-in-history/december-22/beethovens-fifth-symphony-given-world-premiere-in-vienna"
+    ],
+    [
+     "NPR, A Beethoven Extravaganza Recreated",
+     "https://www.npr.org/2007/08/01/12424757/a-beethoven-extravaganza-recreated"
+    ]
+   ],
+   "where": {
+    "n": "Vienna",
+    "lat": 48.2,
+    "lon": 16.4
+   }
   },
   {
    "id": "g-handball-euro-france",
@@ -907,6 +958,30 @@
    "words",
    "A few matches between the same two teams.",
    "A set of matches between the same two teams. The team that wins more matches wins the series."
+  ],
+  "bee-composer": [
+   "Composer",
+   "words",
+   "A person who writes music.",
+   "A person who writes music for others to play or sing."
+  ],
+  "bee-beethoven": [
+   "Ludwig van Beethoven",
+   "people",
+   "A man who wrote music. His Fifth Symphony was first heard in Vienna in 1808.",
+   "A composer. His Fifth Symphony was performed for the first time in Vienna on 22 December 1808."
+  ],
+  "bee-premiere": [
+   "Premiere",
+   "words",
+   "The first time a piece of music, a play or a film is shown to people.",
+   "The first public performance of a piece of music, a play or a film."
+  ],
+  "bee-symphony": [
+   "Symphony",
+   "words",
+   "A long piece of music played by many musicians together.",
+   "A long piece of music written for an orchestra, a large group of musicians playing together."
   ]
  },
  "deep": {
@@ -1008,6 +1083,15 @@
     "Sports commentator",
     "Groundskeeper"
    ]
+  },
+  "g-beethoven-fifth-1808": {
+   "ctx": "Ludwig van Beethoven presented his concert at the Theater an der Wien in Vienna on 22 December 1808. The programme ran for four hours in a cold theatre, and Beethoven himself played the piano. His Fifth Symphony, his Sixth Symphony and his Fourth Piano Concerto all had their premieres that evening.",
+   "ask": "Beethoven's concert lasted four hours and included the premieres of several works. Is it better to share a lot of new work in one big event, so that people get a great deal at once, or to share one piece at a time, so that each gets full attention? What is gained and what is lost each way?",
+   "jobs": [
+    "Orchestra conductor",
+    "Composer",
+    "Concert hall manager"
+   ]
   }
  },
  "keys": {
@@ -1065,6 +1149,11 @@
    "type": "number",
    "v": "20",
    "l": "Overs each team bats for in a T20 cricket match"
+  },
+  "g-beethoven-fifth-1808": {
+   "type": "number",
+   "v": "4 hours",
+   "l": "The length of Beethoven's concert in Vienna on 22 December 1808"
   }
  },
  "xkeys": {
@@ -1188,6 +1277,17 @@
    "c": 0,
    "right": "Right! An over is six balls. In T20, each team bats for 20 overs.",
    "wrong": "Not quite. An over is six balls. In T20, each team bats for 20 overs."
+  },
+  "g-beethoven-fifth-1808": {
+   "type": "check",
+   "q": "Was the theatre warm or cold?",
+   "a": [
+    "Warm",
+    "Cold"
+   ],
+   "c": 1,
+   "right": "Right! The theatre was very cold.",
+   "wrong": "Not quite. The theatre was very cold."
   }
  },
  "today": {

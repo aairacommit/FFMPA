@@ -46,10 +46,6 @@
      "https://abcnews.com/Technology/wireStory/spacex-starship-blasts-off-test-flight-redo-aiming-139102861"
     ],
     [
-     "ANI via The Tribune, 22 Dec",
-     "https://tribuneindia.com/news/flight-16-launch/starship-flight-16-launches-as-spacex-eyes-full-recovery"
-    ],
-    [
      "Teslarati, 21 Dec",
      "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
     ],
@@ -58,76 +54,14 @@
      "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
     ],
     [
-     "TeslaNorth, 21 Dec",
-     "https://teslanorth.com/2026/12/21/starship-flight-16-booster-catch-starlink-v3/"
+     "Interesting Engineering, 21 Dec",
+     "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"
     ]
    ],
    "where": {
     "n": "Starbase, Texas",
     "lat": 26.0,
     "lon": -97.2
-   }
-  },
-  {
-   "id": "in-sl-odi-series",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-19",
-   "kind": "news",
-   "x": {
-    "t": "India win the cricket series with a calm chase",
-    "b": [
-     "India's cricket team won a big match on Saturday. It was played in [[cr-ahmedabad|Ahmedabad, India]].",
-     "Sri Lanka batted first and made 311 runs. India had to [[cr-chase|chase]] that score. A chase means trying to score more runs than the other team.",
-     "Captain [[cr-gill|Shubman Gill]] made 172 runs and was never out. India won the series 2-1."
-    ]
-   },
-   "o": {
-    "t": "India chase 312 in Ahmedabad to win series against Sri Lanka 2-1",
-    "b": [
-     "India beat Sri Lanka by 9 wickets in [[cr-ahmedabad|Ahmedabad, India]], on Saturday 19 December to win their one-day cricket series 2-1. The series was level at 1-1 before this deciding game. India had won the second match by 96 runs in Bengaluru on 16 December.",
-     "Sri Lanka batted first and made 311 for 5, which means 311 runs with five batters out. India then had to [[cr-chase|chase]]: the team batting second tries to pass the other team's score. India needed 312 and reached 314 for 1.",
-     "Captain [[cr-gill|Shubman Gill]] scored 172 [[cr-not-out|not out]], which means he was still batting when the match ended. A [[cr-wicket|wicket]] falls each time a batter is out, and India lost only one. Winning by 9 wickets is how cricket describes finishing a chase with nine wickets still in hand. The win gave India the series."
-    ]
-   },
-   "think": "India stayed calm while chasing a very big score. What helps you stay calm when you have a big job to finish?",
-   "quiz": {
-    "q": "How many runs did captain Shubman Gill score in the deciding match?",
-    "a": [
-     "96",
-     "172",
-     "311",
-     "314"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "ESPN, series results",
-     "https://www.espn.in/cricket/scores/series/24286"
-    ],
-    [
-     "ESPN match report, 19 Dec",
-     "https://www.espn.in/cricket/series/24286/report/1529237/india-vs-sri-lanka-3rd-odi-24286"
-    ],
-    [
-     "News On Air, 19 Dec",
-     "https://www.newsonair.gov.in/category/sports/"
-    ],
-    [
-     "AFP via Dawn, 17 Dec",
-     "https://www.dawn.com/news/2051782"
-    ],
-    [
-     "CricTracker, 16 Dec",
-     "https://www.crictracker.com/cricket-news/ind-vs-sl-2026-india-vs-sri-lanka-highlights-review-2nd-odi-2795/?amp=1"
-    ]
-   ],
-   "where": {
-    "n": "Ahmedabad, India",
-    "lat": 23.1,
-    "lon": 72.6
    }
   },
   {
@@ -205,8 +139,8 @@
     "t": "Today is National Mathematics Day in India",
     "b": [
      "Today is National Mathematics Day in India. [[nm-mathematics|Mathematics]], or maths, is the study of numbers and shapes.",
-     "It is the birthday of [[nm-ramanujan|Srinivasa Ramanujan]]. He was born in [[nm-erode|Erode, India]], on 22 December 1887. He mostly taught himself maths and filled notebooks with his ideas.",
-     "Later he went to England to work with G. H. Hardy. A number, 1729, is named after them."
+     "It is the birthday of [[nm-ramanujan|Srinivasa Ramanujan]], a mathematician, or maths expert. He was born in [[nm-erode|Erode, India]], on 22 December 1887. He mostly taught himself and filled notebooks with his ideas.",
+     "Later he worked in England with another mathematician, G. H. Hardy. The number 1729 is named after them."
     ]
    },
    "o": {
@@ -281,6 +215,60 @@
    }
   },
   {
+   "id": "in-quantum-chip-amaravati",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "💻",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "A quantum chip developed in India is shown in Vijayawada",
+    "b": [
+     "A new computer chip was shown on Monday in Vijayawada, India. It was developed in India.",
+     "It is a [[qc-quantum|quantum]] chip. That is a part for a new kind of computer. The chip works using ten [[qc-qubit|qubits]].",
+     "Quantum parts built in [[qc-amaravati|Amaravati]] will also be [[qc-export|sold abroad]]. The first orders are for America and Europe. They include wiring for very cold machines."
+    ]
+   },
+   "o": {
+    "t": "Quantum chip developed in India unveiled at Vijayawada event",
+    "b": [
+     "A [[qc-quantum|quantum]] chip developed in India was unveiled, which means shown in public, on Monday 21 December. It happened at an event called Quantum Leap Day in Vijayawada, India, in the state of Andhra Pradesh.",
+     "Quantum chips work using quantum bits, called [[qc-qubit|qubits]]. This chip, also called a processor, has 10 qubits.",
+     "At the same event, the state's Chief Minister, N. Chandrababu Naidu, launched the first [[qc-export|export]] orders of quantum hardware built in [[qc-amaravati|Amaravati]]. Exports are goods sold to other countries. The orders are for the United States and Europe. They include cryogenic wiring, which is wiring for very cold quantum machines."
+    ]
+   },
+   "think": "If you could build a part for a brand new kind of machine, what would you want that machine to do?",
+   "quiz": {
+    "q": "How many qubits does the chip shown in Vijayawada have?",
+    "a": [
+     "10",
+     "2",
+     "100",
+     "1,000"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Business Today, 21 Dec",
+     "https://www.businesstoday.in/india/story/indias-first-homegrown-quantum-chip-debuts-in-andhra-today-why-its-a-big-deal-574595-2026-12-21"
+    ],
+    [
+     "NationPress, 21 Dec",
+     "https://www.nationpress.com/national/andhra-ships-first-quantum-tech-exports"
+    ],
+    [
+     "Deccan Chronicle, 18 Dec",
+     "https://www.deccanchronicle.com/southern-states/andhra-pradesh/amaravati-quantum-leap-day-on-dec-21-2015192"
+    ]
+   ],
+   "where": {
+    "n": "Vijayawada, India",
+    "lat": 16.5,
+    "lon": 80.6
+   }
+  },
+  {
    "id": "g-australia-heatwave",
    "scope": "global",
    "cat": "planet",
@@ -290,17 +278,17 @@
    "x": {
     "t": "Fire planes wait ready on a very hot day in Australia",
     "b": [
-     "Tuesday is forecast to be very hot in South Australia. Helpers got ready early.",
+     "Weather experts say Tuesday will be very hot in South Australia. Helpers got ready early.",
      "Forty [[heat-aircraft|firefighting aircraft]] are waiting, ready to fly. A [[heat-ban|fire ban]] covers almost all of the state. That means no lighting fires outdoors.",
-     "A health chief says to stay cool and drink water. A [[heat-change|cool change]] is forecast for Tuesday afternoon. Christmas Day is forecast to be cooler."
+     "In the state of Victoria, a health chief says to stay cool and drink water. A [[heat-change|cool change]], which means cooler air, is expected on Tuesday afternoon. Christmas Day should be cooler."
     ]
    },
    "o": {
     "t": "40 firefighting aircraft stand ready as Australia's heat peaks",
     "b": [
-     "Helpers in south-east Australia got ready before the forecast peak of a [[heat-wave|heatwave]], a run of very hot days. South Australia put 40 [[heat-aircraft|firefighting aircraft]] on standby, which means ready to go, for Tuesday 22 December. It is the state's largest such deployment.",
-     "A total [[heat-ban|fire ban]], a rule against lighting fires outdoors, covers almost all of South Australia. Bans also cover much of Victoria and parts of Tasmania. Two areas, the Yorke Peninsula and the Eastern and Lower Eyre Peninsula, have the top fire danger rating, called \"catastrophic\". Melbourne's forecast top is 41C.",
-     "Brett Loughlin, chief officer of the South Australian Country Fire Service, urged people to have bushfire plans. Victoria's chief health officer, Caroline McElnay, advised staying cool and drinking water. A [[heat-change|cool change]], a shift to cooler air, is forecast to reach Adelaide on Tuesday afternoon. Christmas Day is forecast to be cooler."
+     "Helpers in south-east Australia got ready before the forecast peak of a [[heat-wave|heatwave]], a run of very hot days. South Australia put 40 [[heat-aircraft|firefighting aircraft]] on standby, which means ready to go, for Tuesday 22 December. It is the most the state has had ready at once.",
+     "A total [[heat-ban|fire ban]], a rule against lighting fires outdoors, covers almost all of South Australia. Two areas, the Yorke Peninsula and the Eastern and Lower Eyre Peninsula, have the top fire danger rating. Melbourne is forecast to reach 41°C.",
+     "Brett Loughlin, chief officer of the South Australian Country Fire Service, asked people to plan what to do if a fire starts nearby. Victoria's chief health officer, Caroline McElnay, advised staying cool and drinking water. A [[heat-change|cool change]], a shift to cooler air, is forecast to reach Adelaide on Tuesday afternoon. Christmas Day is forecast to be cooler."
     ]
    },
    "think": "Helpers got ready before the hot day began. What do you and your family do to get ready for very hot weather?",
@@ -358,7 +346,7 @@
     "t": "On this day in 1938: a curator finds a fish thought extinct",
     "b": [
      "On 22 December 1938, Marjorie Courtenay-Latimer saw an unusual fish in a fishing boat's catch in East London, South Africa. She was the [[coe-curator|curator]] of the East London Museum, the person who looks after its collection. The fish was blue with white spots, about 1.5 metres long.",
-     "She wrote to J.L.B. Smith, a fish expert at Rhodes University. He saw that it was a [[coe-coelacanth|coelacanth]]. Scientists knew coelacanths from [[coe-fossil|fossils]], the remains of ancient living things kept in rock. They believed these fish had been [[coe-extinct|extinct]], meaning none were left, for more than 65 million years.",
+     "She contacted J.L.B. Smith, a fish expert at Rhodes University. He saw that it was a [[coe-coelacanth|coelacanth]]. Scientists knew coelacanths from [[coe-fossil|fossils]], the remains of ancient living things kept in rock. They believed these fish had been [[coe-extinct|extinct]], meaning none were left, for more than 65 million years.",
      "Smith named this species, or kind of animal, Latimeria chalumnae. The name honours Courtenay-Latimer and the Chalumna River, near where it was caught. A second coelacanth was found 14 years later, near the Comoros islands. It still matters: an animal thought long gone can be alive, and careful, curious museum workers make discoveries."
     ]
    },
@@ -443,6 +431,68 @@
    ]
   },
   {
+   "id": "in-sl-t20-series-start",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "India and Sri Lanka start T20 cricket matches today",
+    "b": [
+     "India and Sri Lanka play [[t20-cricket|T20 cricket]] today. The match is in Rajkot, India. It starts at 7 pm.",
+     "In a T20 match, each team bats for 20 [[t20-over|overs]]. An over is six balls. The team with more runs wins.",
+     "There are three matches in this [[t20-series|series]]. The next two are in Cuttack and Pune."
+    ]
+   },
+   "o": {
+    "t": "India and Sri Lanka begin three-match T20 series in Rajkot",
+    "b": [
+     "India's men's cricket team and Sri Lanka begin a [[t20-series|series]] of three [[t20-cricket|T20]] matches today, Tuesday 22 December, in Rajkot, India. A series is a set of matches between the same two teams. The first match starts at 7 pm India time.",
+     "T20 is a shorter kind of cricket match. Each team bats for 20 [[t20-over|overs]], and an over is six balls bowled by one bowler. The team that scores more runs wins. The second match is in Cuttack on 24 December and the third is in Pune on 27 December.",
+     "The two teams have just finished a one-day series. Sri Lanka won the first match, and India won the next two to take the series 2-1. In the last one, on Saturday 19 December in Ahmedabad, India won by nine wickets, which means only one of their batters got out."
+    ]
+   },
+   "think": "A T20 match is much shorter than a one-day match. Would you rather watch a short game or a long one, and why?",
+   "quiz": {
+    "q": "How many overs does each team bat for in a T20 match?",
+    "a": [
+     "20 overs",
+     "50 overs",
+     "6 overs",
+     "3 overs"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ESPN, fixtures and results, 21 Dec",
+     "https://www.espn.in/cricket/scores/series/24286"
+    ],
+    [
+     "MyKhel, schedule, 12 Dec",
+     "https://www.mykhel.com/cricket/india-vs-sri-lanka-series-2026-full-schedule-match-dates-venues-squads-timings-live-streaming-461521.html"
+    ],
+    [
+     "AFP via Kuwait Times, 19 Dec",
+     "https://kuwaittimes.com/article/55824/sports/cricket/gill-kohli-tons-fire-india-to-odi-series-win-over-sri-lanka/"
+    ],
+    [
+     "Al Jazeera, a simple guide to playing cricket, 4 Feb",
+     "https://aljazeera.com/sports/2026/2/4/a-simple-guide-to-playing-cricket"
+    ],
+    [
+     "Trent Bridge, T20 cricket in 30 seconds, 12 May",
+     "https://trentbridge.co.uk/news/2026/may/t20-cricket-in-30-seconds.html"
+    ]
+   ],
+   "where": {
+    "n": "Rajkot, India",
+    "lat": 22.3,
+    "lon": 70.8
+   }
+  },
+  {
    "id": "in-archery-youth-asia",
    "scope": "IN",
    "cat": "sports",
@@ -454,7 +504,7 @@
     "b": [
      "India's young archers have finished top in Asia. [[arch-archery|Archery]] is the sport of shooting arrows at a target.",
      "The Asian Youth Archery Championships ended on Monday 21 December. They were held in [[arch-sharjah|Sharjah, United Arab Emirates]].",
-     "India won 19 medals, and 10 were gold. That put India top of the [[arch-medal-table|medal table]]. Two Under-18 archers won three golds each."
+     "India won 19 medals, and 10 were gold. That put India top of the [[arch-medal-table|medal table]]. Two archers aged under 18 won three gold medals each."
     ]
    },
    "o": {
@@ -462,7 +512,7 @@
     "b": [
      "India's archers finished top of the [[arch-medal-table|medal table]] at the Asian Youth Archery Championships, which ended on Monday 21 December. A medal table is a list showing how many medals each team has won. The event was held in [[arch-sharjah|Sharjah, United Arab Emirates]].",
      "India won 19 medals: 10 gold, 7 silver and 2 bronze. Chinese Taipei finished second with 18 medals, including 8 gold. This was the second edition of the championships, which means the second time they have been held.",
-     "[[arch-archery|Archery]] is the sport of shooting arrows at a target with a bow. Two of India's Under-18 archers won three gold medals each: one alone, one in a team and one in a mixed team. This is the final result of a championship we have followed this week."
+     "[[arch-archery|Archery]] is the sport of shooting arrows at a target with a bow. Two of India's Under-18 archers won three gold medals each. This is the final result of a championship we have followed over the past few days."
     ]
    },
    "think": "Archers need steady hands and a calm mind. What do you do to stay calm and focused when it matters?",
@@ -504,19 +554,19 @@
    "date": "2026-12-20",
    "kind": "news",
    "x": {
-    "t": "A new film sets a ticket record, but on which list?",
+    "t": "A new film's first weekend may be a record",
     "b": [
-     "Avengers: Doomsday had a huge first weekend. It made about $365 million in the United States and Canada. That is the biggest [[bo2-opening|opening weekend]] ever there.",
-     "Around the world, it made about $975 million. That is the second biggest. Avengers: Endgame made $1.2 billion.",
+     "Avengers: Doomsday had a huge first weekend. It made about $365 million in the United States and Canada. If the early count is right, that is the biggest [[bo2-opening|opening weekend]] ever there.",
+     "Around the world, it made about $975 million. That is the second biggest opening. The biggest was Avengers: Endgame, with $1.2 billion.",
      "So a record depends on which list you mean. These numbers are still [[bo2-est|estimates]], or careful guesses."
     ]
    },
    "o": {
-    "t": "Avengers: Doomsday: a record on one list, second on another",
+    "t": "Avengers: Doomsday may hold one opening record but not the other",
     "b": [
-     "Avengers: Doomsday took an estimated $365 million at the [[bo2-box|box office]], the money from cinema ticket sales, in the United States and Canada. That was over its [[bo2-opening|opening weekend]], a film's first weekend in cinemas. It is the biggest opening weekend there. The previous record was set earlier this year by Spider-Man: Brand New Day.",
+     "Avengers: Doomsday took an estimated $365 million at the [[bo2-box|box office]], the money from cinema ticket sales, in the United States and Canada. That was over its [[bo2-opening|opening weekend]], a film's first weekend in cinemas. By these estimates, it is the biggest opening weekend ever there. The final count will show whether the record stands. The previous record was set earlier this year by Spider-Man: Brand New Day.",
      "Worldwide, the film took an estimated $975 million. That is the second biggest global opening, behind Avengers: Endgame, which took $1.2 billion. So whether a film holds the record depends on which list you mean: the one for the United States and Canada, or the one for the whole world.",
-     "All of these figures are still [[bo2-est|estimates]], careful early figures that can change. The opening-day figure came first, and now the weekend figure is in. The final counts are still to come."
+     "All of these figures are still [[bo2-est|estimates]], careful early figures that can change. The weekend figure is now in. The final counts are still to come."
     ]
    },
    "think": "A film can be first on one list and second on another. When you hear the word record, what would you want to ask first?",
@@ -532,7 +582,7 @@
    },
    "src": [
     [
-     "ABC News, 20 Dec",
+     "ABC News, 21 Dec",
      "https://abcnews.com/GMA/Culture/avengers-doomsday-breaks-box-office-records/story?id=139078702"
     ],
     [
@@ -553,7 +603,7 @@
     "b": [
      "France's women have won the [[hb-euro|European handball championship]]. They beat Germany in the [[hb-final|final]] on Sunday.",
      "[[hb-handball|Handball]] is a team sport. Players throw a ball into a goal.",
-     "One week before, Germany had beaten France 23-22. Germany had won every match before the final. But one old result does not decide the next match. It is France's second European title."
+     "One week before, Germany had beaten France by one goal, 23-22. This time France won. It is France's second European title."
     ]
    },
    "o": {
@@ -566,7 +616,7 @@
    },
    "think": "France lost to Germany, then beat them a week later. What do you think a team can do after a loss to get ready for the next match?",
    "quiz": {
-    "q": "What was the score when Germany beat France on 13 December?",
+    "q": "What was the final score when Germany beat France on 13 December?",
     "a": [
      "13-9",
      "22-20",
@@ -593,64 +643,6 @@
      "https://www.stuttgarter-zeitung.de/sport/handball-em-frankreich-entzaubert-dhb-frauen-traeumen-von-medaille-79852623.html"
     ]
    ]
-  },
-  {
-   "id": "in-khelo-closing-day",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏅",
-   "date": "2026-12-21",
-   "kind": "news",
-   "x": {
-    "t": "Khelo India Youth Games end today in Hyderabad",
-    "b": [
-     "The [[kh-khelo|Khelo India Youth Games]] end today, Tuesday 22 December. The closing ceremony is in [[kh-hyderabad|Hyderabad, India]].",
-     "Young athletes set new Games records. The best boys' high jump was 2.10 metres. The best boys' javelin throw was 79.31 metres.",
-     "After Day 8, Maharashtra had the most gold medals. The final [[kh-medal-table|medal table]] comes after the Games end."
-    ]
-   },
-   "o": {
-    "t": "Khelo India Youth Games close today after new Games records",
-    "b": [
-     "The 8th [[kh-khelo|Khelo India Youth Games]] close today, Tuesday 22 December, with a closing ceremony at Gachibowli Stadium in [[kh-hyderabad|Hyderabad, India]]. The Games are a sports event for young athletes.",
-     "Along the way, athletes set new [[kh-games-record|Games records]]. A Games record is the best result ever achieved at these Games. The boys' high jump record is now 2.10 metres, and the boys' javelin record is 79.31 metres. In hockey, Odisha beat Madhya Pradesh 4-2 in the boys' final, and Jharkhand beat Odisha in the girls' final.",
-     "The [[kh-medal-table|medal table]] lists the medals each state has won. After Day 8, on 18 December, Maharashtra led with 45 gold medals, ahead of Haryana with 31. Those standings are not final. The final table will come after the Games end, so the top state is still to be confirmed."
-    ]
-   },
-   "think": "A record is the best result so far. Would you rather win a medal or beat your own best result? Why?",
-   "quiz": {
-    "q": "What is the new boys' high jump Games record?",
-    "a": [
-     "1.20 metres",
-     "2.10 metres",
-     "45 metres",
-     "79.31 metres"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "UNI, 21 Dec",
-     "https://www.uniindia.com/sports/sports-telangana-kiyg-president/285243"
-    ],
-    [
-     "IANS via The Hans India, 15 Dec",
-     "https://www.thehansindia.com/news/cities/hyderabad/telangana-cm-invites-president-for-closing-ceremony-of-khelo-india-youth-games-1151995"
-    ],
-    [
-     "News On AIR, 19 Dec",
-     "https://newsonair.gov.in/maharashtra-maintains-lead-in-8th-khelo-india-youth-games-2026-medal-tally/"
-    ],
-    [
-     "myKhel, 18 Dec",
-     "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
-    ]
-   ],
-   "where": {
-    "n": "Hyderabad, India",
-    "lat": 17.4,
-    "lon": 78.4
-   }
   }
  ],
  "glossary": {
@@ -768,36 +760,6 @@
    "When cooler air arrives after hot weather.",
    "A shift in the weather when cooler air arrives and replaces hot air."
   ],
-  "cr-ahmedabad": [
-   "Ahmedabad",
-   "places",
-   "A city in India. The deciding match was played there.",
-   "A city in India. The deciding one-day match was played there at the Narendra Modi Stadium."
-  ],
-  "cr-chase": [
-   "Chase",
-   "words",
-   "When a team bats second and tries to score more runs than the other team.",
-   "In cricket, the batting of the team that goes second, which tries to pass the score the other team has set."
-  ],
-  "cr-gill": [
-   "Shubman Gill",
-   "people",
-   "The captain of India's one-day cricket team.",
-   "The captain of India's one-day cricket team. He scored 172 not out in the deciding match against Sri Lanka."
-  ],
-  "cr-not-out": [
-   "Not out",
-   "words",
-   "Still batting when the game ends.",
-   "Said of a batter who has not been dismissed and is still batting when the team's turn to bat ends."
-  ],
-  "cr-wicket": [
-   "Wicket",
-   "words",
-   "In cricket, a team loses a wicket each time one of its batters is out.",
-   "In cricket, a team loses a wicket each time one of its batters is out. Scores such as 314 for 1 give the runs first and the wickets lost second."
-  ],
   "nm-mathematics": [
    "Mathematics",
    "science",
@@ -839,30 +801,6 @@
    "words",
    "A list that shows how many medals each team has won.",
    "A list showing how many gold, silver and bronze medals each team has won at an event."
-  ],
-  "kh-khelo": [
-   "Khelo India Youth Games",
-   "words",
-   "A big sports event in India for young athletes.",
-   "A sports event in India for young athletes. This year's Games are the 8th."
-  ],
-  "kh-hyderabad": [
-   "Hyderabad",
-   "places",
-   "A city in India. The closing ceremony of the Games is held there.",
-   "A city in India. The closing ceremony of the Games is at Gachibowli Stadium there."
-  ],
-  "kh-games-record": [
-   "Games record",
-   "words",
-   "The best result anyone has ever had at these Games.",
-   "The best result ever achieved in an event at one set of Games, such as the Khelo India Youth Games."
-  ],
-  "kh-medal-table": [
-   "Medal table",
-   "words",
-   "A list that shows how many medals each team has won.",
-   "A list showing how many gold, silver and bronze medals each team or state has won at an event."
   ],
   "bo2-opening": [
    "Opening weekend",
@@ -923,6 +861,48 @@
    "science",
    "When a kind of animal or plant has none left alive.",
    "A species is extinct when no members of it are left alive anywhere."
+  ],
+  "qc-export": [
+   "Export",
+   "words",
+   "Something made in one country and sold to another country.",
+   "Goods made in one country and sold to buyers in other countries."
+  ],
+  "qc-qubit": [
+   "Qubit",
+   "tech",
+   "A quantum bit. Quantum chips use qubits to work.",
+   "Short for quantum bit. Quantum chips use qubits to work."
+  ],
+  "qc-quantum": [
+   "Quantum computer",
+   "tech",
+   "A new kind of computer. A quantum chip is one of its parts.",
+   "A new kind of computer whose chips work using quantum bits, called qubits."
+  ],
+  "qc-amaravati": [
+   "Amaravati",
+   "places",
+   "A place in Andhra Pradesh, a state in India.",
+   "A place in the Indian state of Andhra Pradesh where quantum hardware is being built."
+  ],
+  "t20-cricket": [
+   "T20 cricket",
+   "words",
+   "A short cricket match. Each team bats for 20 overs.",
+   "A short form of cricket in which each team bats for 20 overs, which is 120 balls, and tries to score the most runs."
+  ],
+  "t20-over": [
+   "Over",
+   "words",
+   "Six balls bowled one after another in cricket.",
+   "A set of six balls bowled by one bowler in cricket."
+  ],
+  "t20-series": [
+   "Series",
+   "words",
+   "A few matches between the same two teams.",
+   "A set of matches between the same two teams. The team that wins more matches wins the series."
   ]
  },
  "deep": {
@@ -933,15 +913,6 @@
     "Aerospace engineer",
     "Flight controller",
     "Satellite engineer"
-   ]
-  },
-  "in-sl-odi-series": {
-   "ctx": "The one-day series between India and Sri Lanka was level at 1-1 before the deciding match in Ahmedabad on 19 December. India had won the second match by 96 runs in Bengaluru on 16 December. In the decider Sri Lanka made 311 for 5 and India replied with 314 for 1, with captain Shubman Gill 172 not out.",
-   "ask": "When a team must chase a very big score, is it wiser to bat carefully and keep wickets in hand, or to score quickly from the start and risk losing batters early?",
-   "jobs": [
-    "Cricket coach",
-    "Sports statistician",
-    "Sports commentator"
    ]
   },
   "g-un-caretaker-chief": {
@@ -999,7 +970,7 @@
    ]
   },
   "g-avengers-box-office": {
-   "ctx": "Weekend estimates put Avengers: Doomsday at $365 million in the United States and Canada, the biggest opening weekend there, passing Spider-Man: Brand New Day from earlier this year. Its estimated $975 million worldwide is the second biggest global opening, behind Avengers: Endgame at $1.2 billion. All of these figures are estimates.",
+   "ctx": "Weekend estimates put Avengers: Doomsday at $365 million in the United States and Canada, by estimate the biggest opening weekend there, passing Spider-Man: Brand New Day from earlier this year, if the final count confirms it. Its estimated $975 million worldwide is the second biggest global opening, behind Avengers: Endgame at $1.2 billion. All of these figures are estimates.",
    "ask": "A film can hold the record in one region but not worldwide. When a headline says record, is it the reporter's job to say which list is meant, or the reader's job to ask? What is fair to expect from each?",
    "jobs": [
     "Box office analyst",
@@ -1016,13 +987,22 @@
     "Match analyst"
    ]
   },
-  "in-khelo-closing-day": {
-   "ctx": "The 8th Khelo India Youth Games close on Tuesday 22 December with a ceremony at Gachibowli Stadium in Hyderabad. After Day 8, on 18 December, Maharashtra led the medal table with 45 gold medals, ahead of Haryana with 31; the final table comes after the Games end. New Games records were set in the boys' high jump (2.10 metres) and boys' javelin (79.31 metres).",
-   "ask": "Should youth games rank states on a medal table, which rewards the biggest and best-prepared teams, or should they celebrate personal bests and records instead?",
+  "in-quantum-chip-amaravati": {
+   "ctx": "Quantum chips work using qubits, and their circuits are kept extremely cold. The chip shown at Quantum Leap Day in Vijayawada on 21 December has 10 qubits and was developed in India. At the same event, the first export orders of quantum hardware built in Amaravati, including cryogenic wiring, were launched for the United States and Europe.",
+   "ask": "New technologies such as quantum computers need money and skilled people before anyone knows how useful they will turn out to be. Should a country invest early in a new technology so it can make and sell the parts itself, or wait and spend on needs people have today?",
    "jobs": [
-    "Athletics coach",
-    "Physiotherapist",
-    "Sports event manager"
+    "Quantum hardware engineer",
+    "Physicist",
+    "Export manager"
+   ]
+  },
+  "in-sl-t20-series-start": {
+   "ctx": "Cricket is played in different lengths, and T20 is a short one: each team bats for 20 overs, which is 120 balls. India beat Sri Lanka 2-1 in the one-day series that ended in Ahmedabad on 19 December, and the three T20 matches are in Rajkot, Cuttack and Pune between 22 and 27 December.",
+   "ask": "A T20 match gives each team only 120 balls, fewer than in a one-day match. Does a shorter match make cricket more exciting and easier to follow, or does a longer match give a fairer test of a team's skill?",
+   "jobs": [
+    "Cricket coach",
+    "Sports commentator",
+    "Groundskeeper"
    ]
   }
  },
@@ -1031,11 +1011,6 @@
    "type": "number",
    "v": "6.5 min",
    "l": "About how long after liftoff the launch tower arms caught the Starship booster"
-  },
-  "in-sl-odi-series": {
-   "type": "number",
-   "v": "172 not out",
-   "l": "Runs scored by captain Shubman Gill in the deciding match in Ahmedabad"
   },
   "g-un-caretaker-chief": {
    "type": "number",
@@ -1070,17 +1045,22 @@
   "g-avengers-box-office": {
    "type": "number",
    "v": "$365 million",
-   "l": "Estimated opening-weekend ticket sales in US and Canadian cinemas, the biggest there"
+   "l": "Estimated opening-weekend ticket sales in US and Canadian cinemas, the biggest there if the final count confirms it"
   },
   "g-handball-euro-france": {
    "type": "number",
    "v": "23-22",
    "l": "Germany's win over France on 13 December, a week before France won the final"
   },
-  "in-khelo-closing-day": {
+  "in-quantum-chip-amaravati": {
    "type": "number",
-   "v": "79.31 m",
-   "l": "New boys' javelin Games record at the Khelo India Youth Games"
+   "v": "10",
+   "l": "Qubits in the quantum chip unveiled in Vijayawada"
+  },
+  "in-sl-t20-series-start": {
+   "type": "number",
+   "v": "20",
+   "l": "Overs each team bats for in a T20 cricket match"
   }
  },
  "xkeys": {
@@ -1094,17 +1074,6 @@
    "c": 0,
    "right": "Right! Giant arms on the launch tower caught the booster.",
    "wrong": "Not quite. Giant arms on the launch tower caught the booster."
-  },
-  "in-sl-odi-series": {
-   "type": "check",
-   "q": "What does a chase mean in cricket?",
-   "a": [
-    "Trying to score more runs than the other team",
-    "Running after the ball"
-   ],
-   "c": 0,
-   "right": "Right! In a chase, the team batting second tries to score more runs than the other team.",
-   "wrong": "Not quite. In a chase, the team batting second tries to score more runs than the other team."
   },
   "g-un-caretaker-chief": {
    "type": "check",
@@ -1194,16 +1163,27 @@
    "right": "Right! France beat Germany in the final, one week after losing to them.",
    "wrong": "Not quite. France beat Germany in the final, one week after losing to them."
   },
-  "in-khelo-closing-day": {
+  "in-quantum-chip-amaravati": {
    "type": "check",
-   "q": "Which state had the most gold medals after Day 8?",
+   "q": "Where was the new quantum chip developed?",
    "a": [
-    "Maharashtra",
-    "Haryana"
+    "In India",
+    "In America"
    ],
    "c": 0,
-   "right": "Right! After Day 8, Maharashtra led with 45 gold medals. The final table comes after the Games end.",
-   "wrong": "Not quite. After Day 8, Maharashtra led with 45 gold medals, ahead of Haryana with 31."
+   "right": "Right! The quantum chip was developed in India and shown in Vijayawada.",
+   "wrong": "Not quite. The quantum chip was developed in India and shown in Vijayawada."
+  },
+  "in-sl-t20-series-start": {
+   "type": "check",
+   "q": "How many balls are there in one over?",
+   "a": [
+    "Six",
+    "Twenty"
+   ],
+   "c": 0,
+   "right": "Right! An over is six balls. In T20, each team bats for 20 overs.",
+   "wrong": "Not quite. An over is six balls. In T20, each team bats for 20 overs."
   }
  },
  "today": {
@@ -1220,7 +1200,7 @@
    {
     "name": "Srinivasa Ramanujan",
     "year": 1887,
-    "what": "An Indian mathematician, born in Erode. He mostly taught himself mathematics and kept notebooks of his discoveries. In 1914 he went to England to work with the mathematician G. H. Hardy. In 1918 he was elected a Fellow of the Royal Society.",
+    "what": "An Indian mathematician, born in Erode. National Mathematics Day marks his birthday.",
     "where": [
      "IN"
     ]
@@ -1283,7 +1263,7 @@
   "y": 1882,
   "t": "The first electric Christmas tree lights",
   "o": "On 22 December 1882, Edward H. Johnson, a colleague of the inventor Thomas Edison, switched on the first electric Christmas tree lights at his home in New York City, in the United States. He had wired 80 red, white and blue light bulbs by hand. Before electric lights, families used candles to light their Christmas trees.",
-  "x": "On this day in 1882, a man named Edward Johnson lit up a Christmas tree in New York. He used 80 small electric bulbs. They were red, white and blue. They were the first electric Christmas tree lights. Before that, families used candles on their trees.",
+  "x": "On this day in 1882, a man named Edward Johnson lit up a Christmas tree in New York. He used 80 electric bulbs. They were red, white and blue. They were the first electric Christmas tree lights. Before that, families used candles on their trees.",
   "why": "Strings of electric lights are now used at festivals and celebrations in many places, and they began with this one tree."
  },
  "puzzles": {
@@ -1757,7 +1737,7 @@
    {
     "d": "2026-12-22",
     "h": "Second try: liftoff, and the booster is caught",
-    "o": "On Sunday 20 December the countdown was stopped because of a problem with equipment on the ground. On Monday 21 December SpaceX tried again, and Starship lifted off from Starbase in Texas on its 16th test flight. A few minutes into the flight the two parts separated. The booster, called Super Heavy, flew back to the launch site, and the launch tower's giant arms caught it about six and a half minutes after liftoff. SpaceX announced: \"Super Heavy has been caught by Mechazilla!\" Mechazilla is a nickname for the tower's arms. It was the first catch of a third-generation, or V3, booster. The ship reached orbit, a path around Earth, carrying 24 Starlink satellites. That is half of the plan. SpaceX plans to try to catch the ship as well, about 22.5 hours after liftoff. SpaceX has said: \"If successful, this will mark the first full recovery of an orbital launch system.\" Tomorrow we look at how a catch works.",
+    "o": "On Sunday 20 December the countdown was stopped because of a problem with equipment on the ground. On Monday 21 December SpaceX tried again, and Starship lifted off from Starbase in Texas on its 16th test flight. A few minutes into the flight the two parts separated. The booster, called Super Heavy, flew back to the launch site, and the launch tower's giant arms caught it about six and a half minutes after liftoff. It was the first catch of a third-generation, or V3, booster. The ship reached orbit, a path around Earth, carrying 24 Starlink satellites. That is half of the plan. SpaceX plans to try to catch the ship as well, about 22.5 hours after liftoff. SpaceX has said: \"If successful, this will mark the first full recovery of an orbital launch system.\" Tomorrow we look at how a catch works.",
     "x": "On Sunday the countdown was stopped. There was a problem with equipment on the ground. On Monday SpaceX tried again. This time Starship lifted off from Texas! The two parts came apart. The booster flew back to the launch site. The tower's giant arms caught it. That was about six and a half minutes after liftoff. The ship flew on into space. It carries 24 satellites. Next, SpaceX plans to try to catch the ship too."
    },
    {

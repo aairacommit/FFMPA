@@ -233,7 +233,7 @@
     "t": "Quantum chip developed in India unveiled at Vijayawada event",
     "b": [
      "A [[qc-quantum|quantum]] chip, a part for a new kind of computer, was unveiled on Monday 21 December. Unveiled means shown in public. The chip was developed in India. It happened at an event called Quantum Leap Day in Vijayawada, India, in the state of Andhra Pradesh.",
-     "Quantum chips work using quantum bits, called [[qc-qubit|qubits]]. This chip, also called a processor, has 10 qubits.",
+     "Quantum chips work using quantum bits, called [[qc-qubit|qubits]]. An ordinary computer bit is either 0 or 1. A qubit can also be in a third state, called a superposition: a mix of 0 and 1 at the same time. This chip, also called a processor, has 10 qubits.",
      "At the same event, the state's Chief Minister, N. Chandrababu Naidu, launched the first [[qc-export|export]] orders of quantum parts built in [[qc-amaravati|Amaravati]]. Exports are goods sold to other countries. The orders are for the United States and Europe. They include cryogenic wiring, which is wiring for very cold quantum machines."
     ]
    },
@@ -260,6 +260,10 @@
     [
      "Deccan Chronicle, 18 Dec",
      "https://www.deccanchronicle.com/southern-states/andhra-pradesh/amaravati-quantum-leap-day-on-dec-21-2015192"
+    ],
+    [
+     "IBM, What is a qubit?",
+     "https://www.ibm.com/think/topics/qubit"
     ]
    ],
    "where": {
@@ -280,7 +284,7 @@
     "b": [
      "Weather experts say Tuesday will be very hot in South Australia. Helpers got ready early.",
      "Forty [[heat-aircraft|firefighting aircraft]] are waiting, ready to fly. A [[heat-ban|fire ban]] covers almost all of the state. That means no lighting fires outdoors.",
-     "In the state of Victoria, a health chief says to stay cool and drink water. A [[heat-change|cool change]], which means cooler air, is expected on Tuesday afternoon. Christmas Day should be cooler."
+     "In the state of Victoria, a health chief says to stay cool and drink water. Cooler air, a [[heat-change|cool change]], should reach South Australia on Tuesday afternoon. Christmas Day should be cooler."
     ]
    },
    "o": {
@@ -288,7 +292,7 @@
     "b": [
      "Helpers in south-east Australia got ready before the forecast peak of a [[heat-wave|heatwave]], a run of very hot days. South Australia put 40 [[heat-aircraft|firefighting aircraft]] on standby, which means ready to go, for Tuesday 22 December. It is the most the state has had ready at once.",
      "A total [[heat-ban|fire ban]], a rule against lighting fires outdoors, covers almost all of South Australia. Two areas, the Yorke Peninsula and the Eastern and Lower Eyre Peninsula, have the top fire danger rating. Melbourne is forecast to reach 41°C.",
-     "Brett Loughlin, chief officer of the South Australian Country Fire Service, asked people to plan what to do if a fire starts nearby. Victoria's chief health officer, Caroline McElnay, advised staying cool and drinking water. A [[heat-change|cool change]], a shift to cooler air, is forecast to reach Adelaide on Tuesday afternoon. Christmas Day is forecast to be cooler."
+     "Brett Loughlin, chief officer of the South Australian Country Fire Service, asked people to plan what to do if a fire starts nearby. Victoria's chief health officer, Caroline McElnay, advised staying cool and drinking water. A [[heat-change|cool change]], a shift to cooler air, is forecast to move across South Australia on Tuesday afternoon. Christmas Day is forecast to be cooler."
     ]
    },
    "think": "Helpers got ready before the hot day began. What do you and your family do to get ready for very hot weather?",
@@ -566,7 +570,7 @@
     "b": [
      "Avengers: Doomsday took an estimated $365 million at the [[bo2-box|box office]], the money from cinema ticket sales, in the United States and Canada. That was over its [[bo2-opening|opening weekend]], a film's first weekend in cinemas. By these estimates, it is the biggest opening weekend ever there. The final count will show whether the record stands. The previous record was set earlier this year by Spider-Man: Brand New Day.",
      "Worldwide, the film took an estimated $975 million. That is the second biggest global opening, behind Avengers: Endgame, which took $1.2 billion. So whether a film holds the record depends on which list you mean: the one for the United States and Canada, or the one for the whole world.",
-     "All of these figures are still [[bo2-est|estimates]], careful early figures that can change. The weekend figure is now in. The final counts are still to come."
+     "All of these figures are still [[bo2-est|estimates]], careful early figures that can change. The final counts are still to come."
     ]
    },
    "think": "A film can be first on one list and second on another. When you hear the word record, what would you want to ask first?",
@@ -872,13 +876,13 @@
    "Qubit",
    "tech",
    "Short for quantum bit. A quantum chip uses qubits to work.",
-   "Short for quantum bit. Quantum chips use qubits to work."
+   "Short for quantum bit, the basic unit of information in a quantum computer. An ordinary bit is either 0 or 1. A qubit can also be in a superposition, a mix of 0 and 1 at the same time."
   ],
   "qc-quantum": [
    "Quantum computer",
    "tech",
    "A new kind of computer. A quantum chip is one of its parts.",
-   "A new kind of computer whose chips work using quantum bits, called qubits."
+   "A new kind of computer whose chips work using quantum bits, called qubits, instead of ordinary bits."
   ],
   "qc-amaravati": [
    "Amaravati",
@@ -934,7 +938,7 @@
    ]
   },
   "g-australia-heatwave": {
-   "ctx": "Tuesday 22 December was forecast as the peak of the heat in south-east Australia, and the Yorke Peninsula and the Eastern and Lower Eyre Peninsula in South Australia were given the top fire danger rating. South Australia put 40 firefighting aircraft on standby, its largest such deployment, and total fire bans cover almost all of the state. A cool change is forecast to reach Adelaide on Tuesday afternoon and spread east on Wednesday.",
+   "ctx": "Tuesday 22 December was forecast as the peak of the heat in south-east Australia, and the Yorke Peninsula and the Eastern and Lower Eyre Peninsula in South Australia were given the top fire danger rating. South Australia put 40 firefighting aircraft on standby, its largest such deployment, and total fire bans cover almost all of the state. A cool change is forecast to move across South Australia on Tuesday afternoon and spread east on Wednesday.",
    "ask": "A total fire ban stops everyone from lighting fires outdoors for the day, including careful people. Is it fair to limit everyone in order to keep everyone safe, or should people who take great care be trusted to decide for themselves?",
    "jobs": [
     "Firefighter",

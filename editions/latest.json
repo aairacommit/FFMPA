@@ -132,24 +132,24 @@
    "date": "2026-12-20",
    "kind": "news",
    "x": {
-    "t": "Indian archer wins the same youth title again",
+    "t": "India's youth archery champion wins his title again",
     "b": [
-     "Ganesh Mani Ratnam Thirumuru is a young archer from India. Archers shoot arrows from a bow. He won a gold [[as-medal|medal]] on Sunday. He also won this event last time.",
-     "The event is in Sharjah, in the United Arab Emirates. Prithika Pradeep from India won a silver medal. An Indian men's team won silver too.",
+     "An archer from India won a gold [[as-medal|medal]] on Sunday. Archers shoot arrows from a bow. He also won this event last time.",
+     "The event is in Sharjah, in the United Arab Emirates. Another Indian archer won a silver medal. An Indian men's team won silver too.",
      "Silver means second place. Both lost their finals to archers from Chinese Taipei."
     ]
    },
    "o": {
-    "t": "India's Thirumuru keeps his Asian youth compound archery title",
+    "t": "India's Under-21 compound archery champion keeps his Asian title",
     "b": [
-     "Ganesh Mani Ratnam Thirumuru won gold in the Under-21 men's individual [[arch-compound|compound]] event at the Asian Youth Archery Championships on Sunday 20 December. A compound bow has small wheels called cams. The championships are in Sharjah, in the United Arab Emirates.",
-     "Thirumuru also won this title at the last championships, so he has [[arch-defend|defended]] it. That means he stayed champion by winning again. Two of India's silver [[as-medal|medals]] in Under-21 compound events came in finals against Chinese Taipei. Prithika Pradeep lost the women's individual final 125-118 to Chen Fang-yi of Chinese Taipei. The men's team lost its final 203-194 to Chinese Taipei.",
-     "Under-21 events are for archers younger than 21. Winning a title twice can be hard, because a new group of rivals tries to beat the champion."
+     "India's Under-21 men's individual [[arch-compound|compound]] champion won gold again at the Asian Youth Archery Championships on Sunday 20 December. The championships are in Sharjah, in the United Arab Emirates. Under-21 events are for archers younger than 21.",
+     "He also won this title at the last championships, so he has [[arch-defend|defended]] it. That means he stayed champion by winning again.",
+     "Two of India's silver [[as-medal|medals]] in Under-21 compound events came in finals against Chinese Taipei. India's archer in the women's individual final lost 125-118 to an archer from Chinese Taipei. The men's team lost its final 203-194 to Chinese Taipei."
     ]
    },
-   "think": "Thirumuru won the same title twice. Do you think winning a title again is harder or easier than winning it the first time? Why?",
+   "think": "This archer won the same title twice. Do you think winning a title again is harder or easier than winning it the first time? Why?",
    "quiz": {
-    "q": "Which colour medals did Prithika Pradeep and the Indian men's team win?",
+    "q": "Which colour medals did India win in the two finals against Chinese Taipei?",
     "a": [
      "Gold",
      "Silver",
@@ -250,7 +250,7 @@
    "o": {
     "t": "Rescuers help families after El Niño rains flood Ecuador's coast",
     "b": [
-     "Police and the military have been rescuing people and helping them leave risky areas on the coast of [[ec-ecuador|Ecuador]], a country in South America. The worst-hit places are San Vicente and the port city of Manta, in [[ec-manabi|Manabí province]]. A port city has a harbour where ships load and unload.",
+     "Police and the military have been rescuing people and helping them leave risky areas on the coast of [[ec-ecuador|Ecuador]], a country in South America. The worst-hit places are San Vicente and the city of Manta, in [[ec-manabi|Manabí province]].",
      "Torrential rain, meaning extremely heavy rain, fell on Friday 18 December. It caused floods and [[ec-slide|landslides]], when soil and rock slide down a slope. Ecuador now has a nationwide [[ec-emerg|state of emergency]], a special order that lets a government act faster in a crisis.",
      "The rain is linked to a powerful [[ec-nino|El Niño]], a natural pattern in the Pacific Ocean that changes the weather in many places. Peru, Uruguay, Argentina and Brazil are also having weather linked to El Niño."
     ]
@@ -372,10 +372,10 @@
    "A small metal disc given to someone for taking part in or winning an event."
   ],
   "arch-compound": [
-   "Compound bow",
-   "tech",
-   "A bow with small wheels called cams.",
-   "A bow with small wheels called cams, which make it easier to hold when it is fully pulled back."
+   "Compound",
+   "words",
+   "A kind of bow used in archery.",
+   "A kind of bow used in archery. It is also the name of a group of events at these championships."
   ],
   "arch-defend": [
    "Defend a title",
@@ -435,7 +435,7 @@
    "Manabí province",
    "places",
    "A part of Ecuador by the sea.",
-   "A province, or region, on Ecuador's Pacific coast. San Vicente and the port city of Manta are there."
+   "A province, or region, on Ecuador's Pacific coast. San Vicente and the city of Manta are there."
   ],
   "ec-slide": [
    "Landslide",
@@ -515,7 +515,7 @@
    ]
   },
   "in-archery-youth-asia": {
-   "ctx": "The 2026 Asian Youth Archery Championships in Sharjah, in the United Arab Emirates, are for archers in Under-18 and Under-21 age groups. On Sunday Ganesh Mani Ratnam Thirumuru kept his Under-21 men's compound title, while Prithika Pradeep and the Under-21 men's compound team won silver after losing finals to Chinese Taipei.",
+   "ctx": "The 2026 Asian Youth Archery Championships in Sharjah, in the United Arab Emirates, are for archers in Under-18 and Under-21 age groups. On Sunday an Indian archer kept his Under-21 men's compound title, while India's Under-21 women's individual archer and men's compound team won silver after losing finals to Chinese Taipei.",
    "ask": "Some people think youth competitions should focus on winning, because it teaches young athletes to perform under pressure. Others think they should be mainly about learning and enjoying the sport. What should matter most at this age, and why?",
    "jobs": [
     "Archery coach",
@@ -542,7 +542,7 @@
    ]
   },
   "g-ecuador-floods-el-nino": {
-   "ctx": "El Niño is a natural pattern in the Pacific Ocean that changes weather in many places. This time it has been linked to the heavy rain in Ecuador and to unusual weather in Peru, Uruguay, Argentina and Brazil. In Ecuador, the coastal province of Manabí, including San Vicente and the port city of Manta, was hit hardest by floods and landslides after torrential rain on 18 December.",
+   "ctx": "El Niño is a natural pattern in the Pacific Ocean that changes weather in many places. This time it has been linked to the heavy rain in Ecuador and to unusual weather in Peru, Uruguay, Argentina and Brazil. In Ecuador, the coastal province of Manabí, including San Vicente and the city of Manta, was hit hardest by floods and landslides after torrential rain on 18 December.",
    "ask": "When a country knows a weather pattern like El Niño may bring heavy rain, should it spend more on preparing in advance, or keep more money ready to help people after floods happen? What are the trade-offs of each choice?",
    "jobs": [
     "Oceanographer",
@@ -569,7 +569,7 @@
   "in-archery-youth-asia": {
    "type": "number",
    "v": "125-118",
-   "l": "Score in the Under-21 women's compound final, won by Chen Fang-yi of Chinese Taipei against India's Prithika Pradeep"
+   "l": "Score in the Under-21 women's compound final, won by Chinese Taipei against India"
   },
   "g-alta-badia-braathen": {
    "type": "number",
@@ -601,7 +601,7 @@
   },
   "in-archery-youth-asia": {
    "type": "check",
-   "q": "What colour medal did Thirumuru win?",
+   "q": "What colour medal did India's champion archer win?",
    "a": [
     "Gold",
     "Silver"

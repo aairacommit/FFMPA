@@ -17,7 +17,7 @@
     "t": "Parliament's Winter Session opens with protests",
     "b": [
      "[[pw-parliament|Parliament]] in New Delhi makes India's laws. Its Winter [[pw-session|Session]] opened on Monday 21 December.",
-     "Some members held up signs and called out slogans. They wanted to talk about tribal rights and voter lists. Parliament has two parts, called Houses. Both were [[pw-adjourn|adjourned]] until 2 pm. That means their meetings were paused.",
+     "Some members called out slogans. They wanted to talk about tribal rights and voter lists. Parliament has two parts, called Houses. One of them, the Lok Sabha, was [[pw-adjourn|adjourned]] until 2 pm. That means it was paused.",
      "The [[pw-speaker|Speaker]], Om Birla, asked members to keep order. The session is due to end on 30 December."
     ]
    },
@@ -25,13 +25,13 @@
     "t": "Parliament's Winter Session opens with protests on its first day",
     "b": [
      "India's [[pw-parliament|Parliament]], the body in New Delhi that makes the country's laws, opened its Winter [[pw-session|Session]] on Monday 21 December. A session is a period when Parliament meets. Parliament has two Houses, the Lok Sabha and the Rajya Sabha.",
-     "On the first day, opposition Members of Parliament (MPs), from parties that are not in the government, raised slogans and showed placards, signs held up to share a message. Their issues included tribal rights and the Special Intensive Revision of electoral rolls, a check of the official lists of voters. The protests came during Question Hour, a time when MPs can ask ministers questions. Both Houses were [[pw-adjourn|adjourned]], or paused, until 2 pm.",
+     "On the first day, opposition Members of Parliament (MPs), from parties that are not in the government, raised slogans. Their issues included tribal rights and the Special Intensive Revision of electoral rolls, a check of the official lists of voters. The protests came during Question Hour, a time when MPs can ask ministers questions. The Lok Sabha was [[pw-adjourn|adjourned]], or paused, until 2 pm.",
      "The [[pw-speaker|Speaker]] of the Lok Sabha, Om Birla, urged decorum, which means calm and orderly behaviour. The Speaker runs the meetings of the House and keeps order. The session is set to end on 30 December."
     ]
    },
    "think": "MPs sometimes protest to make sure an issue is heard. How can people who disagree strongly still find a way to talk and work together?",
    "quiz": {
-    "q": "Until what time were both Houses adjourned on the first day?",
+    "q": "Until what time was the Lok Sabha adjourned on the first day?",
     "a": [
      "11 am",
      "2 pm",
@@ -41,6 +41,14 @@
     "c": 1
    },
    "src": [
+    [
+     "ANI via WebIndia123, 21 Dec",
+     "https://news.webindia123.com/news/Articles/India/20261221/4535574.html"
+    ],
+    [
+     "UNI, 21 Dec",
+     "https://www.uniindia.com/national/par-ls-tribal-rights-chhattisgarh/284218"
+    ],
     [
      "NewsBytes, 21 Dec",
      "https://www.newsbytesapp.com/news/politics/parliament-winter-session-begins-with-protests/story"
@@ -80,8 +88,8 @@
    "o": {
     "t": "Australia's heatwave moves east as fire danger reaches top level",
     "b": [
-     "During a [[heat-wave|heatwave]], a run of very hot days, South Australia's government is offering \"Code Red\" support for people [[heat-rough|sleeping rough]], meaning people with no home. Homelessness services are staying open for longer. Heatwave warnings from the [[heat-bom|Bureau of Meteorology]], Australia's weather service, cover five states: New South Wales, Victoria, Tasmania, South Australia and Western Australia.",
-     "The [[heat-fire|fire danger]] rating for Tuesday 22 December is \"catastrophic\", the highest level, on the Yorke Peninsula and parts of the Eyre Peninsula in South Australia. Much of South Australia and western Victoria faces extreme fire danger.",
+     "During a [[heat-wave|heatwave]], a run of very hot days, South Australia is helping people [[heat-rough|sleeping rough]], meaning people with no home: homelessness services are staying open for longer. Heatwave warnings from the [[heat-bom|Bureau of Meteorology]], Australia's weather service, cover five states: New South Wales, Victoria, Tasmania, South Australia and Western Australia.",
+     "The [[heat-fire|fire danger]] rating for Tuesday 22 December is \"catastrophic\", the highest level, on the Yorke Peninsula and parts of the Eyre Peninsula in South Australia. Other parts of South Australia face extreme fire danger.",
      "Adelaide was forecast to reach 40 degrees Celsius on Monday. Melbourne is forecast to reach about 40 degrees on Tuesday, which would be its hottest day so far this summer. Adelaide's Christmas Day forecast is a cooler 29 degrees."
     ]
    },
@@ -506,7 +514,7 @@
  },
  "deep": {
   "in-parliament-winter-session": {
-   "ctx": "India's Parliament has two Houses, the Lok Sabha and the Rajya Sabha. The Winter Session opened on 21 December and is set to end on 30 December. On the first day both Houses were adjourned until 2 pm after opposition MPs protested over issues including tribal rights and the Special Intensive Revision of electoral rolls, and Speaker Om Birla urged decorum.",
+   "ctx": "India's Parliament has two Houses, the Lok Sabha and the Rajya Sabha. The Winter Session opened on 21 December and is set to end on 30 December. On the first day the Lok Sabha was adjourned until 2 pm after opposition MPs protested over issues including tribal rights and the Special Intensive Revision of electoral rolls, and Speaker Om Birla urged decorum.",
    "ask": "Some people say protests in the House are a fair way for MPs to make sure an issue is heard. Others say they stop Parliament from doing its other work, such as questions and debates. When MPs strongly disagree, what is the best way for them to raise an issue, and what could each approach achieve?",
    "jobs": [
     "Parliamentary reporter",
@@ -533,7 +541,7 @@
    ]
   },
   "g-australia-heatwave": {
-   "ctx": "Australia's fire danger ratings have several levels, and \"catastrophic\" is the highest. On Tuesday 22 December it applies to the Yorke Peninsula and parts of the Eyre Peninsula, while extreme fire danger covers much of South Australia and western Victoria. It is summer in the Southern Hemisphere, and cooler weather is forecast before Christmas, with Adelaide forecast to reach 29 degrees on Christmas Day.",
+   "ctx": "Australia's fire danger ratings have several levels, and \"catastrophic\" is the highest. On Tuesday 22 December it applies to the Yorke Peninsula and parts of the Eyre Peninsula, while other parts of South Australia face extreme fire danger. It is summer in the Southern Hemisphere, and cooler weather is forecast before Christmas, with Adelaide forecast to reach 29 degrees on Christmas Day.",
    "ask": "On days with the highest fire danger, should governments close parks, roads and events to keep people safe, or should people be trusted to make their own choices? What are the costs and benefits of each approach?",
    "jobs": [
     "Meteorologist",
@@ -564,7 +572,7 @@
   "in-parliament-winter-session": {
    "type": "number",
    "v": "2 pm",
-   "l": "Time until which both Houses were adjourned on the first day"
+   "l": "Time until which the Lok Sabha was adjourned on the first day"
   },
   "in-archery-youth-asia": {
    "type": "number",
@@ -596,8 +604,8 @@
     "Finished for good"
    ],
    "c": 0,
-   "right": "Right! Adjourned means paused. Both Houses were paused until 2 pm.",
-   "wrong": "Not quite. Adjourned means paused. Both Houses were paused until 2 pm."
+   "right": "Right! Adjourned means paused. The Lok Sabha was paused until 2 pm.",
+   "wrong": "Not quite. Adjourned means paused. The Lok Sabha was paused until 2 pm."
   },
   "in-archery-youth-asia": {
    "type": "check",
@@ -681,7 +689,7 @@
  "learn": {
   "subject": "Science",
   "cat": "science",
-  "link": "From the Starship story: SpaceX stopped the countdown for its Starship rocket in Texas on Sunday",
+  "link": "From this morning's Starship story: SpaceX stopped the countdown for its Starship rocket in Texas on Sunday",
   "x": {
    "t": "How does a rocket work?",
    "b": [

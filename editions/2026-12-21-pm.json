@@ -674,7 +674,7 @@
    {
     "name": "Krishnamachari Srikkanth",
     "year": 1959,
-    "what": "An Indian cricketer, born in Madras, now called Chennai. He was an opening batter. In the 1983 World Cup final he made 38, the highest score of the match, and India made 183. He played 43 Tests and made 2,062 runs, and played 146 one-day internationals and made 4,091 runs.",
+    "what": "An Indian cricketer, born in Madras, now called Chennai. He was an opening batter. In the 1983 World Cup final he made 38, the top score for India. He played 43 Tests and made 2,062 runs, and played 146 one-day internationals and made 4,091 runs.",
     "where": [
      "IN"
     ]
@@ -682,7 +682,7 @@
    {
     "name": "Robert Brown",
     "year": 1773,
-    "what": "A Scottish botanist, which means a plant scientist, born in Montrose in Scotland. Brownian motion, the random movement of tiny particles in a liquid, is named after him. In 1831 he gave the nucleus of a cell its name."
+    "what": "A Scottish botanist, which means a plant scientist, born in Montrose in Scotland. Brownian motion, the random movement of tiny particles in a liquid, is named after him. In 1831 he was the first to describe the nucleus of plant cells."
    }
   ]
  },
@@ -694,8 +694,8 @@
    "t": "How does a rocket work?",
    "b": [
     "A rocket burns fuel. This makes hot gas. The gas is pushed out of the back. That makes the rocket move forward.",
-    "Space has no air. A rocket still works there. That is because a rocket carries everything it needs.",
-    "A rocket gets lighter as its fuel burns. It starts off slowly. Then it goes faster and faster as it climbs. Many rockets drop the parts they have used up. These parts are called stages."
+    "Space has no air. A rocket still works there. That is because a rocket carries what its fuel needs to burn.",
+    "A rocket gets lighter as its fuel burns. It starts off slowly. Then it goes faster and faster as it climbs."
    ],
    "remember": "A rocket pushes hot gas out of the back. That makes the rocket move forward.",
    "q": "What makes a rocket move forward?",
@@ -707,16 +707,16 @@
    "c": 1
   },
   "o": {
-   "t": "How does a rocket work, and why does it drop parts?",
+   "t": "How does a rocket work, even in space?",
    "b": [
     "A rocket produces thrust, the force that pushes it along, by burning fuel. Burning makes hot gas, and pushing the gas out of the back of the engine makes the rocket move forward. This follows Newton's third law of motion, which says that for every action there is an equal and opposite reaction. The rocket pushes on the gas, and the gas in turn pushes on the rocket.",
-    "A rocket engine carries everything it needs, which is why it works in space, where there is no air. The things a rocket carries to burn are called propellants. There are two kinds: the fuel, and the oxidizer, which is the substance the fuel needs in order to burn. In a liquid rocket the two are stored separately as liquids. Other rockets use solid fuels.",
-    "Most of the weight of a rocket is the weight of its propellants. As they burn, the rocket gets lighter, so it starts off moving slowly and goes faster and faster as it climbs into space. Rockets also drop used parts to get lighter, which is called staging."
+    "A rocket carries its own oxidizer, the substance its fuel needs in order to burn, which is why it works in space, where there is no air. The things a rocket burns are called propellants: the fuel and the oxidizer. A liquid rocket stores both and pumps them into the engine to burn them. Propellants can also be solid.",
+    "By far the largest part of a rocket's mass is its propellants. As they burn, the rocket gets lighter, so it starts off moving slowly and goes faster and faster as it climbs into space."
    ],
    "remember": "A rocket pushes gas out of the back and the gas pushes the rocket forward. That is Newton's third law of motion.",
    "q": "Why does a rocket engine work in space, where there is no air?",
    "a": [
-    "It carries everything it needs",
+    "It carries its own oxidizer",
     "It uses propellers",
     "It stops burning fuel"
    ],
@@ -1177,7 +1177,7 @@
    "why": "A company called SpaceX has a very tall rocket called Starship. It wants to catch both parts of the rocket when they come back. On Sunday the countdown was stopped. SpaceX plans to try again."
   },
   "o": {
-   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped about 21 minutes before liftoff. This week we follow the plan, step by step, whenever the rocket flies."
+   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped. This week we follow the plan, step by step, whenever the rocket flies."
   },
   "facts": [
    [
@@ -1193,15 +1193,15 @@
     "Starlink satellites the ship is due to deploy"
    ],
    [
-    "21",
-    "minutes before liftoff when Sunday's countdown was stopped"
+    "75",
+    "minutes in Sunday's launch window"
    ]
   ],
   "days": [
    {
     "d": "2026-12-21",
     "h": "The plan: catch both halves of a giant rocket",
-    "o": "Starship is a rocket built by SpaceX, a United States company. It is 124 metres tall and has two parts. The lower part is the booster, called Super Heavy, which lifts the rocket off the ground. The upper part, or upper stage, is the ship, also called Starship. On Flight 16, SpaceX plans to catch both parts with the launch tower's giant mechanical arms, commonly called \"chopsticks\". SpaceX caught a ship for the first time on Flight 15 in November 2026. On this flight the booster is due back about six and a half minutes after liftoff, the moment a rocket leaves the ground, and the ship after about 22.5 hours. The ship is also due to deploy, or release, 24 Starlink satellites. On Sunday 20 December the countdown, the timed list of steps before a launch, was stopped about 21 minutes before liftoff. The cause was a problem with equipment on the ground at the launch pad in Texas. Calling off a launch like this is known as a scrub. SpaceX plans to try again on Monday 21 December. Sunday's launch window, the period when the rocket is allowed to lift off, lasted 75 minutes and opened at 3 pm Central Time in Texas. Tuesday 22 December is the last backup day. After that, SpaceX would stand down and resume attempts on 4 January. NASA, the United States space agency, is working with SpaceX on a version of Starship to carry astronauts to the Moon's surface for its Artemis programme.",
+    "o": "Starship is a rocket built by SpaceX, a United States company. It is 124 metres tall and has two parts. The lower part is the booster, called Super Heavy, which lifts the rocket off the ground. The upper part, or upper stage, is the ship, also called Starship. On Flight 16, SpaceX plans to catch both parts with the launch tower's giant mechanical arms, commonly called \"chopsticks\". SpaceX caught a ship for the first time on Flight 15 in November 2026. On this flight the booster is due back about six and a half minutes after liftoff, the moment a rocket leaves the ground, and the ship after about 22.5 hours. The ship is also due to deploy, or release, 24 Starlink satellites. On Sunday 20 December the countdown, the timed list of steps before a launch, was stopped. The cause was a problem with equipment on the ground at the launch pad in Texas. Calling off a launch like this is known as a scrub. SpaceX plans to try again on Monday 21 December. Sunday's launch window, the period when the rocket is allowed to lift off, lasted 75 minutes and opened at 3 pm Central Time in Texas. Tuesday 22 December is the last backup day. After that, SpaceX would stand down and resume attempts on 4 January.",
     "x": "Starship is a very tall rocket. It is 124 metres tall. A company called SpaceX built it. The rocket has two parts. The bottom part is called the booster. The top part is called the ship. SpaceX wants to catch both parts when they come back. A tall tower has giant arms to catch them. People call the arms \"chopsticks\". SpaceX caught a ship for the first time in November. On Sunday the rocket was ready in Texas. Then the countdown was stopped. There was a problem with equipment on the ground. SpaceX plans to try again on Monday. Tuesday is the last backup day. After that, the next try would be on 4 January."
    },
    {

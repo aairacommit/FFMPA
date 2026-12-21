@@ -225,16 +225,16 @@
     "t": "A quantum chip developed in India is shown in Vijayawada",
     "b": [
      "A new computer chip was shown on Monday in Vijayawada, India. It was developed in India.",
-     "It is a [[qc-quantum|quantum]] chip. That is a part for a new kind of computer. The chip works using ten [[qc-qubit|qubits]].",
-     "Quantum parts built in [[qc-amaravati|Amaravati]] will also be [[qc-export|sold abroad]]. The first orders are for America and Europe. They include wiring for very cold machines."
+     "It is a [[qc-quantum|quantum]] chip. That is a part for a new kind of computer. The chip works using ten [[qc-qubit|qubits]]. Qubit is short for quantum bit.",
+     "Quantum parts built in [[qc-amaravati|Amaravati]] will also be [[qc-export|sold to other countries]]. The first orders are for America and Europe."
     ]
    },
    "o": {
     "t": "Quantum chip developed in India unveiled at Vijayawada event",
     "b": [
-     "A [[qc-quantum|quantum]] chip developed in India was unveiled, which means shown in public, on Monday 21 December. It happened at an event called Quantum Leap Day in Vijayawada, India, in the state of Andhra Pradesh.",
+     "A [[qc-quantum|quantum]] chip, a part for a new kind of computer, was unveiled on Monday 21 December. Unveiled means shown in public. The chip was developed in India. It happened at an event called Quantum Leap Day in Vijayawada, India, in the state of Andhra Pradesh.",
      "Quantum chips work using quantum bits, called [[qc-qubit|qubits]]. This chip, also called a processor, has 10 qubits.",
-     "At the same event, the state's Chief Minister, N. Chandrababu Naidu, launched the first [[qc-export|export]] orders of quantum hardware built in [[qc-amaravati|Amaravati]]. Exports are goods sold to other countries. The orders are for the United States and Europe. They include cryogenic wiring, which is wiring for very cold quantum machines."
+     "At the same event, the state's Chief Minister, N. Chandrababu Naidu, launched the first [[qc-export|export]] orders of quantum parts built in [[qc-amaravati|Amaravati]]. Exports are goods sold to other countries. The orders are for the United States and Europe. They include cryogenic wiring, which is wiring for very cold quantum machines."
     ]
    },
    "think": "If you could build a part for a brand new kind of machine, what would you want that machine to do?",
@@ -448,12 +448,12 @@
    "o": {
     "t": "India and Sri Lanka begin three-match T20 series in Rajkot",
     "b": [
-     "India's men's cricket team and Sri Lanka begin a [[t20-series|series]] of three [[t20-cricket|T20]] matches today, Tuesday 22 December, in Rajkot, India. A series is a set of matches between the same two teams. The first match starts at 7 pm India time.",
-     "T20 is a shorter kind of cricket match. Each team bats for 20 [[t20-over|overs]], and an over is six balls bowled by one bowler. The team that scores more runs wins. The second match is in Cuttack on 24 December and the third is in Pune on 27 December.",
-     "The two teams have just finished a one-day series. Sri Lanka won the first match, and India won the next two to take the series 2-1. In the last one, on Saturday 19 December in Ahmedabad, India won by nine wickets, which means only one of their batters got out."
+     "The men's cricket teams of India and Sri Lanka begin a [[t20-series|series]] of three [[t20-cricket|T20]] matches today, Tuesday 22 December, in Rajkot, India. A series is a set of matches between the same two teams. The first match starts at 7 pm India time.",
+     "T20 is a kind of cricket match. Each team bats for 20 [[t20-over|overs]], and an over is six balls bowled by one bowler. The team that scores more runs wins. The second match is in Cuttack on 24 December and the third is in Pune on 27 December.",
+     "The two teams have just finished a one-day series. Sri Lanka won the first match, and India won the next two to take the series 2-1. The last one was on Saturday 19 December in Ahmedabad. India won by nine wickets. Only one of their batters got out."
     ]
    },
-   "think": "A T20 match is much shorter than a one-day match. Would you rather watch a short game or a long one, and why?",
+   "think": "In a T20 match, each team bats for only 20 overs. Would you rather watch a short game or a long one, and why?",
    "quiz": {
     "q": "How many overs does each team bat for in a T20 match?",
     "a": [
@@ -871,7 +871,7 @@
   "qc-qubit": [
    "Qubit",
    "tech",
-   "A quantum bit. Quantum chips use qubits to work.",
+   "Short for quantum bit. A quantum chip uses qubits to work.",
    "Short for quantum bit. Quantum chips use qubits to work."
   ],
   "qc-quantum": [
@@ -997,8 +997,8 @@
    ]
   },
   "in-sl-t20-series-start": {
-   "ctx": "Cricket is played in different lengths, and T20 is a short one: each team bats for 20 overs, which is 120 balls. India beat Sri Lanka 2-1 in the one-day series that ended in Ahmedabad on 19 December, and the three T20 matches are in Rajkot, Cuttack and Pune between 22 and 27 December.",
-   "ask": "A T20 match gives each team only 120 balls, fewer than in a one-day match. Does a shorter match make cricket more exciting and easier to follow, or does a longer match give a fairer test of a team's skill?",
+   "ctx": "In T20 cricket, each team bats for 20 overs, which is 120 balls. India beat Sri Lanka 2-1 in the one-day series that ended in Ahmedabad on 19 December, and the three T20 matches are in Rajkot, Cuttack and Pune between 22 and 27 December.",
+   "ask": "A T20 match gives each team only 120 balls. Does a shorter match make cricket more exciting and easier to follow, or does a longer match give a fairer test of a team's skill?",
    "jobs": [
     "Cricket coach",
     "Sports commentator",
@@ -1055,7 +1055,7 @@
   "in-quantum-chip-amaravati": {
    "type": "number",
    "v": "10",
-   "l": "Qubits in the quantum chip unveiled in Vijayawada"
+   "l": "Qubits in the quantum chip shown in Vijayawada"
   },
   "in-sl-t20-series-start": {
    "type": "number",

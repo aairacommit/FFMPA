@@ -1,0 +1,1297 @@
+{
+ "schema": 1,
+ "date": "2026-12-22",
+ "edition": "pm",
+ "countries": [
+  "IN"
+ ],
+ "stories": [
+  {
+   "id": "in-htt40-ankur",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "✈️",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "India's Air Force gets a new plane for new pilots",
+    "b": [
+     "India's [[htt-air-force|Air Force]] has a new plane for training pilots. It is called Ankur.",
+     "A company in India called [[htt-hal|HAL]] built it. More than half of the plane is made in India. Some important parts, like the engine, still come from other countries.",
+     "On Tuesday, the head of the Air Force flew it at [[htt-tambaram|Tambaram]], in Chennai. The Air Force has ordered 70 of these planes for new pilots."
+    ]
+   },
+   "o": {
+    "t": "Air Force takes in Ankur, a training plane built in India",
+    "b": [
+     "On Tuesday 22 December, the [[htt-air-force|Indian Air Force]] inducted the HTT-40, a basic trainer aircraft named Ankur. Inducted means taken into service. A basic trainer is a plane that new pilots learn to fly in. The ceremony was at Air Force Station [[htt-tambaram|Tambaram]], in Chennai.",
+     "Air Chief Marshal Ashutosh Dixit, the Chief of the Air Staff, who leads the Air Force, inducted the plane. Air Marshal S Shrinivas, head of Training Command, also attended. Both officers flew the HTT-40 during the ceremony.",
+     "The plane is made by [[htt-hal|Hindustan Aeronautics Limited (HAL)]]. It has a [[htt-glass-cockpit|glass cockpit]], where screens show flight information, and advanced avionics, electronics that help the pilot. About 60 per cent of the plane is [[htt-indigenous|indigenous]], or made in India, but some important parts, including the engine, still come from abroad. The Air Force has ordered 70 of them for its new pilots."
+    ]
+   },
+   "think": "Every pilot starts by learning on a training plane. What is something you learned step by step, starting with the basics?",
+   "quiz": {
+    "q": "About how much of the Ankur plane is made in India?",
+    "a": [
+     "About 30 per cent",
+     "About 60 per cent",
+     "About 90 per cent",
+     "All of it"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Deccan Herald, 22 Dec",
+     "https://www.deccanherald.com/india/iaf-inducts-indigenous-htt-40-basic-trainer-aircraft-named-ankur-4263454"
+    ],
+    [
+     "The Week, 22 Dec",
+     "https://www.theweek.in/news/defence/2026/12/22/iaf-inducts-htt-40-basic-trainer-aircraft-what-next-for-indias-indigenous-pilot-trainer-programme.html"
+    ],
+    [
+     "PTI in The Pioneer, 22 Dec",
+     "https://dailypioneer.com/india/iaf-inducts-indigenous-htt-40-trainer-aircraft-ankur-at-tambaram-airbase"
+    ],
+    [
+     "News On AIR, 22 Dec",
+     "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/"
+    ]
+   ],
+   "where": {
+    "n": "Tambaram, Chennai, India",
+    "lat": 12.9,
+    "lon": 80.1
+   }
+  },
+  {
+   "id": "g-us-christmas-storm",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌨️",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "A big storm brings snow and rain to the US in Christmas week",
+    "b": [
+     "A big storm is coming to the middle and east of the US. Many families travel in Christmas week.",
+     "Weather experts called [[st-forecaster|forecasters]] track it. Strong storms may come to the south on Tuesday. Snow may fall farther north.",
+     "On Christmas Eve, heavy rain and wind are expected on the [[st-eastcoast|East Coast]]. Some flights may be late. The storm should be gone from the East by Christmas Day."
+    ]
+   },
+   "o": {
+    "t": "Christmas week storms bring snow and rain to the US",
+    "b": [
+     "Stormy weather is causing travel trouble in the United States during Christmas week. On Sunday 20 December, a snowstorm hit Seattle, in the Pacific Northwest. The city's main airport had a [[st-groundstop|ground stop]], an order that holds flights back, and hundreds of flights were cancelled.",
+     "[[st-forecaster|Forecasters]], scientists who predict the weather, expect a large storm in the middle and east of the country this week. On Tuesday, storms are expected in the southern states, and some could be severe, or very strong. From Tuesday night, several inches of snow are expected across [[st-plains|the Plains]] and the Upper Midwest, farther north. On Wednesday the storms move east.",
+     "On Thursday, Christmas Eve, heavy, windy rain is expected along the [[st-eastcoast|East Coast]], and flight delays are possible. Families can check the forecast and their travel plans before setting off. The storm is expected to have left the East by Christmas Day."
+    ]
+   },
+   "think": "If your family had a long trip planned and a storm was forecast, what would you check before setting off?",
+   "quiz": {
+    "q": "What is expected along the US East Coast on Christmas Eve?",
+    "a": [
+     "A heatwave",
+     "Thick fog all day",
+     "Heavy, windy rain",
+     "A dust storm"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "ABC News, 21 Dec",
+     "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
+    ],
+    [
+     "The Weather Channel, 21 Dec",
+     "https://weather.com/2026/12/20/travel/christmas-travel-forecast-storm"
+    ],
+    [
+     "Seattle Times via The Spokesman-Review, 20 Dec",
+     "https://www.spokesman.com/stories/2026/dec/20/wa-weather-snow-smacks-seattle-hundreds-of-sea-tac/"
+    ]
+   ]
+  },
+  {
+   "id": "g-willard-triceratops",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🦕",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "Meet Willard, a giant Triceratops",
+    "b": [
+     "Scientists have studied a giant [[wil-triceratops|Triceratops]]. Its nickname is Willard. They say it is one of the biggest Triceratops ever studied.",
+     "Willard is more than 8 metres long. Scientists think it weighed more than 10 tonnes. Its [[coe-fossil|fossil]] bones were found in [[wil-north-dakota|North Dakota]], in the USA.",
+     "Now Willard is on show in a museum in Switzerland. Visitors can go and see it there."
+    ]
+   },
+   "o": {
+    "t": "Willard is one of the biggest Triceratops ever described",
+    "b": [
+     "[[wil-palaeontologist|Palaeontologists]], scientists who study ancient life, have described a giant [[wil-triceratops|Triceratops]] nicknamed Willard. It belongs to the species Triceratops prorsus, one kind of Triceratops. The team says it is one of the biggest Triceratops skeletons ever described. Its [[coe-fossil|fossil]] bones were found in [[wil-north-dakota|North Dakota]], USA.",
+     "Willard is more than 8 metres long, measured along the curve of its backbone. The team estimates that it weighed more than 10 tonnes. The skeleton is now on show at the Sauriermuseum in Aathal, Switzerland.",
+     "The study's authors include Dr Simone Maganuco of the Natural History Museum of Milan, Italy, and Dr Nizar Ibrahim of a dinosaur museum in Bavaria, Germany. They published their work in the Swiss Journal of Palaeontology, a [[wil-journal|journal]] where scientists share research. Now other scientists can read the study and check the measurements."
+    ]
+   },
+   "think": "Willard is more than 8 metres long. How could you show that length at home or at school?",
+   "quiz": {
+    "q": "Where is Willard on show now?",
+    "a": [
+     "North Dakota, USA",
+     "Aathal, Switzerland",
+     "Milan, Italy",
+     "Bavaria, Germany"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Pensoft via EurekAlert, 21 Dec",
+     "https://www.eurekalert.org/news-releases/1156896"
+    ],
+    [
+     "Sci.News, 21 Dec",
+     "https://www.sci.news/paleontology/willard-triceratops-prorsus-15281.html"
+    ],
+    [
+     "Pensoft blog, 22 Dec",
+     "https://blog.pensoft.net/2026/12/22/palaeontologists-describe-one-of-the-largest-triceratops-skeletons-and-shed-light-on-animal-that-could-stand-up-to-a-t-rex/"
+    ]
+   ],
+   "where": {
+    "n": "Aathal, Switzerland",
+    "lat": 47.35,
+    "lon": 8.77
+   }
+  },
+  {
+   "id": "in-khelo-athletics-records",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏃",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "Young athletes set 11 new records at Khelo India",
+    "b": [
+     "Athletics at the Khelo India Youth Games ended on Monday. Young athletes set 11 [[kh-meet-record|meet records]]. A meet record is the best time or distance ever at these Games.",
+     "One boys' race was a [[kh-photo-finish|photo finish]]. A camera picture showed who won. The winner from Telangana set a new record.",
+     "The Games are being held in [[kh-telangana|Telangana]]. Maharashtra lead the [[kh-medal-table|medal table]], with 54 gold medals so far."
+    ]
+   },
+   "o": {
+    "t": "Khelo India athletics ends with 11 meet records",
+    "b": [
+     "Athletics at the Khelo India Youth Games ended on Monday 21 December at JN Stadium in Hanumakonda, [[kh-telangana|Telangana]]. Young athletes competing for their states set 11 [[kh-meet-record|meet records]], the best marks ever at these Games.",
+     "In the boys' 200 m, a Telangana athlete won in 21.24 seconds, a meet record, in a [[kh-photo-finish|photo finish]] with a Maharashtra athlete. A photo of the finish line decides such a close race. He had already won the 400 m in a meet record of 47.22 seconds.",
+     "A Kerala athlete won the girls' 100 m hurdles, a race over barriers, in a meet record of 13.84 seconds. She also won the heptathlon, a contest of seven events. A Maharashtra athlete set a 13.29 second meet record in the boys' 110 m hurdles. Maharashtra lead the [[kh-medal-table|medal table]] with 54 golds so far, ahead of Haryana. The hosts, Telangana, are eighth."
+    ]
+   },
+   "think": "A photo finish shows that a tiny difference can decide a race. Have you ever finished something very close to someone else? How did it feel?",
+   "quiz": {
+    "q": "How many meet records were set in athletics at the Khelo India Youth Games?",
+    "a": [
+     "5",
+     "11",
+     "20",
+     "30"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "myKhel, 21 Dec",
+     "https://www.mykhel.com/more-sports/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records-462681.html"
+    ],
+    [
+     "Khel Now, 22 Dec",
+     "https://khelnow.com/khelo-india-games/day-11-report-khelo-india-youth-games-202612"
+    ],
+    [
+     "PTI in ThePrint, 19 Dec",
+     "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+    ],
+    [
+     "Deccan Chronicle, 19 Dec",
+     "https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-athletes-shine-at-khelo-india-ramu-lodenga-strikes-gold-anandi-and-madavi-somu-bag-bronze-medals-2015568"
+    ]
+   ],
+   "where": {
+    "n": "Hanumakonda, Telangana, India",
+    "lat": 18.0,
+    "lon": 79.6
+   }
+  },
+  {
+   "id": "g-metop-winds-delay",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🛰️",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "Weather satellite launch has been put off again",
+    "b": [
+     "A [[rocket|rocket]] is waiting to carry a new [[mt-satellite|weather satellite]] into space. The weather was not right, so the launch was put off again.",
+     "A weather satellite looks at Earth from space. It measures things like wind, rain and clouds. This helps people make [[mt-forecast|weather forecasts]].",
+     "The rocket is at [[mt-kourou|Kourou]], in South America. The next try is early on Wednesday 23 December, India time."
+    ]
+   },
+   "o": {
+    "t": "Unsuitable weather delays Ariane 6 satellite launch again",
+    "b": [
+     "The launch of Metop-SGB1, a European [[mt-satellite|weather satellite]], has been put off again. The [[mt-ariane|Ariane 6]] rocket's launch was moved because of unfavourable weather, weather not suitable for a launch.",
+     "The first attempt, on 17 December, was stopped by a technical event during the countdown, the timed steps before liftoff. Since then, weather has held back the later tries. Each time, the team chose to wait rather than fly in unsuitable weather.",
+     "The new target is 6:06 am India time on Wednesday 23 December, which is 21:36 on 22 December at Europe's Spaceport in [[mt-kourou|Kourou]], French Guiana. The satellite should separate from the rocket about 65 minutes after liftoff. Metop-SGB1 will measure things such as rain, clouds and winds, to help [[mt-forecast|weather forecasting]] and climate research."
+    ]
+   },
+   "think": "Metop-SGB1 will measure rain, clouds and winds. Which of these would be most useful to know about where you live, and why?",
+   "quiz": {
+    "q": "What will Metop-SGB1 measure to help weather forecasts?",
+    "a": [
+     "Earthquakes under the sea",
+     "Rain, clouds and winds",
+     "Light from faraway stars",
+     "Traffic on busy roads"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "ESA, 21 Dec",
+     "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+    ],
+    [
+     "CNES, 22 Dec",
+     "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
+    ],
+    [
+     "Cosmic Herald, 22 Dec",
+     "https://cosmicherald.com/article/metop-sg-b1-ariane-6-launch-delay-december-2026"
+    ],
+    [
+     "Arianespace, 18 Dec",
+     "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
+    ],
+    [
+     "Geekiki, 21 Dec",
+     "https://geekiki.com/blog/metop-sg-b1-ariane-6-ventos-altitude-21-dezembro-21h36?lang=en"
+    ]
+   ],
+   "where": {
+    "n": "Kourou, French Guiana",
+    "lat": 5.2,
+    "lon": -52.7
+   }
+  },
+  {
+   "id": "g-alta-badia-night-slalom",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "⛷️",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "Meillard wins a night ski race in the snow",
+    "b": [
+     "Loïc Meillard from Switzerland won a [[abs-slalom|slalom]] ski race on Monday. It was in Alta Badia, in Italy.",
+     "The race was at night, under [[abs-floodlights|floodlights]]. These are very bright lamps. Heavy snow was falling.",
+     "A slalom has two runs down the hill. The two times are added together. Meillard won by less than half a second."
+    ]
+   },
+   "o": {
+    "t": "Meillard wins Alta Badia's first night slalom in falling snow",
+    "b": [
+     "Switzerland's Loïc Meillard won the men's [[abs-world-cup|World Cup]] [[abs-slalom|slalom]] at Alta Badia, Italy, on 21 December. Clément Noël of France was second, 0.48 seconds behind, and Eduard Hallberg of Finland was third, 0.56 behind. It was Meillard's 10th World Cup win and his first slalom win of the season.",
+     "It was the first World Cup slalom on the Gran Risa slope to be raced at night under [[abs-floodlights|floodlights]], very bright lamps. The resort held its first World Cup slalom 20 years ago. Heavy snow fell. A slalom is skied in two runs on two different courses, and the two times are added together.",
+     "After the first run, Meillard led, with Lucas Pinheiro Braathen of Brazil 0.21 seconds behind. Halfway down his second run, Pinheiro Braathen made a mistake and dropped to seventh. He still leads the overall World Cup, the ranking for the whole season, as the racing goes on."
+    ]
+   },
+   "think": "The skiers raced at night in heavy snow. What is something you have done that felt harder in the dark or in bad weather, and how did you manage?",
+   "quiz": {
+    "q": "Which country is Loïc Meillard from?",
+    "a": [
+     "France",
+     "Switzerland",
+     "Finland",
+     "Brazil"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "AP, 21 Dec",
+     "https://medicinehatnews.com/sports/national-sports/2026/12/21/olympic-champion-meillard-wins-world-cup-slalom-after-pinheiro-braathen-loses-rhythm-on-fast-run/"
+    ],
+    [
+     "Reuters, 21 Dec",
+     "https://www.devdiscourse.com/article/international/4024204-alpine-skiing-meillard-claims-his-first-slalom-win-this-season-in-alta-badia"
+    ],
+    [
+     "Ski Racing Media, 21 Dec",
+     "https://skiracing.com/loic-meillard-finds-redemption-with-historic-alta-badia-night-slalom-victory/"
+    ],
+    [
+     "Ski Racing Media, run 1, 21 Dec",
+     "https://skiracing.com/loic-meillard-leads-historic-alta-badia-night-slalom-after-snowy-run-1/"
+    ],
+    [
+     "Olympics.com, Alpine skiing disciplines",
+     "https://www.olympics.com/ioc/news/the-differences-between-alpine-skiing-disciplines"
+    ]
+   ],
+   "where": {
+    "n": "Alta Badia, Italy",
+    "lat": 46.55,
+    "lon": 11.87
+   }
+  }
+ ],
+ "glossary": {
+  "htt-air-force": [
+   "Indian Air Force",
+   "civics",
+   "The part of India's defence services that protects the country from the air, with its own planes and pilots.",
+   "The part of India's defence services that works in the air, with its own planes, pilots and training schools."
+  ],
+  "htt-hal": [
+   "HAL",
+   "tech",
+   "A company in India that builds planes.",
+   "Hindustan Aeronautics Limited, an Indian company that builds aircraft, including the HTT-40."
+  ],
+  "htt-tambaram": [
+   "Tambaram",
+   "places",
+   "A place in Chennai, India, with an Air Force station.",
+   "A part of the Chennai area in India, home to Air Force Station Tambaram, where the ceremony was held."
+  ],
+  "htt-glass-cockpit": [
+   "Glass cockpit",
+   "tech",
+   "Where the pilot sits, with screens that show how the flight is going.",
+   "A cockpit, the place where the pilot sits and flies, that uses digital screens to show flight information instead of many separate dials."
+  ],
+  "htt-indigenous": [
+   "Indigenous",
+   "words",
+   "Here, it means made in the country itself.",
+   "Here it means made in India itself, rather than bought from another country."
+  ],
+  "kh-meet-record": [
+   "Meet record",
+   "words",
+   "The best mark ever at one sports event.",
+   "The best time, distance or score ever achieved at a particular sports event."
+  ],
+  "kh-medal-table": [
+   "Medal table",
+   "words",
+   "A list that shows who has won the most medals.",
+   "A list that ranks teams, states or countries by the medals they have won."
+  ],
+  "kh-photo-finish": [
+   "Photo finish",
+   "words",
+   "A race so close that a photo shows who won.",
+   "A finish so close that officials look at a picture of the finish line to decide the winner."
+  ],
+  "kh-telangana": [
+   "Telangana",
+   "places",
+   "A state in the south of India.",
+   "A state in southern India, which is hosting the Khelo India Youth Games."
+  ],
+  "wil-triceratops": [
+   "Triceratops",
+   "science",
+   "A big dinosaur with horns on its head.",
+   "A large horned dinosaur. Scientists have named more than one species, or kind, of Triceratops."
+  ],
+  "coe-fossil": [
+   "Fossil",
+   "science",
+   "The very old remains of a plant or animal, kept in rock.",
+   "The remains or marks of an ancient living thing, kept in rock for a very long time."
+  ],
+  "wil-north-dakota": [
+   "North Dakota",
+   "places",
+   "A state in the USA.",
+   "A state in the north of the United States of America, where Willard's bones were found."
+  ],
+  "wil-palaeontologist": [
+   "Palaeontologist",
+   "people",
+   "A scientist who studies very old living things from long ago.",
+   "A scientist who studies ancient life, mostly by looking at fossils."
+  ],
+  "wil-journal": [
+   "Journal",
+   "words",
+   "A magazine where scientists write about what they found.",
+   "A publication where scientists share their research, so that other scientists can read it and check it."
+  ],
+  "abs-slalom": [
+   "Slalom",
+   "words",
+   "A ski race with many quick turns through gates set close together.",
+   "A ski race on a short course with gates set very close together. It is skied in two runs, and the two times are added."
+  ],
+  "abs-floodlights": [
+   "Floodlights",
+   "words",
+   "Very bright lamps that light up a big space at night.",
+   "Very bright lamps that light up a large outdoor area, such as a ski slope or a sports ground, after dark."
+  ],
+  "abs-world-cup": [
+   "World Cup",
+   "words",
+   "A set of top races held in many places through the winter.",
+   "A series of top-level races held in different places through the season. Results across the season decide the overall ranking."
+  ],
+  "st-forecaster": [
+   "Forecaster",
+   "people",
+   "A weather expert who says what the weather will do next.",
+   "A scientist who studies weather measurements to predict the weather to come."
+  ],
+  "st-groundstop": [
+   "Ground stop",
+   "words",
+   "An order that keeps planes waiting at an airport for a while.",
+   "An order that holds back flights at an airport for a time, for example because of snow or ice."
+  ],
+  "st-plains": [
+   "The Plains",
+   "places",
+   "Wide, flat lands in the middle of the United States.",
+   "A large area of wide, flat, open land in the middle of the United States."
+  ],
+  "st-eastcoast": [
+   "East Coast",
+   "places",
+   "The side of the United States next to the Atlantic Ocean.",
+   "The eastern edge of the United States, along the Atlantic Ocean. Cities such as New York, Boston and Washington D.C. are there."
+  ],
+  "mt-satellite": [
+   "Satellite",
+   "tech",
+   "A machine that travels around the Earth in space.",
+   "An object that travels around a planet. Weather satellites circle the Earth and measure things such as clouds, rain and winds."
+  ],
+  "mt-forecast": [
+   "Weather forecast",
+   "science",
+   "Telling people what the weather will be like soon.",
+   "A prediction of the weather to come, made by scientists using measurements such as those from weather satellites."
+  ],
+  "mt-kourou": [
+   "Kourou",
+   "places",
+   "A place in French Guiana, in South America. Rockets lift off from there.",
+   "A place in French Guiana, in South America. Europe's Spaceport, where Ariane 6 rockets lift off, is there."
+  ],
+  "mt-ariane": [
+   "Ariane 6",
+   "tech",
+   "Europe's big rocket. It will carry the satellite up.",
+   "Europe's rocket that is due to carry Metop-SGB1 into space, on its 11th flight, called VA272."
+  ],
+  "bs-countdown": [
+   "countdown",
+   "tech",
+   "Counting backwards to zero before a rocket lifts off.",
+   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
+  ],
+  "bs-booster": [
+   "booster",
+   "tech",
+   "The bottom part of a rocket. It lifts the rocket off the ground.",
+   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
+  ],
+  "bs-scrub": [
+   "scrub",
+   "words",
+   "To call off a rocket launch and try again another time.",
+   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
+  ],
+  "bs-launch-window": [
+   "launch window",
+   "tech",
+   "The time when a rocket is allowed to lift off.",
+   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
+  ],
+  "rocket": [
+   "Rocket",
+   "tech",
+   "A machine that shoots up into the sky by pushing hot gas out behind it.",
+   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
+  ],
+  "nm-mathematics": [
+   "Mathematics",
+   "science",
+   "The study of numbers and shapes. It is often called maths.",
+   "The study of numbers, shapes and patterns, and of how they fit together. It is often shortened to maths."
+  ]
+ },
+ "deep": {
+  "in-htt40-ankur": {
+   "ctx": "A country can design and build its own aircraft, but making every part at home is hard. The HTT-40 Ankur is made by HAL, and about 60 per cent of it is Indian-made, while some critical items, including the engine, still come from foreign suppliers. The Air Force has a contract for 70 of these trainers.",
+   "ask": "Making every part of a plane at home, including the engine, takes many years and a lot of money. Should a country work to make all the parts itself, or is it sensible to keep buying some parts from countries that already make them well?",
+   "jobs": [
+    "Aerospace engineer",
+    "Flight instructor",
+    "Avionics technician"
+   ]
+  },
+  "in-khelo-athletics-records": {
+   "ctx": "Telangana is hosting the Khelo India Youth Games, and the athletics events were held at JN Stadium in Hanumakonda. Athletics finished on 21 December with 11 meet records, and records fell in the boys' 200 m and 400 m and in both hurdles races. Maharashtra lead the medal table with 54 golds, and Haryana are second.",
+   "ask": "Some people think big youth competitions help young athletes find their talent and aim high. Others worry that a strong focus on medals and records at a young age adds pressure. Should youth games put the most weight on results, or on giving many young people a chance to take part?",
+   "jobs": [
+    "Athletics coach",
+    "Race timing official",
+    "Sports physiotherapist"
+   ]
+  },
+  "g-willard-triceratops": {
+   "ctx": "Willard, a Triceratops prorsus, was found in North Dakota, USA, but is on show at the Sauriermuseum in Aathal, Switzerland, so a fossil found in one country can be studied and shown in another. The team that described it includes Dr Simone Maganuco of the Natural History Museum of Milan, Dr Nizar Ibrahim of a dinosaur museum in Bavaria, Germany, Matteo Fabbri and Josephine Warner, and they published it in the Swiss Journal of Palaeontology.",
+   "ask": "Willard was found in the USA and is shown in a museum in Switzerland. Should big fossils stay in the country where they are found, or is it fine for them to go to museums elsewhere as long as scientists can study them? What is gained and what is lost each way?",
+   "jobs": [
+    "Palaeontologist",
+    "Museum curator",
+    "Fossil preparator"
+   ]
+  },
+  "g-alta-badia-night-slalom": {
+   "ctx": "On 21 December the Gran Risa slope at Alta Badia, Italy, held its first World Cup slalom under floodlights, 20 years after the resort first hosted a World Cup slalom. A slalom is raced in two runs on the same day on two different courses, and the times are added together to decide the final ranking. Lucas Pinheiro Braathen of Brazil was 0.21 seconds behind Meillard after the first run, finished seventh, and still leads the overall World Cup.",
+   "ask": "In a slalom the two runs' times are added, so one slip can undo a fast first run. Is adding two runs the fairest way to find the best skier, or should a single run decide it? What does each way reward?",
+   "jobs": [
+    "Ski coach",
+    "Sports timekeeper",
+    "Ski technician"
+   ]
+  },
+  "g-us-christmas-storm": {
+   "ctx": "This week shows how weather systems can travel across a whole country in a few days. A snowstorm hit Seattle on Sunday 20 December. Forecasters expect a large storm to move east across the middle and east of the country this week, with storms in the South, snow in the Plains and Upper Midwest, and heavy, windy rain on the East Coast on Christmas Eve. They expect it to have left the East by Christmas Day.",
+   "ask": "When a big storm is forecast during holiday travel, should families change their plans early to be safe, or wait for the latest forecast because forecasts can change? What are the strongest reasons on each side?",
+   "jobs": [
+    "Meteorologist",
+    "Air traffic controller",
+    "Road maintenance worker"
+   ]
+  },
+  "g-metop-winds-delay": {
+   "ctx": "This is flight VA272, the 11th flight of Ariane 6, from Europe's Spaceport in French Guiana. ESA develops the Metop Second Generation satellites for Eumetsat. Metop-SGB1 will work in tandem with its sibling Metop-SG-A1, launched in August 2025, from a polar orbit, a path around the Earth that passes over both poles.",
+   "ask": "Launch times are set to the minute but can move again and again. Is it better for launch teams to announce each new time as soon as they choose it, even if it may change, or to wait until a launch is more certain? What are the strongest reasons on each side?",
+   "jobs": [
+    "Launch controller",
+    "Satellite engineer",
+    "Meteorologist"
+   ]
+  }
+ },
+ "keys": {
+  "in-htt40-ankur": {
+   "type": "number",
+   "v": "70",
+   "l": "HTT-40 Ankur training planes in the Air Force's contract"
+  },
+  "in-khelo-athletics-records": {
+   "type": "number",
+   "v": "11",
+   "l": "Meet records set in athletics at the Khelo India Youth Games"
+  },
+  "g-willard-triceratops": {
+   "type": "number",
+   "v": "8+ metres",
+   "l": "Willard's length, measured along the curve of its backbone"
+  },
+  "g-alta-badia-night-slalom": {
+   "type": "number",
+   "v": "0.48 s",
+   "l": "Meillard's winning margin over Clément Noël of France"
+  },
+  "g-us-christmas-storm": {
+   "type": "number",
+   "v": "24 Dec",
+   "l": "Christmas Eve, when heavy, windy rain is expected along the US East Coast"
+  },
+  "g-metop-winds-delay": {
+   "type": "number",
+   "v": "23 Dec",
+   "l": "New launch target: 6:06 am India time, which is 21:36 on 22 December in Kourou"
+  }
+ },
+ "xkeys": {
+  "in-htt40-ankur": {
+   "type": "check",
+   "q": "How many Ankur planes has the Air Force ordered?",
+   "a": [
+    "70",
+    "7"
+   ],
+   "c": 0,
+   "right": "Right! The Air Force has ordered 70 Ankur planes for new pilots.",
+   "wrong": "Not quite. The Air Force has ordered 70 Ankur planes for new pilots."
+  },
+  "in-khelo-athletics-records": {
+   "type": "check",
+   "q": "In a photo finish, how do people see who won?",
+   "a": [
+    "They look at a camera picture",
+    "The runners race again"
+   ],
+   "c": 0,
+   "right": "Right! In a photo finish, a camera picture of the finish line shows who won.",
+   "wrong": "Not quite. In a photo finish, a camera picture of the finish line shows who won."
+  },
+  "g-willard-triceratops": {
+   "type": "check",
+   "q": "Where were Willard's bones found?",
+   "a": [
+    "North Dakota, USA",
+    "Switzerland"
+   ],
+   "c": 0,
+   "right": "Right! Willard was found in North Dakota. Now it is in a museum in Switzerland.",
+   "wrong": "Not quite. Willard was found in North Dakota. Now it is in a museum in Switzerland."
+  },
+  "g-alta-badia-night-slalom": {
+   "type": "check",
+   "q": "Was the race in the day or at night?",
+   "a": [
+    "In the day",
+    "At night"
+   ],
+   "c": 1,
+   "right": "Right! They raced at night, under bright lamps, in heavy snow.",
+   "wrong": "Not quite. They raced at night, under bright lamps, in heavy snow."
+  },
+  "g-us-christmas-storm": {
+   "type": "check",
+   "q": "When should the storm be gone from the East?",
+   "a": [
+    "By Christmas Day",
+    "Not until New Year's Day"
+   ],
+   "c": 0,
+   "right": "Right! The storm should be gone from the East by Christmas Day.",
+   "wrong": "Not quite. The storm should be gone from the East by Christmas Day."
+  },
+  "g-metop-winds-delay": {
+   "type": "check",
+   "q": "Why was the launch put off again?",
+   "a": [
+    "The satellite was lost",
+    "The weather was not right"
+   ],
+   "c": 1,
+   "right": "Right! The weather was not right for a launch.",
+   "wrong": "Not quite. The weather was not right for a launch."
+  }
+ },
+ "today": {
+  "days": [
+   {
+    "name": "National Mathematics Day",
+    "what": "India marks National Mathematics Day on 22 December each year. It is the birthday of the mathematician Srinivasa Ramanujan, who was born on 22 December 1887. The Government of India declared the day in December 2011.",
+    "where": [
+     "IN"
+    ]
+   }
+  ],
+  "born": [
+   {
+    "name": "Srinivasa Ramanujan",
+    "year": 1887,
+    "what": "An Indian mathematician, born in Erode. National Mathematics Day marks his birthday.",
+    "where": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Giacomo Puccini",
+    "year": 1858,
+    "what": "An Italian composer, born in Lucca. A composer is a person who writes music. His operas La Bohème, Tosca, Madama Butterfly and Turandot are among the most performed operas of all time. An opera is a play in which the words are sung."
+   }
+  ]
+ },
+ "learn": {
+  "subject": "Maths",
+  "cat": "science",
+  "link": "From today's National Mathematics Day story: 22 December is the birthday of the mathematician Srinivasa Ramanujan",
+  "x": {
+   "t": "What makes 1729 special?",
+   "b": [
+    "To cube a number, multiply three of that number together. So 2 cubed is 2 × 2 × 2. That makes 8.",
+    "1 cubed is 1. 12 cubed is 1728. Add them and you get 1729.",
+    "9 cubed is 729. 10 cubed is 1000. Add them and you get 1729 again! 1729 is the smallest number that can do this."
+   ],
+   "remember": "1729 is the smallest number you can make by adding two cubes in two different ways.",
+   "q": "What is 9 cubed plus 10 cubed?",
+   "a": [
+    "1000",
+    "1729",
+    "729"
+   ],
+   "c": 1
+  },
+  "o": {
+   "t": "Why is 1729 called the Hardy-Ramanujan number?",
+   "b": [
+    "To cube a number is to multiply three copies of it together, so 2 cubed is 2 × 2 × 2 = 8. The number 1729 can be written as the sum of two cubes in two different ways. It is 1 cubed plus 12 cubed, which is 1 + 1728. It is also 9 cubed plus 10 cubed, which is 729 + 1000. It is the smallest number that can do this.",
+    "The story goes that the mathematician G. H. Hardy noticed the number of his taxi, 1729, on his way to see Srinivasa Ramanujan. Hardy called it rather a dull number. Ramanujan replied that it was a very interesting number: the smallest that can be written as the sum of two cubes in two different ways.",
+    "That is why 1729 is sometimes called the Hardy-Ramanujan number. It is also 7 × 13 × 19, three prime numbers multiplied together. A prime number is a whole number bigger than 1 that can be divided exactly only by 1 and by itself."
+   ],
+   "remember": "1729 = 1 cubed + 12 cubed = 9 cubed + 10 cubed. It is the smallest number that is the sum of two cubes in two different ways.",
+   "q": "Which three prime numbers multiply together to make 1729?",
+   "a": [
+    "7, 13 and 19",
+    "3, 11 and 19",
+    "2, 5 and 173"
+   ],
+   "c": 0
+  }
+ },
+ "hiddenWords": [
+  {
+   "k": "nm-mathematics",
+   "o": "Mathematics comes from the Greek word mathēma, which means learning. That word comes from manthanein, a Greek word meaning to learn."
+  },
+  {
+   "k": "rocket",
+   "o": "Rocket comes from an Italian word that goes back to rocca, the Italian word for a distaff. A distaff is a stick used in spinning thread."
+  }
+ ],
+ "backThen": {
+  "y": 1882,
+  "t": "The first electric Christmas tree lights",
+  "o": "On 22 December 1882, Edward H. Johnson, a colleague of the inventor Thomas Edison, switched on the first electric Christmas tree lights at his home in New York City, in the United States. He had wired 80 red, white and blue light bulbs by hand. Before electric lights, families used candles to light their Christmas trees.",
+  "x": "On this day in 1882, a man named Edward Johnson lit up a Christmas tree in New York. He used 80 electric bulbs. They were red, white and blue. They were the first electric Christmas tree lights. Before that, families used candles on their trees.",
+  "why": "Strings of electric lights are now used at festivals and celebrations in many places, and they began with this one tree."
+ },
+ "puzzles": {
+  "week": "2026-12-21",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      3,
+      2,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      3
+     ]
+    ],
+    "s": [
+     [
+      2,
+      4,
+      3,
+      1
+     ],
+     [
+      1,
+      3,
+      2,
+      4
+     ],
+     [
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      1,
+      3
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      5,
+      1,
+      3,
+      2,
+      0,
+      4
+     ],
+     [
+      4,
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      0,
+      5,
+      0
+     ],
+     [
+      6,
+      4,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      6,
+      0,
+      0,
+      0
+     ]
+    ],
+    "s": [
+     [
+      5,
+      1,
+      3,
+      2,
+      6,
+      4
+     ],
+     [
+      4,
+      6,
+      2,
+      5,
+      1,
+      3
+     ],
+     [
+      2,
+      3,
+      1,
+      4,
+      5,
+      6
+     ],
+     [
+      6,
+      4,
+      5,
+      3,
+      2,
+      1
+     ],
+     [
+      1,
+      2,
+      4,
+      6,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      6,
+      1,
+      4,
+      2
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      7,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      6
+     ],
+     [
+      0,
+      0,
+      5,
+      7,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      6,
+      4,
+      0,
+      9,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      8,
+      0,
+      0,
+      0,
+      4,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      6,
+      4,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      2,
+      8,
+      0,
+      7,
+      0
+     ],
+     [
+      5,
+      4,
+      0,
+      1,
+      6,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      0,
+      5,
+      1,
+      6,
+      0
+     ]
+    ],
+    "s": [
+     [
+      7,
+      1,
+      8,
+      5,
+      4,
+      2,
+      3,
+      9,
+      6
+     ],
+     [
+      9,
+      2,
+      5,
+      7,
+      3,
+      6,
+      8,
+      1,
+      4
+     ],
+     [
+      3,
+      6,
+      4,
+      8,
+      9,
+      1,
+      7,
+      5,
+      2
+     ],
+     [
+      4,
+      5,
+      6,
+      3,
+      8,
+      7,
+      9,
+      2,
+      1
+     ],
+     [
+      2,
+      8,
+      9,
+      6,
+      1,
+      4,
+      5,
+      3,
+      7
+     ],
+     [
+      1,
+      7,
+      3,
+      2,
+      5,
+      9,
+      6,
+      4,
+      8
+     ],
+     [
+      6,
+      3,
+      1,
+      9,
+      2,
+      8,
+      4,
+      7,
+      5
+     ],
+     [
+      5,
+      4,
+      7,
+      1,
+      6,
+      3,
+      2,
+      8,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      7,
+      5,
+      1,
+      6,
+      3
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "SWORD",
+     "Fencers use three kinds of this"
+    ],
+    [
+     "GIRAFFE",
+     "A tall calf of this animal was born at ZooTampa in Florida"
+    ],
+    [
+     "SANTA",
+     "Runners from 50 countries dressed as him ran in Athens"
+    ],
+    [
+     "SNOW",
+     "It fell in Kashmir's mountains on Sunday"
+    ],
+    [
+     "BILL",
+     "An idea for a new law"
+    ]
+   ],
+   "o": [
+    [
+     "STARSHIP",
+     "The SpaceX rocket whose countdown was stopped in Texas on Sunday"
+    ],
+    [
+     "SOLSTICE",
+     "In December it marks the shortest day of the year in the northern half of the world"
+    ],
+    [
+     "CROSSWORD",
+     "The first one was printed in a New York newspaper on 21 December 1913"
+    ],
+    [
+     "FENCING",
+     "India won 25 medals in this sport at the Asian Cadet Cup in Chennai"
+    ],
+    [
+     "SOFTBALL",
+     "This sport held its first finals at the Khelo India Youth Games"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-21",
+  "t": "Shadow reporters",
+  "why": "This week brings the December solstice, the shortest day of the year in the northern half of the world, which includes India. At this time of year the midday Sun is at its lowest in the sky. What does that do to your midday shadow? Measuring it yourself and writing down what you find is real reporting.",
+  "tips": [
+   "On a sunny day, stand a stick or a bottle upright on flat ground around the middle of the day. Measure how tall it is and how long its shadow is. Do it again at the same clock time on two or three days.",
+   "Write down what you see each day, and what changed. Ask a grown-up what time the Sun set where you live, and what time it sets in June.",
+   "Never look straight at the Sun. Do your measuring with a grown-up nearby, and leave names and addresses out of your report."
+  ],
+  "sample": []
+ },
+ "bigStory": {
+  "week": "2026-12-21",
+  "story": "g-starship-flight16-scrub",
+  "cat": "space",
+  "t": "Catching a rocket: Starship Flight 16",
+  "sub": "SpaceX plans to catch both parts of its 124-metre Starship rocket; on Monday the launch tower caught the booster, and a try at catching the ship is planned next",
+  "x": {
+   "why": "A company called SpaceX has a very tall rocket called Starship. It wants to catch both parts of the rocket when they come back. On Monday the rocket lifted off, and the tower caught the booster. Next, SpaceX plans to try to catch the ship."
+  },
+  "o": {
+   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped. On Monday 21 December the rocket lifted off and the tower caught the booster. This week we follow the plan, step by step."
+  },
+  "facts": [
+   [
+    "124 m",
+    "height of the Starship rocket"
+   ],
+   [
+    "22.5",
+    "hours the ship is due to fly before it comes back"
+   ],
+   [
+    "24",
+    "Starlink satellites the ship carried into orbit"
+   ],
+   [
+    "6.5",
+    "minutes after liftoff, about when the tower caught the booster"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-21",
+    "h": "The plan: catch both halves of a giant rocket",
+    "o": "Starship is a rocket built by SpaceX, a United States company. It is 124 metres tall and has two parts. The lower part is the booster, called Super Heavy, which lifts the rocket off the ground. The upper part, or upper stage, is the ship, also called Starship. On Flight 16, SpaceX plans to catch both parts with the launch tower's giant mechanical arms, commonly called \"chopsticks\". SpaceX caught a ship for the first time on Flight 15 in November 2026. On this flight the booster is due back about six and a half minutes after liftoff, the moment a rocket leaves the ground, and the ship after about 22.5 hours. The ship is also due to deploy, or release, 24 Starlink satellites. On Sunday 20 December the countdown, the timed list of steps before a launch, was stopped. The cause was a problem with equipment on the ground at the launch pad in Texas. Calling off a launch like this is known as a scrub. SpaceX plans to try again on Monday 21 December. Sunday's launch window, the period when the rocket is allowed to lift off, lasted 75 minutes and opened at 3 pm Central Time in Texas. Tuesday 22 December is the last backup day. After that, SpaceX would stand down and resume attempts on 4 January.",
+    "x": "Starship is a very tall rocket. It is 124 metres tall. A company called SpaceX built it. The rocket has two parts. The bottom part is called the booster. The top part is called the ship. SpaceX wants to catch both parts when they come back. A tall tower has giant arms to catch them. People call the arms \"chopsticks\". SpaceX caught a ship for the first time in November. On Sunday the rocket was ready in Texas. Then the countdown was stopped. There was a problem with equipment on the ground. SpaceX plans to try again on Monday. Tuesday is the last backup day. After that, the next try would be on 4 January."
+   },
+   {
+    "d": "2026-12-22",
+    "h": "Second try: liftoff, and the booster is caught",
+    "o": "On Sunday 20 December the countdown was stopped because of a problem with equipment on the ground. On Monday 21 December SpaceX tried again, and Starship lifted off from Starbase in Texas on its 16th test flight. A few minutes into the flight the two parts separated. The booster, called Super Heavy, flew back to the launch site, and the launch tower's giant arms caught it about six and a half minutes after liftoff. It was the first catch of a third-generation, or V3, booster. The ship reached orbit, a path around Earth, carrying 24 Starlink satellites. That is half of the plan. SpaceX plans to try to catch the ship as well, about 22.5 hours after liftoff. SpaceX has said: \"If successful, this will mark the first full recovery of an orbital launch system.\" Tomorrow we look at how a catch works.",
+    "x": "On Sunday the countdown was stopped. There was a problem with equipment on the ground. On Monday SpaceX tried again. This time Starship lifted off from Texas! The two parts came apart. The booster flew back to the launch site. The tower's giant arms caught it. That was about six and a half minutes after liftoff. The ship flew on into space. It took 24 satellites into space. Next, SpaceX plans to try to catch the ship too."
+   },
+   {
+    "d": "2026-12-23",
+    "h": "How do you catch a rocket?",
+    "lock": "Wednesday: how do you catch a rocket? A closer look at the tower's giant arms."
+   },
+   {
+    "d": "2026-12-24",
+    "h": "Why reuse a rocket?",
+    "lock": "Thursday: why reuse matters, from rockets that are thrown away to rockets that fly again."
+   },
+   {
+    "d": "2026-12-25",
+    "h": "What happens next?",
+    "lock": "Friday: what happens next for Starship, and why waiting is a normal part of spaceflight."
+   }
+  ],
+  "words": [
+   "rocket",
+   "bs-booster",
+   "bs-countdown",
+   "bs-scrub",
+   "bs-launch-window"
+  ],
+  "poll": {
+   "q": "What matters most when a launch has to be stopped?",
+   "a": [
+    [
+     "Staying patient",
+     "A launch can wait until a problem is fixed."
+    ],
+    [
+     "Checking again",
+     "A second look can find a small problem early."
+    ],
+    [
+     "Working as a team",
+     "Many people share the work of a countdown."
+    ],
+    [
+     "Learning from it",
+     "A stopped countdown can teach a team something new."
+    ]
+   ]
+  },
+  "talk": "Think of a time you had to stop and start again, like a game, a drawing or a school project. What did you check before your second try?"
+ }
+}

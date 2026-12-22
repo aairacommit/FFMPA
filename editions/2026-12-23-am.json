@@ -68,6 +68,10 @@
     [
      "Teslarati, 22 Dec",
      "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"
+    ],
+    [
+     "Starlust live page, 22 Dec",
+     "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
     ]
    ],
    "where": {
@@ -217,7 +221,7 @@
     "b": [
      "Every year on 23 December, India marks [[kisan-diwas|Kisan Diwas]], or National Farmers' Day, to honour farmers. The date is the birth anniversary of Chaudhary Charan Singh, born in 1902 at Noorpur in Uttar Pradesh. He was India's fifth Prime Minister, the head of the country's government. The day has been marked since 2001.",
      "India has two main crop seasons. [[kisan-kharif|Kharif]] crops, such as rice, maize and cotton, are sown when the [[monsoon|monsoon]], the season of heavy rains, arrives around June. They are harvested in autumn. [[kisan-rabi|Rabi]] crops, such as wheat and mustard, are sown at the start of winter. Both words are from Arabic: kharif means autumn, rabi means spring.",
-     "In 2025-26, India grew a record 378.53 million tonnes of [[kisan-foodgrain|foodgrain]], which means grains such as rice, wheat and pulses. The rabi crops sown this winter will be harvested in spring, around March to May."
+     "In 2025-26, India grew a record 378.53 million tonnes of [[kisan-foodgrain|foodgrain]], which means grains such as rice, wheat and pulses. The rabi crops sown this winter will be harvested in spring, around March and April."
     ]
    },
    "think": "Think about one thing you ate today. How many people do you think helped it get from a farm to your plate?",
@@ -414,7 +418,7 @@
     "b": [
      "On Monday 21 December, Egypt showed a burial shaft, a deep narrow hole, found at [[saq-saqqara|Saqqara]], an ancient burial ground south of Cairo. A burial ground like this is called a [[saq-necropolis|necropolis]]. The shaft is 11 metres deep, and the find is more than 3,000 years old.",
      "The shaft holds stone coffins, called sarcophagi, linked to [[saq-khaemwaset|Prince Khaemwaset]] and Queen Isetnofret. The coffins bear their names. The prince was a son of King Ramses II, and the queen was the prince's mother. Khaemwaset repaired monuments that were already old in his time. Scholars call him the first [[saq-egyptologist|Egyptologist]], a person who studies ancient Egypt.",
-     "The team comes from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology. Digging began in 2020. The team also found jars made of a pale stone called alabaster, and figures of the queen. Officials say the finds are still being studied."
+     "The team comes from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology. The team has worked at the site for five years. The team also found jars made of a pale stone called alabaster. Officials say the finds are still being studied."
     ]
    },
    "think": "Prince Khaemwaset looked after buildings that were already old in his time. What old thing near you would you like to look after, and why?",
@@ -644,7 +648,7 @@
     "t": "A giant flower floor is found in Greece",
     "b": [
      "A very old floor has been found at [[mieza-mieza|Mieza]], Greece. Greece's Ministry of Culture shared the news.",
-     "The floor is a [[mieza-mosaic|mosaic]]. That is a picture made from many small pieces. This one uses thousands of tiny pebbles. It shows lilies, roses and other flowers.",
+     "The floor is a [[mieza-mosaic|mosaic]]. That is a picture made from many small pieces. The ministry says it uses thousands of tiny pebbles. It shows lilies, roses and other flowers.",
      "Long ago, a thinker called [[mieza-aristotle|Aristotle]] taught at a school here. About half of the floor has been cleaned so far."
     ]
    },
@@ -652,7 +656,7 @@
     "t": "Huge flower mosaic found at the school where Aristotle taught",
     "b": [
      "Greece's Ministry of Culture has announced that archaeologists, people who dig up and study things from the past, have uncovered a [[mieza-mosaic|mosaic]] floor. A mosaic is a picture or pattern made from many small pieces. It lies at [[mieza-mieza|Mieza]], Greece, in the school where the thinker [[mieza-aristotle|Aristotle]] taught the young [[mieza-alexander|Alexander the Great]].",
-     "The floor covers about 150 square metres and is made of thousands of tiny pebbles. It is nearly 2,400 years old. At its centre is a large white flower. It also shows lilies, roses and irises, with four figures that are part woman, part flower at the corners.",
+     "The floor covers about 150 square metres and, the ministry says, is made of thousands of tiny pebbles. It is nearly 2,400 years old. At its centre is a large white flower. It also shows lilies, roses and irises, with four figures that are part woman, part flower at the corners.",
      "Archaeologist Angeliki Kottaridi leads the dig. Soil was removed so tree roots would not damage the floor. A hard layer of ash and salts has been carefully removed from about half of it. The rest is planned for the next digging season."
     ]
    },
@@ -1247,7 +1251,7 @@
    ]
   },
   "g-saqqara-khaemwaset": {
-   "ctx": "Saqqara is an ancient burial ground south of Cairo and is also home to the Step Pyramid of Djoser. Prince Khaemwaset, a son of King Ramses II, restored monuments that were already old in his own time, which is why scholars call him the first Egyptologist. A team from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology has been digging at the site since 2020, and officials say the finds are still being studied.",
+   "ctx": "Saqqara is an ancient burial ground south of Cairo and is also home to the Step Pyramid of Djoser. Prince Khaemwaset, a son of King Ramses II, restored monuments that were already old in his own time, which is why scholars call him the first Egyptologist. A team from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology has worked at the site for five years, and officials say the finds are still being studied.",
    "ask": "Khaemwaset restored monuments that were already old in his time. When an ancient building is worn or damaged, should people repair it so it looks as it once did, or leave it as it is so that nothing original is changed?",
    "jobs": [
     "Archaeologist",
@@ -1573,7 +1577,7 @@
    "b": [
     "India has two main crop seasons, called kharif and rabi. They follow the monsoon, the season of heavy rains. Both words come from Arabic: kharif means autumn and rabi means spring, the times when each crop is harvested.",
     "Kharif crops are sown when the monsoon rains arrive, around June, and harvested in autumn, around September and October. They need a lot of water and depend on the monsoon rain. Rice, maize and cotton are kharif crops.",
-    "Rabi crops are sown at the start of winter, around October to December, and harvested in spring, around March to May. They need less water. Because the monsoon is over, they usually rely on irrigation, which means bringing water to the fields. Wheat, barley, gram (chickpea) and mustard are rabi crops."
+    "Rabi crops are sown at the start of winter, around October to December, and harvested in spring, around March and April. They need less water. Because the monsoon is over, they usually rely on irrigation, which means bringing water to the fields. Wheat, barley, gram (chickpea) and mustard are rabi crops."
    ],
    "remember": "Kharif: sown with the monsoon rains, harvested in autumn. Rabi: sown at the start of winter, harvested in spring.",
    "q": "Why do rabi crops usually rely on irrigation?",

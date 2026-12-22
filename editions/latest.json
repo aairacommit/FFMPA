@@ -773,7 +773,7 @@
     "t": "On this day in 1947: the first transistor is shown",
     "b": [
      "On 23 December 1947, the first [[tr-transistor|transistor]] was shown to managers at Bell Telephone Laboratories, known as [[tr-belllabs|Bell Labs]], in Murray Hill, New Jersey, in the United States. John Bardeen and Walter Brattain built it. William Shockley led their research group. It had first worked a week earlier.",
-     "It was a small piece of germanium, a material, with two gold contacts held in place by a plastic wedge. It could [[tr-amplify|amplify]] an electrical signal, or make it stronger. It did this without a [[tr-tube|vacuum tube]], an older electronic part that was big, used a lot of power and ran hot.",
+     "It was a small piece of germanium, a material, with two gold contacts held in place by a plastic wedge. It could [[tr-amplify|amplify]] an electrical signal, or make it stronger. It did this without a [[tr-tube|vacuum tube]], an older electronic part that was big and used a lot of power.",
      "A transistor is a tiny electronic switch that controls the flow of electricity. It is either on or off, standing for 1 and 0, the language of computers. Bardeen, Brattain and Shockley shared the Nobel Prize in Physics in 1956. A modern [[tr-chip|computer chip]] can hold billions of transistors."
     ]
    },
@@ -782,7 +782,7 @@
     "q": "What is a transistor?",
     "a": [
      "A tiny switch that controls electricity",
-     "A big tube that runs hot",
+     "A big tube that uses a lot of power",
      "A prize for scientists",
      "A kind of telephone"
     ],
@@ -1005,8 +1005,8 @@
   "tr-tube": [
    "Vacuum tube",
    "tech",
-   "An older electronic part that was big and ran hot.",
-   "An older electronic part that could make signals stronger. Vacuum tubes were big, used a lot of power and ran hot, and transistors replaced them."
+   "An older electronic part that was big and used a lot of power.",
+   "An older electronic part that could make signals stronger. Vacuum tubes were big and used a lot of power, and transistors replaced them."
   ],
   "tr-chip": [
    "Computer chip",
@@ -1102,7 +1102,7 @@
    "Saqqara",
    "places",
    "A very old burial ground in Egypt.",
-   "An ancient burial ground in Egypt, south of Cairo. It is also home to the Step Pyramid of Djoser."
+   "An ancient burial ground in Egypt, south of Cairo."
   ],
   "saq-khaemwaset": [
    "Prince Khaemwaset",
@@ -1251,7 +1251,7 @@
    ]
   },
   "g-saqqara-khaemwaset": {
-   "ctx": "Saqqara is an ancient burial ground south of Cairo and is also home to the Step Pyramid of Djoser. Prince Khaemwaset, a son of King Ramses II, restored monuments that were already old in his own time, which is why scholars call him the first Egyptologist. A team from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology has worked at the site for five years, and officials say the finds are still being studied.",
+   "ctx": "Saqqara is an ancient burial ground south of Cairo. Prince Khaemwaset, a son of King Ramses II, restored monuments that were already old in his own time, which is why scholars call him the first Egyptologist. A team from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology has worked at the site for five years, and officials say the finds are still being studied.",
    "ask": "Khaemwaset restored monuments that were already old in his time. When an ancient building is worn or damaged, should people repair it so it looks as it once did, or leave it as it is so that nothing original is changed?",
    "jobs": [
     "Archaeologist",
@@ -1305,7 +1305,7 @@
    ]
   },
   "g-transistor-1947": {
-   "ctx": "The first transistor worked on 16 December 1947 and was shown to Bell Labs managers a week later, but Bell Labs did not announce it to the public until 30 June 1948. Transistors replaced vacuum tubes, which were big, used a lot of power and ran hot. Most transistors are now made from silicon, a semiconductor, and a modern computer chip can hold billions of them.",
+   "ctx": "The first transistor worked on 16 December 1947 and was shown to Bell Labs managers a week later, but Bell Labs did not announce it to the public until 30 June 1948. Transistors replaced vacuum tubes, which were big and used a lot of power. Most transistors are now made from silicon, a semiconductor, and a modern computer chip can hold billions of them.",
    "ask": "Bardeen and Brattain built the first transistor, Shockley led their research group, and all three shared the Nobel Prize. When a team makes a discovery, should most of the credit go to the people who built it, or should it be shared equally with those who led the work?",
    "jobs": [
     "Electronics engineer",

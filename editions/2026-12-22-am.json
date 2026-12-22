@@ -1,0 +1,1893 @@
+{
+ "schema": 1,
+ "date": "2026-12-22",
+ "edition": "am",
+ "countries": [
+  "IN"
+ ],
+ "stories": [
+  {
+   "id": "g-starship-flight16-scrub",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🚀",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "Giant arms catch a rocket booster in Texas",
+    "b": [
+     "A giant [[rocket|rocket]] called Starship flew on Monday. It lifted off from Starbase, Texas.",
+     "The bottom part is the [[bs-booster|booster]]. It flew back to the [[ss-tower|launch tower]]. Giant arms caught it about six and a half minutes after liftoff!",
+     "A caught booster can be used again. The top part, the ship, is in [[ss-orbit|orbit]]. The team plans to try to catch it too."
+    ]
+   },
+   "o": {
+    "t": "Starship lifts off and tower arms catch its booster",
+    "b": [
+     "SpaceX launched its giant [[rocket|rocket]] Starship on Monday 21 December from Starbase, Texas, in the afternoon, Texas time. It was the 16th test flight. A first try on Sunday was stopped because of a problem with equipment on the ground.",
+     "The lower part, the [[bs-booster|booster]], flew back after separating. The giant arms of the [[ss-tower|launch tower]] caught it about six and a half minutes after liftoff. It was the first catch of a third-generation, or V3, booster. A caught booster can be used again.",
+     "The upper part, called the ship, reached [[ss-orbit|orbit]], a path around Earth. It carried 24 Starlink [[ss-satellite|satellites]] and began releasing them in orbit. SpaceX plans to try to catch the ship with the tower too, about 22 and a half hours after liftoff, if its systems are healthy. SpaceX said that would be the first full recovery of an orbital launch system."
+    ]
+   },
+   "think": "Most rockets are used only once. What things in your home are used once, and which could be used again?",
+   "quiz": {
+    "q": "About how long after liftoff did the tower arms catch the booster?",
+    "a": [
+     "About six and a half minutes",
+     "About two minutes",
+     "About 16 minutes",
+     "About 24 hours"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "AP via ABC News, 21 Dec",
+     "https://abcnews.com/Technology/wireStory/spacex-starship-blasts-off-test-flight-redo-aiming-139102861"
+    ],
+    [
+     "Teslarati, 21 Dec",
+     "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+    ],
+    [
+     "Starlust, 21 Dec",
+     "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
+    ],
+    [
+     "Interesting Engineering, 21 Dec",
+     "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"
+    ]
+   ],
+   "where": {
+    "n": "Starbase, Texas",
+    "lat": 26.0,
+    "lon": -97.2
+   }
+  },
+  {
+   "id": "g-un-caretaker-chief",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "🇺🇳",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "A temporary leader is recommended for the United Nations",
+    "b": [
+     "The [[un-un|United Nations]] is a group of countries. Its leader is called the [[un-sg|Secretary-General]].",
+     "The leader's time ends on 31 December. Countries held 11 polls but could not agree on a new one.",
+     "So the [[un-sc|Security Council]] recommended a [[un-caretaker|caretaker]] for two months. Her name is Catherine Pollard. All 193 member countries still have to decide."
+    ]
+   },
+   "o": {
+    "t": "UN Security Council recommends a caretaker leader for two months",
+    "b": [
+     "The [[un-un|United Nations]], or UN, is led by a [[un-sg|Secretary-General]]. António Guterres's term ends on 31 December, after 10 years. To choose a leader, the [[un-sc|Security Council]], a group of 15 countries, recommends a person. Then the General Assembly, which has 193 members, makes the appointment.",
+     "A candidate needs 9 of the 15 Council votes and no veto from the five permanent members: China, France, Russia, the United Kingdom and the United States. A veto is the power to block a decision. The Council held 11 informal polls, called straw polls, without agreeing.",
+     "On 21 December the Council agreed to recommend a [[un-caretaker|caretaker]], a temporary leader: Catherine Pollard of Guyana, a senior UN official. She would serve for two months from 1 January and cannot be considered for the permanent job. The General Assembly still has to decide, and the search for a long-term leader continues."
+    ]
+   },
+   "think": "When a group cannot agree on a leader, what are some fair ways to keep things running in the meantime?",
+   "quiz": {
+    "q": "How many informal polls did the Security Council hold without agreeing?",
+    "a": [
+     "11",
+     "9",
+     "15",
+     "5"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "UN News, 21 Dec",
+     "https://news.un.org/en/story/2026/12/1169042"
+    ],
+    [
+     "Reuters via Yahoo News, 21 Dec",
+     "https://ca.news.yahoo.com/un-security-council-recommends-insider-220630977.html"
+    ],
+    [
+     "ABC News Australia, 22 Dec",
+     "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
+    ],
+    [
+     "Security Council Report, 21 Dec",
+     "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+    ],
+    [
+     "Ahram Online, 17 Dec",
+     "https://english.ahram.org.eg/News/586131.aspx"
+    ],
+    [
+     "Dawn, 17 Dec",
+     "https://www.dawn.com/news/2051788"
+    ]
+   ],
+   "olderOnly": true,
+   "sensitive": "politics"
+  },
+  {
+   "id": "in-national-maths-day",
+   "scope": "IN",
+   "cat": "history",
+   "emoji": "🔢",
+   "date": "2026-12-22",
+   "kind": "calendar",
+   "when": "Tuesday 22 December",
+   "x": {
+    "t": "Today is National Mathematics Day in India",
+    "b": [
+     "Today is National Mathematics Day in India. [[nm-mathematics|Mathematics]], or maths, is the study of numbers and shapes.",
+     "It is the birthday of [[nm-ramanujan|Srinivasa Ramanujan]], a mathematician, or maths expert. He was born in [[nm-erode|Erode, India]], on 22 December 1887. He mostly taught himself and filled notebooks with his ideas.",
+     "Later he worked in England with another mathematician, G. H. Hardy. The number 1729 is named after them."
+    ]
+   },
+   "o": {
+    "t": "National Mathematics Day marks the birthday of Ramanujan",
+    "b": [
+     "Today, Tuesday 22 December, is National Mathematics Day in India. [[nm-mathematics|Mathematics]] is the study of numbers, shapes and patterns. The day marks the birthday of [[nm-ramanujan|Srinivasa Ramanujan]], born on 22 December 1887 in [[nm-erode|Erode, India]]. The Government of India declared the day in December 2011. Prime Minister Manmohan Singh announced it in Chennai on 26 December 2011.",
+     "Ramanujan mostly taught himself mathematics and kept notebooks filled with his discoveries. In 1914 he travelled to England to work with the mathematician G. H. Hardy. In 1918 he was elected a Fellow of the [[nm-royal-society|Royal Society]], a society of scientists. He was only the second Indian to be honoured in this way.",
+     "One well-known story is about the number 1729. Hardy once rode in a taxi with that number and called it rather dull. Ramanujan replied that it is very interesting. Today's Learn card shows the sums behind the number."
+    ]
+   },
+   "think": "Ramanujan mostly taught himself maths and wrote his ideas in notebooks. What would you like to teach yourself, and how would you begin?",
+   "quiz": {
+    "q": "In which year was Ramanujan elected a Fellow of the Royal Society?",
+    "a": [
+     "1887",
+     "1914",
+     "1918",
+     "2011"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "PIB, Government of India",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/dec/doc20221222146801.pdf"
+    ],
+    [
+     "International Business Times India, 26 Dec 2011",
+     "https://www.ibtimes.co.in/pm-declares-ramanujan039s-birthday-as-national-mathematics-day-272654"
+    ],
+    [
+     "Deccan Herald, 26 Dec 2011",
+     "https://www.deccanherald.com/india/pm-urges-youth-take-up-2464445"
+    ],
+    [
+     "Oxford DNB via MacTutor, University of St Andrews",
+     "https://mathshistory.st-andrews.ac.uk/DNB/Ramanujan.html"
+    ],
+    [
+     "MacTutor, University of St Andrews",
+     "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/"
+    ],
+    [
+     "The Open University, Making Britain",
+     "https://university.open.ac.uk/research-projects/making-britain/content/srinivasa-ramanujan"
+    ],
+    [
+     "Wolfram MathWorld, Hardy-Ramanujan Number",
+     "https://mathworld.wolfram.com/Hardy-RamanujanNumber.html"
+    ],
+    [
+     "CRC Concise Encyclopedia of Mathematics, Michigan State University archive",
+     "https://archive.lib.msu.edu/crcmath/math/math/t/t061.htm"
+    ],
+    [
+     "Wikiwand, Taxicab number",
+     "https://wikiwand.com/en/Taxicab_number"
+    ],
+    [
+     "Wolfram MathWorld, 1729",
+     "https://mathworld.wolfram.com/1729.html"
+    ],
+    [
+     "Wikiwand, 1729",
+     "https://wikiwand.com/en/articles/1,729"
+    ]
+   ],
+   "where": {
+    "n": "Erode, India",
+    "lat": 11.3,
+    "lon": 77.7
+   }
+  },
+  {
+   "id": "in-quantum-chip-amaravati",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "💻",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "A quantum chip developed in India is shown in Vijayawada",
+    "b": [
+     "A new computer chip was shown on Monday in Vijayawada, India. It was developed in India.",
+     "It is a [[qc-quantum|quantum]] chip. That is a part for a new kind of computer. The chip works using ten [[qc-qubit|qubits]]. Qubit is short for quantum bit.",
+     "Quantum parts built in [[qc-amaravati|Amaravati]] will also be [[qc-export|sold to other countries]]. The first orders are for America and Europe."
+    ]
+   },
+   "o": {
+    "t": "Quantum chip developed in India unveiled at Vijayawada event",
+    "b": [
+     "A [[qc-quantum|quantum]] chip, a part for a new kind of computer, was unveiled on Monday 21 December. Unveiled means shown in public. The chip was developed in India. It happened at an event called Quantum Leap Day in Vijayawada, India, in the state of Andhra Pradesh.",
+     "Quantum chips work using quantum bits, called [[qc-qubit|qubits]]. An ordinary computer bit is either 0 or 1. A qubit can also be in a superposition: a mix of 0 and 1 at the same time. This chip, also called a processor, has 10 qubits.",
+     "At the same event, the state's Chief Minister, N. Chandrababu Naidu, launched the first [[qc-export|export]] orders of quantum parts built in [[qc-amaravati|Amaravati]]. Exports are goods sold to other countries. The orders are for the United States and Europe. They include cryogenic wiring, which is wiring for very cold quantum machines."
+    ]
+   },
+   "think": "If you could build a part for a brand new kind of machine, what would you want that machine to do?",
+   "quiz": {
+    "q": "How many qubits does the chip shown in Vijayawada have?",
+    "a": [
+     "10",
+     "2",
+     "100",
+     "1,000"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Business Today, 21 Dec",
+     "https://www.businesstoday.in/india/story/indias-first-homegrown-quantum-chip-debuts-in-andhra-today-why-its-a-big-deal-574595-2026-12-21"
+    ],
+    [
+     "NationPress, 21 Dec",
+     "https://www.nationpress.com/national/andhra-ships-first-quantum-tech-exports"
+    ],
+    [
+     "Deccan Chronicle, 18 Dec",
+     "https://www.deccanchronicle.com/southern-states/andhra-pradesh/amaravati-quantum-leap-day-on-dec-21-2015192"
+    ],
+    [
+     "IBM, What is a qubit?",
+     "https://www.ibm.com/think/topics/qubit"
+    ]
+   ],
+   "where": {
+    "n": "Vijayawada, India",
+    "lat": 16.5,
+    "lon": 80.6
+   }
+  },
+  {
+   "id": "g-australia-heatwave",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🚒",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "Fire planes wait ready on a very hot day in Australia",
+    "b": [
+     "Weather experts say Tuesday will be very hot in South Australia. Helpers got ready early.",
+     "Forty [[heat-aircraft|firefighting aircraft]] are waiting, ready to fly. A [[heat-ban|fire ban]] covers almost all of the state. That means no lighting fires outdoors.",
+     "In the state of Victoria, a health chief says to stay cool and drink water. Cooler air, a [[heat-change|cool change]], should reach South Australia on Tuesday afternoon. Christmas Day should be cooler."
+    ]
+   },
+   "o": {
+    "t": "40 firefighting aircraft stand ready as Australia's heat peaks",
+    "b": [
+     "Helpers in south-east Australia got ready before the forecast peak of a [[heat-wave|heatwave]], a run of very hot days. South Australia put 40 [[heat-aircraft|firefighting aircraft]] on standby, which means ready to go, for Tuesday 22 December. It is the most the state has had ready at once.",
+     "A total [[heat-ban|fire ban]], a rule against lighting fires outdoors, covers almost all of South Australia. The Yorke Peninsula and the Eastern and Lower Eyre Peninsula have the top fire danger rating. Melbourne is forecast to reach 41°C.",
+     "Brett Loughlin, chief officer of the South Australian Country Fire Service, asked people to plan what to do if a fire starts nearby. Victoria's chief health officer, Caroline McElnay, advised staying cool and drinking water. A [[heat-change|cool change]], a shift to cooler air, is forecast to move across South Australia on Tuesday afternoon. Christmas Day is forecast to be cooler."
+    ]
+   },
+   "think": "Helpers got ready before the hot day began. What do you and your family do to get ready for very hot weather?",
+   "quiz": {
+    "q": "How many firefighting aircraft did South Australia put on standby?",
+    "a": [
+     "40",
+     "41",
+     "22",
+     "4"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ABC News, 22 Dec",
+     "https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274"
+    ],
+    [
+     "The New Daily with AAP, 22 Dec",
+     "https://www.thenewdaily.com.au/news/2026/12/22/firies-face-heat-wind-lightning"
+    ],
+    [
+     "ABC News weather wrap, 22 Dec",
+     "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070"
+    ],
+    [
+     "ABC News Victoria, 22 Dec",
+     "https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490"
+    ]
+   ],
+   "where": {
+    "n": "South Australia",
+    "lat": -34.9,
+    "lon": 138.6
+   }
+  },
+  {
+   "id": "g-coelacanth-1938",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🐟",
+   "date": "2026-12-22",
+   "kind": "calendar",
+   "when": "22 December 1938",
+   "x": {
+    "t": "On this day in 1938: a fish thought long gone is found alive",
+    "b": [
+     "On this day in 1938, Marjorie Courtenay-Latimer saw a strange blue fish. She was a [[coe-curator|curator]], a person who looks after a museum.",
+     "Her museum was in East London, South Africa. The fish was a [[coe-coelacanth|coelacanth]].",
+     "Scientists knew it only from [[coe-fossil|fossils]], very old remains in rock. They thought it was [[coe-extinct|extinct]], meaning none were left. But it was alive!"
+    ]
+   },
+   "o": {
+    "t": "On this day in 1938: a curator finds a fish thought extinct",
+    "b": [
+     "On 22 December 1938, Marjorie Courtenay-Latimer saw an unusual fish in a fishing boat's catch in East London, South Africa. She was the [[coe-curator|curator]] of the East London Museum, the person who looks after its collection. The fish was blue with white spots, about 1.5 metres long.",
+     "She contacted J.L.B. Smith, a fish expert at Rhodes University. He saw that it was a [[coe-coelacanth|coelacanth]]. Scientists knew coelacanths from [[coe-fossil|fossils]], the remains of ancient living things kept in rock. They believed these fish had been [[coe-extinct|extinct]], meaning none were left, for more than 65 million years.",
+     "Smith named this species, or kind of animal, Latimeria chalumnae. The name honours Courtenay-Latimer and the Chalumna River, near where it was caught. A second coelacanth was found 14 years later, near the Comoros islands. It still matters: an animal thought long gone can be alive, and careful, curious museum workers make discoveries."
+    ]
+   },
+   "think": "Marjorie Courtenay-Latimer noticed one fish that looked different from all the others. What is something unusual you have noticed that other people walked past?",
+   "quiz": {
+    "q": "For how long did scientists believe coelacanths had been extinct?",
+    "a": [
+     "About 100 years",
+     "About 6,500 years",
+     "More than 65 million years",
+     "More than 65 billion years"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Natural History Museum, London, Coelacanths",
+     "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html"
+    ],
+    [
+     "History Today, Discovery of a living fossil",
+     "https://www.historytoday.com/archive/months-past/discovery-living-fossil"
+    ],
+    [
+     "Scientific American, December 22, 1938",
+     "https://www.scientificamerican.com/blog/history-of-geology/december-22-1938-old-four-legs/"
+    ]
+   ],
+   "where": {
+    "n": "East London, South Africa",
+    "lat": -33.0,
+    "lon": 27.9
+   }
+  },
+  {
+   "id": "g-crew13-dragon-move",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🛰️",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "Astronauts move their spacecraft to a new parking spot",
+    "b": [
+     "Four [[c13-astronaut|astronauts]] are at the [[c13-iss|International Space Station]]. Their spacecraft is called Dragon.",
+     "On Monday they moved Dragon to a new parking spot. A parking spot in space is called a [[c13-port|port]]. The move took 48 minutes.",
+     "Now the first port is free. Another spacecraft, called Starliner, is planned to come in January."
+    ]
+   },
+   "o": {
+    "t": "Crew-13 astronauts re-park their Dragon at the space station",
+    "b": [
+     "The four [[c13-astronaut|astronauts]] of Crew-13 moved their SpaceX Dragon spacecraft to a new parking spot at the [[c13-iss|International Space Station]] on Monday 21 December. They are Jessica Watkins and Luke Delaney of NASA, Joshua Kutryk of the Canadian Space Agency and Sergey Teteryatnikov of Roscosmos, the Russian space agency.",
+     "Spacecraft join the station at [[c13-port|docking ports]], places where a craft can attach. Dragon undocked, which means it let go, from the forward port of Harmony, one section of the station, at 6:20 am US Eastern time. It docked again at Harmony's space-facing port at 7:08 am, 48 minutes later.",
+     "The move frees the forward port for Boeing's Starliner-1, a flight with no crew on board that is planned for January 2027. It was the sixth time a Dragon with a crew has changed ports at the station. The forward port is now ready for its next visitor."
+    ]
+   },
+   "think": "The astronauts moved to make room for a visitor. When have you moved things around to make room for someone?",
+   "quiz": {
+    "q": "How long did it take Dragon to move from one port to the other?",
+    "a": [
+     "48 minutes",
+     "6 minutes",
+     "20 minutes",
+     "13 hours"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "NASA, 15 Dec",
+     "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/?rand=772197"
+    ],
+    [
+     "Starlust, 21 Dec",
+     "https://starlust.org/watch-spacex-crew-13-dragon-switches-iss-ports-to-clear-the-way-for-boeing-starliner-1/"
+    ],
+    [
+     "TeslaNorth, 21 Dec",
+     "https://teslanorth.com/2026/12/21/spacex-crew-13-dragon-port-relocation/"
+    ]
+   ]
+  },
+  {
+   "id": "in-sl-t20-series-start",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "India and Sri Lanka start T20 cricket matches today",
+    "b": [
+     "India and Sri Lanka play [[t20-cricket|T20 cricket]] today. The match is in Rajkot, India. It starts at 7 pm.",
+     "In a T20 match, each team bats for 20 [[t20-over|overs]]. An over is six balls. The team with more runs wins.",
+     "There are three matches in this [[t20-series|series]]. The next two are in Cuttack and Pune."
+    ]
+   },
+   "o": {
+    "t": "India and Sri Lanka begin three-match T20 series in Rajkot",
+    "b": [
+     "The men's cricket teams of India and Sri Lanka begin a [[t20-series|series]] of three [[t20-cricket|T20]] matches today, Tuesday 22 December, in Rajkot, India. A series is a set of matches between the same two teams. The first match starts at 7 pm India time.",
+     "T20 is a kind of cricket match. Each team bats for 20 [[t20-over|overs]], and an over is six balls bowled by one bowler. The team that scores more runs wins. The second match is in Cuttack on 24 December and the third is in Pune on 27 December.",
+     "The two teams have just finished a one-day series. Sri Lanka won the first match, and India won the next two to take the series 2-1. The last one was on Saturday 19 December in Ahmedabad. India won by nine wickets. Only one of their batters got out."
+    ]
+   },
+   "think": "In a T20 match, each team bats for only 20 overs. Would you rather watch a short game or a long one, and why?",
+   "quiz": {
+    "q": "How many overs does each team bat for in a T20 match?",
+    "a": [
+     "20 overs",
+     "50 overs",
+     "6 overs",
+     "3 overs"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ESPN, fixtures and results, 21 Dec",
+     "https://www.espn.in/cricket/scores/series/24286"
+    ],
+    [
+     "MyKhel, schedule, 12 Dec",
+     "https://www.mykhel.com/cricket/india-vs-sri-lanka-series-2026-full-schedule-match-dates-venues-squads-timings-live-streaming-461521.html"
+    ],
+    [
+     "AFP via Kuwait Times, 19 Dec",
+     "https://kuwaittimes.com/article/55824/sports/cricket/gill-kohli-tons-fire-india-to-odi-series-win-over-sri-lanka/"
+    ],
+    [
+     "Al Jazeera, a simple guide to playing cricket, 4 Feb",
+     "https://aljazeera.com/sports/2026/2/4/a-simple-guide-to-playing-cricket"
+    ],
+    [
+     "Trent Bridge, T20 cricket in 30 seconds, 12 May",
+     "https://trentbridge.co.uk/news/2026/may/t20-cricket-in-30-seconds.html"
+    ]
+   ],
+   "where": {
+    "n": "Rajkot, India",
+    "lat": 22.3,
+    "lon": 70.8
+   }
+  },
+  {
+   "id": "in-archery-youth-asia",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏹",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "India's young archers finish top in Asia",
+    "b": [
+     "India's young archers have finished top in Asia. [[arch-archery|Archery]] is the sport of shooting arrows at a target.",
+     "The Asian Youth Archery Championships ended on Monday 21 December. They were held in [[arch-sharjah|Sharjah, United Arab Emirates]].",
+     "India won 19 medals, and 10 were gold. That put India top of the [[arch-medal-table|medal table]]. Two archers aged under 18 won three gold medals each."
+    ]
+   },
+   "o": {
+    "t": "India top the medal table at Asian Youth Archery Championships",
+    "b": [
+     "India's archers finished top of the [[arch-medal-table|medal table]] at the Asian Youth Archery Championships, which ended on Monday 21 December. A medal table is a list showing how many medals each team has won. The event was held in [[arch-sharjah|Sharjah, United Arab Emirates]].",
+     "India won 19 medals: 10 gold, 7 silver and 2 bronze. Chinese Taipei finished second with 18 medals, including 8 gold. This was the second edition of the championships, which means the second time they have been held.",
+     "[[arch-archery|Archery]] is the sport of shooting arrows at a target with a bow. Two of India's Under-18 archers won three gold medals each. This is the final result of a championship we have followed over the past few days."
+    ]
+   },
+   "think": "Archers need steady hands and a calm mind. What do you do to stay calm and focused when it matters?",
+   "quiz": {
+    "q": "How many medals did second-placed Chinese Taipei win?",
+    "a": [
+     "8",
+     "10",
+     "18",
+     "19"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "UNI, 21 Dec",
+     "https://www.uniindia.com/sports/sports-india-medals-asian-youth-archery/284653"
+    ],
+    [
+     "ANI via The Tribune, 21 Dec",
+     "https://www.tribuneindia.com/news/sports/asian-youth-archery-cships-2026-ganesh-mani-headlines-tally-as-india-top-charts-with-19-medals/"
+    ],
+    [
+     "Vartha Bharati, 20 Dec",
+     "https://english.varthabharati.in/sports/nishtha-devansh-claim-hat-tricks-of-gold-as-india-add-five-titles-at-asian-youth-archery-championships-2300147"
+    ]
+   ],
+   "where": {
+    "n": "Sharjah, United Arab Emirates",
+    "lat": 25.4,
+    "lon": 55.4
+   }
+  },
+  {
+   "id": "g-avengers-box-office",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🎟️",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "A new film's first weekend may be a record",
+    "b": [
+     "Avengers: Doomsday had a huge first weekend. It made about $365 million in the United States and Canada. If the early count is right, that is the biggest [[bo2-opening|opening weekend]] ever there.",
+     "Around the world, it made about $975 million. That is the second biggest opening. The biggest was Avengers: Endgame, with $1.2 billion.",
+     "A record depends on which list you mean. These numbers are still [[bo2-est|estimates]], or careful guesses."
+    ]
+   },
+   "o": {
+    "t": "Avengers: Doomsday may hold one opening record but not the other",
+    "b": [
+     "Avengers: Doomsday took an estimated $365 million at the [[bo2-box|box office]], the money from cinema ticket sales, in the United States and Canada. That was over its [[bo2-opening|opening weekend]], a film's first weekend in cinemas. By these estimates, it is the biggest opening weekend ever there. The final count will show whether the record stands. The previous record was set earlier this year by Spider-Man: Brand New Day.",
+     "Worldwide, the film took an estimated $975 million. That is the second biggest global opening, behind Avengers: Endgame, which took $1.2 billion. So whether a film holds the record depends on which list you mean: the one for the United States and Canada, or the one for the whole world.",
+     "All of these figures are still [[bo2-est|estimates]], careful early figures that can change. The final counts are still to come."
+    ]
+   },
+   "think": "A film can be first on one list and second on another. When you hear the word record, what would you want to ask first?",
+   "quiz": {
+    "q": "About how much did Avengers: Doomsday take worldwide in its opening, by estimate?",
+    "a": [
+     "$365 million",
+     "$975 million",
+     "$1.2 billion",
+     "$97 million"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "ABC News, 21 Dec",
+     "https://abcnews.com/GMA/Culture/avengers-doomsday-breaks-box-office-records/story?id=139078702"
+    ],
+    [
+     "TheWrap, 20 Dec",
+     "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+    ]
+   ]
+  },
+  {
+   "id": "g-beethoven-fifth-1808",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎼",
+   "date": "2026-12-22",
+   "kind": "calendar",
+   "when": "22 December 1808",
+   "x": {
+    "t": "On this day in 1808: a famous piece of music is first heard",
+    "b": [
+     "On this day in 1808, [[bee-beethoven|Ludwig van Beethoven]] gave a big concert in Vienna. He was a [[bee-composer|composer]], a person who writes music.",
+     "The concert lasted four hours. The theatre was very cold!",
+     "People heard his Fifth [[bee-symphony|Symphony]] for the first time. A symphony is a long piece of music. A first performance is called a [[bee-premiere|premiere]]. Today, this music is very famous."
+    ]
+   },
+   "o": {
+    "t": "On this day in 1808: Beethoven's Fifth Symphony is first heard",
+    "b": [
+     "On 22 December 1808, [[bee-beethoven|Ludwig van Beethoven]] presented a grand concert at the Theater an der Wien in Vienna. Beethoven was a [[bee-composer|composer]], a person who writes music. He also played the piano that night.",
+     "The concert lasted four hours, and the theatre was freezing cold. That night, his Fifth [[bee-symphony|Symphony]] was performed for the first time. A symphony is a long piece of music written for an orchestra, a large group of musicians playing together. The first public performance of a work is called its [[bee-premiere|premiere]].",
+     "Two more of his works had their premieres that same evening: his Sixth Symphony and his Fourth Piano Concerto, a piece for a solo piano with an orchestra. It still matters: the Fifth Symphony is now one of the best-known pieces of classical music in the world. One long, cold evening gave listeners music that is still played more than 200 years later."
+    ]
+   },
+   "think": "Beethoven's Fifth Symphony is still played more than 200 years after it was first heard. Which song or tune that you know today might people still listen to in 200 years, and why?",
+   "quiz": {
+    "q": "How long did Beethoven's concert on 22 December 1808 last?",
+    "a": [
+     "One hour",
+     "Two hours",
+     "Four hours",
+     "Eight hours"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "History.com, Beethoven's Fifth Symphony given world premiere in Vienna",
+     "https://www.history.com/this-day-in-history/december-22/beethovens-fifth-symphony-given-world-premiere-in-vienna"
+    ],
+    [
+     "NPR, A Beethoven Extravaganza Recreated",
+     "https://www.npr.org/2007/08/01/12424757/a-beethoven-extravaganza-recreated"
+    ]
+   ],
+   "where": {
+    "n": "Vienna",
+    "lat": 48.2,
+    "lon": 16.4
+   }
+  },
+  {
+   "id": "g-handball-euro-france",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🤾",
+   "date": "2026-12-20",
+   "kind": "news",
+   "x": {
+    "t": "France win the European handball title",
+    "b": [
+     "France's women have won the [[hb-euro|European handball championship]]. They beat Germany in the [[hb-final|final]] on Sunday.",
+     "[[hb-handball|Handball]] is a team sport. Players throw a ball into a goal.",
+     "One week before, Germany had beaten France by one goal, 23-22. This time France won. It is France's second European title."
+    ]
+   },
+   "o": {
+    "t": "France beat Germany in the final to win a second European title",
+    "b": [
+     "France won the Women's [[hb-euro|EHF EURO 2026]], the European handball championship, on Sunday 20 December. They beat Germany in the [[hb-final|final]], the last match, which decides the champion. It is France's second European title. [[hb-handball|Handball]] is a team sport in which players throw a ball into a goal.",
+     "A week earlier, the result went the other way. On 13 December in Katowice, Poland, the same two teams met in the main round, an earlier stage of the tournament. Germany won that match 23-22, after leading 13-9 at half time. Germany had also won every one of their matches before the final.",
+     "So the team that lost by one goal came back a week later to win the trophy. One earlier result does not decide the next match. France are the new European champions, and Germany finish second after their long winning run."
+    ]
+   },
+   "think": "France lost to Germany, then beat them a week later. What do you think a team can do after a loss to get ready for the next match?",
+   "quiz": {
+    "q": "What was the score when Germany beat France in the main round on 13 December?",
+    "a": [
+     "13-9",
+     "22-20",
+     "23-22",
+     "32-22"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "EHF news feed, 20 Dec",
+     "https://old.eurohandball.com/2026/news/ehf-euro-events/rss"
+    ],
+    [
+     "Sud Radio, 13 Dec",
+     "https://www.sudradio.fr/sport-rugby/sport/euro-de-hand-les-bleues-tombent-sur-le-mur-allemand"
+    ],
+    [
+     "ZDFheute, 13 Dec",
+     "https://www.zdfheute.de/sport/handball/em-frauen-2026-deutschland-frankreich-100.html"
+    ],
+    [
+     "Stuttgarter Zeitung, 13 Dec",
+     "https://www.stuttgarter-zeitung.de/sport/handball-em-frankreich-entzaubert-dhb-frauen-traeumen-von-medaille-79852623.html"
+    ]
+   ]
+  }
+ ],
+ "glossary": {
+  "rocket": [
+   "Rocket",
+   "tech",
+   "A machine that shoots up into the sky by pushing hot gas out behind it.",
+   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
+  ],
+  "bs-booster": [
+   "booster",
+   "tech",
+   "The bottom part of a rocket. It lifts the rocket off the ground.",
+   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
+  ],
+  "bs-countdown": [
+   "countdown",
+   "tech",
+   "Counting backwards to zero before a rocket lifts off.",
+   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
+  ],
+  "bs-scrub": [
+   "scrub",
+   "words",
+   "To call off a rocket launch and try again another time.",
+   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
+  ],
+  "bs-launch-window": [
+   "launch window",
+   "tech",
+   "The time when a rocket is allowed to lift off.",
+   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
+  ],
+  "ss-tower": [
+   "Launch tower",
+   "tech",
+   "A very tall frame that stands next to a rocket before it flies.",
+   "A tall structure beside a rocket at its launch site. The Starship tower has giant arms that can catch a returning booster."
+  ],
+  "ss-orbit": [
+   "Orbit",
+   "science",
+   "A path that goes round and round Earth in space.",
+   "The curved path an object follows around a planet. A spacecraft in orbit keeps circling Earth."
+  ],
+  "ss-satellite": [
+   "Satellite",
+   "tech",
+   "A machine sent into space to go around Earth.",
+   "A machine sent into space to travel around Earth or another body."
+  ],
+  "c13-astronaut": [
+   "Astronaut",
+   "people",
+   "A person who travels and works in space.",
+   "A person trained to travel and work in space."
+  ],
+  "c13-iss": [
+   "International Space Station",
+   "places",
+   "A big spacecraft that goes around Earth. Astronauts stay on it.",
+   "A large spacecraft that travels around Earth, where astronauts from different space agencies stay and work."
+  ],
+  "c13-port": [
+   "Docking port",
+   "tech",
+   "A parking spot on a space station where a spacecraft joins on.",
+   "A place on a space station where a visiting spacecraft can attach. Joining is called docking and leaving is called undocking."
+  ],
+  "un-un": [
+   "United Nations",
+   "civics",
+   "A group of countries that meet and talk to each other.",
+   "An organisation of countries, often called the UN. Its General Assembly has 193 members."
+  ],
+  "un-sg": [
+   "Secretary-General",
+   "civics",
+   "The leader of the United Nations.",
+   "The title of the person who leads the United Nations."
+  ],
+  "un-sc": [
+   "Security Council",
+   "civics",
+   "A group of 15 countries inside the United Nations.",
+   "A group of 15 countries within the United Nations. Five of them, China, France, Russia, the United Kingdom and the United States, are permanent members."
+  ],
+  "un-caretaker": [
+   "Caretaker",
+   "words",
+   "Someone who looks after a job for a short time.",
+   "A person who looks after a job or an organisation for a short time, until a long-term leader is chosen."
+  ],
+  "heat-wave": [
+   "Heatwave",
+   "science",
+   "Some very hot days in a row.",
+   "A run of days that are much hotter than usual for a place."
+  ],
+  "heat-aircraft": [
+   "Firefighting aircraft",
+   "tech",
+   "Planes and helicopters that help put out fires from the air.",
+   "Planes and helicopters used to help fight fires from the air."
+  ],
+  "heat-ban": [
+   "Fire ban",
+   "civics",
+   "A rule that says nobody may light a fire outdoors.",
+   "A rule that stops people lighting fires outdoors, used on days when a fire could spread easily. A total fire ban covers a whole area."
+  ],
+  "heat-change": [
+   "Cool change",
+   "science",
+   "When cooler air arrives after hot weather.",
+   "A shift in the weather when cooler air arrives and replaces hot air."
+  ],
+  "nm-mathematics": [
+   "Mathematics",
+   "science",
+   "The study of numbers and shapes. It is often called maths.",
+   "The study of numbers, shapes and patterns, and of how they fit together. It is often shortened to maths."
+  ],
+  "nm-ramanujan": [
+   "Srinivasa Ramanujan",
+   "people",
+   "A mathematician from India, born on 22 December 1887. He mostly taught himself maths.",
+   "An Indian mathematician, born on 22 December 1887 in Erode. He mostly taught himself mathematics and was elected a Fellow of the Royal Society in 1918."
+  ],
+  "nm-erode": [
+   "Erode",
+   "places",
+   "A place in India where Srinivasa Ramanujan was born.",
+   "A place in Tamil Nadu, India, where Srinivasa Ramanujan was born in 1887."
+  ],
+  "nm-royal-society": [
+   "Royal Society",
+   "science",
+   "A society of scientists in Britain.",
+   "A society of scientists in Britain. Its members are called Fellows, and being elected a Fellow is an honour."
+  ],
+  "arch-archery": [
+   "Archery",
+   "words",
+   "The sport of shooting arrows at a target.",
+   "The sport of shooting arrows at a target with a bow."
+  ],
+  "arch-sharjah": [
+   "Sharjah",
+   "places",
+   "A place in the United Arab Emirates, where the championships were held.",
+   "A place in the United Arab Emirates, often shortened to UAE, where the championships were held."
+  ],
+  "arch-medal-table": [
+   "Medal table",
+   "words",
+   "A list that shows how many medals each team has won.",
+   "A list showing how many gold, silver and bronze medals each team has won at an event."
+  ],
+  "bo2-opening": [
+   "Opening weekend",
+   "words",
+   "A film's first weekend in cinemas.",
+   "A film's first weekend in cinemas. The ticket sales from those days are often compared between films."
+  ],
+  "bo2-est": [
+   "Estimate",
+   "words",
+   "A careful guess of a number.",
+   "A careful early calculation of a number, made before all the facts are in. It can change when the final count arrives."
+  ],
+  "bo2-box": [
+   "Box office",
+   "words",
+   "The money a film makes from cinema tickets.",
+   "The money a film earns from cinema ticket sales."
+  ],
+  "hb-euro": [
+   "EHF EURO",
+   "words",
+   "A big handball contest for teams from Europe.",
+   "The European handball championship, a tournament in which teams from European countries play to become champions of Europe."
+  ],
+  "hb-final": [
+   "Final",
+   "words",
+   "The last match. The winner is the champion.",
+   "The last match of a tournament, played between the two teams still in it. The winner becomes the champion."
+  ],
+  "hb-handball": [
+   "Handball",
+   "words",
+   "A team sport. Players throw a ball into a goal.",
+   "A team sport in which players throw a ball into a goal."
+  ],
+  "coe-coelacanth": [
+   "Coelacanth",
+   "science",
+   "A big blue fish. People thought it was gone, but it is alive.",
+   "A large fish with hard scales and fins that look a little like limbs. Scientists thought it was extinct until one was found in 1938."
+  ],
+  "coe-curator": [
+   "Curator",
+   "words",
+   "A person who looks after the things in a museum.",
+   "The person in charge of looking after a museum's collection and adding new items to it."
+  ],
+  "coe-fossil": [
+   "Fossil",
+   "science",
+   "The very old remains of a plant or animal, kept in rock.",
+   "The remains or marks of an ancient living thing, kept in rock for a very long time."
+  ],
+  "coe-extinct": [
+   "Extinct",
+   "science",
+   "When a kind of animal or plant has none left alive.",
+   "A species is extinct when no members of it are left alive anywhere."
+  ],
+  "qc-export": [
+   "Export",
+   "words",
+   "Something made in one country and sold to another country.",
+   "Goods made in one country and sold to buyers in other countries."
+  ],
+  "qc-qubit": [
+   "Qubit",
+   "tech",
+   "Short for quantum bit. A quantum chip uses qubits to work.",
+   "Short for quantum bit, the basic unit of information in a quantum computer. An ordinary bit is either 0 or 1. A qubit can also be in a superposition, a mix of 0 and 1 at the same time."
+  ],
+  "qc-quantum": [
+   "Quantum computer",
+   "tech",
+   "A new kind of computer. A quantum chip is one of its parts.",
+   "A new kind of computer whose chips work using quantum bits, called qubits, instead of ordinary bits."
+  ],
+  "qc-amaravati": [
+   "Amaravati",
+   "places",
+   "A place in Andhra Pradesh, a state in India.",
+   "A place in the Indian state of Andhra Pradesh where quantum hardware is being built."
+  ],
+  "t20-cricket": [
+   "T20 cricket",
+   "words",
+   "A short cricket match. Each team bats for 20 overs.",
+   "A short form of cricket in which each team bats for 20 overs, which is 120 balls, and tries to score the most runs."
+  ],
+  "t20-over": [
+   "Over",
+   "words",
+   "Six balls bowled one after another in cricket.",
+   "A set of six balls bowled by one bowler in cricket."
+  ],
+  "t20-series": [
+   "Series",
+   "words",
+   "A few matches between the same two teams.",
+   "A set of matches between the same two teams. The team that wins more matches wins the series."
+  ],
+  "bee-composer": [
+   "Composer",
+   "words",
+   "A person who writes music.",
+   "A person who writes music for others to play or sing."
+  ],
+  "bee-beethoven": [
+   "Ludwig van Beethoven",
+   "people",
+   "A man who wrote music. His Fifth Symphony was first heard in Vienna in 1808.",
+   "A composer. His Fifth Symphony was performed for the first time in Vienna on 22 December 1808."
+  ],
+  "bee-premiere": [
+   "Premiere",
+   "words",
+   "The first time a piece of music, a play or a film is shown to people.",
+   "The first public performance of a piece of music, a play or a film."
+  ],
+  "bee-symphony": [
+   "Symphony",
+   "words",
+   "A long piece of music played by many musicians together.",
+   "A long piece of music written for an orchestra, a large group of musicians playing together."
+  ]
+ },
+ "deep": {
+  "g-starship-flight16-scrub": {
+   "ctx": "On Starship's Flight 15 in November the ship was caught but the booster was not. On Flight 16 the launch tower arms caught the booster, the first catch of a third-generation, or V3, booster. SpaceX says that catching the ship from the same flight would be the first full recovery of an orbital launch system.",
+   "ask": "Learning to catch and reuse rockets takes many test flights, and some do not go to plan. Is it better to test new rockets often and learn from what goes wrong, or to test less often and only when engineers are more sure?",
+   "jobs": [
+    "Aerospace engineer",
+    "Flight controller",
+    "Satellite engineer"
+   ]
+  },
+  "g-un-caretaker-chief": {
+   "ctx": "The UN Charter says the General Assembly appoints the Secretary-General upon the recommendation of the Security Council. A candidate needs 9 of the 15 Council votes and no veto from the five permanent members: China, France, Russia, the United Kingdom and the United States. After 11 informal straw polls without agreement, the Council recommended Catherine Pollard of Guyana as caretaker from 1 January to 28 February 2027.",
+   "ask": "Each of the five permanent members can block a choice of UN leader with a veto. Does that rule help, by making sure the leader is accepted by all five, or does it give a few countries too much say over a job that serves 193 members?",
+   "jobs": [
+    "Diplomat",
+    "Interpreter",
+    "International lawyer"
+   ]
+  },
+  "in-national-maths-day": {
+   "ctx": "The Government of India declared 22 December National Mathematics Day in December 2011, on the birthday of Srinivasa Ramanujan, who was born in Erode in 1887. Ramanujan mostly taught himself mathematics, went to England in 1914 to work with G. H. Hardy, and in 1918 became only the second Indian elected a Fellow of the Royal Society. The number 1729 is known as the Hardy-Ramanujan number.",
+   "ask": "Ramanujan mostly taught himself and later worked with a trained mathematician. Is it better to learn a subject mainly by exploring it on your own, or mainly with teachers who guide you step by step?",
+   "jobs": [
+    "Mathematician",
+    "Maths teacher",
+    "Data scientist"
+   ]
+  },
+  "g-australia-heatwave": {
+   "ctx": "Tuesday 22 December was forecast as the peak of the heat in south-east Australia, and the Yorke Peninsula and the Eastern and Lower Eyre Peninsula in South Australia were given the top fire danger rating. South Australia put 40 firefighting aircraft on standby, its largest such deployment, and total fire bans cover almost all of the state. A cool change is forecast to move across South Australia on Tuesday afternoon and spread east on Wednesday.",
+   "ask": "A total fire ban stops everyone from lighting fires outdoors for the day, including careful people. Is it fair to limit everyone in order to keep everyone safe, or should people who take great care be trusted to decide for themselves?",
+   "jobs": [
+    "Firefighter",
+    "Meteorologist",
+    "Firefighting pilot"
+   ]
+  },
+  "g-coelacanth-1938": {
+   "ctx": "Marjorie Courtenay-Latimer was curator of the East London Museum in South Africa when she saw the fish on 22 December 1938. The fish expert J.L.B. Smith of Rhodes University confirmed that it was a coelacanth and named it Latimeria chalumnae, after her and the Chalumna River. A second coelacanth was found 14 years later, near the Comoros islands.",
+   "ask": "Experts could confirm what the 1938 fish was because it reached a museum. When a very rare animal is found, should scientists collect one for a museum so that it can be studied closely, or should they only watch and photograph it in the wild? What is gained and what is lost each way?",
+   "jobs": [
+    "Museum curator",
+    "Marine biologist",
+    "Palaeontologist"
+   ]
+  },
+  "g-crew13-dragon-move": {
+   "ctx": "NASA announced the move in a release on 15 December. Crew-13's Dragon went from the forward port of the station's Harmony module to its space-facing port, which frees the forward port for Boeing's Starliner-1, a flight without crew planned for January 2027. It was the sixth port relocation of a crewed Dragon.",
+   "ask": "The space station is visited by spacecraft built by different companies, such as SpaceX and Boeing. Is it better for space agencies to have several companies building spacecraft for them, or to put all their effort into one?",
+   "jobs": [
+    "Astronaut",
+    "Flight controller",
+    "Spacecraft engineer"
+   ]
+  },
+  "in-archery-youth-asia": {
+   "ctx": "The Asian Youth Archery Championships in Sharjah, in the United Arab Emirates, ended on Monday 21 December. It was the second edition of the event. India finished top of the medal table with 19 medals, 10 of them gold, ahead of Chinese Taipei with 18 medals, including 8 gold.",
+   "ask": "Is a country's place on a medal table the best way to judge how well its young athletes are doing, or do things such as how many children get to try a sport matter more?",
+   "jobs": [
+    "Archery coach",
+    "Sports psychologist",
+    "Sports equipment designer"
+   ]
+  },
+  "g-avengers-box-office": {
+   "ctx": "Weekend estimates put Avengers: Doomsday at $365 million in the United States and Canada, by estimate the biggest opening weekend there, passing Spider-Man: Brand New Day from earlier this year, if the final count confirms it. Its estimated $975 million worldwide is the second biggest global opening, behind Avengers: Endgame at $1.2 billion. All of these figures are estimates.",
+   "ask": "A film can hold the record in one region but not worldwide. When a headline says record, is it the reporter's job to say which list is meant, or the reader's job to ask? What is fair to expect from each?",
+   "jobs": [
+    "Box office analyst",
+    "Film distributor",
+    "Business journalist"
+   ]
+  },
+  "g-handball-euro-france": {
+   "ctx": "France beat Germany in the final of the Women's EHF EURO 2026 on 20 December to win their second European title. Germany had won every match before the final, including a 23-22 win over France on 13 December in Katowice, Poland, where they led 13-9 at half time.",
+   "ask": "Germany won every match except the last one, and France lost to Germany on the way. Is a single final the fairest way to choose a champion, or should results across the whole tournament count for more?",
+   "jobs": [
+    "Handball coach",
+    "Sports psychologist",
+    "Match analyst"
+   ]
+  },
+  "in-quantum-chip-amaravati": {
+   "ctx": "Quantum chips work using qubits, and their circuits are kept extremely cold. The chip shown at Quantum Leap Day in Vijayawada on 21 December has 10 qubits and was developed in India. At the same event, the first export orders of quantum hardware built in Amaravati, including cryogenic wiring, were launched for the United States and Europe.",
+   "ask": "New technologies such as quantum computers need money and skilled people before anyone knows how useful they will turn out to be. Should a country invest early in a new technology so it can make and sell the parts itself, or wait and spend on needs people have today?",
+   "jobs": [
+    "Quantum hardware engineer",
+    "Physicist",
+    "Export manager"
+   ]
+  },
+  "in-sl-t20-series-start": {
+   "ctx": "In T20 cricket, each team bats for 20 overs, which is 120 balls. India beat Sri Lanka 2-1 in the one-day series that ended in Ahmedabad on 19 December, and the three T20 matches are in Rajkot, Cuttack and Pune between 22 and 27 December.",
+   "ask": "A T20 match gives each team only 120 balls. Does a shorter match make cricket more exciting and easier to follow, or does a longer match give a fairer test of a team's skill?",
+   "jobs": [
+    "Cricket coach",
+    "Sports commentator",
+    "Groundskeeper"
+   ]
+  },
+  "g-beethoven-fifth-1808": {
+   "ctx": "Ludwig van Beethoven presented his concert at the Theater an der Wien in Vienna on 22 December 1808. The programme ran for four hours in a cold theatre, and Beethoven himself played the piano. His Fifth Symphony, his Sixth Symphony and his Fourth Piano Concerto all had their premieres that evening.",
+   "ask": "Beethoven's concert lasted four hours and included the premieres of several works. Is it better to share a lot of new work in one big event, so that people get a great deal at once, or to share one piece at a time, so that each gets full attention? What is gained and what is lost each way?",
+   "jobs": [
+    "Orchestra conductor",
+    "Composer",
+    "Concert hall manager"
+   ]
+  }
+ },
+ "keys": {
+  "g-starship-flight16-scrub": {
+   "type": "number",
+   "v": "6.5 min",
+   "l": "About how long after liftoff the launch tower arms caught the Starship booster"
+  },
+  "g-un-caretaker-chief": {
+   "type": "number",
+   "v": "11",
+   "l": "Informal polls the Security Council held without agreeing on the next UN leader"
+  },
+  "in-national-maths-day": {
+   "type": "number",
+   "v": "1729",
+   "l": "The Hardy-Ramanujan number, named after G. H. Hardy and Srinivasa Ramanujan"
+  },
+  "g-australia-heatwave": {
+   "type": "number",
+   "v": "40",
+   "l": "Firefighting aircraft on standby in South Australia"
+  },
+  "g-coelacanth-1938": {
+   "type": "number",
+   "v": "1938",
+   "l": "The year Marjorie Courtenay-Latimer found a coelacanth, on 22 December"
+  },
+  "g-crew13-dragon-move": {
+   "type": "number",
+   "v": "48 min",
+   "l": "Time between Dragon leaving one port of the space station and docking at another"
+  },
+  "in-archery-youth-asia": {
+   "type": "number",
+   "v": "19 medals",
+   "l": "India's total at the Asian Youth Archery Championships: 10 gold, 7 silver, 2 bronze"
+  },
+  "g-avengers-box-office": {
+   "type": "number",
+   "v": "$365 million",
+   "l": "Estimated opening-weekend ticket sales in US and Canadian cinemas, the biggest there if the final count confirms it"
+  },
+  "g-handball-euro-france": {
+   "type": "number",
+   "v": "23-22",
+   "l": "Germany's win over France on 13 December, a week before France won the final"
+  },
+  "in-quantum-chip-amaravati": {
+   "type": "number",
+   "v": "10",
+   "l": "Qubits in the quantum chip shown in Vijayawada"
+  },
+  "in-sl-t20-series-start": {
+   "type": "number",
+   "v": "20",
+   "l": "Overs each team bats for in a T20 cricket match"
+  },
+  "g-beethoven-fifth-1808": {
+   "type": "number",
+   "v": "4 hours",
+   "l": "The length of Beethoven's concert in Vienna on 22 December 1808"
+  }
+ },
+ "xkeys": {
+  "g-starship-flight16-scrub": {
+   "type": "check",
+   "q": "What caught the rocket's booster?",
+   "a": [
+    "Giant arms on the launch tower",
+    "A big net in the sea"
+   ],
+   "c": 0,
+   "right": "Right! Giant arms on the launch tower caught the booster.",
+   "wrong": "Not quite. Giant arms on the launch tower caught the booster."
+  },
+  "g-un-caretaker-chief": {
+   "type": "check",
+   "q": "What does a caretaker leader do?",
+   "a": [
+    "Looks after the job for a short time",
+    "Keeps the job for ever"
+   ],
+   "c": 0,
+   "right": "Right! A caretaker looks after the job for a short time.",
+   "wrong": "Not quite. A caretaker looks after the job for a short time."
+  },
+  "in-national-maths-day": {
+   "type": "check",
+   "q": "Whose birthday is National Mathematics Day?",
+   "a": [
+    "Srinivasa Ramanujan",
+    "G. H. Hardy"
+   ],
+   "c": 0,
+   "right": "Right! Srinivasa Ramanujan was born on 22 December 1887.",
+   "wrong": "Not quite. The day is the birthday of Srinivasa Ramanujan, born on 22 December 1887."
+  },
+  "g-australia-heatwave": {
+   "type": "check",
+   "q": "What does a fire ban mean?",
+   "a": [
+    "No lighting fires outdoors",
+    "No going outdoors at all"
+   ],
+   "c": 0,
+   "right": "Right! A fire ban means nobody may light a fire outdoors.",
+   "wrong": "Not quite. A fire ban means nobody may light a fire outdoors."
+  },
+  "g-coelacanth-1938": {
+   "type": "check",
+   "q": "Was the coelacanth extinct or alive?",
+   "a": [
+    "Extinct",
+    "Alive"
+   ],
+   "c": 1,
+   "right": "Right! People thought it was extinct, but it was alive.",
+   "wrong": "Not quite. People thought it was extinct, but it was alive."
+  },
+  "g-crew13-dragon-move": {
+   "type": "check",
+   "q": "Why did the astronauts move their spacecraft?",
+   "a": [
+    "To make room for another spacecraft",
+    "To fly back to Earth"
+   ],
+   "c": 0,
+   "right": "Right! They moved Dragon to make room for another spacecraft called Starliner.",
+   "wrong": "Not quite. They moved Dragon to make room for another spacecraft called Starliner."
+  },
+  "in-archery-youth-asia": {
+   "type": "check",
+   "q": "How many gold medals did India's archers win?",
+   "a": [
+    "10",
+    "2"
+   ],
+   "c": 0,
+   "right": "Right! India won 19 medals, and 10 of them were gold.",
+   "wrong": "Not quite. India won 19 medals, and 10 of them were gold."
+  },
+  "g-avengers-box-office": {
+   "type": "check",
+   "q": "Which film made more around the world in its opening?",
+   "a": [
+    "Avengers: Endgame",
+    "Avengers: Doomsday"
+   ],
+   "c": 0,
+   "right": "Right! Avengers: Endgame made $1.2 billion. Avengers: Doomsday made about $975 million.",
+   "wrong": "Not quite. Avengers: Endgame made $1.2 billion. Avengers: Doomsday made about $975 million."
+  },
+  "g-handball-euro-france": {
+   "type": "check",
+   "q": "Who won the final?",
+   "a": [
+    "Germany",
+    "France"
+   ],
+   "c": 1,
+   "right": "Right! France beat Germany in the final, one week after losing to them.",
+   "wrong": "Not quite. France beat Germany in the final, one week after losing to them."
+  },
+  "in-quantum-chip-amaravati": {
+   "type": "check",
+   "q": "Where was the new quantum chip developed?",
+   "a": [
+    "In India",
+    "In America"
+   ],
+   "c": 0,
+   "right": "Right! The quantum chip was developed in India and shown in Vijayawada.",
+   "wrong": "Not quite. The quantum chip was developed in India and shown in Vijayawada."
+  },
+  "in-sl-t20-series-start": {
+   "type": "check",
+   "q": "How many balls are there in one over?",
+   "a": [
+    "Six",
+    "Twenty"
+   ],
+   "c": 0,
+   "right": "Right! An over is six balls. In T20, each team bats for 20 overs.",
+   "wrong": "Not quite. An over is six balls. In T20, each team bats for 20 overs."
+  },
+  "g-beethoven-fifth-1808": {
+   "type": "check",
+   "q": "Was the theatre warm or cold?",
+   "a": [
+    "Warm",
+    "Cold"
+   ],
+   "c": 1,
+   "right": "Right! The theatre was very cold.",
+   "wrong": "Not quite. The theatre was very cold."
+  }
+ },
+ "today": {
+  "days": [
+   {
+    "name": "National Mathematics Day",
+    "what": "India marks National Mathematics Day on 22 December each year. It is the birthday of the mathematician Srinivasa Ramanujan, who was born on 22 December 1887. The Government of India declared the day in December 2011.",
+    "where": [
+     "IN"
+    ]
+   }
+  ],
+  "born": [
+   {
+    "name": "Srinivasa Ramanujan",
+    "year": 1887,
+    "what": "An Indian mathematician, born in Erode. National Mathematics Day marks his birthday.",
+    "where": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Giacomo Puccini",
+    "year": 1858,
+    "what": "An Italian composer, born in Lucca. A composer is a person who writes music. His operas La Bohème, Tosca, Madama Butterfly and Turandot are among the most performed operas of all time. An opera is a play in which the words are sung."
+   }
+  ]
+ },
+ "learn": {
+  "subject": "Maths",
+  "cat": "science",
+  "link": "From today's National Mathematics Day story: 22 December is the birthday of the mathematician Srinivasa Ramanujan",
+  "x": {
+   "t": "What makes 1729 special?",
+   "b": [
+    "To cube a number, multiply three of that number together. So 2 cubed is 2 × 2 × 2. That makes 8.",
+    "1 cubed is 1. 12 cubed is 1728. Add them and you get 1729.",
+    "9 cubed is 729. 10 cubed is 1000. Add them and you get 1729 again! 1729 is the smallest number that can do this."
+   ],
+   "remember": "1729 is the smallest number you can make by adding two cubes in two different ways.",
+   "q": "What is 9 cubed plus 10 cubed?",
+   "a": [
+    "1000",
+    "1729",
+    "729"
+   ],
+   "c": 1
+  },
+  "o": {
+   "t": "Why is 1729 called the Hardy-Ramanujan number?",
+   "b": [
+    "To cube a number is to multiply three copies of it together, so 2 cubed is 2 × 2 × 2 = 8. The number 1729 can be written as the sum of two cubes in two different ways. It is 1 cubed plus 12 cubed, which is 1 + 1728. It is also 9 cubed plus 10 cubed, which is 729 + 1000. It is the smallest number that can do this.",
+    "The story goes that the mathematician G. H. Hardy noticed the number of his taxi, 1729, on his way to see Srinivasa Ramanujan. Hardy called it rather a dull number. Ramanujan replied that it was a very interesting number: the smallest that can be written as the sum of two cubes in two different ways.",
+    "That is why 1729 is sometimes called the Hardy-Ramanujan number. It is also 7 × 13 × 19, three prime numbers multiplied together. A prime number is a whole number bigger than 1 that can be divided exactly only by 1 and by itself."
+   ],
+   "remember": "1729 = 1 cubed + 12 cubed = 9 cubed + 10 cubed. It is the smallest number that is the sum of two cubes in two different ways.",
+   "q": "Which three prime numbers multiply together to make 1729?",
+   "a": [
+    "7, 13 and 19",
+    "3, 11 and 19",
+    "2, 5 and 173"
+   ],
+   "c": 0
+  }
+ },
+ "hiddenWords": [
+  {
+   "k": "nm-mathematics",
+   "o": "Mathematics comes from the Greek word mathēma, which means learning. That word comes from manthanein, a Greek word meaning to learn."
+  },
+  {
+   "k": "rocket",
+   "o": "Rocket comes from an Italian word that goes back to rocca, the Italian word for a distaff. A distaff is a stick used in spinning thread."
+  }
+ ],
+ "backThen": {
+  "y": 1882,
+  "t": "The first electric Christmas tree lights",
+  "o": "On 22 December 1882, Edward H. Johnson, a colleague of the inventor Thomas Edison, switched on the first electric Christmas tree lights at his home in New York City, in the United States. He had wired 80 red, white and blue light bulbs by hand. Before electric lights, families used candles to light their Christmas trees.",
+  "x": "On this day in 1882, a man named Edward Johnson lit up a Christmas tree in New York. He used 80 electric bulbs. They were red, white and blue. They were the first electric Christmas tree lights. Before that, families used candles on their trees.",
+  "why": "Strings of electric lights are now used at festivals and celebrations in many places, and they began with this one tree."
+ },
+ "puzzles": {
+  "week": "2026-12-21",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      3,
+      2,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      3
+     ]
+    ],
+    "s": [
+     [
+      2,
+      4,
+      3,
+      1
+     ],
+     [
+      1,
+      3,
+      2,
+      4
+     ],
+     [
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      1,
+      3
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      5,
+      1,
+      3,
+      2,
+      0,
+      4
+     ],
+     [
+      4,
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      0,
+      5,
+      0
+     ],
+     [
+      6,
+      4,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      6,
+      0,
+      0,
+      0
+     ]
+    ],
+    "s": [
+     [
+      5,
+      1,
+      3,
+      2,
+      6,
+      4
+     ],
+     [
+      4,
+      6,
+      2,
+      5,
+      1,
+      3
+     ],
+     [
+      2,
+      3,
+      1,
+      4,
+      5,
+      6
+     ],
+     [
+      6,
+      4,
+      5,
+      3,
+      2,
+      1
+     ],
+     [
+      1,
+      2,
+      4,
+      6,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      6,
+      1,
+      4,
+      2
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      7,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      6
+     ],
+     [
+      0,
+      0,
+      5,
+      7,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      6,
+      4,
+      0,
+      9,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      8,
+      0,
+      0,
+      0,
+      4,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      6,
+      4,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      2,
+      8,
+      0,
+      7,
+      0
+     ],
+     [
+      5,
+      4,
+      0,
+      1,
+      6,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      0,
+      5,
+      1,
+      6,
+      0
+     ]
+    ],
+    "s": [
+     [
+      7,
+      1,
+      8,
+      5,
+      4,
+      2,
+      3,
+      9,
+      6
+     ],
+     [
+      9,
+      2,
+      5,
+      7,
+      3,
+      6,
+      8,
+      1,
+      4
+     ],
+     [
+      3,
+      6,
+      4,
+      8,
+      9,
+      1,
+      7,
+      5,
+      2
+     ],
+     [
+      4,
+      5,
+      6,
+      3,
+      8,
+      7,
+      9,
+      2,
+      1
+     ],
+     [
+      2,
+      8,
+      9,
+      6,
+      1,
+      4,
+      5,
+      3,
+      7
+     ],
+     [
+      1,
+      7,
+      3,
+      2,
+      5,
+      9,
+      6,
+      4,
+      8
+     ],
+     [
+      6,
+      3,
+      1,
+      9,
+      2,
+      8,
+      4,
+      7,
+      5
+     ],
+     [
+      5,
+      4,
+      7,
+      1,
+      6,
+      3,
+      2,
+      8,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      7,
+      5,
+      1,
+      6,
+      3
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "SWORD",
+     "Fencers use three kinds of this"
+    ],
+    [
+     "GIRAFFE",
+     "A tall calf of this animal was born at ZooTampa in Florida"
+    ],
+    [
+     "SANTA",
+     "Runners from 50 countries dressed as him ran in Athens"
+    ],
+    [
+     "SNOW",
+     "It fell in Kashmir's mountains on Sunday"
+    ],
+    [
+     "BILL",
+     "An idea for a new law"
+    ]
+   ],
+   "o": [
+    [
+     "STARSHIP",
+     "The SpaceX rocket whose countdown was stopped in Texas on Sunday"
+    ],
+    [
+     "SOLSTICE",
+     "In December it marks the shortest day of the year in the northern half of the world"
+    ],
+    [
+     "CROSSWORD",
+     "The first one was printed in a New York newspaper on 21 December 1913"
+    ],
+    [
+     "FENCING",
+     "India won 25 medals in this sport at the Asian Cadet Cup in Chennai"
+    ],
+    [
+     "SOFTBALL",
+     "This sport held its first finals at the Khelo India Youth Games"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-21",
+  "t": "Shadow reporters",
+  "why": "This week brings the December solstice, the shortest day of the year in the northern half of the world, which includes India. At this time of year the midday Sun is at its lowest in the sky. What does that do to your midday shadow? Measuring it yourself and writing down what you find is real reporting.",
+  "tips": [
+   "On a sunny day, stand a stick or a bottle upright on flat ground around the middle of the day. Measure how tall it is and how long its shadow is. Do it again at the same clock time on two or three days.",
+   "Write down what you see each day, and what changed. Ask a grown-up what time the Sun set where you live, and what time it sets in June.",
+   "Never look straight at the Sun. Do your measuring with a grown-up nearby, and leave names and addresses out of your report."
+  ],
+  "sample": []
+ },
+ "bigStory": {
+  "week": "2026-12-21",
+  "story": "g-starship-flight16-scrub",
+  "cat": "space",
+  "t": "Catching a rocket: Starship Flight 16",
+  "sub": "SpaceX plans to catch both parts of its 124-metre Starship rocket; on Monday the launch tower caught the booster, and a try at catching the ship is planned next",
+  "x": {
+   "why": "A company called SpaceX has a very tall rocket called Starship. It wants to catch both parts of the rocket when they come back. On Monday the rocket lifted off, and the tower caught the booster. Next, SpaceX plans to try to catch the ship."
+  },
+  "o": {
+   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped. On Monday 21 December the rocket lifted off and the tower caught the booster. This week we follow the plan, step by step."
+  },
+  "facts": [
+   [
+    "124 m",
+    "height of the Starship rocket"
+   ],
+   [
+    "22.5",
+    "hours the ship is due to fly before it comes back"
+   ],
+   [
+    "24",
+    "Starlink satellites the ship carried into orbit"
+   ],
+   [
+    "6.5",
+    "minutes after liftoff, about when the tower caught the booster"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-21",
+    "h": "The plan: catch both halves of a giant rocket",
+    "o": "Starship is a rocket built by SpaceX, a United States company. It is 124 metres tall and has two parts. The lower part is the booster, called Super Heavy, which lifts the rocket off the ground. The upper part, or upper stage, is the ship, also called Starship. On Flight 16, SpaceX plans to catch both parts with the launch tower's giant mechanical arms, commonly called \"chopsticks\". SpaceX caught a ship for the first time on Flight 15 in November 2026. On this flight the booster is due back about six and a half minutes after liftoff, the moment a rocket leaves the ground, and the ship after about 22.5 hours. The ship is also due to deploy, or release, 24 Starlink satellites. On Sunday 20 December the countdown, the timed list of steps before a launch, was stopped. The cause was a problem with equipment on the ground at the launch pad in Texas. Calling off a launch like this is known as a scrub. SpaceX plans to try again on Monday 21 December. Sunday's launch window, the period when the rocket is allowed to lift off, lasted 75 minutes and opened at 3 pm Central Time in Texas. Tuesday 22 December is the last backup day. After that, SpaceX would stand down and resume attempts on 4 January.",
+    "x": "Starship is a very tall rocket. It is 124 metres tall. A company called SpaceX built it. The rocket has two parts. The bottom part is called the booster. The top part is called the ship. SpaceX wants to catch both parts when they come back. A tall tower has giant arms to catch them. People call the arms \"chopsticks\". SpaceX caught a ship for the first time in November. On Sunday the rocket was ready in Texas. Then the countdown was stopped. There was a problem with equipment on the ground. SpaceX plans to try again on Monday. Tuesday is the last backup day. After that, the next try would be on 4 January."
+   },
+   {
+    "d": "2026-12-22",
+    "h": "Second try: liftoff, and the booster is caught",
+    "o": "On Sunday 20 December the countdown was stopped because of a problem with equipment on the ground. On Monday 21 December SpaceX tried again, and Starship lifted off from Starbase in Texas on its 16th test flight. A few minutes into the flight the two parts separated. The booster, called Super Heavy, flew back to the launch site, and the launch tower's giant arms caught it about six and a half minutes after liftoff. It was the first catch of a third-generation, or V3, booster. The ship reached orbit, a path around Earth, carrying 24 Starlink satellites. That is half of the plan. SpaceX plans to try to catch the ship as well, about 22.5 hours after liftoff. SpaceX has said: \"If successful, this will mark the first full recovery of an orbital launch system.\" Tomorrow we look at how a catch works.",
+    "x": "On Sunday the countdown was stopped. There was a problem with equipment on the ground. On Monday SpaceX tried again. This time Starship lifted off from Texas! The two parts came apart. The booster flew back to the launch site. The tower's giant arms caught it. That was about six and a half minutes after liftoff. The ship flew on into space. It took 24 satellites into space. Next, SpaceX plans to try to catch the ship too."
+   },
+   {
+    "d": "2026-12-23",
+    "h": "How do you catch a rocket?",
+    "lock": "Wednesday: how do you catch a rocket? A closer look at the tower's giant arms."
+   },
+   {
+    "d": "2026-12-24",
+    "h": "Why reuse a rocket?",
+    "lock": "Thursday: why reuse matters, from rockets that are thrown away to rockets that fly again."
+   },
+   {
+    "d": "2026-12-25",
+    "h": "What happens next?",
+    "lock": "Friday: what happens next for Starship, and why waiting is a normal part of spaceflight."
+   }
+  ],
+  "words": [
+   "rocket",
+   "bs-booster",
+   "bs-countdown",
+   "bs-scrub",
+   "bs-launch-window"
+  ],
+  "poll": {
+   "q": "What matters most when a launch has to be stopped?",
+   "a": [
+    [
+     "Staying patient",
+     "A launch can wait until a problem is fixed."
+    ],
+    [
+     "Checking again",
+     "A second look can find a small problem early."
+    ],
+    [
+     "Working as a team",
+     "Many people share the work of a countdown."
+    ],
+    [
+     "Learning from it",
+     "A stopped countdown can teach a team something new."
+    ]
+   ]
+  },
+  "talk": "Think of a time you had to stop and start again, like a game, a drawing or a school project. What did you check before your second try?"
+ }
+}

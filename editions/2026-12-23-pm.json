@@ -166,12 +166,8 @@
      "https://news24online.com/india/imd-weather-alert-rain-snowfall-dense-fog/965287"
     ],
     [
-     "The Week, 23 Dec (dense fog)",
+     "The Week, 23 Dec",
      "https://www.theweek.in/news/india/2026/12/23/imd-forecast-dense-fog-in-northeast-delhi-ncr-cold-day.html"
-    ],
-    [
-     "The Week, 23 Dec (cold wave)",
-     "https://www.theweek.in/news/india/2026/12/23/imd-alert-severe-cold-wave-and-dense-fog-warning-issued-across-north-india.html"
     ],
     [
      "India TV, 22 Dec",
@@ -286,8 +282,8 @@
    "o": {
     "t": "Rocket Lab launches LOXSAT to test super-cold propellant in space",
     "b": [
-     "The company [[lox-rocketlab|Rocket Lab]] says it launched its Electron rocket on Wednesday 23 December from Launch Complex 1 on the [[lox-mahia|Mahia Peninsula]], New Zealand. It carried LOXSAT, short for Liquid Oxygen Flight Demonstration. The company Eta Space built it with support from NASA, the US space agency.",
-     "Rocket Lab says LOXSAT is now in orbit about 450 km above Earth. Over nine months, it will test ways to store, control and move [[lox-lox|liquid oxygen]] there. Liquid oxygen is a [[lox-cryo|cryogenic]], or super-cold, propellant: something rockets use to push themselves along. NASA says it must be kept at about minus 184 degrees Celsius. Rocket Lab says its Photon spacecraft gives LOXSAT power, propulsion (a push to move) and control.",
+     "The company [[lox-rocketlab|Rocket Lab]] says it launched its Electron rocket on Wednesday 23 December from Launch Complex 1 on the [[lox-mahia|Mahia Peninsula]], New Zealand. It carried LOXSAT. The company Eta Space built it with support from NASA, the US space agency.",
+     "Rocket Lab says LOXSAT is now in orbit about 450 km above Earth. Over nine months, it will test ways to store, control and move [[lox-lox|liquid oxygen]] there. Liquid oxygen is a [[lox-cryo|cryogenic]], or super-cold, propellant: something rockets use to push themselves along. NASA says it must be kept colder than about minus 300 degrees Fahrenheit (about minus 184 degrees Celsius). Rocket Lab says its Photon spacecraft gives LOXSAT power, propulsion (a push to move) and control.",
      "The tests could help build [[lox-depot|fuel depots]] in space, which NASA compares to gas stations. Spacecraft could refuel at them before travelling to the Moon, Mars and beyond."
     ]
    },
@@ -392,7 +388,7 @@
     "t": "A 20-year-old skier wins a night race in France",
     "b": [
      "[[colt-colturi|Lara Colturi]] is a 20-year-old skier. She races for [[colt-albania|Albania]]. On Tuesday night she won a [[colt-slalom|slalom]] race in Courchevel, France.",
-     "In a slalom, skiers race down the slope twice. Only the fastest from the first run get a second run. The two times are added up. The lowest total wins.",
+     "In a slalom, skiers race down the slope twice. The two times are added up. The lowest total wins.",
      "Lara won by more than one second. It was her second World Cup win."
     ]
    },
@@ -400,7 +396,7 @@
     "t": "Lara Colturi wins Courchevel slalom by more than a second",
     "b": [
      "[[colt-colturi|Lara Colturi]], a 20-year-old skier who races for [[colt-albania|Albania]], won the women's World Cup [[colt-slalom|slalom]] at [[colt-courchevel|Courchevel]], France, on Tuesday 22 December. It was a night race. Colturi was born in Italy.",
-     "In a slalom, skiers make two runs down the course, and the two times are added together. Only the fastest skiers from the first run get a second run. The lowest total wins. Colturi's total was 1.07 seconds faster than that of Camille Rast of Switzerland, who came second. Katharina Truppe of Austria was third.",
+     "In a slalom, skiers make two runs down the course, and the two times are added together. The lowest total wins. Colturi's total was 1.07 seconds faster than that of Camille Rast of Switzerland, who came second. Katharina Truppe of Austria was third.",
      "This was Colturi's second [[colt-worldcup|World Cup]] win. Her first was also a slalom, at Gurgl, earlier this season, and it was Albania's first ever World Cup win. She now leads the women's overall World Cup standings, the table that ranks skiers on their results across the season."
     ]
    },
@@ -439,6 +435,10 @@
     [
      "Olympics.com, profile",
      "https://olympics.com/en/news/ski-phenom-lara-colturi-albania-youngest-world-cup-debutant"
+    ],
+    [
+     "Blue News, 21 Nov",
+     "https://www.bluewin.ch/en/sport/ski/first-world-cup-victory-for-his-adopted-country-colturi-brings-joy-to-albania-li.3681981"
     ]
    ],
    "where": {
@@ -632,8 +632,8 @@
   "colt-slalom": [
    "Slalom",
    "words",
-   "A ski race with lots of quick turns. The best skiers race down twice.",
-   "A ski race with many quick turns down a slope. Skiers make two runs (only the fastest from the first run get a second one), and the lowest total time wins."
+   "A ski race with lots of quick turns. Skiers race down twice.",
+   "A ski race with many quick turns down a slope. Skiers make two runs, and the lowest total time wins."
   ],
   "colt-courchevel": [
    "Courchevel",
@@ -704,7 +704,7 @@
    ]
   },
   "g-rocket-lab-loxsat": {
-   "ctx": "Liquid oxygen is a rocket propellant that, NASA says, must be kept at about minus 184 degrees Celsius, so storing and moving it in space is hard. LOXSAT, built by Eta Space with NASA support and launched by Rocket Lab from New Zealand, according to the company, will spend nine months in orbit above Earth testing ways to do this. The results could help build fuel depots in space where spacecraft refuel before heading to the Moon, Mars and beyond.",
+   "ctx": "Liquid oxygen is a rocket propellant that, NASA says, must be kept colder than about minus 300 degrees Fahrenheit, which is about minus 184 degrees Celsius, so storing and moving it in space is hard. LOXSAT, built by Eta Space with NASA support and launched by Rocket Lab from New Zealand, according to the company, will spend nine months in orbit above Earth testing ways to do this. The results could help build fuel depots in space where spacecraft refuel before heading to the Moon, Mars and beyond.",
    "ask": "Fuel depots in space are still being tested. Should space agencies spend time and effort on refuelling in space so ships can go further, or focus on rockets that carry all the propellant they need from launch?",
    "jobs": [
     "Aerospace engineer",
@@ -876,7 +876,7 @@
  "learn": {
   "subject": "Geography",
   "cat": "planet",
-  "link": "From today's Kisan Diwas story: 23 December is National Farmers' Day in India",
+  "link": "Linked to Kisan Diwas: 23 December is National Farmers' Day in India",
   "x": {
    "t": "Why do farmers sow at two different times?",
    "b": [

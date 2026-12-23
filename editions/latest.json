@@ -1,1048 +1,651 @@
 {
  "schema": 1,
  "date": "2026-12-23",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-starship-double-catch",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🚀",
-   "date": "2026-12-22",
-   "kind": "news",
-   "x": {
-    "t": "A tower catches both parts of one giant rocket",
-    "b": [
-     "A giant [[rocket|rocket]] called Starship has two parts. A tall tower has now caught both of them as they came back down.",
-     "It happened at [[ship-starbase|Starbase, Texas]]. The tower's big arms are nicknamed [[ship-chopsticks|chopsticks]]. They caught the lower part on Monday. They caught the upper part on Tuesday.",
-     "Catching both parts of one flight is a first. Now both parts can fly again."
-    ]
-   },
-   "o": {
-    "t": "SpaceX catches both parts of Starship in a first double catch",
-    "b": [
-     "A launch tower at [[ship-starbase|Starbase, Texas]], has caught both parts of one [[rocket|rocket]] flight for the first time. The rocket is Starship, from the company SpaceX.",
-     "Starship lifted off on Monday 21 December. About six and a half minutes later, the tower's giant arms, nicknamed [[ship-chopsticks|chopsticks]], caught the [[ship-booster|booster]], the rocket's lower part. The upper part, called the ship, spent about 22 hours in space. Then it came down belly-first, flipped upright and was caught on Tuesday 22 December, US time.",
-     "A ship was first caught in November 2026, and boosters had been caught before. Catching both on one flight is new. SpaceX called it the first full recovery of a rocket that reaches orbit, a path around Earth. Most rockets are used once. SpaceX founder Elon Musk wrote: \"Both ship and booster are in good shape and will be reflown.\" The next flight is planned for early 2027."
-    ]
-   },
-   "think": "The tower's arms caught each rocket part as it came down. What is the hardest thing you have ever tried to catch, and what made it hard?",
-   "quiz": {
-    "q": "What happened for the first time on this Starship flight?",
-    "a": [
-     "Both parts of one flight were caught",
-     "A ship was caught",
-     "A booster was caught",
-     "A rocket lifted off from Texas"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "AP via WCVB, 22 Dec",
-     "https://www.wcvb.com/article/spacex-starship-booster-catch-full-recovery-artemis/74770171"
-    ],
-    [
-     "Reuters via GMA News, 23 Dec",
-     "https://www.gmanetwork.com/news/scitech/science/1013465/spacex-s-starship-lands-in-texas-completing-first-full-recovery-of-an-orbital-rocket/story/"
-    ],
-    [
-     "ABC News, 22 Dec",
-     "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890"
-    ],
-    [
-     "Fox Weather, 22 Dec",
-     "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster"
-    ],
-    [
-     "Spaceflight Now, 21 Dec",
-     "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
-    ],
-    [
-     "Gizmodo, 22 Dec",
-     "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
-    ],
-    [
-     "Teslarati, 22 Dec",
-     "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"
-    ],
-    [
-     "Starlust live page, 22 Dec",
-     "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
-    ]
-   ],
-   "where": {
-    "n": "Starbase, Texas",
-    "lat": 26.0,
-    "lon": -97.2
-   }
-  },
-  {
-   "id": "in-mandhana-record-century",
+   "id": "in-khelo-youth-games-final",
    "scope": "IN",
    "cat": "sports",
-   "emoji": "💯",
+   "emoji": "🏅",
    "date": "2026-12-22",
    "kind": "news",
    "x": {
-    "t": "Smriti Mandhana equals the record for most centuries",
+    "t": "Maharashtra wins the Khelo India Youth Games again",
     "b": [
-     "[[mand-mandhana|Smriti Mandhana]] plays cricket for India. On Tuesday she scored a [[mand-century|century]] against South Africa.",
-     "A century means 100 runs or more in one turn at batting. It was her 15th in one-day matches between countries. No woman has made more.",
-     "India won the match in [[mand-bloem|Bloemfontein]], South Africa. Smriti is also back at number one in the batting [[mand-ranking|rankings]]."
+     "Young athletes from many states took part in big sports games. They were the [[kiyg-games|Khelo India Youth Games]]. The games ended on Tuesday in [[kiyg-hyderabad|Hyderabad]].",
+     "Athletes win medals for their states. A [[kiyg-table|medal table]] puts the states in order. Maharashtra came first with 143 medals. It has now won four times in a row.",
+     "Haryana came second and Rajasthan came third. Two swimmers from Maharashtra won seven gold medals each."
     ]
    },
    "o": {
-    "t": "Mandhana's 15th ODI century equals the women's record",
+    "t": "Maharashtra wins fourth Khelo India Youth Games title in a row",
     "b": [
-     "[[mand-mandhana|Smriti Mandhana]] made 137 for India's women against South Africa on Tuesday 22 December in [[mand-bloem|Bloemfontein]], South Africa. It was her 15th [[mand-century|century]] in one-day internationals, or ODIs, which are one-day matches between countries. A century is 100 runs or more in one innings, which is one turn at batting.",
-     "That equals the record for the most centuries in women's ODIs, held by Meg Lanning of Australia. Shafali Verma made 131, her first ODI century. India made 378 runs and South Africa made 224. India won by 154 runs and won the three-match series 3-0.",
-     "That day, Mandhana went back to No. 1 in the [[mand-icc|ICC]] women's ODI batting [[mand-ranking|rankings]], a list that puts players in order with the best at the top. The ICC, the International Cricket Council, runs world cricket. She moved past Laura Wolvaardt. It is her seventh time at No. 1."
+     "The 8th [[kiyg-games|Khelo India Youth Games]], national games where young athletes compete for their states, were held in [[kiyg-telangana|Telangana]] from 11 to 22 December 2026. President Droupadi Murmu attended the closing ceremony on Tuesday 22 December at Gachibowli Stadium in [[kiyg-hyderabad|Hyderabad]], with Telangana Chief Minister Revanth Reddy and Raksha Khadse, a sports minister in India's national government.",
+     "Maharashtra topped the [[kiyg-table|medal table]], the list that ranks teams by their medals, with 58 gold, 35 silver and 50 bronze: 143 in total. It was the [[kiyg-defending|defending champion]], meaning it won last time, and this is its fourth overall title in a row. Haryana was second with 49 gold, 25 silver and 31 bronze, and Rajasthan third with 22 gold, 18 silver and 17 bronze.",
+     "Two swimmers from Maharashtra won seven gold medals each. Host Telangana finished 10th. The 7th Games, the last ones, were held in Bihar."
     ]
    },
-   "think": "Smriti Mandhana has now made 15 centuries, one match at a time. What is something you are getting better at little by little?",
+   "think": "Maharashtra has now won the title four times in a row. What do you think helps a team keep doing well, time after time?",
    "quiz": {
-    "q": "How many centuries has Smriti Mandhana now made in one-day internationals?",
+    "q": "Which state came first in the 2026 Khelo India Youth Games?",
     "a": [
-     "5",
-     "13",
-     "15",
-     "50"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "ESPN, 22 Dec",
-     "https://www.espn.com/cricket/series/8674/report/1543895/south-africa-women-vs-india-women-3rd-odi-8674"
-    ],
-    [
-     "IANS, 23 Dec",
-     "https://ianslive.in/3rd-w-odi-shafalis-all-round-show-powers-india-to-154-run-win-secures-3-0-series-sweep--20261223003016"
-    ],
-    [
-     "PTI via DD India, 22 Dec",
-     "https://ddindia.co.in/2026/12/smriti-mandhana-regains-top-spot-in-icc-odi-batting-rankings/"
-    ],
-    [
-     "News On AIR, 22 Dec",
-     "https://newsonair.gov.in/indias-smriti-mandhana-reclaims-top-position-in-icc-womens-odi-batting-rankings/"
-    ],
-    [
-     "RevSportz, 23 Dec",
-     "https://revsportz.in/sa-w-vs-ind-w-smriti-shafali-rewrite-record-books-as-india-complete-3-0-odi-series-whitewash/"
-    ]
-   ],
-   "where": {
-    "n": "Bloemfontein, South Africa",
-    "lat": -29.1,
-    "lon": 26.2
-   }
-  },
-  {
-   "id": "g-australia-heatwave",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🌧️",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "Rain and cooler air ease fires in Australia",
-    "b": [
-     "Rain and cooler air reached south-east Australia overnight. This is called a [[heat-change|cool change]]. Wednesday was forecast to be much cooler.",
-     "The rain eased fires south of Ballarat, in the state of [[heat-victoria|Victoria]]. The [[heat-warning|fire warning]] there was lowered.",
-     "The fires are not out yet. On Flinders Island, warnings were still in place on Wednesday morning. Firefighters are still working."
-    ]
-   },
-   "o": {
-    "t": "Cool change and rain bring fire warnings down in Australia",
-    "b": [
-     "After very hot days, relief reached south-east Australia overnight into Wednesday 23 December. A [[heat-change|cool change]], a shift to cooler air, arrived with rain. On Tuesday, big cities there had been close to 40°C. Temperatures were expected to drop by 15 to 20 degrees on Wednesday in Victoria and South Australia. This was a [[heat-forecast|forecast]], an expert estimate of coming weather.",
-     "The rain eased fires south of Ballarat, in the state of [[heat-victoria|Victoria]]. Their [[heat-warning|warning level]] was downgraded, which means lowered, from Emergency, the top level, to Watch and Act. A fire on the edge of Launceston, in the island state of [[heat-tasmania|Tasmania]], was also downgraded to Watch and Act, a lower level.",
-     "Officials are still checking how much damage the fires have done. On Flinders Island, Tasmania, emergency warnings were still in place on Wednesday morning. The fires are not out, and firefighters are still working."
-    ]
-   },
-   "think": "Fire warnings have levels, so people know how careful to be. Where else have you seen levels, colours or signs that tell people what to do?",
-   "quiz": {
-    "q": "What is a cool change?",
-    "a": [
-     "A rule against lighting fires outdoors",
-     "A shift to cooler air",
-     "A very hot day",
-     "A new kind of fire truck"
+     "Haryana",
+     "Maharashtra",
+     "Rajasthan",
+     "Telangana"
     ],
     "c": 1
    },
    "src": [
     [
-     "ABC News, 23 Dec",
-     "https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092"
-    ],
-    [
-     "AAP via Michael West Media, 23 Dec",
-     "https://michaelwest.com.au/fire-danger-persists-despite-overnight-cool-change-aap"
-    ],
-    [
-     "ABC News Tasmania, 23 Dec",
-     "https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484"
-    ],
-    [
-     "ABC News weather, 22 Dec",
-     "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772"
-    ]
-   ],
-   "where": {
-    "n": "Victoria, Australia",
-    "lat": -37.6,
-    "lon": 143.9
-   }
-  },
-  {
-   "id": "in-kisan-diwas",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌾",
-   "date": "2026-12-23",
-   "kind": "calendar",
-   "when": "23 December",
-   "x": {
-    "t": "Today India says thank you to its farmers",
-    "b": [
-     "Today is [[kisan-diwas|Kisan Diwas]]. It is India's day to thank farmers. It comes every year on 23 December.",
-     "It is also the birthday of Chaudhary Charan Singh. He was born in 1902. Later he became India's fifth Prime Minister, a leader of the country.",
-     "Farmers grow our rice and wheat. Rice is planted when the [[monsoon|monsoon]] rains come. Wheat is planted at the start of winter."
-    ]
-   },
-   "o": {
-    "t": "Kisan Diwas: why India thanks its farmers on 23 December",
-    "b": [
-     "Every year on 23 December, India marks [[kisan-diwas|Kisan Diwas]], or National Farmers' Day, to honour farmers. The date is the birth anniversary of Chaudhary Charan Singh, born in 1902 at Noorpur in Uttar Pradesh. He was India's fifth Prime Minister, the head of the country's government. The day has been marked since 2001.",
-     "India has two main crop seasons. [[kisan-kharif|Kharif]] crops, such as rice, maize and cotton, are sown when the [[monsoon|monsoon]], the season of heavy rains, arrives around June. They are harvested in autumn. [[kisan-rabi|Rabi]] crops, such as wheat and mustard, are sown at the start of winter. Both words are from Arabic: kharif means autumn, rabi means spring.",
-     "In 2025-26, India grew a record 378.53 million tonnes of [[kisan-foodgrain|foodgrain]], which means grains such as rice, wheat and pulses. The rabi crops sown this winter will be harvested in spring, around March and April."
-    ]
-   },
-   "think": "Think about one thing you ate today. How many people do you think helped it get from a farm to your plate?",
-   "quiz": {
-    "q": "Which of these crops is sown when the monsoon rains arrive?",
-    "a": [
-     "Wheat",
-     "Rice",
-     "Mustard",
-     "Barley"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Vikaspedia, Government of India",
-     "https://en.vikaspedia.in/viewcontent/agriculture/agri-directory/important-days/national-farmers-day?lgn=en"
-    ],
-    [
-     "PM India, former Prime Ministers",
-     "https://www.pmindia.gov.in/en/former_pm/shri-charan-singh/"
-    ],
-    [
-     "News On AIR",
-     "https://www.newsonair.gov.in/national-farmers-day-2025"
-    ],
-    [
-     "IANS via Morung Express, 26 Nov",
-     "https://www.morungexpress.com/india-registers-record-foodgrain-production-of-37853-million-tonnes-in-2025-26"
-    ],
-    [
-     "News On AIR, 26 Nov",
-     "https://newsonair.gov.in/india-achieves-historic-foodgrain-production-of-378-million-tonnes-in-2025-26-shivraj-singh-chouhan/"
-    ],
-    [
-     "Arthapedia, Indian Economic Service",
-     "https://ies.gov.in/arthapedia/concept/cropping-seasons-india-kharif-rabi"
-    ],
-    [
-     "Drishti IAS",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/birth-anniversary-of-chaudhary-charan-singh-and-national-farmers-day-2024/print_manually"
-    ],
-    [
-     "Vedantu, crop seasons",
-     "https://www.vedantu.com/biology/difference-between-rabi-and-kharif-crops"
-    ],
-    [
-     "Testbook, crop seasons",
-     "https://testbook.com/ias-preparation/rabi-and-kharif-crop"
-    ],
-    [
-     "Wikiwand, Charan Singh",
-     "https://www.wikiwand.com/en/articles/Charan_Singh"
-    ]
-   ]
-  },
-  {
-   "id": "in-meghalaya-assembly",
-   "scope": "IN",
-   "cat": "civics",
-   "emoji": "🏛️",
-   "date": "2026-12-22",
-   "kind": "news",
-   "x": {
-    "t": "Meghalaya has a new Assembly building",
-    "b": [
-     "The state of [[megh-meghalaya|Meghalaya]] has a new [[megh-assembly|Assembly]] building. It opened on Tuesday in New Shillong Township.",
-     "The Assembly is the group of people chosen to make the state's laws. Their old building was lost in a fire in 2001.",
-     "For 25 years, the state had no lasting Assembly building. The [[megh-cm|Chief Minister]], Conrad K. Sangma, opened the new one."
-    ]
-   },
-   "o": {
-    "t": "Meghalaya opens a permanent Assembly building after 25 years",
-    "b": [
-     "The state of [[megh-meghalaya|Meghalaya]] has a permanent, or lasting, home for its [[megh-assembly|Legislative Assembly]] again. That is the group of elected members who make a state's laws. On Tuesday 22 December 2026, [[megh-cm|Chief Minister]] Conrad K. Sangma, the head of the state's government, inaugurated the new building, which means he opened it officially.",
-     "The building is at Mawdiangdiang in New Shillong Township. The old Assembly building in Shillong was lost in a fire in 2001. Since then, the Assembly had met in temporary premises, places used only for a while. The state went 25 years without a permanent building.",
-     "Before the opening, the [[megh-speaker|Speaker]], Thomas A. Sangma, said: \"It is completed and ready for use.\" The Speaker is the person who runs the Assembly's meetings. A second phase, with homes for the Speaker and staff, is due to start in 2027-28."
-    ]
-   },
-   "think": "The Assembly met in temporary places for 25 years. Why might it matter to have one lasting place where a state's laws are made?",
-   "quiz": {
-    "q": "For how many years was Meghalaya without a permanent Assembly building?",
-    "a": [
-     "5 years",
-     "15 years",
-     "25 years",
-     "50 years"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "News On AIR, 22 Dec",
-     "https://newsonair.gov.in/meghalaya-gets-its-permanent-legislative-assembly-building-today-after-25-years/"
-    ],
-    [
-     "Northeast Now, 22 Dec",
-     "https://nenow.in/north-east-news/meghalaya/meghalaya-gets-permanent-assembly-building-after-25-years.html"
-    ],
-    [
-     "Highland Post, 22 Dec",
-     "https://highlandpost.com/quarter-of-a-century-after-old-assembly-turned-to-ash-new-one-dedicated-to-public-service/"
-    ],
-    [
-     "The Sentinel, 22 Dec",
-     "https://www.sentinelassam.com/breakingnews/new-meghalaya-legislative-assembly-inaugurated-at-mawdiangdiang-after-25-years"
-    ],
-    [
-     "EastMojo, 4 Dec",
-     "https://eastmojo.com/meghalaya/2026/12/04/meghalaya-new-assembly-building-inauguration/"
-    ],
-    [
-     "PTI via Free Press Journal, 4 Dec",
-     "https://www.freepressjournal.in/india/meghalayas-new-legislative-assembly-building-in-new-shillong-township-to-be-inaugurated-on-december-22"
-    ]
-   ],
-   "where": {
-    "n": "Shillong, Meghalaya",
-    "lat": 25.6,
-    "lon": 91.9
-   }
-  },
-  {
-   "id": "g-eve-air-taxi",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🚁",
-   "date": "2026-12-22",
-   "kind": "news",
-   "x": {
-    "t": "An electric air taxi flies up, then forward like a plane",
-    "b": [
-     "A company in Brazil is testing an electric [[eve-airtaxi|air taxi]]. It is a [[eve-prototype|test model]].",
-     "The company says it took off straight up, like a helicopter. Then it flew forward on its wing, like a plane.",
-     "Eight [[eve-rotor|rotors]], or spinning blades, lift it up. One propeller at the back pushes it forward. The test was at Gavião Peixoto, Brazil."
-    ]
-   },
-   "o": {
-    "t": "Electric air taxi takes off straight up, then flies on its wing",
-    "b": [
-     "The Brazilian company Eve Air Mobility said on 22 December 2026 that its electric [[eve-airtaxi|air taxi]] had passed a big test. The company says its [[eve-prototype|prototype]], a test model, took off straight up, then switched to flying on its wing like an aeroplane. It reached 157 km/h.",
-     "The test took place at Gavião Peixoto, Brazil. The aircraft has eight lift [[eve-rotor|rotors]], spinning blades that carry it straight up and down. One pusher propeller, a spinning blade at the back, drives it forward. The lift rotors power down once the wing is carrying the aircraft. This kind of aircraft is called an [[eve-evtol|eVTOL]], short for electric vertical take-off and landing.",
-     "Eve is backed by the Brazilian aircraft maker Embraer. The company plans to build six more prototypes, starting in early 2027. It aims to win [[eve-cert|certification]], which means official approval, from Brazil's aviation agency, ANAC, in 2028."
-    ]
-   },
-   "think": "Would you like to ride in an electric air taxi one day? What would you want to know about it first?",
-   "quiz": {
-    "q": "How many lift rotors does the air taxi have?",
-    "a": [
-     "Eight",
-     "Two",
-     "Four",
-     "Ten"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Eve Air Mobility release, 22 Dec",
-     "https://www.prnewswire.com/news-releases/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight-302973633.html"
-    ],
-    [
-     "FlightGlobal, 22 Dec",
-     "https://www.flightglobal.com/aerospace/2026/12/eve-aces-transition-milestone-with-engineering-prototype/"
-    ],
-    [
-     "AIN, 22 Dec",
-     "https://www.ainonline.com/aviation-news/futureflight/2026-12-22/eve-achieves-full-evtol-wing-borne-transition-flight"
-    ]
-   ],
-   "where": {
-    "n": "Gavião Peixoto, Brazil",
-    "lat": -21.8,
-    "lon": -48.5
-   }
-  },
-  {
-   "id": "g-saqqara-khaemwaset",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🏺",
-   "date": "2026-12-21",
-   "kind": "news",
-   "x": {
-    "t": "A deep burial shaft is found in Egypt",
-    "b": [
-     "Diggers have found a deep burial shaft at [[saq-saqqara|Saqqara]], Egypt. A shaft is a deep, narrow hole. Saqqara is a very old burial ground.",
-     "The shaft is 11 metres deep. It holds stone coffins. They are believed to belong to [[saq-khaemwaset|Prince Khaemwaset]] and his mother, a queen.",
-     "The find is more than 3,000 years old. Experts are still studying it."
-    ]
-   },
-   "o": {
-    "t": "Egypt shows a burial shaft linked to a prince of long ago",
-    "b": [
-     "On Monday 21 December, Egypt showed a burial shaft, a deep narrow hole, found at [[saq-saqqara|Saqqara]], an ancient burial ground south of Cairo. A burial ground like this is called a [[saq-necropolis|necropolis]]. The shaft is 11 metres deep, and the find is more than 3,000 years old.",
-     "The shaft holds stone coffins, called sarcophagi, linked to [[saq-khaemwaset|Prince Khaemwaset]] and Queen Isetnofret. The coffins bear their names. The prince was a son of King Ramses II, and the queen was the prince's mother. Khaemwaset repaired monuments that were already old in his time. Scholars call him the first [[saq-egyptologist|Egyptologist]], a person who studies ancient Egypt.",
-     "The team comes from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology. It has worked at the site for five years. It also found jars made of a pale stone called alabaster. Officials say the finds are still being studied."
-    ]
-   },
-   "think": "Prince Khaemwaset looked after buildings that were already old in his time. What old thing near you would you like to look after, and why?",
-   "quiz": {
-    "q": "How deep is the burial shaft found at Saqqara?",
-    "a": [
-     "3 metres",
-     "11 metres",
-     "21 metres",
-     "30 metres"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "AP via ABC News, 21 Dec",
-     "https://abcnews.com/Technology/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139093329"
-    ],
-    [
-     "Reuters via Arab News, 21 Dec",
-     "https://www.arabnews.com/middle-east/egyptian-archaeologists-find-sarcophagi-linked-to-prince-who-restored-ancient-monuments-3017295"
-    ],
-    [
-     "HeritageDaily, 22 Dec",
-     "https://www.heritagedaily.com/2026/12/burial-chamber-linked-to-son-of-ramses-ii-uncovered-at-saqqara/160456"
-    ],
-    [
-     "Ahram Online, 21 Dec",
-     "https://english.ahram.org.eg/News/586270.aspx"
-    ],
-    [
-     "AP via VINnews, 21 Dec",
-     "https://vinnews.com/2026/12/21/archaeologists-in-egypt-discover-a-burial-shaft-linked-to-son-of-king-ramses-ii/"
-    ]
-   ],
-   "where": {
-    "n": "Saqqara, Egypt",
-    "lat": 29.9,
-    "lon": 31.2
-   }
-  },
-  {
-   "id": "in-sl-t20-rajkot-win",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-22",
-   "kind": "news",
-   "x": {
-    "t": "India win the first T20 cricket match against Sri Lanka",
-    "b": [
-     "India's men's cricket team beat Sri Lanka on Tuesday. The match was in [[t20-rajkot|Rajkot]], India.",
-     "Sri Lanka batted first and made 168 runs. India passed that score with 21 balls left.",
-     "[[t20-axar|Axar Patel]] bowled for India. He took four [[wicket|wickets]], which means he got four batters out. The next match is on Thursday in Cuttack."
-    ]
-   },
-   "o": {
-    "t": "India beat Sri Lanka by five wickets in the first T20 in Rajkot",
-    "b": [
-     "India beat Sri Lanka by five [[wicket|wickets]] in the first men's [[t20-t20|T20 international]] on Tuesday 22 December. The match was at the Niranjan Shah Stadium in [[t20-rajkot|Rajkot]], India. A T20 is a short cricket match in which each team bats for up to 20 overs. An over is a set of six balls.",
-     "Sri Lanka batted first and made 168 for 8, which means 168 runs with eight batters out. Each batter who is out is called a wicket. Kamindu Mendis made 58 of those runs. India reached 169 for 5 with 21 balls to spare. Abhishek Sharma made 48 off 19 balls and Ishan Kishan made 41.",
-     "[[t20-axar|Axar Patel]] took 4 wickets for 26 runs, his best bowling figures in T20 internationals. India's captain was Shreyas Iyer. India lead the three-match series 1-0. The second match is on Thursday 24 December in Cuttack, Odisha."
-    ]
-   },
-   "think": "Axar Patel had his best bowling day in T20 internationals. What helps you have your best day at something you enjoy?",
-   "quiz": {
-    "q": "In which city did India and Sri Lanka play the first T20 match?",
-    "a": [
-     "Cuttack",
-     "Rajkot",
-     "Mumbai",
-     "Colombo"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "IANS via Telangana Today, 22 Dec",
-     "https://telanganatoday.com/india-beat-sri-lanka-by-five-wickets"
+     "IANS, 22 Dec",
+     "https://ianslive.in/kiyg-2026-president-droupadi-murmu-graces-closing-ceremony-maharashtra-champions-for-fourth-straight-time-ld--20261222220314"
     ],
     [
      "ANI via Asianet Newsable, 22 Dec",
-     "https://newsable.asianetnews.com/sports/india-secure-five-wicket-win-against-sri-lanka-in-first-t20i-clash-articleshow-aawhzrc"
+     "https://newsable.asianetnews.com/sports/maharashtra-wins-fourth-straight-khelo-india-youth-games-2026-title-articleshow-5mpfw9v"
     ],
     [
-     "India TV, 22 Dec",
-     "https://www.indiatvnews.com/sports/cricket/abhishek-kishan-decimate-sri-lanka-axar-patel-picks-four-as-india-take-1-0-lead-in-t20i-series-2026-12-22-1062580"
+     "ANI via The Tribune, 22 Dec",
+     "https://tribuneindia.com/news/sports/our-daughters-can-accomplish-anything-president-murmu-urges-parents-to-encourage-girls-in-sports-at-kiyg-closing-ceremony"
     ],
     [
-     "NewsBytes, 22 Dec",
-     "https://www.newsbytesapp.com/news/sports/india-vs-sri-lanka-rajkot-t20i-key-stats/story"
+     "PTI via ThePrint, 16 Dec",
+     "https://theprint.in/sport/swimmers-aditi-saanvi-sign-off-with-7-gold-each-boxer-gunjan-leads-haryanas-gold-rush/3128540/"
     ],
     [
-     "Wisden, series schedule",
-     "https://wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings"
+     "News On AIR, 22 Dec",
+     "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/"
     ]
    ],
    "where": {
-    "n": "Rajkot, India",
-    "lat": 22.3,
-    "lon": 70.8
+    "n": "Hyderabad, Telangana",
+    "lat": 17.4,
+    "lon": 78.5
    }
   },
   {
-   "id": "g-zelda-film-trailer",
+   "id": "g-cold-supermoon",
    "scope": "global",
-   "cat": "business",
-   "emoji": "🎬",
-   "date": "2026-12-22",
-   "kind": "news",
+   "cat": "space",
+   "emoji": "🌕",
+   "date": "2026-12-23",
+   "kind": "calendar",
+   "when": "Tonight and Thursday 24 December",
    "x": {
-    "t": "First look at a film of the Zelda video game",
+    "t": "Look up tonight for December's supermoon",
     "b": [
-     "A video game is becoming a film. The game is called [[zelda-zelda|The Legend of Zelda]].",
-     "On Tuesday, the games company [[zelda-nintendo|Nintendo]] showed the first [[zelda-trailer|trailer]]. A trailer is a short preview of a film.",
-     "The film uses real actors, not drawings. Films are another way for a games company to earn money. It is due in cinemas at the end of April 2027."
+     "Tonight's full Moon is a [[moon-super|supermoon]]. It is the closest full Moon to Earth since January 2018.",
+     "The Moon goes around Earth on a path shaped like an oval. So sometimes it is a bit closer to us. A supermoon is a full Moon near its closest point to us.",
+     "It can look a little bigger and brighter than usual. NASA suggests looking east around sunset."
     ]
    },
    "o": {
-    "t": "Nintendo shows the first trailer for its Legend of Zelda film",
+    "t": "December's Cold Moon is the closest full Moon since 2018",
     "b": [
-     "On 22 December, the Japanese games company [[zelda-nintendo|Nintendo]] showed the first [[zelda-trailer|trailer]], a short preview, for its film of [[zelda-zelda|The Legend of Zelda]], a video game series. The trailer appeared in a Nintendo Direct online video. The film is [[zelda-live|live-action]], which means it is filmed with real actors and is not animated.",
-     "Bo Bragason plays Princess Zelda and Benjamin Evan Ainsworth plays Link. The director, the person in charge of making the film, is Wes Ball. Shigeru Miyamoto, who helped create the games, is involved in the film. Nintendo is making it with the film company Sony Pictures.",
-     "A trailer lets people see what a film will be like before it opens. For a games company, films are another way to earn money, as well as games. The film is due to open in cinemas at the end of April 2027."
+     "December's full Moon, traditionally called the Cold Moon, is a [[moon-super|supermoon]]. It becomes exactly full at 01:28 [[moon-utc|UTC]] on Thursday 24 December, which is 6:58 am on Thursday in India Standard Time (IST). UTC is the time standard used around the world as a shared reference clock.",
+     "The Moon's [[moon-orbit|orbit]], its path around Earth, is slightly oval rather than a perfect circle, so its distance from us changes. The closest point is called [[moon-perigee|perigee]]. A supermoon is a full Moon that happens near perigee. At full phase, this one will be about 356,740 kilometres from Earth, the closest full Moon since January 2018.",
+     "A supermoon can look a little bigger and brighter than an average full Moon, though the difference is subtle. NASA suggests looking east around sunset on 23 December to spot it."
     ]
    },
-   "think": "If your favourite game or book became a film, what would you most want the film-makers to keep the same?",
+   "think": "If you look at the Moon tonight, what do you notice? How could you check whether it looks different on another night?",
    "quiz": {
-    "q": "When is The Legend of Zelda film due to open in cinemas?",
+    "q": "What is the closest point of the Moon's path around Earth called?",
     "a": [
-     "On 22 December 2026",
-     "In January 2027",
-     "At the end of April 2027",
-     "At the end of April 2028"
+     "Eclipse",
+     "Horizon",
+     "Perigee",
+     "Equator"
     ],
     "c": 2
    },
    "src": [
     [
-     "Nintendo news release, 22 Dec",
-     "https://nintendo.co.jp/corporate/release/en/2026/261222.html"
+     "Forbes, 17 Dec",
+     "https://www.forbes.com/sites/jamiecartereurope/2026/12/17/full-moon-december-2026-exactly-when-to-see-a-cold-supermoon-rise/"
     ],
     [
-     "Gizmodo, 22 Dec",
-     "https://gizmodo.com/the-first-legend-of-zelda-trailer-is-finally-here-2000745752"
+     "BBC Sky at Night Magazine, 21 Dec",
+     "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
     ],
     [
-     "UPI via Yahoo, 22 Dec",
-     "https://www.yahoo.com/entertainment/movies/trailers/articles/watch-legend-zelda-live-action-141132479.html"
+     "AccuWeather, Dec",
+     "https://www.accuweather.com/en/space-news/last-supermoon-of-2026-will-be-the-closest-full-moon-since-2018/1974434"
     ],
     [
-     "Gematsu, 22 Dec",
-     "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+     "NASA, December skywatching",
+     "https://science.nasa.gov/solar-system/whats-up-december-2026-skywatching-tips-from-nasa/"
+    ],
+    [
+     "US Naval Observatory, Universal Time explainer",
+     "https://aa.usno.navy.mil/faq/UT"
     ]
    ]
   },
   {
-   "id": "g-nz-adelaide-test-win",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-21",
+   "id": "in-north-india-fog-cold",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌫️",
+   "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "New Zealand win a Test match in Australia, a first since 2011",
+    "t": "Foggy mornings in north India, with rain and snow on the way",
     "b": [
-     "New Zealand's cricket team beat Australia on Monday. The match was in [[nz-adelaide|Adelaide]], Australia.",
-     "It was a [[nz-test|Test match]]. That is the longest kind of cricket. It can last up to five days.",
-     "New Zealand had not won a Test in Australia since 2011. The next Test starts on 26 December in Melbourne."
+     "Experts say thick [[fog-fog|fog]] is likely in the mornings. It is expected in parts of [[fog-up|Uttar Pradesh]] and Bihar.",
+     "Fog is like a cloud near the ground. It makes it hard to see far. So drivers are told to take extra care.",
+     "Weather systems called [[fog-wd|western disturbances]] are coming from the west. They bring rain and snow to the hills. Elsewhere in the northwest, nights should slowly get less cold."
     ]
    },
    "o": {
-    "t": "New Zealand win their first Test in Australia since 2011",
+    "t": "Dense fog in Uttar Pradesh and Bihar, with rain and snow ahead",
     "b": [
-     "New Zealand beat Australia by 77 runs in the second [[nz-test|Test match]] at the Adelaide Oval in [[nz-adelaide|Adelaide]], Australia. The match finished on Monday 21 December, the fifth and last day. A Test match is the longest form of cricket, played over up to five days. It is New Zealand's first Test win in Australia since 2011.",
-     "New Zealand chose to [[nz-declare|declare]], which means to stop batting by choice, on 329 runs in their second innings. An innings is a team's turn to bat. Australia needed 351 to win and were all out for 273. Matt Fisher took 4 wickets for 48 runs, which means he got four batters out.",
-     "New Zealand's captain is [[nz-latham|Tom Latham]]. His team lead the four-Test series 1-0. The first Test, in Perth, was a draw, which means nobody won. The third Test starts on 26 December at the Melbourne Cricket Ground."
+     "The [[fog-imd|India Meteorological Department]], India's weather service, has forecast dense fog in parts of [[fog-up|Uttar Pradesh]] and Bihar. [[fog-fog|Fog]] is like a cloud at ground level: it is made of tiny water droplets in the air and cuts how far you can see.",
+     "A series of [[fog-wd|western disturbances]] is affecting the western Himalayan region. A western disturbance is a weather system that comes from the west, some from as far away as the Mediterranean Sea, and travels east, bringing rain and snow to north India. Rain or snow is expected in Jammu and Kashmir and Uttarakhand, with heavy rain at some places in Punjab around the weekend.",
+     "Outside Uttar Pradesh, minimum temperatures in northwest India, the lowest of the night and early morning, are expected to rise gradually by 3 to 5 degrees Celsius over the coming days, so nights there should feel less cold."
     ]
    },
-   "think": "New Zealand waited many years for this win. What is something you kept trying until you could finally do it?",
+   "think": "Fog makes it hard to see far. What are some ways people can help each other stay safe on a foggy morning?",
    "quiz": {
-    "q": "Before this match, when did New Zealand last win a Test match in Australia?",
+    "q": "What is fog made of?",
     "a": [
-     "2001",
-     "2011",
-     "2016",
-     "2021"
+     "Dust from a desert",
+     "Tiny water droplets in the air",
+     "Smoke from fires",
+     "Falling snowflakes"
     ],
     "c": 1
    },
    "src": [
     [
-     "AP via Idaho State Journal, 21 Dec",
-     "https://www.idahostatejournal.com/sports/national/new-zealand-beats-australia-by-77-runs-for-its-first-test-win-in-australia-since/article_b906c548-c2fd-5112-aecd-cdc72d5ec782.html"
+     "News24, 23 Dec",
+     "https://news24online.com/india/imd-weather-alert-rain-snowfall-dense-fog/965287"
     ],
     [
-     "AFP via Kuwait Times, 21 Dec",
-     "https://kuwaittimes.com/article/55921/sports/cricket/new-zealand-beat-australia-by-77-runs-to-win-thrilling-second-test/"
+     "The Week, 23 Dec",
+     "https://www.theweek.in/news/india/2026/12/23/imd-forecast-dense-fog-in-northeast-delhi-ncr-cold-day.html"
     ],
     [
-     "cricket.com.au, 21 Dec",
-     "https://www.cricket.com.au/news/4626772/match-report-australia-v-new-zealand-day-five-second-test-adelaide-oval-stats-highlights-scores-news-renshaw-steve-smith-runs-cameron-green-run-out-phillips-rae-injuries-starc-carey-hamstrings"
+     "India TV, 22 Dec",
+     "https://www.indiatvnews.com/news/india/rain-snowfall-and-hailstorms-likely-across-north-india-over-christmas-dense-fog-to-grip-up-and-bihar-2026-12-22-1062512"
     ],
     [
-     "cricket.com.au day four report, 20 Dec",
-     "https://www.cricket.com.au/news/4626439/match-report-australia-v-new-zealand-day-four-second-test-adelaide-oval-stats-highlights-scores-news-starc-carey-renshaw-injuries-head-opener-conway-phillips-boland"
+     "Met Office, fog explainer",
+     "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog"
     ],
     [
-     "Reuters via Al Jazeera, 20 Dec",
-     "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia"
+     "Down To Earth, western disturbances explainer",
+     "https://www.downtoearth.org.in/climate-change/what-are-western-disturbances-how-do-they-impact-rain-and-snowfall-in-india--93820"
+    ],
+    [
+     "Weather and Climate Dynamics, 9 Jan 2025",
+     "https://wcd.copernicus.org/articles/6/43/2025/"
+    ],
+    [
+     "National Geographic Education, fog explainer",
+     "https://education.nationalgeographic.org/resource/fog"
     ]
    ],
    "where": {
-    "n": "Adelaide, Australia",
-    "lat": -34.9,
-    "lon": 138.6
+    "n": "Uttar Pradesh, India",
+    "lat": 26.8,
+    "lon": 80.9
    }
   },
   {
-   "id": "g-mieza-mosaic",
+   "id": "g-south-sudan-famine-help",
    "scope": "global",
-   "cat": "culture",
-   "emoji": "🌸",
+   "cat": "world",
+   "emoji": "🤝",
    "date": "2026-12-21",
    "kind": "news",
    "x": {
-    "t": "A giant flower floor is found in Greece",
+    "t": "Helpers work to bring food to families in South Sudan",
     "b": [
-     "A very old floor has been found at [[mieza-mieza|Mieza]], Greece. Greece's Ministry of Culture shared the news.",
-     "The floor is a [[mieza-mosaic|mosaic]]. That is a picture made from many small pieces. The ministry says it uses thousands of tiny pebbles. It shows lilies, roses and other flowers.",
-     "Long ago, a thinker called [[mieza-aristotle|Aristotle]] taught at a school here. About half of the floor has been cleaned so far."
+     "Many families in [[ssd-southsudan|South Sudan]] need more food. Helpers are working to bring it.",
+     "Fighting has made it hard for help to reach some places. Some areas have also had little rain.",
+     "[[ssd-un|United Nations]] groups that bring food and help children are already at work. The country's leader has ordered that help be let through. Experts have warned about it, so the world can try to help in time."
     ]
    },
    "o": {
-    "t": "Huge flower mosaic found at the school where Aristotle taught",
+    "t": "UN agencies work to prevent famine in parts of South Sudan",
     "b": [
-     "Greece's Ministry of Culture has announced that archaeologists, people who dig up and study things from the past, have uncovered a [[mieza-mosaic|mosaic]] floor. A mosaic is a picture or pattern made from many small pieces. It lies at [[mieza-mieza|Mieza]], Greece, in the school where the thinker [[mieza-aristotle|Aristotle]] taught the young [[mieza-alexander|Alexander the Great]].",
-     "The floor covers about 150 square metres and, the ministry says, is made of thousands of tiny pebbles. It is nearly 2,400 years old. At its centre is a large white flower. It also shows lilies, roses and irises, with four figures that are part woman, part flower at the corners.",
-     "Archaeologist Angeliki Kottaridi leads the dig. Soil was removed so tree roots would not damage the floor. A hard layer of ash and salts has been carefully removed from about half of it. The rest is planned for the next digging season."
+     "UN agencies are working to prevent [[ssd-famine|famine]] in [[ssd-southsudan|South Sudan]]. A famine is when people across an area cannot get nearly enough food. Independent experts linked to the [[ssd-ipc|IPC]], a system that measures how serious hunger is, expect famine by the end of March 2027 in three counties, or local areas, of [[ssd-jonglei|Jonglei State]]: Nyirol, Uror and Akobo West.",
+     "Conflict, meaning fighting, forces families to leave home and blocks help. Dry spells linked to El Niño, a natural weather pattern, add to the problem. A record 8.7 million people, more than half the population, could face crisis-level hunger or worse by July 2027.",
+     "The UN food agency, the World Food Programme (WFP), says famine prevention work is under way. WFP, the children's agency UNICEF and the food and farming agency FAO have warned together. South Sudan's president has made an order on humanitarian access, meaning letting aid through."
     ]
    },
-   "think": "The makers of this floor chose flowers for their picture. If you made a floor picture for your school, what would you put in it, and why?",
+   "think": "Experts gave this warning before famine takes hold, so people can try to help in time. Why do you think it helps to act before a problem gets bigger?",
    "quiz": {
-    "q": "What is the mosaic floor at Mieza made of?",
+    "q": "Which UN agency says famine prevention work is under way in South Sudan?",
     "a": [
-     "Thousands of tiny pebbles",
-     "Pieces of coloured glass",
-     "Painted wooden tiles",
-     "Squares of gold"
+     "The International Cricket Council",
+     "The World Food Programme (WFP)",
+     "The European Space Agency",
+     "The World Health Organization"
     ],
-    "c": 0
+    "c": 1
    },
    "src": [
     [
-     "ProtoThema, 21 Dec",
-     "https://en.protothema.gr/2026/12/21/impressive-150-square-meter-mosaic-uncovered-at-mieza-at-the-school-where-aristotle-taught-alexander-the-great/"
+     "UN News, 21 Dec",
+     "https://news.un.org/en/story/2026/12/1169040"
     ],
     [
-     "HeritageDaily, 21 Dec",
-     "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+     "Al Jazeera, 22 Dec",
+     "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
     ],
     [
-     "Archaeology Wiki, 21 Dec",
-     "https://www.archaeology.wiki/blog/2026/12/21/mieza-a-150-square-metre-mosaic-has-come-to-light/"
+     "NRC, 22 Dec",
+     "https://www.nrc.no/news/2026/south-sudan-famine-projected-as-access-restrictions-hold-back-aid"
     ],
     [
-     "Xinhua, 22 Dec",
-     "https://english.news.cn/20261222/b23b0cebec6d4ac39f92c660baf9e30a/c.html"
+     "Reuters via Arab News, 21 Dec",
+     "https://www.arabnews.com/world/parts-of-south-sudan-could-face-famine-as-early-as-this-month-sources-say-3017216"
+    ],
+    [
+     "WFP, FAO and UNICEF joint release, 21 Dec",
+     "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
+    ],
+    [
+     "Vatican News, 11 Dec",
+     "https://www.vaticannews.va/en/world/news/2026-12/south-sudan-un-agencies-appeal-hunger-violence-instability.print.html"
     ]
    ],
    "where": {
-    "n": "Mieza, Greece",
-    "lat": 40.6,
-    "lon": 22.1
+    "n": "Jonglei State, South Sudan",
+    "lat": 7.5,
+    "lon": 32.0
+   },
+   "olderOnly": true,
+   "sensitive": "conflict"
+  },
+  {
+   "id": "g-rocket-lab-loxsat",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "⛽",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "A rocket carries a test for fuel stations in space",
+    "b": [
+     "[[lox-rocketlab|Rocket Lab]] says its [[rocket|rocket]] lifted off from New Zealand on Wednesday. It carried a test called LOXSAT. The company says the launch was a success.",
+     "LOXSAT will test how to keep [[lox-lox|liquid oxygen]] in space. It must stay super cold. The tests will last nine months.",
+     "One day, spaceships might fill up at [[lox-depot|fuel stations in space]]. Then they could fly to the Moon and Mars."
+    ]
+   },
+   "o": {
+    "t": "Rocket Lab launches LOXSAT to test super-cold propellant in space",
+    "b": [
+     "The company [[lox-rocketlab|Rocket Lab]] says it launched its Electron rocket on Wednesday 23 December from Launch Complex 1 on the [[lox-mahia|Mahia Peninsula]], New Zealand. It carried LOXSAT. The company Eta Space built it with support from NASA, the US space agency.",
+     "Rocket Lab says LOXSAT is now in orbit about 450 km above Earth. Over nine months, it will test ways to store, control and move [[lox-lox|liquid oxygen]] there. Liquid oxygen is a [[lox-cryo|cryogenic]], or super-cold, propellant: something rockets use to push themselves along. NASA says it must be kept colder than about minus 300 degrees Fahrenheit (about minus 184 degrees Celsius). Rocket Lab says its Photon spacecraft gives LOXSAT power, propulsion (a push to move) and control.",
+     "The tests could help build [[lox-depot|fuel depots]] in space, which NASA compares to gas stations. Spacecraft could refuel at them before travelling to the Moon, Mars and beyond."
+    ]
+   },
+   "think": "Spaceships might one day stop to fill up on the way to the Moon. If you could plan one stop on a long trip, where would it be and why?",
+   "quiz": {
+    "q": "How long will LOXSAT's tests last?",
+    "a": [
+     "Nine days",
+     "Nine weeks",
+     "Nine months",
+     "Nine years"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Rocket Lab, 23 Dec",
+     "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
+    ],
+    [
+     "Benzinga, 23 Dec",
+     "https://benzinga.com/markets/large-cap/26/12/64398598/rocket-lab-delivers-nasa-backed-mission-to-advance-space-refueling"
+    ],
+    [
+     "NASA, 18 Dec",
+     "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies"
+    ],
+    [
+     "NASA, LOXSAT page",
+     "https://www.nasa.gov/space-travel-technology/liquid-oxygen-flight-demonstration/"
+    ]
+   ],
+   "where": {
+    "n": "Mahia Peninsula, New Zealand",
+    "lat": -39.3,
+    "lon": 177.9
    }
   },
   {
-   "id": "g-chess-rapid-blitz-preview",
+   "id": "g-roblox-ftc-lawsuit",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🎮",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "A US government group asks a court to look at Roblox",
+    "b": [
+     "[[rbx-roblox|Roblox]] is an online place where people play games. It has settings to help keep players safe.",
+     "A US government group says Roblox did not keep its safety promises to parents. So it has asked a [[rbx-court|court]] to look at the case.",
+     "Roblox disagrees. It says players must check their age before they can chat. It says it will keep adding ways to protect players. The court will decide."
+    ]
+   },
+   "o": {
+    "t": "US agency takes Roblox to court over child safety promises",
+    "b": [
+     "The [[rbx-ftc|Federal Trade Commission]] (FTC), a US government agency that protects consumers, has filed a [[rbx-lawsuit|lawsuit]] against [[rbx-roblox|Roblox]] and its chief executive, the company's leader, David Baszucki. Consumers are people who buy or use products and services. A lawsuit is a claim brought to a [[rbx-court|court]]. The case was filed on Monday 21 December in a federal, or national, court in [[rbx-utah|Utah]].",
+     "The FTC says Roblox misled parents, meaning it gave them the wrong idea, about how safe the platform is for children.",
+     "Roblox says it disagrees with what it calls \"flawed claims\". It says it was one of the first platforms to require an age check before players can chat, and that it will keep adding protections. Nothing has been decided yet. The court will hear from both sides."
+    ]
+   },
+   "think": "Many games and apps have safety settings, such as who can chat with you. Which settings could you check together with a parent or another trusted adult?",
+   "quiz": {
+    "q": "What does Roblox say about the FTC's claims?",
+    "a": [
+     "It agrees with all of them",
+     "It says the court has already decided",
+     "It disagrees with them",
+     "It says it will stop making games"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "TechCrunch, 22 Dec",
+     "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    ],
+    [
+     "ABC News, 22 Dec",
+     "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
+    ],
+    [
+     "FTC, about the agency",
+     "https://www.ftc.gov/about-ftc/mission"
+    ]
+   ],
+   "where": {
+    "n": "Utah, United States",
+    "lat": 39.3,
+    "lon": -111.1
+   },
+   "olderOnly": true
+  },
+  {
+   "id": "g-colturi-courchevel-slalom",
    "scope": "global",
    "cat": "sports",
-   "emoji": "♟️",
-   "date": "2026-12-23",
-   "kind": "calendar",
-   "when": "26 to 30 December",
+   "emoji": "⛷️",
+   "date": "2026-12-22",
+   "kind": "news",
    "x": {
-    "t": "Fast chess championships are due to start in Istanbul",
+    "t": "A 20-year-old skier wins a night race in France",
     "b": [
-     "A world chess contest is due to start on 26 December. It is in [[chess-istanbul|Istanbul]], Türkiye. That country is also called Turkey.",
-     "The games are [[chess-rapid|rapid]] and [[chess-blitz|blitz]] chess. These are fast kinds of chess. Each player has much less time on the clock than in slow chess.",
-     "[[chess-carlsen|Magnus Carlsen]] of Norway won two of the titles last time. Players from India are on the list too."
+     "[[colt-colturi|Lara Colturi]] is a 20-year-old skier. She races for [[colt-albania|Albania]]. On Tuesday night she won a [[colt-slalom|slalom]] race in Courchevel, France.",
+     "In a slalom, skiers race down the slope twice. The two times are added up. The lowest total wins.",
+     "Lara won by more than one second. It was her second World Cup win."
     ]
    },
    "o": {
-    "t": "World fast chess championships are due to start on 26 December",
+    "t": "Lara Colturi wins Courchevel slalom by more than a second",
     "b": [
-     "The FIDE World Rapid and Blitz Chess Championships are due to run from 26 to 30 December in [[chess-istanbul|Istanbul]], Türkiye, the country also called Turkey. [[chess-fide|FIDE]] is the International Chess Federation. [[chess-rapid|Rapid]] and [[chess-blitz|blitz]] are fast kinds of chess: each player has much less time on the clock than in classical chess.",
-     "[[chess-carlsen|Magnus Carlsen]] of Norway is the defending champion in both the open rapid and the open blitz. A defending champion is the player who won last time. Aleksandra Goryachkina is the defending women's rapid champion and Bibisara Assaubayeva is the defending women's blitz champion. The prize money is more than 1 million euros.",
-     "Indian players in the announced fields, which are the lists of people taking part, include Arjun Erigaisi, R Praggnanandhaa, Nihal Sarin, Vaishali Rameshbabu, Koneru Humpy and Harika Dronavalli."
+     "[[colt-colturi|Lara Colturi]], a 20-year-old skier who races for [[colt-albania|Albania]], won the women's World Cup [[colt-slalom|slalom]] at [[colt-courchevel|Courchevel]], France, on Tuesday 22 December. It was a night race. Colturi was born in Italy.",
+     "In a slalom, skiers make two runs down the course, and the two times are added together. The lowest total wins. Colturi's total was 1.07 seconds faster than that of Camille Rast of Switzerland, who came second. Katharina Truppe of Austria was third.",
+     "This was Colturi's second [[colt-worldcup|World Cup]] win. Her first was also a slalom, at Gurgl, earlier this season, and it was Albania's first ever World Cup win. She now leads the women's overall World Cup standings, the table that ranks skiers on their results across the season."
     ]
    },
-   "local": {
-    "IN": "Arjun Erigaisi, R Praggnanandhaa, Nihal Sarin, Vaishali Rameshbabu, Koneru Humpy and Harika Dronavalli of India are in the announced fields."
-   },
-   "think": "In fast chess you must choose a move quickly. When is it good to decide fast, and when is it better to take your time?",
+   "think": "Lara needed two good runs, not just one, to win. When have you had to do well more than once to finish something?",
    "quiz": {
-    "q": "In which city are the World Rapid and Blitz Chess Championships due to be held?",
+    "q": "How many runs are added together to find the winner of a slalom race?",
     "a": [
-     "Istanbul",
-     "Oslo",
-     "Delhi",
-     "Paris"
+     "One",
+     "Two",
+     "Three",
+     "Four"
     ],
-    "c": 0
+    "c": 1
    },
    "src": [
     [
-     "FIDE via ChessBase, 14 Dec",
-     "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year"
+     "AP via The Bryan Times, 22 Dec",
+     "https://www.bryantimes.com/sports/ap_sports/lara-colturi-wins-courchevel-slalom-in-dominant-style-to-extend-breakout-world-cup-ski-season/article_95d1fd61-0f62-5fe5-b9a6-edc9fc674317.html"
     ],
     [
-     "Chess.com, 16 Dec",
-     "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields"
+     "Race Ski Magazine, 22 Dec",
+     "https://raceskimagazine.it/lara-colturi-domina-a-courchevel-bellitalia-in-slalom-5-azzurre-a-punti/"
     ],
     [
-     "UNI, 16 Dec",
-     "https://www.uniindia.com/sports/sports-chess-world-16spd4/278808"
+     "Dukagjini, 22 Dec",
+     "https://www.dukagjini.com/en/2026/12/lara-colturi-history-courchevel-albanian-continues-dominance-slalom/"
+    ],
+    [
+     "Reuters via Flashscore, Gurgl win",
+     "https://www.flashscore.com/news/alpine-skiing-gurgl-slalom-women-albania-s-colturi-picks-up-first-world-cup-win-with-sweden-s-hector-second/GW2raNno/"
+    ],
+    [
+     "Ski Racing, Courchevel preview",
+     "https://skiracing.com/courchevel-womens-slalom-2026-start-list/"
+    ],
+    [
+     "Olympics.com, profile",
+     "https://olympics.com/en/news/ski-phenom-lara-colturi-albania-youngest-world-cup-debutant"
+    ],
+    [
+     "Blue News, 21 Nov",
+     "https://www.bluewin.ch/en/sport/ski/first-world-cup-victory-for-his-adopted-country-colturi-brings-joy-to-albania-li.3681981"
     ]
    ],
    "where": {
-    "n": "Istanbul, Türkiye",
-    "lat": 41.0,
-    "lon": 29.0
-   }
-  },
-  {
-   "id": "g-transistor-1947",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "💡",
-   "date": "2026-12-23",
-   "kind": "calendar",
-   "when": "23 December 1947",
-   "x": {
-    "t": "The tiny switch inside computers was first shown in 1947",
-    "b": [
-     "On 23 December 1947, two scientists showed something new. It was the first [[tr-transistor|transistor]].",
-     "A transistor is a tiny switch for electricity. It can be on or off. Computers use on and off as their language.",
-     "The scientists worked at [[tr-belllabs|Bell Labs]] in Murray Hill, New Jersey. Today, transistors are inside smartphones and computers."
-    ]
-   },
-   "o": {
-    "t": "On this day in 1947: the first transistor is shown",
-    "b": [
-     "On 23 December 1947, the first [[tr-transistor|transistor]] was shown to managers at Bell Telephone Laboratories, known as [[tr-belllabs|Bell Labs]], in Murray Hill, New Jersey, in the United States. John Bardeen and Walter Brattain built it. William Shockley led their research group. It had first worked a week earlier.",
-     "It was a small piece of germanium, a material, with two gold contacts held in place by a plastic wedge. It could [[tr-amplify|amplify]] an electrical signal, or make it stronger. It did this without a [[tr-tube|vacuum tube]], an older electronic part that was big and used a lot of power.",
-     "A transistor is a tiny electronic switch that controls the flow of electricity. It is either on or off, standing for 1 and 0, the language of computers. Bardeen, Brattain and Shockley shared the Nobel Prize in Physics in 1956. A modern [[tr-chip|computer chip]] can hold billions of transistors."
-    ]
-   },
-   "think": "Transistors are inside smartphones and computers. What small thing do you use every day that you would not want to be without?",
-   "quiz": {
-    "q": "What is a transistor?",
-    "a": [
-     "A tiny switch that controls electricity",
-     "A big tube that uses a lot of power",
-     "A prize for scientists",
-     "A kind of telephone"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Computer History Museum",
-     "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
-    ],
-    [
-     "Engineering and Technology History Wiki",
-     "https://ethw.org/Bell_Demonstrates_Transistor"
-    ],
-    [
-     "Physics Today",
-     "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
-    ],
-    [
-     "Linda Hall Library",
-     "https://www.lindahall.org/about/news/scientist-of-the-day/the-transistor/"
-    ],
-    [
-     "Intel, The transistor explained",
-     "https://newsroom.intel.com/tech101/the-transistor-explained"
-    ],
-    [
-     "imec",
-     "https://imec-int.com/en/semiconductor-education-and-workforce-development/microchips/history-microchips/transistors"
-    ]
-   ],
-   "where": {
-    "n": "Murray Hill, New Jersey",
-    "lat": 40.7,
-    "lon": -74.4
+    "n": "Courchevel, France",
+    "lat": 45.4,
+    "lon": 6.6
    }
   }
  ],
  "glossary": {
-  "wicket": [
-   "Wicket",
+  "kiyg-games": [
+   "Khelo India Youth Games",
    "words",
-   "In cricket, the wooden sticks behind the batter. When a batter is out, we say a wicket has fallen.",
-   "In cricket, the set of wooden stumps that the batter guards. The word also means a batter getting out: a bowler who gets a batter out has taken a wicket."
+   "Sports games in India for young athletes. Teams from different states take part.",
+   "National games in India where young athletes compete for their states. The 2026 Games were the 8th."
   ],
-  "t20-rajkot": [
-   "Rajkot",
+  "kiyg-hyderabad": [
+   "Hyderabad",
    "places",
-   "A city in the state of Gujarat in India.",
-   "A city in the state of Gujarat, in India."
+   "A city in Telangana, a state in India.",
+   "A city in the Indian state of Telangana."
   ],
-  "t20-axar": [
-   "Axar Patel",
-   "people",
-   "A cricketer who plays for India.",
-   "A cricketer who plays for India's men's team."
-  ],
-  "t20-t20": [
-   "T20 international",
-   "words",
-   "A short cricket match between two countries.",
-   "A short cricket match between two countries. Each team bats for up to 20 overs, and an over is a set of six balls."
-  ],
-  "mand-mandhana": [
-   "Smriti Mandhana",
-   "people",
-   "A cricketer who bats for India's women's team.",
-   "A batter in India's women's cricket team."
-  ],
-  "mand-century": [
-   "Century",
-   "words",
-   "In cricket, 100 runs or more made by one batter in one turn at batting.",
-   "In cricket, a score of 100 runs or more by one batter in one innings."
-  ],
-  "mand-bloem": [
-   "Bloemfontein",
-   "places",
-   "A city in South Africa.",
-   "A city in South Africa."
-  ],
-  "mand-ranking": [
-   "Rankings",
-   "words",
-   "A list that puts players in order, with the best at the top.",
-   "A list that puts players or teams in order, with the best at the top."
-  ],
-  "mand-icc": [
-   "ICC",
-   "civics",
-   "The group that runs world cricket.",
-   "The International Cricket Council, the body that runs world cricket."
-  ],
-  "nz-adelaide": [
-   "Adelaide",
-   "places",
-   "A city in Australia.",
-   "A city in Australia. Its cricket ground is called the Adelaide Oval."
-  ],
-  "nz-test": [
-   "Test match",
-   "words",
-   "The longest kind of cricket match. It can last up to five days.",
-   "The longest form of cricket, played between two countries over up to five days."
-  ],
-  "nz-declare": [
-   "Declare",
-   "words",
-   "In cricket, to stop batting by choice.",
-   "In cricket, to stop batting by choice, so that the other team has to bat."
-  ],
-  "nz-latham": [
-   "Tom Latham",
-   "people",
-   "The captain of New Zealand's cricket team in this match.",
-   "New Zealand's captain in this Test series."
-  ],
-  "chess-istanbul": [
-   "Istanbul",
-   "places",
-   "A city in Türkiye, a country also called Turkey.",
-   "A city in Türkiye, the country also known as Turkey."
-  ],
-  "chess-rapid": [
-   "Rapid chess",
-   "words",
-   "A fast kind of chess. Each player has much less time than in slow chess.",
-   "A fast kind of chess in which each player has much less time on the clock than in classical chess."
-  ],
-  "chess-blitz": [
-   "Blitz chess",
-   "words",
-   "A fast kind of chess. Each player has much less time than in slow chess.",
-   "A fast kind of chess in which each player has much less time on the clock than in classical chess."
-  ],
-  "chess-carlsen": [
-   "Magnus Carlsen",
-   "people",
-   "A chess player from Norway.",
-   "A chess player from Norway."
-  ],
-  "chess-fide": [
-   "FIDE",
-   "civics",
-   "The International Chess Federation.",
-   "The International Chess Federation, which is known by the short name FIDE."
-  ],
-  "rocket": [
-   "Rocket",
-   "tech",
-   "A machine that shoots up into the sky by pushing hot gas out behind it.",
-   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
-  ],
-  "ship-starbase": [
-   "Starbase",
-   "places",
-   "The place in Texas where the Starship rocket lifts off.",
-   "The site in Texas, in the United States, where SpaceX launches its Starship rocket."
-  ],
-  "ship-chopsticks": [
-   "Chopsticks",
-   "tech",
-   "The nickname for the launch tower's two giant arms. They catch the rocket.",
-   "The nickname for the two giant mechanical arms on the launch tower. They close around a returning rocket part to catch it."
-  ],
-  "ship-booster": [
-   "Booster",
-   "tech",
-   "The lower part of a rocket.",
-   "The lower part of a rocket. Starship's booster is called Super Heavy."
-  ],
-  "eve-airtaxi": [
-   "Air taxi",
-   "tech",
-   "A small aircraft planned for short trips, a bit like a taxi in the sky.",
-   "A small aircraft designed for short trips, like a taxi that flies. The one in this story is electric."
-  ],
-  "eve-prototype": [
-   "Prototype",
-   "words",
-   "A first model built to test an idea.",
-   "An early model of a new machine, built to test how well the design works."
-  ],
-  "eve-rotor": [
-   "Rotor",
-   "tech",
-   "Spinning blades that lift an aircraft into the air.",
-   "A set of spinning blades that lifts an aircraft, as on a helicopter."
-  ],
-  "eve-evtol": [
-   "eVTOL",
-   "tech",
-   "An electric aircraft that takes off and lands straight up and down.",
-   "Short for electric vertical take-off and landing: an electric aircraft that can take off and land straight up and down."
-  ],
-  "eve-cert": [
-   "Certification",
-   "civics",
-   "Official approval that something follows the rules.",
-   "Official approval from an authority, saying that something such as a new aircraft meets the required rules."
-  ],
-  "tr-transistor": [
-   "Transistor",
-   "tech",
-   "A tiny switch that controls electricity. It can be on or off.",
-   "A tiny electronic switch that controls the flow of electricity. It is either on or off."
-  ],
-  "tr-belllabs": [
-   "Bell Labs",
-   "places",
-   "The place in the United States where the first transistor was built.",
-   "Short for Bell Telephone Laboratories, in Murray Hill, New Jersey, where the first transistor was built and shown."
-  ],
-  "tr-amplify": [
-   "Amplify",
-   "words",
-   "To make something stronger.",
-   "To make a signal stronger."
-  ],
-  "tr-tube": [
-   "Vacuum tube",
-   "tech",
-   "An older electronic part that was big and used a lot of power.",
-   "An older electronic part that could make signals stronger. Vacuum tubes were big and used a lot of power, and transistors replaced them."
-  ],
-  "tr-chip": [
-   "Computer chip",
-   "tech",
-   "A small part inside a computer that holds many transistors.",
-   "A small electronic part inside computers and smartphones. A modern chip can hold billions of transistors."
-  ],
-  "megh-meghalaya": [
-   "Meghalaya",
+  "kiyg-telangana": [
+   "Telangana",
    "places",
    "A state in India.",
-   "One of the states of India. The city of Shillong is in Meghalaya."
+   "A state in India. It hosted the 2026 Khelo India Youth Games."
   ],
-  "megh-assembly": [
-   "Legislative Assembly",
-   "civics",
-   "The group of people chosen to make a state's laws.",
-   "The group of elected members who make the laws for a state."
+  "kiyg-table": [
+   "Medal table",
+   "words",
+   "A list that puts teams in order by the medals they win.",
+   "A list that ranks teams by the gold, silver and bronze medals they win."
   ],
-  "megh-cm": [
-   "Chief Minister",
-   "civics",
-   "The leader of a state's government in India.",
-   "The head of the government of a state in India."
+  "kiyg-defending": [
+   "Defending champion",
+   "words",
+   "The team or player who won last time.",
+   "The team or player who won the last time the contest was held."
   ],
-  "megh-speaker": [
-   "Speaker",
-   "civics",
-   "The person who runs the Assembly's meetings.",
-   "The person who runs the meetings of an Assembly and keeps them in order."
+  "fog-fog": [
+   "Fog",
+   "science",
+   "A cloud near the ground. It makes it hard to see far.",
+   "A cloud at ground level, made of tiny water droplets in the air, which cuts how far you can see."
   ],
-  "kisan-diwas": [
-   "Kisan Diwas",
+  "fog-wd": [
+   "Western disturbance",
+   "science",
+   "A weather system from the west. It brings rain and snow to north India.",
+   "A weather system that comes from the west, some from as far away as the Mediterranean Sea, and travels east, bringing rain and snow to north India."
+  ],
+  "fog-imd": [
+   "India Meteorological Department",
    "civics",
-   "India's day to thank farmers. It is on 23 December.",
-   "National Farmers' Day in India, marked every year on 23 December to honour farmers."
+   "India's weather service. It tells people what weather to expect.",
+   "India's weather service, known as the IMD, which issues weather forecasts."
+  ],
+  "fog-up": [
+   "Uttar Pradesh",
+   "places",
+   "A state in north India.",
+   "A state in north India."
+  ],
+  "moon-super": [
+   "Supermoon",
+   "science",
+   "A full Moon when the Moon is near its closest point to Earth.",
+   "A full Moon that happens near perigee, the closest point of the Moon's orbit around Earth."
+  ],
+  "moon-orbit": [
+   "Orbit",
+   "science",
+   "The path one thing takes around another in space.",
+   "The path an object in space takes around another, such as the Moon's path around Earth."
+  ],
+  "moon-perigee": [
+   "Perigee",
+   "science",
+   "The point where the Moon is closest to Earth.",
+   "The point in the Moon's orbit where it is closest to Earth."
+  ],
+  "moon-utc": [
+   "UTC",
+   "science",
+   "A time used around the world as a shared clock.",
+   "Coordinated Universal Time, the time standard used around the world as a shared reference."
+  ],
+  "ssd-southsudan": [
+   "South Sudan",
+   "places",
+   "A country in Africa.",
+   "A country in Africa. It became independent from Sudan in 2011."
+  ],
+  "ssd-un": [
+   "United Nations",
+   "civics",
+   "A group that most of the world's countries belong to. They work together.",
+   "An organisation that most of the world's countries belong to. Its agencies include ones that bring food and help children."
+  ],
+  "ssd-famine": [
+   "Famine",
+   "words",
+   "When people in a place cannot get nearly enough food.",
+   "The most serious level of food shortage, when people across an area cannot get nearly enough food."
+  ],
+  "ssd-ipc": [
+   "IPC",
+   "civics",
+   "A system that checks how much food people have.",
+   "A system that measures how serious hunger is in an area. Independent experts linked to it, called the Famine Review Committee, judge whether there is, or will be, a famine."
+  ],
+  "ssd-jonglei": [
+   "Jonglei State",
+   "places",
+   "A part of South Sudan.",
+   "A state, or region, of South Sudan."
+  ],
+  "rbx-roblox": [
+   "Roblox",
+   "tech",
+   "An online place where people play games.",
+   "A company that runs an online platform where people play and make games."
+  ],
+  "rbx-court": [
+   "Court",
+   "civics",
+   "A place where a judge listens to both sides and decides.",
+   "A place where judges hear both sides of a disagreement and make a decision based on the law."
+  ],
+  "rbx-ftc": [
+   "Federal Trade Commission",
+   "civics",
+   "A part of the US government that looks after shoppers and users.",
+   "The FTC, a US government agency that protects consumers, the people who buy or use products and services."
+  ],
+  "rbx-lawsuit": [
+   "Lawsuit",
+   "civics",
+   "When someone asks a court to decide a disagreement.",
+   "A claim that one side brings to a court. It is not a decision: the court decides."
+  ],
+  "rbx-utah": [
+   "Utah",
+   "places",
+   "A state in the United States.",
+   "A state in the western United States."
+  ],
+  "lox-rocketlab": [
+   "Rocket Lab",
+   "tech",
+   "A company that builds and launches rockets.",
+   "A space company that builds and launches Electron rockets and also makes spacecraft, such as Photon."
+  ],
+  "lox-mahia": [
+   "Mahia Peninsula",
+   "places",
+   "A piece of land in New Zealand with sea on most sides. Rockets lift off from there.",
+   "A peninsula (land with water on most sides) in New Zealand, where Rocket Lab's Launch Complex 1 is."
+  ],
+  "lox-lox": [
+   "Liquid oxygen",
+   "science",
+   "Oxygen made so cold that it turns into a liquid. Rockets use it.",
+   "Oxygen cooled until it becomes a liquid. Rockets use it as a propellant, and it must be kept super cold."
+  ],
+  "lox-cryo": [
+   "Cryogenic",
+   "words",
+   "Very, very cold.",
+   "Kept at extremely low temperatures. Liquid oxygen is a cryogenic propellant."
+  ],
+  "lox-depot": [
+   "Fuel depot in space",
+   "tech",
+   "A place in space where spaceships could fill up, like a fuel station.",
+   "A planned store of propellant in space, where spacecraft could refuel before travelling further, for example to the Moon or Mars."
+  ],
+  "colt-colturi": [
+   "Lara Colturi",
+   "people",
+   "A young skier who races for Albania.",
+   "A 20-year-old ski racer who competes for Albania. She was born in Italy."
+  ],
+  "colt-albania": [
+   "Albania",
+   "places",
+   "A country in Europe.",
+   "A country in south-eastern Europe."
+  ],
+  "colt-slalom": [
+   "Slalom",
+   "words",
+   "A ski race with lots of quick turns. Skiers race down twice.",
+   "A ski race with many quick turns down a slope. Skiers make two runs, and the lowest total time wins."
+  ],
+  "colt-courchevel": [
+   "Courchevel",
+   "places",
+   "A place in the mountains of France where ski races are held.",
+   "A ski area in the mountains of France that hosts World Cup ski races."
+  ],
+  "colt-worldcup": [
+   "World Cup (skiing)",
+   "words",
+   "A set of top ski races held over a season.",
+   "A season-long series of top international ski races. Skiers are ranked in standings on their results."
   ],
   "monsoon": [
    "Monsoon",
@@ -1050,475 +653,193 @@
    "The season of heavy rains.",
    "The season of heavy rains. Many farmers in India sow crops such as rice when the monsoon rains arrive."
   ],
-  "kisan-kharif": [
-   "Kharif",
+  "wicket": [
+   "Wicket",
    "words",
-   "Crops sown when the monsoon rains come, such as rice.",
-   "Crops sown when the monsoon rains arrive and harvested in autumn, such as rice, maize and cotton. The word comes from Arabic and means autumn."
+   "In cricket, the wooden sticks behind the batter. When a batter is out, we say a wicket has fallen.",
+   "In cricket, the set of wooden stumps that the batter guards. The word also means a batter getting out: a bowler who gets a batter out has taken a wicket."
   ],
-  "kisan-rabi": [
-   "Rabi",
-   "words",
-   "Crops sown at the start of winter, such as wheat.",
-   "Crops sown at the start of winter and harvested in spring, such as wheat, barley, gram and mustard. The word comes from Arabic and means spring."
-  ],
-  "kisan-foodgrain": [
-   "Foodgrain",
-   "words",
-   "Grains that people eat, such as rice and wheat.",
-   "Grains grown for food, such as rice, wheat and pulses. Pulses are dried beans, peas and lentils, such as dal."
-  ],
-  "heat-change": [
-   "Cool change",
-   "science",
-   "When cooler air arrives after hot weather.",
-   "A shift in the weather when cooler air arrives and replaces hot air."
-  ],
-  "heat-victoria": [
-   "Victoria",
-   "places",
-   "A state in Australia.",
-   "A state in Australia. The city of Ballarat is in Victoria."
-  ],
-  "heat-tasmania": [
-   "Tasmania",
-   "places",
-   "An island state of Australia.",
-   "An island state of Australia. The city of Launceston and Flinders Island are in Tasmania."
-  ],
-  "heat-warning": [
-   "Fire warning",
-   "civics",
-   "A message that tells people about a fire nearby and what to do.",
-   "An official message that tells people how serious a nearby fire is and what to do. In Australia, Watch and Act is a lower level than Emergency."
-  ],
-  "heat-forecast": [
-   "Forecast",
-   "science",
-   "What experts think the weather will be.",
-   "A careful estimate, made by experts, of what the weather is likely to do."
-  ],
-  "saq-saqqara": [
-   "Saqqara",
-   "places",
-   "A very old burial ground in Egypt.",
-   "An ancient burial ground in Egypt, south of Cairo."
-  ],
-  "saq-khaemwaset": [
-   "Prince Khaemwaset",
-   "people",
-   "A prince of ancient Egypt. He was a son of King Ramses II.",
-   "A prince of ancient Egypt and a son of King Ramses II. He restored monuments that were already old in his time."
-  ],
-  "saq-necropolis": [
-   "Necropolis",
-   "words",
-   "A big burial ground from long ago.",
-   "A large burial ground from ancient times."
-  ],
-  "saq-egyptologist": [
-   "Egyptologist",
-   "words",
-   "A person who studies ancient Egypt.",
-   "A person who studies ancient Egypt and the things its people left behind."
-  ],
-  "mieza-mosaic": [
-   "Mosaic",
-   "words",
-   "A picture made from many small pieces.",
-   "A picture or pattern made from many small pieces, such as small stones."
-  ],
-  "mieza-mieza": [
-   "Mieza",
-   "places",
-   "A place in Greece with a very old school.",
-   "An ancient site in Greece, near Naoussa. The thinker Aristotle taught the young Alexander the Great there."
-  ],
-  "mieza-aristotle": [
-   "Aristotle",
-   "people",
-   "A thinker and teacher from ancient Greece.",
-   "A thinker of ancient Greece. He taught the young Alexander the Great at Mieza."
-  ],
-  "mieza-alexander": [
-   "Alexander the Great",
-   "people",
-   "A famous ruler from long ago. Aristotle was his teacher.",
-   "A famous ruler of the ancient world. When he was young, he was taught by the thinker Aristotle."
-  ],
-  "zelda-nintendo": [
-   "Nintendo",
+  "rocket": [
+   "Rocket",
    "tech",
-   "A company from Japan that makes video games.",
-   "A Japanese company that makes video games."
-  ],
-  "zelda-trailer": [
-   "Trailer",
-   "words",
-   "A short preview of a film.",
-   "A short preview that lets people see what a film will be like before it opens."
-  ],
-  "zelda-live": [
-   "Live-action",
-   "words",
-   "A film made with real actors, not drawings.",
-   "Filmed with real actors, not animated."
-  ],
-  "zelda-zelda": [
-   "The Legend of Zelda",
-   "tech",
-   "A video game series from the company Nintendo.",
-   "A video game series from the Japanese games company Nintendo."
-  ],
-  "bs-booster": [
-   "booster",
-   "tech",
-   "The bottom part of a rocket. It lifts the rocket off the ground.",
-   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
-  ],
-  "bs-countdown": [
-   "countdown",
-   "tech",
-   "Counting backwards to zero before a rocket lifts off.",
-   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
-  ],
-  "bs-scrub": [
-   "scrub",
-   "words",
-   "To call off a rocket launch and try again another time.",
-   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
-  ],
-  "bs-launch-window": [
-   "launch window",
-   "tech",
-   "The time when a rocket is allowed to lift off.",
-   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
+   "A machine that shoots up into the sky by pushing hot gas out behind it.",
+   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
   ]
  },
  "deep": {
-  "g-starship-double-catch": {
-   "ctx": "Most rockets are used once. A Starship ship was first caught on Flight 15 in November 2026, but the booster was not caught that time. On Flight 16, the tower at Starbase, Texas, caught the booster about six and a half minutes after liftoff and the ship after about 22 hours in space, and SpaceX called it the first full recovery of an orbital launch system.",
-   "ask": "This was Starship's 16th test flight. Is it worth spending many test flights to build rockets that can fly again, or is it wiser to keep using rockets that fly only once?",
+  "in-khelo-youth-games-final": {
+   "ctx": "The 8th Khelo India Youth Games were held in Telangana from 11 to 22 December 2026, after the 7th Games in Bihar. Maharashtra, the defending champion, won its fourth overall title in a row with 143 medals, including 58 gold, ahead of Haryana and Rajasthan, while host Telangana finished 10th.",
+   "ask": "A medal table ranks states by the medals their athletes win. Is a medal table a fair way to judge how well a state supports young athletes, or should youth games be judged in other ways too, such as how many young people take part and improve?",
    "jobs": [
-    "Aerospace engineer",
-    "Mechanical engineer",
-    "Satellite engineer"
-   ]
-  },
-  "in-mandhana-record-century": {
-   "ctx": "Smriti Mandhana's 137 in Bloemfontein on Tuesday 22 December 2026 was her 15th century in one-day internationals, which equals the women's record held by Meg Lanning of Australia. On the same day she went back to No. 1 in the ICC women's ODI batting rankings for the seventh time, and she is only the second Indian woman, after Mithali Raj, to be No. 1 in ODI batting. India won the match by 154 runs and the three-match series 3-0.",
-   "ask": "Records and rankings measure one player, but cricket is a team game. Do individual records help us see who the best players are, or do they draw attention away from the work of the whole team?",
-   "jobs": [
-    "Sports statistician",
-    "Cricket coach",
-    "Sports commentator"
-   ]
-  },
-  "g-australia-heatwave": {
-   "ctx": "On Tuesday 22 December, big cities in south-east Australia were close to 40°C. A cool change and rain arrived overnight into Wednesday, and temperatures were forecast to drop by 15 to 20 degrees in Victoria and South Australia. Fires south of Ballarat in Victoria were downgraded from Emergency to Watch and Act and a fire on the edge of Launceston in Tasmania was also downgraded to Watch and Act, while emergency warnings were still in place on Flinders Island on Wednesday morning.",
-   "ask": "When a fire warning is lowered, some people may relax while the fire is still burning. Should officials lower a warning as soon as the danger eases, so that people trust the levels, or keep it high for longer to be safe?",
-   "jobs": [
-    "Firefighter",
-    "Meteorologist",
-    "Emergency management officer"
-   ]
-  },
-  "in-kisan-diwas": {
-   "ctx": "Kisan Diwas has been marked since 2001 on the birth anniversary of Chaudhary Charan Singh, India's fifth Prime Minister, who was in office from 28 July 1979 to 14 January 1980. India grew a record 378.53 million tonnes of foodgrain in 2025-26, including more than 155 million tonnes of rice and more than 122 million tonnes of wheat. India is the world's biggest rice producer.",
-   "ask": "Is one special day each year a good way to thank farmers, or does it matter more what people do on ordinary days, such as wasting less food?",
-   "jobs": [
-    "Farmer",
-    "Agricultural scientist",
-    "Meteorologist"
-   ]
-  },
-  "in-meghalaya-assembly": {
-   "ctx": "Meghalaya's old Assembly building at Khyndailad in Shillong was lost in a fire in 2001, and the Assembly then met in temporary premises. The new building at Mawdiangdiang in New Shillong Township has a built-up area of about 2.5 lakh square feet and was inaugurated on 22 December 2026. A second phase, with homes for the Speaker and staff, is due to start in 2027-28.",
-   "ask": "Meghalaya's Assembly worked from temporary premises for 25 years. Does the place where lawmakers meet change how well laws are made, or do the people and the rules matter far more than the building?",
-   "jobs": [
-    "Architect",
-    "Civil engineer",
-    "Legislator"
-   ]
-  },
-  "g-eve-air-taxi": {
-   "ctx": "Eve Air Mobility is backed by the Brazilian aircraft maker Embraer, and its prototype first flew on 19 December 2025. The company says the transition flight was the last of eight test flights, and its chief executive, Johann Bordais, called reaching full transition \"a defining moment for Eve\". Eve plans to build six more prototypes, starting in early 2027, and aims for certification from Brazil's aviation agency, ANAC, in 2028.",
-   "ask": "Eve aims to win approval from Brazil's aviation agency in 2028. Should new kinds of aircraft be approved quickly, so new ideas reach people sooner, or slowly, so that every risk is tested first?",
-   "jobs": [
-    "Aerospace engineer",
-    "Flight test engineer",
-    "Aviation safety inspector"
-   ]
-  },
-  "g-saqqara-khaemwaset": {
-   "ctx": "Saqqara is an ancient burial ground south of Cairo. Prince Khaemwaset, a son of King Ramses II, restored monuments that were already old in his own time, which is why scholars call him the first Egyptologist. A team from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology has worked at the site for five years, and officials say the finds are still being studied.",
-   "ask": "Khaemwaset restored monuments that were already old in his time. When an ancient building is worn or damaged, should people repair it so it looks as it once did, or leave it as it is so that nothing original is changed?",
-   "jobs": [
-    "Archaeologist",
-    "Egyptologist",
-    "Museum conservator"
-   ]
-  },
-  "in-sl-t20-rajkot-win": {
-   "ctx": "India beat Sri Lanka by five wickets in the first men's T20 international at the Niranjan Shah Stadium in Rajkot, Gujarat, on Tuesday 22 December 2026. Sri Lanka made 168 for 8 in their 20 overs and India reached 169 for 5 with 21 balls to spare, after Axar Patel took 4 wickets for 26 runs, his best figures in T20 internationals. India lead the three-match series 1-0, and the second match is on Thursday 24 December in Cuttack, Odisha.",
-   "ask": "A T20 match gives each team only 20 overs, while a Test match can last up to five days. Is the short game the better way to enjoy cricket because every ball matters, or does the long game show more of a player's skill and patience?",
-   "jobs": [
-    "Cricket coach",
-    "Sports journalist",
-    "Cricket umpire"
-   ]
-  },
-  "g-zelda-film-trailer": {
-   "ctx": "The Legend of Zelda is a video game series from the Japanese games company Nintendo, which is making the film with the film company Sony Pictures. Wes Ball is the director, and Shigeru Miyamoto, who helped create the games, is involved in the film. A games company can earn money from films as well as from games.",
-   "ask": "When a game becomes a film, should the film-makers stay as close to the game as they can, or should they feel free to change the story to suit the cinema?",
-   "jobs": [
-    "Film director",
-    "Video game designer",
-    "Film editor"
-   ]
-  },
-  "g-nz-adelaide-test-win": {
-   "ctx": "New Zealand's 77-run win at the Adelaide Oval on Monday 21 December 2026 was their first Test win in Australia since 2011. Australia needed 351 to win and were all out for 273, with Matt Fisher taking 4 wickets for 48 runs and Rachin Ravindra 3 for 28. New Zealand lead the four-Test series 1-0 after a draw in Perth, and the third Test starts on 26 December at the Melbourne Cricket Ground.",
-   "ask": "A captain who declares stops batting early to leave more time to bowl the other team out. Is it better to take that risk in order to win, or to keep batting and make sure the team cannot lose?",
-   "jobs": [
-    "Cricket umpire",
+    "Sports coach",
     "Sports physiotherapist",
-    "Groundskeeper"
+    "Sports event manager"
    ]
   },
-  "g-mieza-mosaic": {
-   "ctx": "Mieza is where the thinker Aristotle taught the young Alexander the Great. The mosaic lies in a banquet hall of about 240 square metres with places for 24 couches, and it dates from about the middle of the 4th century BC. A similar mosaic survives at the royal palace of Aigai, and the Mieza one is about three times larger.",
-   "ask": "Should an ancient floor like this stay where it was found, so that visitors see it in its real place, or be moved indoors to a museum, where it may be easier to protect?",
+  "g-cold-supermoon": {
+   "ctx": "December's full Moon, traditionally called the Cold Moon, is exactly full at 01:28 UTC on Thursday 24 December 2026, which is 6:58 am IST. Because the Moon's orbit is slightly oval, this full Moon happens near perigee, about 356,740 km from Earth, making it the closest full Moon since January 2018.",
+   "ask": "The word 'supermoon' is popular, but the difference in size and brightness is subtle. Does an exciting name help get more people looking at the sky, or does it make people expect more than they will see?",
    "jobs": [
-    "Archaeologist",
-    "Art conservator",
-    "Museum curator"
+    "Astronomer",
+    "Planetarium educator",
+    "Astrophotographer"
    ]
   },
-  "g-chess-rapid-blitz-preview": {
-   "ctx": "The FIDE World Rapid and Blitz Chess Championships are due to run from 26 to 30 December 2026 in Istanbul, Türkiye, with prize money of more than 1 million euros. Magnus Carlsen of Norway is the defending champion in both the open rapid and the open blitz, while Aleksandra Goryachkina and Bibisara Assaubayeva are the defending women's rapid and blitz champions. Indian players in the announced fields include Arjun Erigaisi, R Praggnanandhaa, Koneru Humpy and Harika Dronavalli.",
-   "ask": "In rapid and blitz chess, players have much less time than in classical chess. Is fast chess the better test of a player because it rewards quick thinking, or is slow chess the better test because it rewards deep thinking?",
+  "in-north-india-fog-cold": {
+   "ctx": "The India Meteorological Department has forecast dense fog in parts of Uttar Pradesh and Bihar, while a series of western disturbances is affecting the western Himalayan region. Rain or snow is expected in Jammu and Kashmir and Uttarakhand, with heavy rain at some places in Punjab around the weekend. Minimum temperatures in northwest India, except Uttar Pradesh, are expected to rise gradually by 3 to 5 degrees Celsius over the coming days.",
+   "ask": "When dense fog is forecast, should people change their plans and travel less, or is it enough to travel more carefully? What should families think about when they decide?",
    "jobs": [
-    "Chess coach",
-    "Chess arbiter",
-    "Tournament organiser"
+    "Meteorologist",
+    "Air traffic controller",
+    "Train driver"
    ]
   },
-  "g-transistor-1947": {
-   "ctx": "The first transistor worked on 16 December 1947 and was shown to Bell Labs managers a week later, but Bell Labs did not announce it to the public until 30 June 1948. Transistors replaced vacuum tubes, which were big and used a lot of power. Most transistors are now made from silicon, a semiconductor, and a modern computer chip can hold billions of them.",
-   "ask": "Bardeen and Brattain built the first transistor, Shockley led their research group, and all three shared the Nobel Prize. When a team makes a discovery, should most of the credit go to the people who built it, or should it be shared equally with those who led the work?",
+  "g-south-sudan-famine-help": {
+   "ctx": "South Sudan became independent from Sudan in 2011. The IPC is a system that measures how serious hunger is, and the famine finding for three counties in Jonglei State came from independent experts linked to it, called the Famine Review Committee. Three UN agencies, FAO, UNICEF and WFP, have warned together, and WFP says famine prevention efforts are under way.",
+   "ask": "Experts warned that famine could come within weeks or months. Should countries and aid groups spend large amounts on acting early, before a crisis is certain, or keep more of their help for places where people need it right now? What are the strongest reasons on each side?",
    "jobs": [
-    "Electronics engineer",
-    "Physicist",
-    "Computer chip designer"
+    "Aid worker",
+    "Logistics coordinator",
+    "Agricultural scientist"
+   ]
+  },
+  "g-rocket-lab-loxsat": {
+   "ctx": "Liquid oxygen is a rocket propellant that, NASA says, must be kept colder than about minus 300 degrees Fahrenheit, which is about minus 184 degrees Celsius, so storing and moving it in space is hard. LOXSAT, built by Eta Space with NASA support and launched by Rocket Lab from New Zealand, according to the company, will spend nine months in orbit above Earth testing ways to do this. The results could help build fuel depots in space where spacecraft refuel before heading to the Moon, Mars and beyond.",
+   "ask": "Fuel depots in space are still being tested. Should space agencies spend time and effort on refuelling in space so ships can go further, or focus on rockets that carry all the propellant they need from launch?",
+   "jobs": [
+    "Aerospace engineer",
+    "Cryogenic engineer",
+    "Spacecraft operations engineer"
+   ]
+  },
+  "g-roblox-ftc-lawsuit": {
+   "ctx": "The FTC is a US government agency that protects consumers, the people who buy or use products and services. It has sued Roblox and its chief executive, David Baszucki, in a federal court in Utah, saying the company misled parents about child safety. Roblox disagrees and says it will keep adding protections; a lawsuit is a claim, and only the court can decide it.",
+   "ask": "When an online platform makes safety promises, who should do the most to check they are kept: the company itself, government agencies and courts, or families using the settings? What are the strongest reasons for each?",
+   "jobs": [
+    "Consumer protection lawyer",
+    "Trust and safety specialist",
+    "Game designer"
+   ]
+  },
+  "g-colturi-courchevel-slalom": {
+   "ctx": "Lara Colturi, 20, skis for Albania, though she was born in Italy. Her first World Cup win, a slalom at Gurgl, earlier this season, was Albania's first ever World Cup win, and her night win at Courchevel by 1.07 seconds was her second. She now leads the women's overall World Cup standings.",
+   "ask": "A slalom adds together the times from two runs. Is that the fairest way to find the best skier on the day, or should one great run be enough to win?",
+   "jobs": [
+    "Ski coach",
+    "Sports timing technician",
+    "Sports physiotherapist"
    ]
   }
  },
  "keys": {
-  "g-starship-double-catch": {
+  "in-khelo-youth-games-final": {
    "type": "number",
-   "v": "22 hours",
-   "l": "About how long the ship was in space before the tower caught it"
+   "v": "143",
+   "l": "Medals won by Maharashtra, including 58 gold"
   },
-  "in-mandhana-record-century": {
+  "g-south-sudan-famine-help": {
    "type": "number",
-   "v": "15",
-   "l": "ODI centuries by Smriti Mandhana, equal to the women's record"
+   "v": "3",
+   "l": "Areas (counties) of Jonglei State where famine is expected by the end of March 2027"
   },
-  "g-australia-heatwave": {
+  "g-cold-supermoon": {
    "type": "number",
-   "v": "15 to 20",
-   "l": "Degrees the temperature was forecast to drop on Wednesday"
+   "v": "356,740",
+   "l": "Kilometres: about how far the supermoon is from Earth at full phase"
   },
-  "in-kisan-diwas": {
+  "in-north-india-fog-cold": {
    "type": "number",
-   "v": "378.53 million tonnes",
-   "l": "Foodgrain India grew in 2025-26, a record"
+   "v": "3 to 5",
+   "l": "Degrees Celsius: expected rise in minimum temperatures in northwest India, except Uttar Pradesh"
   },
-  "in-meghalaya-assembly": {
+  "g-rocket-lab-loxsat": {
    "type": "number",
-   "v": "25",
-   "l": "Years Meghalaya went without a permanent Assembly building"
+   "v": "9 months",
+   "l": "How long LOXSAT will test storing and moving liquid oxygen in space"
   },
-  "g-eve-air-taxi": {
+  "g-colturi-courchevel-slalom": {
    "type": "number",
-   "v": "157 km/h",
-   "l": "Speed the air taxi prototype reached, the company says"
-  },
-  "g-saqqara-khaemwaset": {
-   "type": "number",
-   "v": "11 metres",
-   "l": "Depth of the burial shaft at Saqqara"
-  },
-  "in-sl-t20-rajkot-win": {
-   "type": "number",
-   "v": "21",
-   "l": "Balls India had to spare when they won"
-  },
-  "g-nz-adelaide-test-win": {
-   "type": "number",
-   "v": "77",
-   "l": "Runs by which New Zealand beat Australia in Adelaide"
-  },
-  "g-mieza-mosaic": {
-   "type": "number",
-   "v": "150",
-   "l": "Square metres, roughly, covered by the mosaic floor at Mieza"
-  },
-  "g-chess-rapid-blitz-preview": {
-   "type": "number",
-   "v": "1 million",
-   "l": "Euros: the prize money is more than this"
-  },
-  "g-transistor-1947": {
-   "type": "number",
-   "v": "1947",
-   "l": "Year the first transistor was shown at Bell Labs"
+   "v": "1.07 seconds",
+   "l": "Lara Colturi's winning margin over Camille Rast"
   }
  },
  "xkeys": {
-  "g-starship-double-catch": {
+  "in-khelo-youth-games-final": {
    "type": "check",
-   "q": "What did the tower catch?",
+   "q": "Which state came first in the Khelo India Youth Games?",
    "a": [
-    "Both parts of the rocket",
-    "Only the lower part"
+    "Maharashtra",
+    "Haryana"
    ],
    "c": 0,
-   "right": "Right! The tower caught both parts of one flight, which is a first.",
-   "wrong": "Not quite. The tower caught both parts of one flight, which is a first."
+   "right": "Right! Maharashtra came first with 143 medals.",
+   "wrong": "Not quite. Maharashtra came first with 143 medals."
   },
-  "in-mandhana-record-century": {
+  "g-south-sudan-famine-help": {
    "type": "check",
-   "q": "What is a century in cricket?",
+   "q": "What are helpers working to bring to families?",
    "a": [
-    "100 runs or more",
-    "10 runs or more"
+    "Food",
+    "Toys"
    ],
    "c": 0,
-   "right": "Right! A century means 100 runs or more in one turn at batting.",
-   "wrong": "Not quite. A century means 100 runs or more in one turn at batting."
+   "right": "Right! Helpers are working to bring food to families.",
+   "wrong": "Not quite. Helpers are working to bring food to families."
   },
-  "g-australia-heatwave": {
+  "g-cold-supermoon": {
    "type": "check",
-   "q": "What reached south-east Australia overnight?",
+   "q": "What shape is the Moon's path around Earth?",
    "a": [
-    "Rain and cooler air",
-    "Snow and ice"
+    "An oval",
+    "A square"
    ],
    "c": 0,
-   "right": "Right! Rain and cooler air arrived. It is called a cool change.",
-   "wrong": "Not quite. Rain and cooler air arrived. It is called a cool change."
+   "right": "Right! The Moon's path is shaped like an oval.",
+   "wrong": "Not quite. The Moon's path is shaped like an oval."
   },
-  "in-kisan-diwas": {
+  "in-north-india-fog-cold": {
    "type": "check",
-   "q": "Who does India thank on Kisan Diwas?",
+   "q": "What is fog like?",
    "a": [
-    "Pilots",
-    "Farmers"
+    "A cloud near the ground",
+    "A strong wind"
+   ],
+   "c": 0,
+   "right": "Right! Fog is like a cloud near the ground.",
+   "wrong": "Not quite. Fog is like a cloud near the ground."
+  },
+  "g-rocket-lab-loxsat": {
+   "type": "check",
+   "q": "What will LOXSAT learn to keep in space?",
+   "a": [
+    "Very cold liquid oxygen",
+    "Warm drinking water"
+   ],
+   "c": 0,
+   "right": "Right! LOXSAT will test how to keep super-cold liquid oxygen in space.",
+   "wrong": "Not quite. LOXSAT will test how to keep super-cold liquid oxygen in space."
+  },
+  "g-colturi-courchevel-slalom": {
+   "type": "check",
+   "q": "Who wins a slalom race?",
+   "a": [
+    "Lowest total time from two runs",
+    "Fastest time from one run"
+   ],
+   "c": 0,
+   "right": "Right! Skiers race twice, and the lowest total time wins.",
+   "wrong": "Not quite. Skiers race twice, and the lowest total time wins."
+  },
+  "g-roblox-ftc-lawsuit": {
+   "type": "check",
+   "q": "Who will decide this case?",
+   "a": [
+    "The game players",
+    "A court"
    ],
    "c": 1,
-   "right": "Right! Kisan Diwas is India's day to thank farmers.",
-   "wrong": "Not quite. Kisan Diwas is India's day to thank farmers."
-  },
-  "in-meghalaya-assembly": {
-   "type": "check",
-   "q": "What does an Assembly do?",
-   "a": [
-    "Makes the state's laws",
-    "Grows the state's food"
-   ],
-   "c": 0,
-   "right": "Right! The Assembly is the group of people chosen to make the state's laws.",
-   "wrong": "Not quite. The Assembly is the group of people chosen to make the state's laws."
-  },
-  "g-eve-air-taxi": {
-   "type": "check",
-   "q": "How does the air taxi take off?",
-   "a": [
-    "Along a long runway",
-    "Straight up"
-   ],
-   "c": 1,
-   "right": "Right! The company says it took off straight up, like a helicopter.",
-   "wrong": "Not quite. The company says it took off straight up, like a helicopter."
-  },
-  "g-saqqara-khaemwaset": {
-   "type": "check",
-   "q": "What does the burial shaft hold?",
-   "a": [
-    "Wooden boats",
-    "Stone coffins"
-   ],
-   "c": 1,
-   "right": "Right! The shaft holds stone coffins.",
-   "wrong": "Not quite. The shaft holds stone coffins."
-  },
-  "in-sl-t20-rajkot-win": {
-   "type": "check",
-   "q": "Which team batted first?",
-   "a": [
-    "India",
-    "Sri Lanka"
-   ],
-   "c": 1,
-   "right": "Right! Sri Lanka batted first and made 168 runs.",
-   "wrong": "Not quite. Sri Lanka batted first and made 168 runs."
-  },
-  "g-zelda-film-trailer": {
-   "type": "check",
-   "q": "What is a trailer?",
-   "a": [
-    "A whole film",
-    "A short preview of a film"
-   ],
-   "c": 1,
-   "right": "Right! A trailer is a short preview of a film.",
-   "wrong": "Not quite. A trailer is a short preview of a film."
-  },
-  "g-nz-adelaide-test-win": {
-   "type": "check",
-   "q": "How long can a Test match last?",
-   "a": [
-    "Up to one day",
-    "Up to five days"
-   ],
-   "c": 1,
-   "right": "Right! A Test match can last up to five days.",
-   "wrong": "Not quite. A Test match can last up to five days."
-  },
-  "g-mieza-mosaic": {
-   "type": "check",
-   "q": "What is a mosaic?",
-   "a": [
-    "A picture made from many small pieces",
-    "A picture painted with a brush"
-   ],
-   "c": 0,
-   "right": "Right! A mosaic is a picture made from many small pieces.",
-   "wrong": "Not quite. A mosaic is a picture made from many small pieces."
-  },
-  "g-chess-rapid-blitz-preview": {
-   "type": "check",
-   "q": "Are rapid and blitz fast or slow kinds of chess?",
-   "a": [
-    "Fast",
-    "Slow"
-   ],
-   "c": 0,
-   "right": "Right! Rapid and blitz are fast kinds of chess.",
-   "wrong": "Not quite. Rapid and blitz are fast kinds of chess."
-  },
-  "g-transistor-1947": {
-   "type": "check",
-   "q": "What can a transistor be?",
-   "a": [
-    "On or off",
-    "Hot or cold"
-   ],
-   "c": 0,
-   "right": "Right! A transistor is a tiny switch that can be on or off.",
-   "wrong": "Not quite. A transistor is a tiny switch that can be on or off."
+   "right": "Right! A court will decide. Until then, it is a claim.",
+   "wrong": "Not quite. A court will decide. Until then, it is a claim."
   }
  },
  "today": {
@@ -1555,7 +876,7 @@
  "learn": {
   "subject": "Geography",
   "cat": "planet",
-  "link": "From today's Kisan Diwas story: 23 December is National Farmers' Day in India",
+  "link": "Linked to Kisan Diwas: 23 December is National Farmers' Day in India",
   "x": {
    "t": "Why do farmers sow at two different times?",
    "b": [
@@ -1589,6 +910,13 @@
    "c": 0
   }
  },
+ "backThen": {
+  "y": 1954,
+  "t": "The first successful kidney transplant",
+  "o": "On 23 December 1954, doctors at the Peter Bent Brigham Hospital in Boston, in the United States, carried out the first successful kidney transplant. A transplant is an operation that moves a healthy body part from one person to another. Ronald Herrick gave one of his kidneys to his twin brother, Richard. The surgeon was Dr Joseph Murray, who received the Nobel Prize in Physiology or Medicine in 1990.",
+  "x": "On this day in 1954, doctors in Boston did something new. A man named Ronald Herrick gave one of his kidneys to his twin brother, Richard. Kidneys help keep the inside of your body clean. A doctor named Joseph Murray did the operation. It was the first kidney transplant that worked. A transplant moves a healthy body part from one person to another.",
+  "why": "The operation showed that organ transplants could work. Transplants are now a part of medicine in many countries."
+ },
  "hiddenWords": [
   {
    "k": "monsoon",
@@ -1597,15 +925,12 @@
   {
    "k": "wicket",
    "o": "Wicket comes from wiket, a word in Anglo-French, the French once used in England. It first meant a small door or gate."
+  },
+  {
+   "k": "rocket",
+   "o": "Rocket comes from an Italian word that goes back to rocca, the Italian word for a distaff. A distaff is a stick used in spinning thread."
   }
  ],
- "backThen": {
-  "y": 1954,
-  "t": "The first successful kidney transplant",
-  "o": "On 23 December 1954, doctors at the Peter Bent Brigham Hospital in Boston, in the United States, carried out the first successful kidney transplant. A transplant is an operation that moves a healthy body part from one person to another. Ronald Herrick gave one of his kidneys to his twin brother, Richard. The surgeon was Dr Joseph Murray, who received the Nobel Prize in Physiology or Medicine in 1990.",
-  "x": "On this day in 1954, doctors in Boston did something new. A man named Ronald Herrick gave one of his kidneys to his twin brother, Richard. Kidneys help keep the inside of your body clean. A doctor named Joseph Murray did the operation. It was the first kidney transplant that worked. A transplant moves a healthy body part from one person to another.",
-  "why": "The operation showed that organ transplants could work. Transplants are now a part of medicine in many countries."
- },
  "puzzles": {
   "week": "2026-12-21",
   "sudoku": {

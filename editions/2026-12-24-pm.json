@@ -1,0 +1,1220 @@
+{
+ "schema": 1,
+ "date": "2026-12-24",
+ "edition": "pm",
+ "countries": [
+  "IN"
+ ],
+ "short": true,
+ "stories": [
+  {
+   "id": "g-iss-christmas-eve-spacewalk",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🚀",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "Astronauts spend Christmas Eve fixing the space station",
+    "b": [
+     "Two astronauts stepped outside the [[iss-station|space station]] on Christmas Eve. This is called a [[iss-spacewalk|spacewalk]]. Their names are Anil Menon and Joshua Kutryk.",
+     "The station has two [[iss-loop|cooling loops]] that keep it cool. A pump in one loop stopped working on Monday. The other loop still works normally. NASA says the crew is safe.",
+     "A spare pump is already on board. Astronauts plan to fit it on Saturday."
+    ]
+   },
+   "o": {
+    "t": "Christmas Eve spacewalk starts repair of space station cooling loop",
+    "b": [
+     "NASA astronaut Anil Menon and Joshua Kutryk of the [[iss-csa|Canadian Space Agency]] began a [[iss-spacewalk|spacewalk]], meaning work outside in spacesuits, at the [[iss-station|International Space Station]] on Christmas Eve. NASA says it began at 7:22 a.m. US Eastern time on 24 December (17:52 in India) and was planned to last about seven hours. It is Menon's sixth spacewalk and Kutryk's third.",
+     "They are starting to replace a failed pump in one of the station's two outside [[iss-loop|cooling loops]], which carry a chemical called ammonia. That loop shut down on Monday 21 December. The other loop is working normally, the crew is safe and the station is stable.",
+     "A spare pump, weighing 780 pounds (354 kg), is already on board. Astronauts plan to fit it on a second spacewalk on Saturday 26 December, with a possible third on 29 December. This is the 287th spacewalk to build and maintain the station."
+    ]
+   },
+   "think": "The astronauts are working on Christmas Eve to look after their home in space. What jobs on Earth carry on during holidays, and why do they matter?",
+   "quiz": {
+    "q": "Where is the spare pump for the repair?",
+    "a": [
+     "Already on board the space station",
+     "On a rocket waiting to launch",
+     "In a factory on Earth",
+     "On the Moon"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "NASA, 24 Dec",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+    ],
+    [
+     "NASA, 22 Dec",
+     "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+    ],
+    [
+     "Spaceflight Now, 24 Dec",
+     "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+    ],
+    [
+     "The Next Web, 23 Dec",
+     "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair"
+    ],
+    [
+     "WESH, 23 Dec",
+     "https://www.wesh.com/article/christmas-eve-spacewalk-replace-failed-cooling-pump/74785481"
+    ],
+    [
+     "Space.com, 24 Dec 2013",
+     "https://www.space.com/24079-space-station-astronauts-christmas-eve-spacewalk.html"
+    ]
+   ]
+  },
+  {
+   "id": "g-hormuz-safe-passage",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🚢",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "A plan to help ships pass safely through a narrow sea",
+    "b": [
+     "The [[hz-strait|Strait of Hormuz]] is a narrow strip of sea. It is about 33 km wide at its narrowest.",
+     "Usually, many big ships carry oil through it. Most of it goes to countries in Asia. This year, it has not always been safe for ships there.",
+     "[[hz-unops|A UN team]] has a plan to help. Ships carrying [[hz-fertiliser|fertiliser]] would pass safely. The plan could start with five ships a day."
+    ]
+   },
+   "o": {
+    "t": "Why a narrow sea lane matters, and a UN plan for safe passage",
+    "b": [
+     "The [[hz-strait|Strait of Hormuz]] is a narrow waterway linking the Persian Gulf to the Gulf of Oman. It lies between [[hz-iran|Iran]] and Oman and is about 33 km (21 miles) wide at its narrowest.",
+     "Before the war, about a fifth of the world's oil passed through it, as did about a fifth of the world's [[hz-lng|LNG]], or liquefied natural gas. Most goes to Asia. Since a conflict involving Iran, the United States and Israel began on 28 February 2026, ships in the region have been hit.",
+     "This week, Jorge Moreira da Silva, head of [[hz-unops|UNOPS]], the UN Office for Project Services, met Iran's foreign minister, Abbas Araghchi, in Tehran. They discussed a plan for safe passage of ships carrying [[hz-fertiliser|fertiliser]], starting with five a day. It still needs both Iran and the US to agree. If they do, it could begin within seven to 10 days."
+    ]
+   },
+   "think": "Why might a narrow strip of sea far away matter to families in other countries?",
+   "quiz": {
+    "q": "How many fertiliser ships a day would the UN plan start with?",
+    "a": [
+     "Two",
+     "Five",
+     "Twenty",
+     "Thirty-three"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "AP via WTOP, explainer",
+     "https://wtop.com/world/2026/03/what-to-know-about-the-strait-of-hormuz-a-key-passageway-essential-for-global-energy-supply"
+    ],
+    [
+     "Gulf News, explainer, 10 Mar",
+     "https://gulfnews.com/world/mena/strait-of-hormuz-explained-why-the-iran-war-threatens-global-energy-flows-1.500469914"
+    ],
+    [
+     "Euronews, 23 Dec",
+     "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+    ],
+    [
+     "Gulf News, 23 Dec",
+     "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
+    ],
+    [
+     "Arab News, 22 Dec",
+     "https://www.arabnews.com/middle-east/2026-year-in-review-how-closure-of-the-strait-of-hormuz-disrupted-the-global-economy-3017383"
+    ],
+    [
+     "Reuters via Geo News, 15 Oct",
+     "https://www.geo.tv/latest/686611-failure-to-activate-hormuz-fertilizer-plan-could-trigger-food-crisis-un-official-says"
+    ]
+   ],
+   "where": {
+    "n": "Strait of Hormuz",
+    "lat": 26.6,
+    "lon": 56.3
+   },
+   "olderOnly": true,
+   "sensitive": "conflict"
+  },
+  {
+   "id": "in-jaiswal-third-vht-century",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "Cricket star scores three centuries in a row",
+    "b": [
+     "[[jai-jaiswal|Yashasvi Jaiswal]] is a cricket player. On Thursday he scored another century for his team, Mumbai.",
+     "It was his third [[jai-century|century]] in a row. A century means 100 runs or more. Before this, he scored 106 and 166.",
+     "Mumbai beat Hyderabad in [[jai-bengaluru|Bengaluru]]. Jaiswal was still batting when his team won."
+    ]
+   },
+   "o": {
+    "t": "Yashasvi Jaiswal hits a third century in a row for Mumbai",
+    "b": [
+     "[[jai-jaiswal|Yashasvi Jaiswal]] scored his third [[jai-century|century]] in a row on Thursday 24 December. A century is a score of 100 runs or more. It came in the [[jai-vht|Vijay Hazare Trophy]], India's national one-day cricket competition. He faced 106 balls, hit 11 fours and five sixes, and was still batting at the end, which is called [[jai-notout|not out]].",
+     "His team, Mumbai, beat Hyderabad in [[jai-bengaluru|Bengaluru]]. Hyderabad were all out for 230 in 48.1 overs. Mumbai reached their target of 231 in 37 overs. An over is a set of six balls. Jaiswal and Musheer Khan, who made 50, added 145 runs together.",
+     "Jaiswal's two earlier centuries in this competition were 106 not out against Jharkhand and 166 not out against Saurashtra. Reports say he now has 511 runs from five turns at batting."
+    ]
+   },
+   "think": "Doing well three times in a row takes practice and patience. What helps you keep trying your best again and again?",
+   "quiz": {
+    "q": "How many balls did Jaiswal face against Hyderabad?",
+    "a": [
+     "50",
+     "106",
+     "166",
+     "230"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "IANS, 24 Dec",
+     "https://ianslive.in/vijay-hazare-trophy-yashasvi-slams-third-straight-century-as-mumbai-beat-hyderabad--20261224164800"
+    ],
+    [
+     "CricToday, 24 Dec",
+     "https://crictoday.com/news/133-166-106-yashasvi-jaiswal-scores-three-consecutive-hundreds-in-vijay-hazare-trophy-2026-12944570"
+    ],
+    [
+     "Rajasthan Royals, 24 Dec",
+     "https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-yashasvi-jaiswal-century-mumbai-hyderabad-report"
+    ],
+    [
+     "PTI via The Week, 19 Dec",
+     "https://www.theweek.in/wire-updates/sports/2026/12/19/jaiswal-sarfaraz-power-mumbai-to-third-straight-win.html"
+    ]
+   ],
+   "where": {
+    "n": "Bengaluru, India",
+    "lat": 13.0,
+    "lon": 77.6
+   }
+  },
+  {
+   "id": "g-curiosity-longest-mars-mission",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🤖",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "Curiosity rover sets a new record on Mars",
+    "b": [
+     "[[cur-curiosity|Curiosity]] is a robot rover that explores Mars. It has now worked on the surface of Mars longer than any other mission.",
+     "On 23 December, it reached its 5,112th [[cur-sol|sol]]. A sol is a day on Mars. That is one sol more than the old record, held by the rover [[cur-opportunity|Opportunity]].",
+     "Curiosity has climbed 1 kilometre up a mountain called [[cur-sharp|Mount Sharp]]. It also took a new selfie."
+    ]
+   },
+   "o": {
+    "t": "Curiosity becomes the longest-operating mission on Mars's surface",
+    "b": [
+     "NASA's [[cur-curiosity|Curiosity]] rover, a robot explorer, has become the longest-operating mission on the surface of Mars. On 23 December 2026, Curiosity reached its 5,112th [[cur-sol|sol]], or Martian day. That is one sol more than NASA's [[cur-opportunity|Opportunity]] rover, which held the record before.",
+     "Curiosity landed in [[cur-gale|Gale Crater]] in August 2012. Since then it has climbed 1 kilometre (3,281 feet) up a mountain called [[cur-sharp|Mount Sharp]]. It reached that height on 26 August 2026.",
+     "NASA has also shared a new selfie of the rover. A camera on its robotic arm took 57 pictures of the rover on 11 December. Another camera added pictures of the scenery on 17 December, and they were joined into one image. It is Curiosity's first selfie in about five years, and the rover is still at work on Mars."
+    ]
+   },
+   "think": "If you could send a robot to explore anywhere, where would you send it, and what would you want it to find out?",
+   "quiz": {
+    "q": "What is a sol?",
+    "a": [
+     "A day on Mars",
+     "A kind of rover",
+     "A crater on Mars",
+     "A camera on a rover"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "NASA, 23 Dec",
+     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    ],
+    [
+     "KTLA via AOL, 23 Dec",
+     "https://www.aol.com/articles/nasa-curiosity-mars-rover-sang-183218000.html"
+    ],
+    [
+     "Jalopnik, 23 Dec",
+     "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/"
+    ]
+   ]
+  },
+  {
+   "id": "g-bethlehem-christmas-eve",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎄",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "Scouts with bagpipes join a Christmas Eve parade to Bethlehem",
+    "b": [
+     "[[beth-bethlehem|Bethlehem]] is a town. Christians believe Jesus was born there.",
+     "On Christmas Eve, a church leader led a parade there from [[beth-jerusalem|Jerusalem]]. Scouts played bagpipes as they marched.",
+     "The town's big square, [[beth-manger|Manger Square]], was decorated for Christmas. Later tonight, people will gather in a church for a special service at midnight."
+    ]
+   },
+   "o": {
+    "t": "Christmas Eve procession arrives in Bethlehem with bagpipes",
+    "b": [
+     "Cardinal [[beth-pizzaballa|Pierbattista Pizzaballa]], the most senior Catholic leader in the Holy Land, led the traditional Christmas Eve procession from [[beth-jerusalem|Jerusalem]] to [[beth-bethlehem|Bethlehem]] around midday on 24 December. A procession is a group of people moving along together as part of a ceremony. Scouts in the procession played bagpipes.",
+     "Celebrations centred on [[beth-manger|Manger Square]], which was decorated for Christmas.",
+     "This is the second year of public Christmas celebrations in Bethlehem, after two years when they were cancelled. Tourism, meaning people travelling to visit a place, is slowly recovering. Tonight, Midnight Mass, a Christmas church service, will be held at St Catherine's Church, next to the [[beth-nativity|Church of the Nativity]]."
+    ]
+   },
+   "think": "What traditions does your family or town have for a special festival, and why do you think they matter?",
+   "quiz": {
+    "q": "What did the scouts play in the Christmas Eve procession?",
+    "a": [
+     "Guitars",
+     "Bagpipes",
+     "Violins",
+     "Pianos"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "dpa via Yahoo News, 24 Dec",
+     "https://www.yahoo.com/news/world/articles/cardinal-leads-procession-bethlehem-start-110334108.html"
+    ],
+    [
+     "AP via ABC News, 24 Dec",
+     "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997"
+    ],
+    [
+     "The Pillar, 24 Dec",
+     "https://www.pillarcatholic.com/p/how-holy-land-christians-will-celebrate"
+    ]
+   ],
+   "where": {
+    "n": "Bethlehem",
+    "lat": 31.7,
+    "lon": 35.2
+   }
+  }
+ ],
+ "glossary": {
+  "bs-booster": [
+   "booster",
+   "tech",
+   "The bottom part of a rocket. It lifts the rocket off the ground.",
+   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
+  ],
+  "bs-countdown": [
+   "countdown",
+   "tech",
+   "Counting backwards to zero before a rocket lifts off.",
+   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
+  ],
+  "bs-launch-window": [
+   "launch window",
+   "tech",
+   "The time when a rocket is allowed to lift off.",
+   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
+  ],
+  "bs-scrub": [
+   "scrub",
+   "words",
+   "To call off a rocket launch and try again another time.",
+   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
+  ],
+  "fossil": [
+   "Fossil",
+   "science",
+   "What is left of a plant or animal from very long ago, often kept in rock.",
+   "The remains or traces of a plant or animal that lived very long ago, usually preserved in rock."
+  ],
+  "rocket": [
+   "Rocket",
+   "tech",
+   "A machine that shoots up into the sky by pushing hot gas out behind it.",
+   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
+  ],
+  "iss-station": [
+   "International Space Station",
+   "places",
+   "A big spacecraft where astronauts live and work.",
+   "A spacecraft where astronauts live and work. Astronauts go outside on spacewalks to build and maintain it."
+  ],
+  "iss-spacewalk": [
+   "Spacewalk",
+   "words",
+   "When astronauts go outside their spacecraft to work.",
+   "When astronauts work outside their spacecraft in space suits."
+  ],
+  "iss-loop": [
+   "Cooling loop",
+   "science",
+   "Part of the station that keeps it cool. A pump moves a chemical called ammonia around it.",
+   "One of two systems outside the space station that carry ammonia to keep it cool. A pump moves the ammonia around the loop."
+  ],
+  "iss-csa": [
+   "Canadian Space Agency",
+   "civics",
+   "Canada's space agency. Astronaut Joshua Kutryk works for it.",
+   "Canada's space agency. Astronaut Joshua Kutryk works for it."
+  ],
+  "cur-curiosity": [
+   "Curiosity",
+   "tech",
+   "A NASA robot that explores Mars. It landed in 2012.",
+   "A NASA rover that landed in Gale Crater on Mars in August 2012. It is now the longest-operating mission on the surface of Mars."
+  ],
+  "cur-sol": [
+   "Sol",
+   "science",
+   "A day on Mars.",
+   "A Martian day. On 23 December 2026, Curiosity reached its 5,112th sol."
+  ],
+  "cur-opportunity": [
+   "Opportunity",
+   "tech",
+   "An earlier NASA rover on Mars. It worked for 5,111 sols.",
+   "An earlier NASA rover on Mars. It worked for 5,111 sols, the record until Curiosity passed it."
+  ],
+  "cur-sharp": [
+   "Mount Sharp",
+   "places",
+   "A mountain on Mars. Curiosity has climbed 1 kilometre up it.",
+   "A mountain on Mars. Curiosity has climbed 1 kilometre (3,281 feet) up it."
+  ],
+  "cur-gale": [
+   "Gale Crater",
+   "places",
+   "The place on Mars where Curiosity landed.",
+   "The crater on Mars where Curiosity landed in August 2012."
+  ],
+  "hz-strait": [
+   "Strait of Hormuz",
+   "places",
+   "A narrow strip of sea between Iran and Oman. Many ships sail through it.",
+   "A narrow waterway, about 33 km wide at its narrowest, between Iran and Oman. It links the Persian Gulf to the Gulf of Oman."
+  ],
+  "hz-iran": [
+   "Iran",
+   "places",
+   "A country on one side of the Strait of Hormuz.",
+   "A country on the north side of the Strait of Hormuz. It is one of the countries that export oil through the strait."
+  ],
+  "hz-lng": [
+   "LNG",
+   "science",
+   "A kind of gas fuel carried on ships.",
+   "Short for liquefied natural gas, a fuel carried on ships. Before the war, about a fifth of the world's LNG passed through the Strait of Hormuz."
+  ],
+  "hz-unops": [
+   "UNOPS",
+   "civics",
+   "A team at the United Nations, or UN.",
+   "The UN Office for Project Services, part of the United Nations. Its head is Jorge Moreira da Silva."
+  ],
+  "hz-fertiliser": [
+   "Fertiliser",
+   "science",
+   "Something farmers use to help crops grow.",
+   "Something farmers use to help crops grow. The UN plan is for ships carrying fertiliser to pass the strait safely."
+  ],
+  "beth-bethlehem": [
+   "Bethlehem",
+   "places",
+   "A town. Christians believe Jesus was born there.",
+   "A town where, Christians believe, Jesus was born. Manger Square and the Church of the Nativity are there."
+  ],
+  "beth-jerusalem": [
+   "Jerusalem",
+   "places",
+   "A city. Each Christmas Eve, a parade goes from there to Bethlehem.",
+   "The city where the traditional Christmas Eve procession to Bethlehem begins."
+  ],
+  "beth-pizzaballa": [
+   "Pierbattista Pizzaballa",
+   "people",
+   "A church leader. He leads the Christmas Eve parade to Bethlehem.",
+   "A cardinal and the most senior Catholic leader in the Holy Land. He leads the Christmas Eve procession from Jerusalem to Bethlehem."
+  ],
+  "beth-manger": [
+   "Manger Square",
+   "places",
+   "The big square in Bethlehem where people celebrate Christmas.",
+   "The square at the centre of Bethlehem's Christmas celebrations."
+  ],
+  "beth-nativity": [
+   "Church of the Nativity",
+   "places",
+   "A church in Bethlehem.",
+   "A church in Bethlehem. St Catherine's Church, where Midnight Mass is held, is next to it."
+  ],
+  "jai-jaiswal": [
+   "Yashasvi Jaiswal",
+   "people",
+   "A cricket player who plays for Mumbai.",
+   "A batter who plays for Mumbai in India's national one-day competition."
+  ],
+  "jai-century": [
+   "Century",
+   "words",
+   "When one batter scores 100 runs or more.",
+   "In cricket, a score of 100 runs or more by one batter in one innings. It is also called a hundred."
+  ],
+  "jai-notout": [
+   "Not out",
+   "words",
+   "When a batter is still batting at the end.",
+   "A batter is not out when they are still batting at the end of their team's innings."
+  ],
+  "jai-vht": [
+   "Vijay Hazare Trophy",
+   "civics",
+   "A cricket competition in India.",
+   "India's national one-day cricket competition. Mumbai and Hyderabad play in it."
+  ],
+  "jai-bengaluru": [
+   "Bengaluru",
+   "places",
+   "A big city in south India.",
+   "A city in southern India where Mumbai played Hyderabad on 24 December."
+  ]
+ },
+ "deep": {
+  "g-iss-christmas-eve-spacewalk": {
+   "ctx": "The International Space Station has two outside cooling loops, and one of them shut down on 21 December with a failed pump. A spare pump was already on board, so NASA planned spacewalks to swap it in, with the second set for 26 December. Astronauts also fixed a cooling pump on a Christmas Eve spacewalk in 2013.",
+   "ask": "Spacewalks let astronauts fix things by hand, but they take careful planning and many hours outside. Should future space stations be built so that machines do more of the repairs, or are people working outside still the best way? What are the strongest reasons on each side?",
+   "jobs": [
+    "Astronaut",
+    "Spacecraft engineer",
+    "Flight controller"
+   ]
+  },
+  "g-hormuz-safe-passage": {
+   "ctx": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and, from there, to the world's oceans. Most of the oil and gas that passes through it goes to buyers in Asia. The UN's safe-passage plan for fertiliser ships still needs approval from both Iran and the United States.",
+   "ask": "Should a safe-passage plan start small, with only a few fertiliser ships a day, or should diplomats wait until they can agree a plan that covers all ships? What are the strongest reasons on each side?",
+   "jobs": [
+    "Diplomat",
+    "Merchant navy officer",
+    "Energy analyst"
+   ]
+  },
+  "in-jaiswal-third-vht-century": {
+   "ctx": "Jaiswal plays for Mumbai. His run of centuries began on 19 December, when PTI reported his unbeaten 106 off 100 balls as Mumbai beat Jharkhand by seven wickets. He then made 166 not out against Saurashtra before his third century in a row against Hyderabad.",
+   "ask": "When a player scores lots of runs in matches at home in India, should selectors pick them for the national team straight away, or should they also weigh other things, such as how the player does against the strongest teams?",
+   "jobs": [
+    "Cricket coach",
+    "Sports journalist",
+    "Cricket statistician"
+   ]
+  },
+  "g-curiosity-longest-mars-mission": {
+   "ctx": "Curiosity landed in Gale Crater on Mars in August 2012. On 23 December 2026, its 5,112th sol, it passed Opportunity's record by one sol to become the longest-operating mission on the surface of Mars. It has climbed 1 kilometre up Mount Sharp, a height it reached on 26 August 2026.",
+   "ask": "Curiosity is an older rover that still works well. Should space agencies keep spending money to run older machines that still work, or put more of that money into new missions with newer tools? What are good reasons on each side?",
+   "jobs": [
+    "Robotics engineer",
+    "Planetary geologist",
+    "Mission operations engineer"
+   ]
+  },
+  "g-bethlehem-christmas-eve": {
+   "ctx": "The procession from Jerusalem to Bethlehem is a Christmas Eve tradition, and scouts march in it playing bagpipes. Midnight Mass is held at St Catherine's Church, next to the Church of the Nativity.",
+   "ask": "Bethlehem's tourism is slowly recovering. What are the good sides, and the harder sides, of a town depending on visitors at special times of year?",
+   "jobs": [
+    "Tour guide",
+    "Musician",
+    "Events manager"
+   ]
+  }
+ },
+ "keys": {
+  "g-iss-christmas-eve-spacewalk": {
+   "type": "number",
+   "v": "780 pounds",
+   "l": "How much the spare cooling pump weighs (354 kg)"
+  },
+  "g-hormuz-safe-passage": {
+   "type": "number",
+   "v": "33 km",
+   "l": "About how wide the Strait of Hormuz is at its narrowest point"
+  },
+  "in-jaiswal-third-vht-century": {
+   "type": "number",
+   "v": "3",
+   "l": "Centuries in a row for Yashasvi Jaiswal in the Vijay Hazare Trophy"
+  },
+  "g-curiosity-longest-mars-mission": {
+   "type": "number",
+   "v": "5,112",
+   "l": "Sols (Martian days) Curiosity had worked on Mars by 23 December 2026"
+  },
+  "g-bethlehem-christmas-eve": {
+   "type": "number",
+   "v": "2nd",
+   "l": "Year of public Christmas celebrations in Bethlehem since they returned"
+  }
+ },
+ "xkeys": {
+  "g-iss-christmas-eve-spacewalk": {
+   "type": "check",
+   "q": "When will the spare pump be fitted?",
+   "a": [
+    "On Saturday",
+    "Next year"
+   ],
+   "c": 0,
+   "right": "Right! Astronauts plan to fit it on Saturday.",
+   "wrong": "Not quite. Astronauts plan to fit it on Saturday."
+  },
+  "g-hormuz-safe-passage": {
+   "type": "check",
+   "q": "What would ships in the UN plan carry?",
+   "a": [
+    "Fertiliser",
+    "Toys"
+   ],
+   "c": 0,
+   "right": "Right! The plan is for ships carrying fertiliser, which helps farmers grow crops.",
+   "wrong": "Not quite. The plan is for ships carrying fertiliser, which helps farmers grow crops."
+  },
+  "in-jaiswal-third-vht-century": {
+   "type": "check",
+   "q": "How many centuries in a row has Jaiswal scored?",
+   "a": [
+    "Three",
+    "One"
+   ],
+   "c": 0,
+   "right": "Right! He scored three centuries in a row.",
+   "wrong": "Not quite. He scored three centuries in a row."
+  },
+  "g-curiosity-longest-mars-mission": {
+   "type": "check",
+   "q": "Which rover has now worked longest on Mars?",
+   "a": [
+    "Opportunity",
+    "Curiosity"
+   ],
+   "c": 1,
+   "right": "Right! Curiosity has now worked on the surface of Mars longer than any other mission.",
+   "wrong": "Not quite. Curiosity has now worked on the surface of Mars longer than any other mission."
+  },
+  "g-bethlehem-christmas-eve": {
+   "type": "check",
+   "q": "What did the scouts play in the parade?",
+   "a": [
+    "Bagpipes",
+    "Pianos"
+   ],
+   "c": 0,
+   "right": "Right! The scouts played bagpipes.",
+   "wrong": "Not quite. The scouts played bagpipes."
+  }
+ },
+ "today": {
+  "days": [
+   {
+    "name": "National Consumer Day",
+    "what": "India marks National Consumer Day on 24 December each year. It is the date on which a law, the Consumer Protection Act, 1986, received the President's assent. Assent means approval. A consumer is a person who buys or uses things.",
+    "where": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Christmas Eve",
+    "what": "Christmas Eve is 24 December, the day before Christmas Day. It is marked in many countries around the world."
+   }
+  ],
+  "born": [
+   {
+    "name": "Neeraj Chopra",
+    "year": 1997,
+    "what": "An Indian javelin thrower, born on 24 December 1997, from Khandra in Haryana. He won gold at the Tokyo Olympics and was the first Indian athlete to win Olympic gold in track and field. He became world champion in 2023.",
+    "where": [
+     "IN"
+    ]
+   },
+   {
+    "name": "James Prescott Joule",
+    "year": 1818,
+    "what": "A physicist, born in Salford, England. He showed that heat is a form of energy. The unit of energy, the joule, is named after him."
+   }
+  ]
+ },
+ "learn": {
+  "subject": "Geography",
+  "cat": "planet",
+  "link": "From today's El Niño story: the UN weather agency says a very strong El Niño will peak around January",
+  "x": {
+   "t": "What is El Niño?",
+   "b": [
+    "El Niño is a time when part of the Pacific Ocean gets unusually warm. It happens every two to seven years.",
+    "The name means little boy in Spanish. Fishers off South America noticed the warm water around Christmas.",
+    "El Niño can change weather in many places. Some places often get more rain. Others often turn drier. In India, it generally weakens the monsoon, the season of rains."
+   ],
+   "remember": "El Niño is unusually warm water in part of the Pacific Ocean. It can change weather far away.",
+   "q": "What does the name El Niño mean in Spanish?",
+   "a": [
+    "Big wind",
+    "Warm sea",
+    "Little boy"
+   ],
+   "c": 2
+  },
+  "o": {
+   "t": "El Niño: when part of the Pacific Ocean warms up",
+   "b": [
+    "El Niño is the name for unusually warm water at the surface of the central and eastern Pacific Ocean, near the equator. It returns every two to seven years. It usually lasts about nine months to a year, sometimes up to 18 months. Its cooler opposite is called La Niña.",
+    "During El Niño, the trade winds become weaker. These winds blow from east to west along the equator. The name El Niño means little boy in Spanish. It comes from fishers off South America, who noticed the warm water around Christmas.",
+    "El Niño can affect weather around the world. It often brings more rain to parts of South America, and tends to bring drier weather to Australia, Indonesia and parts of South Asia. India's weather office says it generally weakens the summer monsoon, the season of rains. Scientists watch the Pacific with buoys (floating instruments), satellites and ships."
+   ],
+   "remember": "El Niño: unusually warm water in the central and eastern Pacific, every two to seven years. It can shift rain and dry weather far away.",
+   "q": "What happens to the trade winds during El Niño?",
+   "a": [
+    "They become stronger",
+    "They become weaker",
+    "They stop for 18 months"
+   ],
+   "c": 1
+  }
+ },
+ "backThen": {
+  "y": 1968,
+  "t": "Apollo 8 enters orbit around the Moon",
+  "o": "On 24 December 1968, the Apollo 8 spacecraft entered orbit around the Moon. An orbit is the path one object follows around another. Apollo 8 had launched three days earlier, on 21 December, with three astronauts on board: Frank Borman, James Lovell and William Anders. During the mission, Anders took the photograph known as Earthrise. That evening, the crew made a live broadcast from lunar orbit, showing pictures of the Earth and the Moon as seen from their spacecraft.",
+  "x": "On this day in 1968, a spacecraft called Apollo 8 began to circle the Moon. Going around the Moon like this is called an orbit. Three astronauts were on board. Their names were Frank Borman, James Lovell and William Anders. William Anders took a photograph that is known as Earthrise. That evening, the crew showed pictures of the Earth and the Moon in a live broadcast.",
+  "why": "The Earthrise photograph is still remembered: the US National Archives calls it the most lasting image of the mission. The Archives also says the crew looked for possible landing sites for later missions."
+ },
+ "hiddenWords": [
+  {
+   "k": "fossil",
+   "o": "Fossil comes from the Latin word fossilis, which means dug up or obtained by digging. It comes from fodere, a Latin word that means to dig."
+  },
+  {
+   "k": "jai-century",
+   "o": "Century comes from the Latin word centuria, a group of one hundred. It comes from centum, the Latin word for hundred."
+  }
+ ],
+ "puzzles": {
+  "week": "2026-12-21",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      3,
+      2,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      3
+     ]
+    ],
+    "s": [
+     [
+      2,
+      4,
+      3,
+      1
+     ],
+     [
+      1,
+      3,
+      2,
+      4
+     ],
+     [
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      1,
+      3
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      5,
+      1,
+      3,
+      2,
+      0,
+      4
+     ],
+     [
+      4,
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      0,
+      5,
+      0
+     ],
+     [
+      6,
+      4,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      6,
+      0,
+      0,
+      0
+     ]
+    ],
+    "s": [
+     [
+      5,
+      1,
+      3,
+      2,
+      6,
+      4
+     ],
+     [
+      4,
+      6,
+      2,
+      5,
+      1,
+      3
+     ],
+     [
+      2,
+      3,
+      1,
+      4,
+      5,
+      6
+     ],
+     [
+      6,
+      4,
+      5,
+      3,
+      2,
+      1
+     ],
+     [
+      1,
+      2,
+      4,
+      6,
+      3,
+      5
+     ],
+     [
+      3,
+      5,
+      6,
+      1,
+      4,
+      2
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      7,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      6
+     ],
+     [
+      0,
+      0,
+      5,
+      7,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      6,
+      4,
+      0,
+      9,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      8,
+      0,
+      0,
+      0,
+      4,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      6,
+      4,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      2,
+      8,
+      0,
+      7,
+      0
+     ],
+     [
+      5,
+      4,
+      0,
+      1,
+      6,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      0,
+      5,
+      1,
+      6,
+      0
+     ]
+    ],
+    "s": [
+     [
+      7,
+      1,
+      8,
+      5,
+      4,
+      2,
+      3,
+      9,
+      6
+     ],
+     [
+      9,
+      2,
+      5,
+      7,
+      3,
+      6,
+      8,
+      1,
+      4
+     ],
+     [
+      3,
+      6,
+      4,
+      8,
+      9,
+      1,
+      7,
+      5,
+      2
+     ],
+     [
+      4,
+      5,
+      6,
+      3,
+      8,
+      7,
+      9,
+      2,
+      1
+     ],
+     [
+      2,
+      8,
+      9,
+      6,
+      1,
+      4,
+      5,
+      3,
+      7
+     ],
+     [
+      1,
+      7,
+      3,
+      2,
+      5,
+      9,
+      6,
+      4,
+      8
+     ],
+     [
+      6,
+      3,
+      1,
+      9,
+      2,
+      8,
+      4,
+      7,
+      5
+     ],
+     [
+      5,
+      4,
+      7,
+      1,
+      6,
+      3,
+      2,
+      8,
+      9
+     ],
+     [
+      8,
+      9,
+      2,
+      4,
+      7,
+      5,
+      1,
+      6,
+      3
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "SWORD",
+     "Fencers use three kinds of this"
+    ],
+    [
+     "GIRAFFE",
+     "A tall calf of this animal was born at ZooTampa in Florida"
+    ],
+    [
+     "SANTA",
+     "Runners from 50 countries dressed as him ran in Athens"
+    ],
+    [
+     "SNOW",
+     "It fell in Kashmir's mountains on Sunday"
+    ],
+    [
+     "BILL",
+     "An idea for a new law"
+    ]
+   ],
+   "o": [
+    [
+     "STARSHIP",
+     "The SpaceX rocket whose countdown was stopped in Texas on Sunday"
+    ],
+    [
+     "SOLSTICE",
+     "In December it marks the shortest day of the year in the northern half of the world"
+    ],
+    [
+     "CROSSWORD",
+     "The first one was printed in a New York newspaper on 21 December 1913"
+    ],
+    [
+     "FENCING",
+     "India won 25 medals in this sport at the Asian Cadet Cup in Chennai"
+    ],
+    [
+     "SOFTBALL",
+     "This sport held its first finals at the Khelo India Youth Games"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-21",
+  "t": "Shadow reporters",
+  "why": "This week brings the December solstice, the shortest day of the year in the northern half of the world, which includes India. At this time of year the midday Sun is at its lowest in the sky. What does that do to your midday shadow? Measuring it yourself and writing down what you find is real reporting.",
+  "tips": [
+   "On a sunny day, stand a stick or a bottle upright on flat ground around the middle of the day. Measure how tall it is and how long its shadow is. Do it again at the same clock time on two or three days.",
+   "Write down what you see each day, and what changed. Ask a grown-up what time the Sun set where you live, and what time it sets in June.",
+   "Never look straight at the Sun. Do your measuring with a grown-up nearby, and leave names and addresses out of your report."
+  ],
+  "sample": []
+ },
+ "bigStory": {
+  "week": "2026-12-21",
+  "story": "g-starship-double-catch",
+  "cat": "space",
+  "t": "Catching a rocket: Starship Flight 16",
+  "sub": "SpaceX set out to catch both parts of its giant Starship rocket; on Monday the launch tower caught the booster, and on Tuesday it caught the ship",
+  "x": {
+   "why": "A company called SpaceX has a very tall rocket called Starship. It wanted to catch both parts of the rocket when they came back. On Monday the rocket lifted off, and the tower caught the booster. On Tuesday the tower caught the ship too."
+  },
+  "o": {
+   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped. On Monday 21 December the rocket lifted off and the tower caught the booster. On Tuesday 22 December the tower caught the ship as well. This week we follow the flight, step by step."
+  },
+  "facts": [
+   [
+    "16",
+    "the number of this Starship test flight"
+   ],
+   [
+    "22",
+    "hours, about, that the ship spent in space before the tower caught it"
+   ],
+   [
+    "24",
+    "Starlink satellites the ship carried into orbit"
+   ],
+   [
+    "6.5",
+    "minutes after liftoff, about when the tower caught the booster"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-21",
+    "h": "The plan: catch both halves of a giant rocket",
+    "o": "Starship is a rocket built by SpaceX, a United States company. It is 124 metres tall and has two parts. The lower part is the booster, called Super Heavy, which lifts the rocket off the ground. The upper part, or upper stage, is the ship, also called Starship. On Flight 16, SpaceX plans to catch both parts with the launch tower's giant mechanical arms, commonly called \"chopsticks\". SpaceX caught a ship for the first time on Flight 15 in November 2026. On this flight the booster is due back about six and a half minutes after liftoff, the moment a rocket leaves the ground, and the ship after about 22.5 hours. The ship is also due to deploy, or release, 24 Starlink satellites. On Sunday 20 December the countdown, the timed list of steps before a launch, was stopped. The cause was a problem with equipment on the ground at the launch pad in Texas. Calling off a launch like this is known as a scrub. SpaceX plans to try again on Monday 21 December. Sunday's launch window, the period when the rocket is allowed to lift off, lasted 75 minutes and opened at 3 pm Central Time in Texas. Tuesday 22 December is the last backup day. After that, SpaceX would stand down and resume attempts on 4 January.",
+    "x": "Starship is a very tall rocket. It is 124 metres tall. A company called SpaceX built it. The rocket has two parts. The bottom part is called the booster. The top part is called the ship. SpaceX wants to catch both parts when they come back. A tall tower has giant arms to catch them. People call the arms \"chopsticks\". SpaceX caught a ship for the first time in November. On Sunday the rocket was ready in Texas. Then the countdown was stopped. There was a problem with equipment on the ground. SpaceX plans to try again on Monday. Tuesday is the last backup day. After that, the next try would be on 4 January."
+   },
+   {
+    "d": "2026-12-22",
+    "h": "Second try: liftoff, and the booster is caught",
+    "o": "On Sunday 20 December the countdown was stopped because of a problem with equipment on the ground. On Monday 21 December SpaceX tried again, and Starship lifted off from Starbase in Texas on its 16th test flight. A few minutes into the flight the two parts separated. The booster, called Super Heavy, flew back to the launch site, and the launch tower's giant arms caught it about six and a half minutes after liftoff. It was the first catch of a third-generation, or V3, booster. The ship reached orbit, a path around Earth, carrying 24 Starlink satellites. That is half of the plan. SpaceX plans to try to catch the ship as well, about 22.5 hours after liftoff. SpaceX has said: \"If successful, this will mark the first full recovery of an orbital launch system.\" Tomorrow we look at how a catch works.",
+    "x": "On Sunday the countdown was stopped. There was a problem with equipment on the ground. On Monday SpaceX tried again. This time Starship lifted off from Texas! The two parts came apart. The booster flew back to the launch site. The tower's giant arms caught it. That was about six and a half minutes after liftoff. The ship flew on into space. It took 24 satellites into space. Next, SpaceX plans to try to catch the ship too."
+   },
+   {
+    "d": "2026-12-23",
+    "h": "How do you catch a rocket?",
+    "o": "The plan worked. On Tuesday 22 December the launch tower's giant arms caught the Starship ship, about 22 hours after the same tower caught the booster. Both parts of one rocket had come back to the launch site and been caught: a \"double catch\". SpaceX called it the first full recovery of an orbital launch system, which means a rocket that reaches orbit, a path around Earth. So how do you catch a rocket? The tower is nicknamed \"Mechazilla\", and its two big mechanical arms are called \"chopsticks\". The arms work like pincers. They stay wide open as the rocket comes down, then close around it at the very end. On the first booster catch, in October 2024, the booster slowed itself by lighting 13 of its 33 engines again, then only the 3 in the centre. It slowed to a hover, which means staying still in the air, beside the tower before the arms closed. The ship comes down in a different way. It falls belly-first through the air, flips upright and comes down on engine power. One more detail about Sunday: the problem that stopped the countdown was a leak in the ground equipment that fills the rocket's tanks at the launch pad. Tomorrow: why reuse a rocket?",
+    "x": "The plan worked! On Tuesday the tower caught the ship too. So both parts of the rocket were caught. People call this a \"double catch\". How do you catch a rocket? The tower has two giant arms. People call them \"chopsticks\". The arms stay wide open as the rocket comes down. The rocket uses its engines to slow down. Then the arms close around it. The ship falls belly-first. Then it flips upright. It comes down on its engines. One more thing about Sunday: the problem was a leak in equipment on the ground."
+   },
+   {
+    "d": "2026-12-24",
+    "h": "Why reuse a rocket?",
+    "o": "Rockets usually throw parts away after a single flight. After launch, an ordinary rocket's parts fall into the sea or burn up in the air. People compare this with an airline throwing away its aeroplane after every flight. Reuse means flying the same rocket again. SpaceX and reporters say this could let rockets launch more often and at lower cost. For now that is a hope, not a result. The idea is not new. The Space Shuttle first flew on 12 April 1981 and flew 135 missions. Its spacecraft, called orbiters, and its boosters were reused, but its external tank, on the outside, was not. A SpaceX Falcon 9 booster first landed on 21 December 2015, and a used one first flew again on 30 March 2017. By August 2026, one booster had flown 37 times. But Falcon 9's upper part, its second stage, is thrown away every flight. So Flight 16 is a new step: the first time both stages, or parts, of an orbital rocket, one that reaches orbit, came back and were recovered on one mission. Still, caught is not the same as reused. Neither part has flown again, and SpaceX has not said how much work they need or when they will fly. Its chief, Elon Musk, says both are in good shape and will fly again. The Shuttle also showed that reuse alone did not make flights frequent. Tomorrow: what happens next?",
+    "x": "Rockets usually throw away parts after one flight. The parts fall into the sea or burn up in the air. People compare this to throwing away a plane after one flight. Reuse means flying a rocket again. SpaceX hopes this will cost less. It hopes to launch more often too. The Space Shuttle first flew in 1981. Some of its parts flew many times. A booster on another SpaceX rocket has flown 37 times. This week, both parts of Starship came back. That is a new step. But caught is not the same as reused. The two parts have not flown again yet."
+   },
+   {
+    "d": "2026-12-25",
+    "h": "What happens next?",
+    "lock": "Friday: what happens next for Starship, and why waiting is a normal part of spaceflight."
+   }
+  ],
+  "words": [
+   "rocket",
+   "bs-booster",
+   "bs-countdown",
+   "bs-scrub",
+   "bs-launch-window"
+  ],
+  "poll": {
+   "q": "What matters most when a launch has to be stopped?",
+   "a": [
+    [
+     "Staying patient",
+     "A launch can wait until a problem is fixed."
+    ],
+    [
+     "Checking again",
+     "A second look can find a small problem early."
+    ],
+    [
+     "Working as a team",
+     "Many people share the work of a countdown."
+    ],
+    [
+     "Learning from it",
+     "A stopped countdown can teach a team something new."
+    ]
+   ]
+  },
+  "talk": "Think of a time you had to stop and start again, like a game, a drawing or a school project. What did you check before your second try?"
+ }
+}

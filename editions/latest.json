@@ -1,911 +1,304 @@
 {
  "schema": 1,
  "date": "2026-12-24",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
+ "short": true,
  "stories": [
   {
-   "id": "g-el-nino-peak",
+   "id": "g-iss-christmas-eve-spacewalk",
    "scope": "global",
-   "cat": "planet",
-   "emoji": "🌊",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "The Pacific Ocean is extra warm, and scientists are watching",
-    "b": [
-     "A big part of the [[nino-pacific|Pacific Ocean]] is warmer than usual. This is called [[nino-elnino|El Niño]].",
-     "It can change the weather in many places. The [[nino-wmo|UN weather agency]] says this one is the strongest since 1950.",
-     "Reports say it will be strongest around January. Scientists watch the ocean with [[nino-buoy|buoys]], ships and satellites."
-    ]
-   },
-   "o": {
-    "t": "Strongest El Niño since 1950 to peak around January, UN agency says",
-    "b": [
-     "The [[nino-wmo|World Meteorological Organization]] (WMO), the United Nations weather agency, says the current [[nino-elnino|El Niño]] is the strongest since modern records began in 1950. It is expected to peak, meaning reach its strongest point, around January, according to the WMO and the news agency AFP. The WMO is led by Celeste Saulo.",
-     "El Niño is the name for unusually warm water at the surface of the central and eastern [[nino-pacific|Pacific Ocean]], near the [[nino-equator|equator]]. It can affect weather around the world. It can bring extra rain to parts of South America and drier weather to places such as Australia and Indonesia.",
-     "Scientists keep track of El Niño by measuring the ocean with satellites, ships and [[nino-buoy|buoys]], which are floating instruments."
-    ]
-   },
-   "think": "Scientists watch the ocean to learn what the weather may do. What would you like to know in advance about next month's weather, and why?",
-   "quiz": {
-    "q": "The UN weather agency says this El Niño is the strongest since which year?",
-    "a": [
-     "1900",
-     "1950",
-     "2000",
-     "2020"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Al Jazeera/AFP, 23 Dec",
-     "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
-    ],
-    [
-     "WMO, 3 Dec",
-     "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
-    ],
-    [
-     "NOAA, Understanding El Niño",
-     "https://www.noaa.gov/understanding-el-nino"
-    ],
-    [
-     "India Meteorological Department, ENSO FAQ",
-     "https://mausam.imd.gov.in/imd_latest/FAQ_ENSO_IOD.pdf"
-    ],
-    [
-     "WMO, El Niño and La Niña",
-     "https://wmo.int/topics/el-nino-la-nina"
-    ]
-   ]
-  },
-  {
-   "id": "in-himachal-christmas-snow",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "❄️",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "Snow may be on the way for Himachal's hills at Christmas",
-    "b": [
-     "Snow may fall in the hills of [[snow-himachal|Himachal Pradesh]] from Christmas Day. The [[snow-imd|weather office]] has given an orange warning.",
-     "The warning is for heavy rain and snow on 25, 26 and 27 December.",
-     "Helpers are getting ready. Reports say workers have been asked to keep [[snow-cutter|snow cutters]] ready to clear the roads. A snow cutter is a machine that clears snow."
-    ]
-   },
-   "o": {
-    "t": "Orange warning for Christmas snow and rain in Himachal Pradesh",
-    "b": [
-     "The [[snow-imd|weather office]] has issued an orange warning for heavy rain and snowfall in [[snow-himachal|Himachal Pradesh]] on 25, 26 and 27 December, the news agency PTI and Business Today report. Snow is forecast in the middle and higher hills, including Lahaul-Spiti.",
-     "The cause is a [[snow-wd|western disturbance]], a kind of weather system. A fresh one was expected to affect northwest India from the night of 23 December, the news agencies PTI and ANI report. In [[snow-kashmir|Kashmir]], a 40-day harsh winter period, called Chillai Kalan, began on 21 December.",
-     "Himachal's government has told its departments to prepare for snow and holiday visitors, PTI reports. ANI says road workers have been asked to keep [[snow-cutter|snow cutters]] ready. These are machines that clear snow from roads. Districts have been told to run emergency centres 24 hours a day. ANI also reports advice to dress warmly and avoid unnecessary travel."
-    ]
-   },
-   "think": "Helpers get snow machines ready before the snow falls. What does your family get ready before a big change in the weather?",
-   "quiz": {
-    "q": "Which days does the orange warning for Himachal Pradesh cover?",
-    "a": [
-     "22, 23 and 24 December",
-     "25, 26 and 27 December",
-     "29, 30 and 31 December",
-     "1, 2 and 3 January"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "PTI via The Hans India, 21 Dec",
-     "https://www.thehansindia.com/news/national/white-christmas-in-himachal-raises-tourism-prospects-as-imd-forecasts-fresh-snowfall-1154170"
-    ],
-    [
-     "Business Today, 23 Dec",
-     "https://www.businesstoday.in/latest/photo/dreaming-of-a-white-christmas-these-himachal-hill-stations-could-turn-into-winter-wonderlands-575327-2026-12-23"
-    ],
-    [
-     "ANI via webindia123, 23 Dec",
-     "https://news.webindia123.com/news/Articles/India/20261223/4536739.html"
-    ],
-    [
-     "IANS via Telangana Today, 21 Dec",
-     "https://telanganatoday.com/chillai-kalan-begins-with-rain-snow-in-j-k"
-    ]
-   ]
-  },
-  {
-   "id": "g-mystery-birds-dinosaur-age",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🦴",
-   "date": "2026-12-21",
-   "kind": "news",
-   "x": {
-    "t": "Mystery birds lived beside the dinosaurs",
-    "b": [
-     "Scientists have studied new [[fossil|fossils]] of birds. These birds lived beside dinosaurs long ago.",
-     "The birds belong to one group. The scientists say the biggest was heavy like a peacock.",
-     "One fossil bird from Mongolia is called [[bird-apsaravis|Apsaravis]]. For about 25 years, nobody knew its relatives. Now scientists say it belongs to this [[bird-group|group of birds]]."
-    ]
-   },
-   "o": {
-    "t": "New fossils give a puzzling bird from Mongolia a family",
-    "b": [
-     "Scientists have described new [[fossil|fossils]] of birds that lived alongside dinosaurs, in a time called the [[bird-cretaceous|Late Cretaceous]]. The University of Reading says the fossils come from Canada and the United States. Lauren Wilson of Princeton University led the study, published on 21 December in the journal Proceedings of the National Academy of Sciences.",
-     "The birds belong to a [[bird-group|group called Palintropiformes]], which the scientists say lived across North America and Asia. A fossil bird from Mongolia called [[bird-apsaravis|Apsaravis]] had no known relatives for about 25 years. The new fossils show it belongs to this group.",
-     "Apsaravis weighed about as much as a partridge. The largest bird weighed about 4.4 kilograms, like a peacock, and was more than 10 times heavier than the smallest. The scientists think the birds probably lived on land rather than near water, and that some may have had only a limited ability to fly."
-    ]
-   },
-   "think": "A fossil bird had no known relatives for about 25 years. What puzzle would you be happy to wait a long time to solve?",
-   "quiz": {
-    "q": "Where is the fossil bird Apsaravis from?",
-    "a": [
-     "Australia",
-     "Mongolia",
-     "Egypt",
-     "Brazil"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "University of Reading via Mirage News, 22 Dec",
-     "https://www.miragenews.com/mystery-prehistoric-birds-more-widespread-than-1798616/"
-    ],
-    [
-     "Sci.News, 22 Dec",
-     "https://www.sci.news/paleontology/palintropiformes-15285.html"
-    ]
-   ]
-  },
-  {
-   "id": "in-pvl-ahmedabad-champions",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏐",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "Ahmedabad Defenders win the volleyball league final",
-    "b": [
-     "Ahmedabad Defenders are the new champions of the [[pvl-league|Prime Volleyball League]]. They won the [[pvl-final|final]] on Wednesday.",
-     "They beat Bengaluru Torpedoes. A volleyball match is played in parts called [[pvl-set|sets]]. Ahmedabad won all three sets.",
-     "Two of the sets were very close. Ahmedabad won each of those by just two points. Now they are the Season 5 champions."
-    ]
-   },
-   "o": {
-    "t": "Ahmedabad Defenders win Prime Volleyball League final 3-0",
-    "b": [
-     "Ahmedabad Defenders won the [[pvl-final|final]] of the [[pvl-league|Prime Volleyball League]] on Wednesday 23 December, the news agencies PTI and IANS report. They beat Bengaluru Torpedoes 3-0. This was Season 5 of the league. A final is the last match of a competition, the one that decides the [[pvl-champion|champion]].",
-     "A volleyball match is played in parts called [[pvl-set|sets]]. The score of 3-0 means Ahmedabad won three sets and Bengaluru won none. The set scores were 15-13, 15-11 and 17-15. So the first and third sets were each decided by just two points, even though the overall score looks one-sided.",
-     "The result makes Ahmedabad Defenders the Season 5 champions. Bengaluru Torpedoes finish as runners-up, the name for the team that loses a final."
-    ]
-   },
-   "think": "Two of the sets were decided by just two points. What helps you stay calm when a game is very close?",
-   "quiz": {
-    "q": "How many sets did Ahmedabad Defenders win in the final?",
-    "a": [
-     "One",
-     "Two",
-     "Three",
-     "Five"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "The Bridge (PTI), 23 Dec",
-     "https://thebridge.in/volleyball/ahmedabad-defenders-win-pvl-season-5-title-58769"
-    ],
-    [
-     "IANS, 23 Dec",
-     "https://ianslive.in/pvl-season-5-ahmedabad-defenders-overcome-bengaluru-torpedoes-in-final-crowned-champions--20261223212438"
-    ]
-   ]
-  },
-  {
-   "id": "g-ukraine-holiday-ceasefire",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🕊️",
+   "cat": "space",
+   "emoji": "🚀",
    "date": "2026-12-24",
    "kind": "news",
    "x": {
-    "t": "Two countries agree to pause fighting for 48 hours",
+    "t": "Astronauts spend Christmas Eve fixing the space station",
     "b": [
-     "[[truce-russia|Russia]] and [[truce-ukraine|Ukraine]] are two countries. They have been at war.",
-     "They agreed to a [[truce-ceasefire|ceasefire]]. That means both sides stop fighting for a while. This pause is planned to last 48 hours.",
-     "Reports say it began late on Wednesday. Two more pauses are planned soon."
+     "Two astronauts stepped outside the [[iss-station|space station]] on Christmas Eve. This is called a [[iss-spacewalk|spacewalk]]. Their names are Anil Menon and Joshua Kutryk.",
+     "The station has two [[iss-loop|cooling loops]] that keep it cool. A pump in one loop stopped working on Monday. The other loop still works normally. NASA says the crew is safe.",
+     "A spare pump is already on board. Astronauts plan to fit it on Saturday."
     ]
    },
    "o": {
-    "t": "A 48-hour holiday pause in fighting begins in Ukraine, reports say",
+    "t": "Christmas Eve spacewalk starts repair of space station cooling loop",
     "b": [
-     "A 48-hour [[truce-ceasefire|ceasefire]] between [[truce-russia|Russia]] and [[truce-ukraine|Ukraine]] began late on Wednesday 23 December, according to Russia's [[truce-mod|Defence Ministry]] and news reports. That was 00:01 on 24 December in Moscow time. On Thursday morning it was not yet clear whether it was holding, meaning whether both sides were keeping to it.",
-     "A ceasefire is an agreed pause in fighting. It is not a peace agreement, and it does not end a war. Russia's Defence Ministry announced the pauses on 14 December, and Ukraine's president has said Ukraine is ready to keep to the ceasefire. The United States [[truce-broker|brokered]] them, meaning it helped the two sides to agree. Each side has said it will observe the pause, and each has said it will respond if the other breaks it.",
-     "This pause is timed for Christmas. Two more are planned, one around New Year and one in early January."
+     "NASA astronaut Anil Menon and Joshua Kutryk of the [[iss-csa|Canadian Space Agency]] began a [[iss-spacewalk|spacewalk]], meaning work outside in spacesuits, at the [[iss-station|International Space Station]] on Christmas Eve. NASA says it began at 7:22 a.m. US Eastern time on 24 December (17:52 in India) and was planned to last about seven hours. It is Menon's sixth spacewalk and Kutryk's third.",
+     "They are starting to replace a failed pump in one of the station's two outside [[iss-loop|cooling loops]], which carry a chemical called ammonia. That loop shut down on Monday 21 December. The other loop is working normally, the crew is safe and the station is stable.",
+     "A spare pump, weighing 780 pounds (354 kg), is already on board. Astronauts plan to fit it on a second spacewalk on Saturday 26 December, with a possible third on 29 December. This is the 287th spacewalk to build and maintain the station."
     ]
    },
-   "think": "A ceasefire is a pause, not an ending. Why might even a short pause matter to families on both sides?",
+   "think": "The astronauts are working on Christmas Eve to look after their home in space. What jobs on Earth carry on during holidays, and why do they matter?",
    "quiz": {
-    "q": "What is a ceasefire?",
+    "q": "Where is the spare pump for the repair?",
     "a": [
-     "A peace agreement that ends a war",
-     "An agreed pause in fighting",
-     "A new border between two countries",
-     "A meeting of world leaders"
+     "Already on board the space station",
+     "On a rocket waiting to launch",
+     "In a factory on Earth",
+     "On the Moon"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "NASA, 24 Dec",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+    ],
+    [
+     "NASA, 22 Dec",
+     "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+    ],
+    [
+     "Spaceflight Now, 24 Dec",
+     "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+    ],
+    [
+     "The Next Web, 23 Dec",
+     "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair"
+    ],
+    [
+     "WESH, 23 Dec",
+     "https://www.wesh.com/article/christmas-eve-spacewalk-replace-failed-cooling-pump/74785481"
+    ],
+    [
+     "Space.com, 24 Dec 2013",
+     "https://www.space.com/24079-space-station-astronauts-christmas-eve-spacewalk.html"
+    ]
+   ]
+  },
+  {
+   "id": "g-hormuz-safe-passage",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🚢",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "A plan to help ships pass safely through a narrow sea",
+    "b": [
+     "The [[hz-strait|Strait of Hormuz]] is a narrow strip of sea. It is about 33 km wide at its narrowest.",
+     "Usually, many big ships carry oil through it. Most of it goes to countries in Asia. This year, it has not always been safe for ships there.",
+     "[[hz-unops|A UN team]] has a plan to help. Ships carrying [[hz-fertiliser|fertiliser]] would pass safely. The plan could start with five ships a day."
+    ]
+   },
+   "o": {
+    "t": "Why a narrow sea lane matters, and a UN plan for safe passage",
+    "b": [
+     "The [[hz-strait|Strait of Hormuz]] is a narrow waterway linking the Persian Gulf to the Gulf of Oman. It lies between [[hz-iran|Iran]] and Oman and is about 33 km (21 miles) wide at its narrowest.",
+     "Before the war, about a fifth of the world's oil passed through it, as did about a fifth of the world's [[hz-lng|LNG]], or liquefied natural gas. Most goes to Asia. Since a conflict involving Iran, the United States and Israel began on 28 February 2026, ships in the region have been hit.",
+     "This week, Jorge Moreira da Silva, head of [[hz-unops|UNOPS]], the UN Office for Project Services, met Iran's foreign minister, Abbas Araghchi, in Tehran. They discussed a plan for safe passage of ships carrying [[hz-fertiliser|fertiliser]], starting with five a day. It still needs both Iran and the US to agree. If they do, it could begin within seven to 10 days."
+    ]
+   },
+   "think": "Why might a narrow strip of sea far away matter to families in other countries?",
+   "quiz": {
+    "q": "How many fertiliser ships a day would the UN plan start with?",
+    "a": [
+     "Two",
+     "Five",
+     "Twenty",
+     "Thirty-three"
     ],
     "c": 1
    },
    "src": [
     [
-     "Xinhua, 24 Dec",
-     "https://english.news.cn/20261224/22cccef656854b409747944acb553fbf/c.html"
+     "AP via WTOP, explainer",
+     "https://wtop.com/world/2026/03/what-to-know-about-the-strait-of-hormuz-a-key-passageway-essential-for-global-energy-supply"
     ],
     [
-     "Euronews via Newswav, 23 Dec",
-     "https://newswav.com/article/fragile-christmas-truce-begins-after-deadly-russian-strikes-on-ukraine-A2612_vEa5wA"
+     "Gulf News, explainer, 10 Mar",
+     "https://gulfnews.com/world/mena/strait-of-hormuz-explained-why-the-iran-war-threatens-global-energy-flows-1.500469914"
     ],
     [
-     "Ukrinform, 23 Dec",
-     "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
+     "Euronews, 23 Dec",
+     "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
     ],
     [
-     "Kyiv Independent, 14 Dec",
-     "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+     "Gulf News, 23 Dec",
+     "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
     ],
     [
-     "TASS, 14 Dec",
-     "https://tass.com/defense/2234743"
+     "Arab News, 22 Dec",
+     "https://www.arabnews.com/middle-east/2026-year-in-review-how-closure-of-the-strait-of-hormuz-disrupted-the-global-economy-3017383"
     ],
     [
-     "CBS News, 14 Dec",
-     "https://cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays"
+     "Reuters via Geo News, 15 Oct",
+     "https://www.geo.tv/latest/686611-failure-to-activate-hormuz-fertilizer-plan-could-trigger-food-crisis-un-official-says"
     ]
    ],
    "where": {
-    "n": "Ukraine",
-    "lat": 48.4,
-    "lon": 31.2
+    "n": "Strait of Hormuz",
+    "lat": 26.6,
+    "lon": 56.3
    },
    "olderOnly": true,
    "sensitive": "conflict"
   },
   {
-   "id": "g-robot-meets-robotaxi",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🚕",
-   "date": "2026-12-23",
+   "id": "in-jaiswal-third-vht-century",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-24",
    "kind": "news",
    "x": {
-    "t": "Taxis with no driver carry people in Las Vegas, company says",
+    "t": "Cricket star scores three centuries in a row",
     "b": [
-     "Some taxis in [[taxi-vegas|Las Vegas]] have no driver. They are called [[taxi-robotaxi|robotaxis]]. The car drives itself. The car group Hyundai says they now carry passengers.",
-     "Hyundai has made a short video advert. In it, a [[taxi-humanoid|humanoid robot]] called [[taxi-atlas|Atlas]] meets a robotaxi. Then the taxi drives off on its own. An advert shows what a company wants people to see."
+     "[[jai-jaiswal|Yashasvi Jaiswal]] is a cricket player. On Thursday he scored another century for his team, Mumbai.",
+     "It was his third [[jai-century|century]] in a row. A century means 100 runs or more. Before this, he scored 106 and 166.",
+     "Mumbai beat Hyderabad in [[jai-bengaluru|Bengaluru]]. Jaiswal was still batting when his team won."
     ]
    },
    "o": {
-    "t": "Driverless taxis now carry riders in Las Vegas, Hyundai says",
+    "t": "Yashasvi Jaiswal hits a third century in a row for Mumbai",
     "b": [
-     "Cars with no driver are now carrying passengers in [[taxi-vegas|Las Vegas]], a city in the United States, Hyundai Motor Group says. It calls this a commercial service. The cars are called [[taxi-robotaxi|robotaxis]]: taxis that drive themselves, with nobody at the wheel. They are run by Motional, the [[taxi-autonomous|autonomous driving]] company of Hyundai Motor Group in the US. Autonomous means working by itself. The rides began on 2 December, the newspaper Kyunghyang Shinmun reports.",
-     "This week Hyundai Motor Group released a short video. In it, [[taxi-atlas|Atlas]] meets a Motional robotaxi, and the taxi then drives off on its own. Atlas is a [[taxi-humanoid|humanoid robot]], which means a robot shaped like a human body. It is made by the company Boston Dynamics.",
-     "The video is a teaser: a short advert made by the company itself, not a test by outside experts. An advert shows what the company chooses to show."
+     "[[jai-jaiswal|Yashasvi Jaiswal]] scored his third [[jai-century|century]] in a row on Thursday 24 December. A century is a score of 100 runs or more. It came in the [[jai-vht|Vijay Hazare Trophy]], India's national one-day cricket competition. He faced 106 balls, hit 11 fours and five sixes, and was still batting at the end, which is called [[jai-notout|not out]].",
+     "His team, Mumbai, beat Hyderabad in [[jai-bengaluru|Bengaluru]]. Hyderabad were all out for 230 in 48.1 overs. Mumbai reached their target of 231 in 37 overs. An over is a set of six balls. Jaiswal and Musheer Khan, who made 50, added 145 runs together.",
+     "Jaiswal's two earlier centuries in this competition were 106 not out against Jharkhand and 166 not out against Saurashtra. Reports say he now has 511 runs from five turns at batting."
     ]
    },
-   "think": "Would you like to ride in a taxi with no driver? What would you want to know before you got in?",
+   "think": "Doing well three times in a row takes practice and patience. What helps you keep trying your best again and again?",
    "quiz": {
-    "q": "In which city does Hyundai say Motional's driverless taxis now carry passengers?",
+    "q": "How many balls did Jaiswal face against Hyderabad?",
     "a": [
-     "Mumbai",
-     "Las Vegas",
-     "London",
-     "Tokyo"
+     "50",
+     "106",
+     "166",
+     "230"
     ],
     "c": 1
    },
    "src": [
     [
-     "Hyundai Motor Group via PR Newswire, 23 Dec",
-     "https://www.prnewswire.com/news-releases/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas-302974079.html"
+     "IANS, 24 Dec",
+     "https://ianslive.in/vijay-hazare-trophy-yashasvi-slams-third-straight-century-as-mumbai-beat-hyderabad--20261224164800"
     ],
     [
-     "The Kyunghyang Shinmun, 23 Dec",
-     "https://www.khan.co.kr/en/article/202612231039007/"
+     "CricToday, 24 Dec",
+     "https://crictoday.com/news/133-166-106-yashasvi-jaiswal-scores-three-consecutive-hundreds-in-vijay-hazare-trophy-2026-12944570"
+    ],
+    [
+     "Rajasthan Royals, 24 Dec",
+     "https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-yashasvi-jaiswal-century-mumbai-hyderabad-report"
+    ],
+    [
+     "PTI via The Week, 19 Dec",
+     "https://www.theweek.in/wire-updates/sports/2026/12/19/jaiswal-sarfaraz-power-mumbai-to-third-straight-win.html"
     ]
    ],
    "where": {
-    "n": "Las Vegas, United States",
-    "lat": 36.2,
-    "lon": -115.1
+    "n": "Bengaluru, India",
+    "lat": 13.0,
+    "lon": 77.6
    }
   },
   {
-   "id": "g-norad-santa-tracker",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🎅",
-   "date": "2026-12-24",
-   "kind": "calendar",
-   "when": "Today, Thursday 24 December",
-   "x": {
-    "t": "NORAD runs its Santa tracker again this Christmas Eve",
-    "b": [
-     "Today is Christmas Eve. A military group called [[santa-norad|NORAD]] runs its Santa tracker today.",
-     "This [[santa-tradition|tradition]] began in 1955. A child rang a wrong number by mistake. The call reached an air defence centre.",
-     "Now NORAD's website shows Santa's Christmas Eve trip. There is an app too. People also answer a phone line."
-    ]
-   },
-   "o": {
-    "t": "How a wrong-number call in 1955 began NORAD's Santa tracker",
-    "b": [
-     "Today, 24 December, is Christmas Eve, and [[santa-norad|NORAD]] is running its Santa tracker. NORAD is the air defence command of the United States and Canada. Its operations centre for the tracker is in Colorado. NORAD's website shows Santa's Christmas Eve trip, and there is a mobile app too.",
-     "The [[santa-tradition|tradition]] has run since 1955. That year, a child [[santa-misdial|misdialled]], which means rang a wrong number by mistake. The call reached the Continental Air Defense Command, or [[santa-conad|CONAD]], the organisation that came before NORAD.",
-     "NORAD was formed three years later, in 1958, and took on the tracking. It has continued since then. On 24 December there is also a phone line answered by live operators, which means real people pick up the calls."
-    ]
-   },
-   "think": "This tradition began with a mistake. Can you think of a mistake that turned into something good?",
-   "quiz": {
-    "q": "In which year did the Santa tracking tradition begin?",
-    "a": [
-     "1955",
-     "1905",
-     "1985",
-     "2005"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "MOAA, 1 Dec",
-     "https://www.moaa.org/content/publications-and-media/news-articles/2026-news-articles/reads/norad-readies-for-71st-santa-tracking-season/"
-    ],
-    [
-     "Fox 13 Tampa Bay, 14 Dec",
-     "https://www.fox13news.com/news/norad-santa-tracker-2026-how-track-santa-phone-number-history-behind"
-    ],
-    [
-     "Stars and Stripes, 1 Dec",
-     "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html"
-    ],
-    [
-     "Fox News, 20 Dec",
-     "https://www.foxnews.com/us/norad-puts-santa-claus-its-radar-beloved-christmas-eve-military-tradition-enters-its-71st-year"
-    ]
-   ]
-  },
-  {
-   "id": "in-battery-aadhaar",
-   "scope": "IN",
-   "cat": "tech",
-   "emoji": "🔋",
-   "date": "2026-12-21",
-   "kind": "news",
-   "x": {
-    "t": "What happens to used batteries? A new report asks",
-    "b": [
-     "Batteries stop working one day. A new [[batt-whitepaper|report]] looks at used [[batt-liion|lithium-ion batteries]] in India.",
-     "It says a lot of these batteries were used up in 2025. Only a small part went for proper [[batt-recycle|recycling]].",
-     "The report is about an idea called Battery Aadhaar. It would give batteries a digital identity. That means a record kept on computers. It is an idea, not a government rule."
-    ]
-   },
-   "o": {
-    "t": "Battery Aadhaar: report looks at a digital identity for batteries",
-    "b": [
-     "What happens to a battery when it stops working? A [[batt-whitepaper|whitepaper]], or detailed report, asks that question for India. It was written by The Energy and Resources Institute (TERI) and Mercedes-Benz Research and Development India. It was reported on 21 December.",
-     "The report says India's demand for [[batt-liion|lithium-ion batteries]] is expected to rise from 16 GWh in 2023 to about 248 GWh by 2035. GWh, or gigawatt-hour, is a unit of energy. It says about 36 [[batt-kilotonne|kilotonnes]] of these batteries reached the end of their life in 2025. A kilotonne is 1,000 tonnes. Only about 5 kilotonnes entered formal [[batt-recycle|recycling]].",
-     "The whitepaper is about Battery Aadhaar, a proposed digital identity, or computer record, for batteries. It is a proposal, not a government rule. Vibha Dhawan, Director General of TERI, said the idea could support the reuse of batteries. She said it needs clear responsibilities and data systems that work together."
-    ]
-   },
-   "think": "Think of something at home that runs on a battery. What do you think should happen to the battery when it stops working?",
-   "quiz": {
-    "q": "According to the report, about how many kilotonnes of lithium-ion batteries entered formal recycling in 2025?",
-    "a": [
-     "About 5",
-     "About 16",
-     "About 36",
-     "About 248"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Free Press Journal (IANS), 21 Dec",
-     "https://freepressjournal.in/tech/battery-lifecycle-management-key-as-lithium-ion-demand-to-hit-248gwh-by-2035-report"
-    ],
-    [
-     "Autocar Professional, 21 Dec",
-     "https://www.autocarpro.in/news/battery-aadhaar-framework-reviewed-by-mbrdi-and-teri-study-136723?amp=1"
-    ]
-   ],
-   "where": {
-    "n": "India",
-    "lat": 20.6,
-    "lon": 79.0
-   }
-  },
-  {
-   "id": "g-schoningen-ancient-dna",
+   "id": "g-curiosity-longest-mars-mission",
    "scope": "global",
    "cat": "science",
-   "emoji": "🧬",
-   "date": "2026-12-22",
+   "emoji": "🤖",
+   "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "Scientists find DNA in animal bones 300,000 years old",
+    "t": "Curiosity rover sets a new record on Mars",
     "b": [
-     "Scientists have found very old [[dna-dna|DNA]] in animal bones. The bones are about 300,000 years old.",
-     "DNA is like a set of instructions inside every living thing. The bones came from [[dna-elephant|an elephant]], [[dna-aurochs|wild cattle]] and deer. They lay by an old lake in [[dna-schoningen|Schöningen]], Germany.",
-     "The DNA was in a very hard bone near the ear. Scientists use it to learn about animal families."
+     "[[cur-curiosity|Curiosity]] is a robot rover that explores Mars. It has now worked on the surface of Mars longer than any other mission.",
+     "On 23 December, it reached its 5,112th [[cur-sol|sol]]. A sol is a day on Mars. That is one sol more than the old record, held by the rover [[cur-opportunity|Opportunity]].",
+     "Curiosity has climbed 1 kilometre up a mountain called [[cur-sharp|Mount Sharp]]. It also took a new selfie."
     ]
    },
    "o": {
-    "t": "DNA about 300,000 years old found in animal bones in Germany",
+    "t": "Curiosity becomes the longest-operating mission on Mars's surface",
     "b": [
-     "Scientists have recovered [[dna-ancient|ancient DNA]] from animals that lived about 300,000 years ago. [[dna-dna|DNA]] is the set of instructions inside every living thing. Ancient DNA comes from plants or animals that lived long ago. The bones were found at [[dna-schoningen|Schöningen]] in Germany, by a former lake.",
-     "The animals were a [[dna-elephant|straight-tusked elephant]], red deer, roe deer and [[dna-aurochs|aurochs]], which are wild cattle. The DNA came from the bone around the inner ear, which the University of Tübingen says is the hardest bone in a mammal's skeleton. The team says it is the first ancient DNA published for the European roe deer.",
-     "DNA from three aurochs suggests that aurochs and cattle last shared an ancestor about 440,000 years ago, about 100,000 years earlier than scientists thought. The red deer DNA is about 200,000 years older than earlier genetic finds for that animal. The study appears in the journal Current Biology."
+     "NASA's [[cur-curiosity|Curiosity]] rover, a robot explorer, has become the longest-operating mission on the surface of Mars. On 23 December 2026, Curiosity reached its 5,112th [[cur-sol|sol]], or Martian day. That is one sol more than NASA's [[cur-opportunity|Opportunity]] rover, which held the record before.",
+     "Curiosity landed in [[cur-gale|Gale Crater]] in August 2012. Since then it has climbed 1 kilometre (3,281 feet) up a mountain called [[cur-sharp|Mount Sharp]]. It reached that height on 26 August 2026.",
+     "NASA has also shared a new selfie of the rover. A camera on its robotic arm took 57 pictures of the rover on 11 December. Another camera added pictures of the scenery on 17 December, and they were joined into one image. It is Curiosity's first selfie in about five years, and the rover is still at work on Mars."
     ]
    },
-   "think": "If you could read the DNA of any animal from long ago, which would you choose, and what would you want to find out?",
+   "think": "If you could send a robot to explore anywhere, where would you send it, and what would you want it to find out?",
    "quiz": {
-    "q": "Which bone did the DNA come from?",
+    "q": "What is a sol?",
     "a": [
-     "A leg bone",
-     "A tusk",
-     "The bone around the inner ear",
-     "A rib"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "University of Tübingen via EurekAlert, 22 Dec",
-     "https://www.eurekalert.org/news-releases/1156646"
-    ],
-    [
-     "Sci.News, 22 Dec",
-     "https://www.sci.news/genetics/schoningen-animal-mtdna-15286.html"
-    ],
-    [
-     "TierWelt, 23 Dec",
-     "https://www.tierwelt.ch/artikel/wildtiere-zoo/300000-jahre-alte-dna-was-auerochse-reh-und-waldelefant-verraten"
-    ]
-   ]
-  },
-  {
-   "id": "g-boxing-day-tests-preview",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-24",
-   "kind": "calendar",
-   "when": "From 26 December",
-   "x": {
-    "t": "Two big cricket Tests are due to start on Saturday",
-    "b": [
-     "Two cricket [[bdt-test|Tests]] are due to start on Saturday 26 December. A Test is a cricket match between two countries' teams.",
-     "Australia are due to play New Zealand at the [[bdt-mcg|Melbourne Cricket Ground]]. The ground calls it the Boxing Day Test.",
-     "England are due to play South Africa at [[bdt-centurion|Centurion]]. England won the first Test by 218 runs. The second one is due to start on Saturday."
-    ]
-   },
-   "o": {
-    "t": "Two cricket Tests are due to start on Saturday 26 December",
-    "b": [
-     "Two cricket [[bdt-test|Test]] matches are due to start on Saturday 26 December 2026. A Test is a cricket match between the teams of two countries. Australia are due to play New Zealand at the [[bdt-mcg|Melbourne Cricket Ground]], known as the MCG. It is the third Test of their [[bdt-series|series]], a set of matches between the same two teams. The MCG calls it the Boxing Day Test.",
-     "South Africa are due to play England in the second Test at [[bdt-centurion|Centurion]] in South Africa. Their series has three matches. England won the first Test by 218 runs at the Wanderers ground in Johannesburg, so they lead the series 1-0, or one win to none.",
-     "South Africa's captain, the player who leads the team, is [[bdt-bavuma|Temba Bavuma]]. Both Tests are due to begin on Saturday."
-    ]
-   },
-   "think": "England won the first Test by a lot of runs. If your team lost its first game by a lot, what would you say to your teammates before the next one?",
-   "quiz": {
-    "q": "By how many runs did England win the first Test against South Africa?",
-    "a": [
-     "18 runs",
-     "118 runs",
-     "218 runs",
-     "318 runs"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Melbourne Cricket Ground, event page",
-     "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-3-australia-v-new-zealand"
-    ],
-    [
-     "Wisden, match page",
-     "https://www.wisden.com/live-cricket-scores/australia-vs-new-zealand-match-test-aunz12262026270223"
-    ],
-    [
-     "Al Jazeera, 20 Dec",
-     "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson"
-    ],
-    [
-     "IOL, 21 Dec",
-     "https://iol.co.za/sundayindependent/sport/2026-12-21-england-thrash-proteas-by-218-runs-to-take-1-0-series-lead/"
-    ]
-   ]
-  },
-  {
-   "id": "in-meity-chips-review",
-   "scope": "IN",
-   "cat": "tech",
-   "emoji": "📱",
-   "date": "2026-12-22",
-   "kind": "news",
-   "x": {
-    "t": "A ministry looks back at India's year in chips",
-    "b": [
-     "[[meit-chip|Chips]] are tiny parts inside phones, toys and cars. A government [[meit-ministry|ministry]] has looked back at 2026.",
-     "The ministry says five chip units have started making chips to sell. A unit is a place that makes them. It says 12 chip projects have been allowed to go ahead.",
-     "It also says [[meit-digilocker|DigiLocker]], a digital service for documents, has more than 78 [[meit-crore|crore]] users. One crore is 10 million."
-    ]
-   },
-   "o": {
-    "t": "India's ministry reviews 2026: chips, AI models and DigiLocker",
-    "b": [
-     "[[meit-chip|Chips]], also called semiconductors, are tiny electronic parts inside phones, toys and cars. On 22 December, India's [[meit-ministry|Ministry of Electronics and Information Technology]] published its review of 2026. It lists what India is building. Every figure here is the ministry's own.",
-     "The ministry says five chip units have started commercial production, which means making chips to sell. A unit is a place that makes chips. It says 12 chip projects have been approved across six states. It also names DHRUV64, a processor the ministry calls indigenous, which means home-grown. A processor is a kind of chip.",
-     "The ministry says 20 Indian [[meit-ai|AI]] models have been selected for development. AI is short for artificial intelligence. Selected means chosen. It also says [[meit-digilocker|DigiLocker]], a digital service for documents, has more than 78 [[meit-crore|crore]] users. One crore is 10 million, so that is about 780 million users."
-    ]
-   },
-   "think": "Chips are inside phones, toys and cars. How many things in your home do you think have a chip inside them?",
-   "quiz": {
-    "q": "How many chip units does the ministry say have started commercial production?",
-    "a": [
-     "Five",
-     "Six",
-     "12",
-     "20"
+     "A day on Mars",
+     "A kind of rover",
+     "A crater on Mars",
+     "A camera on a rover"
     ],
     "c": 0
    },
    "src": [
     [
-     "Press Information Bureau, 22 Dec",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&reg=48&lang=2"
+     "NASA, 23 Dec",
+     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
     ],
     [
-     "Indian Television Dot Com, 23 Dec",
-     "https://indiantelevision.com/technology/meitys-2026-review-puts-ai-chips-and-digital-infrastructure-in-focus/"
+     "KTLA via AOL, 23 Dec",
+     "https://www.aol.com/articles/nasa-curiosity-mars-rover-sang-183218000.html"
     ],
     [
-     "SocialNews.XYZ (IANS), 22 Dec",
-     "https://www.socialnews.xyz/2026/12/22/chips-to-ai-india-advances-digital-transformation-tech-self-reliance-in-2026"
+     "Jalopnik, 23 Dec",
+     "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/"
+    ]
+   ]
+  },
+  {
+   "id": "g-bethlehem-christmas-eve",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎄",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "Scouts with bagpipes join a Christmas Eve parade to Bethlehem",
+    "b": [
+     "[[beth-bethlehem|Bethlehem]] is a town. Christians believe Jesus was born there.",
+     "On Christmas Eve, a church leader led a parade there from [[beth-jerusalem|Jerusalem]]. Scouts played bagpipes as they marched.",
+     "The town's big square, [[beth-manger|Manger Square]], was decorated for Christmas. Later tonight, people will gather in a church for a special service at midnight."
+    ]
+   },
+   "o": {
+    "t": "Christmas Eve procession arrives in Bethlehem with bagpipes",
+    "b": [
+     "Cardinal [[beth-pizzaballa|Pierbattista Pizzaballa]], the most senior Catholic leader in the Holy Land, led the traditional Christmas Eve procession from [[beth-jerusalem|Jerusalem]] to [[beth-bethlehem|Bethlehem]] around midday on 24 December. A procession is a group of people moving along together as part of a ceremony. Scouts in the procession played bagpipes.",
+     "Celebrations centred on [[beth-manger|Manger Square]], which was decorated for Christmas.",
+     "This is the second year of public Christmas celebrations in Bethlehem, after two years when they were cancelled. Tourism, meaning people travelling to visit a place, is slowly recovering. Tonight, Midnight Mass, a Christmas church service, will be held at St Catherine's Church, next to the [[beth-nativity|Church of the Nativity]]."
+    ]
+   },
+   "think": "What traditions does your family or town have for a special festival, and why do you think they matter?",
+   "quiz": {
+    "q": "What did the scouts play in the Christmas Eve procession?",
+    "a": [
+     "Guitars",
+     "Bagpipes",
+     "Violins",
+     "Pianos"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "dpa via Yahoo News, 24 Dec",
+     "https://www.yahoo.com/news/world/articles/cardinal-leads-procession-bethlehem-start-110334108.html"
+    ],
+    [
+     "AP via ABC News, 24 Dec",
+     "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997"
+    ],
+    [
+     "The Pillar, 24 Dec",
+     "https://www.pillarcatholic.com/p/how-holy-land-christians-will-celebrate"
     ]
    ],
    "where": {
-    "n": "India",
-    "lat": 20.6,
-    "lon": 79.0
+    "n": "Bethlehem",
+    "lat": 31.7,
+    "lon": 35.2
    }
-  },
-  {
-   "id": "g-christmas-week-planets",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🪐",
-   "date": "2026-12-24",
-   "kind": "calendar",
-   "when": "This week, until Monday 28 December",
-   "x": {
-    "t": "Four planets to look for this Christmas week",
-    "b": [
-     "Four [[cwp-planet|planets]] are in the sky this holiday week. Sky guides say when to look.",
-     "Venus shines before sunrise. Saturn shows after sunset. Jupiter and Mars are in the same part of the sky.",
-     "Jupiter is near a star called [[cwp-regulus|Regulus]]. The Moon passes Jupiter and Mars from 26 to 28 December."
-    ]
-   },
-   "o": {
-    "t": "Venus, Saturn, Jupiter and Mars share the Christmas week sky",
-    "b": [
-     "Four [[cwp-planet|planets]] can be found in the sky over the Christmas holidays, according to sky guides from Star Walk and the website When the Curves Line Up. Venus can be seen in the morning sky before sunrise on 25 December. Saturn is an evening planet: it shows after sunset.",
-     "Jupiter and Mars are in the same part of the sky. Both guides place Jupiter in [[cwp-leo|Leo]]. Leo is a constellation, which is a group of stars that people see as a pattern. Jupiter sits close to [[cwp-regulus|Regulus]], a star in Leo, and Mars is nearby.",
-     "The Moon joins in too. It is full or almost full at Christmas. It is in another constellation, Gemini, near the star Pollux. Then, from 26 to 28 December, the Moon passes Jupiter and Mars."
-    ]
-   },
-   "think": "If you could look closely at one planet this week, which would you choose, and what would you want to find out?",
-   "quiz": {
-    "q": "Which star is Jupiter close to this week?",
-    "a": [
-     "Regulus",
-     "Pollux",
-     "Sirius",
-     "The North Star"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Star Walk, 11 Dec",
-     "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
-    ],
-    [
-     "When the Curves Line Up, 16 Dec",
-     "https://whenthecurveslineup.com/2026/12/16/2026-december-25-christmas-morning-sky-moon-jupiter-mars-venus/"
-    ],
-    [
-     "Astronomy magazine, 18 Dec",
-     "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/"
-    ]
-   ]
   }
  ],
  "glossary": {
-  "nino-elnino": [
-   "El Niño",
-   "science",
-   "A time when part of the Pacific Ocean is warmer than usual. It can change the weather.",
-   "Unusually warm water at the surface of the central and eastern Pacific Ocean, near the equator. It can affect weather around the world."
-  ],
-  "nino-pacific": [
-   "Pacific Ocean",
-   "places",
-   "The biggest ocean on Earth.",
-   "The largest ocean on Earth. It lies between Asia and Australia on one side and the Americas on the other."
-  ],
-  "nino-wmo": [
-   "World Meteorological Organization",
-   "civics",
-   "The United Nations group that studies the weather around the world.",
-   "The United Nations weather agency, known as the WMO. Its head is Celeste Saulo."
-  ],
-  "nino-buoy": [
-   "Buoy",
-   "tech",
-   "A floating object in the sea. Some buoys carry tools that measure the water.",
-   "A floating object at sea. Scientists fit some buoys with instruments that measure things such as water temperature and wind."
-  ],
-  "nino-equator": [
-   "Equator",
-   "places",
-   "An imaginary line around the middle of the Earth.",
-   "An imaginary line around the middle of the Earth, halfway between the North Pole and the South Pole."
-  ],
-  "snow-kashmir": [
-   "Kashmir",
-   "places",
-   "A mountain region in the north of India.",
-   "A valley and mountain region in Jammu and Kashmir, in the north of India."
-  ],
-  "snow-himachal": [
-   "Himachal Pradesh",
-   "places",
-   "A state in the mountains of north India.",
-   "A state in the Himalaya mountains of north India."
-  ],
-  "snow-imd": [
-   "India Meteorological Department",
-   "civics",
-   "India's weather service. It tells people what weather to expect.",
-   "India's weather service, known as the IMD, which issues weather forecasts and warnings."
-  ],
-  "snow-cutter": [
-   "Snow cutter",
-   "tech",
-   "A machine that clears snow off roads.",
-   "A machine that cuts through snow and clears it from roads so that traffic can move."
-  ],
-  "truce-ceasefire": [
-   "Ceasefire",
-   "words",
-   "When two sides in a war agree to stop fighting for a while.",
-   "An agreed pause in fighting. It is not a peace agreement and it does not end a war."
-  ],
-  "truce-russia": [
-   "Russia",
-   "places",
-   "A very big country. Part of it is in Europe and part is in Asia.",
-   "The largest country in the world by area, stretching across Europe and Asia. Its capital is Moscow."
-  ],
-  "truce-ukraine": [
-   "Ukraine",
-   "places",
-   "A country in Europe, next to Russia.",
-   "A country in eastern Europe that shares a border with Russia. Its capital is Kyiv."
-  ],
-  "truce-mod": [
-   "Defence Ministry",
-   "civics",
-   "The part of a government that looks after the army.",
-   "The part of a country's government that is in charge of its armed forces."
-  ],
-  "truce-broker": [
-   "Broker",
-   "words",
-   "To help two sides reach an agreement.",
-   "To help two sides reach an agreement by talking with both of them."
-  ],
-  "fossil": [
-   "Fossil",
-   "science",
-   "What is left of a plant or animal from very long ago, often kept in rock.",
-   "The remains or traces of a plant or animal that lived very long ago, usually preserved in rock."
-  ],
-  "bird-apsaravis": [
-   "Apsaravis",
-   "science",
-   "A bird from long ago. Its fossil was found in Mongolia.",
-   "A fossil bird from Mongolia. For about 25 years scientists knew of no relatives for it."
-  ],
-  "bird-group": [
-   "Palintropiformes",
-   "science",
-   "The name of a group of birds that lived beside dinosaurs.",
-   "A group of birds that lived alongside dinosaurs. Scientists say they lived across North America and Asia."
-  ],
-  "bird-cretaceous": [
-   "Late Cretaceous",
-   "science",
-   "A time very long ago when dinosaurs were alive.",
-   "The name scientists give to a time very long ago when dinosaurs were still alive."
-  ],
-  "dna-dna": [
-   "DNA",
-   "science",
-   "A set of instructions inside every living thing.",
-   "The set of instructions inside every living thing."
-  ],
-  "dna-ancient": [
-   "Ancient DNA",
-   "science",
-   "DNA from plants or animals that lived long ago.",
-   "DNA that comes from plants or animals that lived long ago, for example from very old bones."
-  ],
-  "dna-schoningen": [
-   "Schöningen",
-   "places",
-   "A place in Germany. Very old animal bones were found there.",
-   "A place in Germany, once the shore of a lake, where animal bones about 300,000 years old were found."
-  ],
-  "dna-aurochs": [
-   "Aurochs",
-   "science",
-   "A kind of wild cattle that lived long ago.",
-   "A kind of wild cattle that lived long ago. Its DNA shows it shared an ancestor with cattle."
-  ],
-  "dna-elephant": [
-   "Straight-tusked elephant",
-   "science",
-   "A kind of elephant that lived long ago.",
-   "A kind of elephant that lived long ago, including about 300,000 years ago in what is now Germany."
-  ],
-  "cwp-planet": [
-   "Planet",
-   "science",
-   "A big round world that travels around a star, as Earth travels around the Sun.",
-   "A large, round world that travels around a star. Venus, Mars, Jupiter and Saturn are planets, and so is Earth."
-  ],
-  "cwp-leo": [
-   "Leo",
-   "science",
-   "A group of stars that people see as a pattern in the sky.",
-   "A constellation: a group of stars that people see as a pattern in the sky."
-  ],
-  "cwp-regulus": [
-   "Regulus",
-   "science",
-   "A star in the group of stars called Leo.",
-   "A star in the constellation Leo. Jupiter is close to it in the sky this week."
-  ],
-  "pvl-league": [
-   "Prime Volleyball League",
-   "words",
-   "A volleyball competition in India. Teams play each other to become champions.",
-   "A volleyball league in India, often shortened to PVL. A league is a competition in which a group of teams play one another over a season."
-  ],
-  "pvl-final": [
-   "Final",
-   "words",
-   "The last match of a competition. The winner becomes the champion.",
-   "The last match of a competition, played to decide the champion."
-  ],
-  "pvl-set": [
-   "Set",
-   "words",
-   "One part of a volleyball match.",
-   "One part of a volleyball match. A match score such as 3-0 counts the sets each team won."
-  ],
-  "pvl-champion": [
-   "Champion",
-   "words",
-   "The winner of a whole competition.",
-   "The team or person that wins a whole competition, not just one match."
-  ],
-  "santa-norad": [
-   "NORAD",
-   "civics",
-   "A military group from the United States and Canada. Its job is air defence.",
-   "The air defence command of the United States and Canada. Air defence means watching and protecting the skies."
-  ],
-  "santa-conad": [
-   "CONAD",
-   "civics",
-   "The air defence group that came before NORAD.",
-   "The Continental Air Defense Command, the organisation that came before NORAD."
-  ],
-  "santa-tradition": [
-   "Tradition",
-   "words",
-   "Something people do again and again, year after year.",
-   "A custom that people keep up over many years."
-  ],
-  "santa-misdial": [
-   "Misdial",
-   "words",
-   "To ring a wrong phone number by mistake.",
-   "To ring a wrong phone number by mistake."
-  ],
-  "batt-whitepaper": [
-   "Whitepaper",
-   "words",
-   "A long report that looks closely at one problem and at ideas for fixing it.",
-   "A detailed report on one subject. It sets out facts and suggests what could be done. It is not a law or a rule."
-  ],
-  "batt-liion": [
-   "Lithium-ion battery",
-   "tech",
-   "A kind of battery that can be charged again and again.",
-   "A kind of rechargeable battery. It can be charged and used many times before it reaches the end of its life."
-  ],
-  "batt-kilotonne": [
-   "Kilotonne",
-   "words",
-   "A way to count very heavy things. One kilotonne is 1,000 tonnes.",
-   "A unit of weight. One kilotonne is 1,000 tonnes, and one tonne is 1,000 kilograms."
-  ],
-  "batt-recycle": [
-   "Recycling",
-   "science",
-   "Taking old things apart so the materials can be used again.",
-   "Collecting used things and processing them so their materials can be used again. Formal recycling means it is done through proper, recognised recyclers."
-  ],
-  "meit-chip": [
-   "Chip (semiconductor)",
-   "tech",
-   "A tiny electronic part inside phones, toys and cars.",
-   "A tiny electronic part, also called a semiconductor chip. Chips are inside phones, toys, cars and many other devices."
-  ],
-  "meit-ministry": [
-   "Ministry of Electronics and Information Technology",
-   "civics",
-   "A part of India's government that looks after electronics and computers.",
-   "The ministry of India's government that deals with electronics and information technology. It is often called MeitY for short."
-  ],
-  "meit-digilocker": [
-   "DigiLocker",
-   "tech",
-   "A digital service in India for keeping documents.",
-   "A digital service in India for documents. The ministry counts it among India's digital services."
-  ],
-  "meit-crore": [
-   "Crore",
-   "words",
-   "A number word used in India. One crore is 10 million.",
-   "A number word used in India. One crore is 10 million, which is written 1,00,00,000 in the Indian system."
-  ],
-  "meit-ai": [
-   "Artificial intelligence (AI)",
-   "tech",
-   "Computer programs that can do some tasks that need thinking.",
-   "Computer programs that can do tasks that usually need human thinking, such as understanding language. A single such program is often called an AI model."
-  ],
-  "snow-wd": [
-   "Western disturbance",
-   "science",
-   "A kind of weather system. This one may bring rain and snow to north India.",
-   "A kind of weather system. A fresh one is expected to bring rain and snow to northwest India."
-  ],
-  "rocket": [
-   "Rocket",
-   "tech",
-   "A machine that shoots up into the sky by pushing hot gas out behind it.",
-   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
-  ],
   "bs-booster": [
    "booster",
    "tech",
@@ -918,367 +311,304 @@
    "Counting backwards to zero before a rocket lifts off.",
    "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
   ],
-  "bs-scrub": [
-   "scrub",
-   "words",
-   "To call off a rocket launch and try again another time.",
-   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
-  ],
   "bs-launch-window": [
    "launch window",
    "tech",
    "The time when a rocket is allowed to lift off.",
    "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
   ],
-  "bdt-test": [
-   "Test match",
+  "bs-scrub": [
+   "scrub",
    "words",
-   "A kind of cricket match between two countries' teams.",
-   "A kind of cricket match played between the teams of two countries."
+   "To call off a rocket launch and try again another time.",
+   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
   ],
-  "bdt-mcg": [
-   "Melbourne Cricket Ground",
+  "fossil": [
+   "Fossil",
+   "science",
+   "What is left of a plant or animal from very long ago, often kept in rock.",
+   "The remains or traces of a plant or animal that lived very long ago, usually preserved in rock."
+  ],
+  "rocket": [
+   "Rocket",
+   "tech",
+   "A machine that shoots up into the sky by pushing hot gas out behind it.",
+   "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
+  ],
+  "iss-station": [
+   "International Space Station",
    "places",
-   "A cricket ground in Melbourne, Australia. People call it the MCG.",
-   "A cricket ground in Melbourne, Australia, known as the MCG. It calls its Test match starting on 26 December the Boxing Day Test."
+   "A big spacecraft where astronauts live and work.",
+   "A spacecraft where astronauts live and work. Astronauts go outside on spacewalks to build and maintain it."
   ],
-  "bdt-centurion": [
-   "Centurion",
-   "places",
-   "A place in South Africa where cricket is played.",
-   "A place in South Africa where South Africa and England are due to play the second Test of their series."
-  ],
-  "bdt-series": [
-   "Series",
+  "iss-spacewalk": [
+   "Spacewalk",
    "words",
-   "A set of matches between the same two teams.",
-   "A set of matches between the same two teams. South Africa and England are playing a three-match Test series."
+   "When astronauts go outside their spacecraft to work.",
+   "When astronauts work outside their spacecraft in space suits."
   ],
-  "bdt-bavuma": [
-   "Temba Bavuma",
+  "iss-loop": [
+   "Cooling loop",
+   "science",
+   "Part of the station that keeps it cool. A pump moves a chemical called ammonia around it.",
+   "One of two systems outside the space station that carry ammonia to keep it cool. A pump moves the ammonia around the loop."
+  ],
+  "iss-csa": [
+   "Canadian Space Agency",
+   "civics",
+   "Canada's space agency. Astronaut Joshua Kutryk works for it.",
+   "Canada's space agency. Astronaut Joshua Kutryk works for it."
+  ],
+  "cur-curiosity": [
+   "Curiosity",
+   "tech",
+   "A NASA robot that explores Mars. It landed in 2012.",
+   "A NASA rover that landed in Gale Crater on Mars in August 2012. It is now the longest-operating mission on the surface of Mars."
+  ],
+  "cur-sol": [
+   "Sol",
+   "science",
+   "A day on Mars.",
+   "A Martian day. On 23 December 2026, Curiosity reached its 5,112th sol."
+  ],
+  "cur-opportunity": [
+   "Opportunity",
+   "tech",
+   "An earlier NASA rover on Mars. It worked for 5,111 sols.",
+   "An earlier NASA rover on Mars. It worked for 5,111 sols, the record until Curiosity passed it."
+  ],
+  "cur-sharp": [
+   "Mount Sharp",
+   "places",
+   "A mountain on Mars. Curiosity has climbed 1 kilometre up it.",
+   "A mountain on Mars. Curiosity has climbed 1 kilometre (3,281 feet) up it."
+  ],
+  "cur-gale": [
+   "Gale Crater",
+   "places",
+   "The place on Mars where Curiosity landed.",
+   "The crater on Mars where Curiosity landed in August 2012."
+  ],
+  "hz-strait": [
+   "Strait of Hormuz",
+   "places",
+   "A narrow strip of sea between Iran and Oman. Many ships sail through it.",
+   "A narrow waterway, about 33 km wide at its narrowest, between Iran and Oman. It links the Persian Gulf to the Gulf of Oman."
+  ],
+  "hz-iran": [
+   "Iran",
+   "places",
+   "A country on one side of the Strait of Hormuz.",
+   "A country on the north side of the Strait of Hormuz. It is one of the countries that export oil through the strait."
+  ],
+  "hz-lng": [
+   "LNG",
+   "science",
+   "A kind of gas fuel carried on ships.",
+   "Short for liquefied natural gas, a fuel carried on ships. Before the war, about a fifth of the world's LNG passed through the Strait of Hormuz."
+  ],
+  "hz-unops": [
+   "UNOPS",
+   "civics",
+   "A team at the United Nations, or UN.",
+   "The UN Office for Project Services, part of the United Nations. Its head is Jorge Moreira da Silva."
+  ],
+  "hz-fertiliser": [
+   "Fertiliser",
+   "science",
+   "Something farmers use to help crops grow.",
+   "Something farmers use to help crops grow. The UN plan is for ships carrying fertiliser to pass the strait safely."
+  ],
+  "beth-bethlehem": [
+   "Bethlehem",
+   "places",
+   "A town. Christians believe Jesus was born there.",
+   "A town where, Christians believe, Jesus was born. Manger Square and the Church of the Nativity are there."
+  ],
+  "beth-jerusalem": [
+   "Jerusalem",
+   "places",
+   "A city. Each Christmas Eve, a parade goes from there to Bethlehem.",
+   "The city where the traditional Christmas Eve procession to Bethlehem begins."
+  ],
+  "beth-pizzaballa": [
+   "Pierbattista Pizzaballa",
    "people",
-   "The captain of South Africa's Test cricket team.",
-   "The captain of South Africa's Test cricket team. A captain is the player who leads the team."
+   "A church leader. He leads the Christmas Eve parade to Bethlehem.",
+   "A cardinal and the most senior Catholic leader in the Holy Land. He leads the Christmas Eve procession from Jerusalem to Bethlehem."
   ],
-  "taxi-robotaxi": [
-   "Robotaxi",
-   "tech",
-   "A taxi with no driver. The car drives itself.",
-   "A taxi that drives itself, with no person at the wheel."
-  ],
-  "taxi-humanoid": [
-   "Humanoid robot",
-   "tech",
-   "A robot shaped like a person.",
-   "A robot built in the shape of a human body. Humanoid means human-like."
-  ],
-  "taxi-atlas": [
-   "Atlas",
-   "tech",
-   "A robot shaped like a person. A company called Boston Dynamics makes it.",
-   "A humanoid robot made by the company Boston Dynamics."
-  ],
-  "taxi-vegas": [
-   "Las Vegas",
+  "beth-manger": [
+   "Manger Square",
    "places",
-   "A city in the United States.",
-   "A city in the United States, where Hyundai Motor Group says Motional's driverless taxis carry passengers."
+   "The big square in Bethlehem where people celebrate Christmas.",
+   "The square at the centre of Bethlehem's Christmas celebrations."
   ],
-  "taxi-autonomous": [
-   "Autonomous driving",
+  "beth-nativity": [
+   "Church of the Nativity",
+   "places",
+   "A church in Bethlehem.",
+   "A church in Bethlehem. St Catherine's Church, where Midnight Mass is held, is next to it."
+  ],
+  "jai-jaiswal": [
+   "Yashasvi Jaiswal",
+   "people",
+   "A cricket player who plays for Mumbai.",
+   "A batter who plays for Mumbai in India's national one-day competition."
+  ],
+  "jai-century": [
+   "Century",
    "words",
-   "When a car drives itself.",
-   "Driving done by the car itself, with no human driver. Autonomous means working by itself."
+   "When one batter scores 100 runs or more.",
+   "In cricket, a score of 100 runs or more by one batter in one innings. It is also called a hundred."
+  ],
+  "jai-notout": [
+   "Not out",
+   "words",
+   "When a batter is still batting at the end.",
+   "A batter is not out when they are still batting at the end of their team's innings."
+  ],
+  "jai-vht": [
+   "Vijay Hazare Trophy",
+   "civics",
+   "A cricket competition in India.",
+   "India's national one-day cricket competition. Mumbai and Hyderabad play in it."
+  ],
+  "jai-bengaluru": [
+   "Bengaluru",
+   "places",
+   "A big city in south India.",
+   "A city in southern India where Mumbai played Hyderabad on 24 December."
   ]
  },
  "deep": {
-  "g-el-nino-peak": {
-   "ctx": "El Niño is marked by unusually warm surface water in the central and eastern Pacific Ocean near the equator, and it can affect weather around the world. The World Meteorological Organization, led by Celeste Saulo, says the current El Niño is the strongest since modern records began in 1950. Scientists follow it with satellites, ships and buoys.",
-   "ask": "Forecasts of events like El Niño are never certain. Should governments spend money preparing early for weather that may not arrive, or wait until the forecasts are more sure? What are the strongest reasons on each side?",
+  "g-iss-christmas-eve-spacewalk": {
+   "ctx": "The International Space Station has two outside cooling loops, and one of them shut down on 21 December with a failed pump. A spare pump was already on board, so NASA planned spacewalks to swap it in, with the second set for 26 December. Astronauts also fixed a cooling pump on a Christmas Eve spacewalk in 2013.",
+   "ask": "Spacewalks let astronauts fix things by hand, but they take careful planning and many hours outside. Should future space stations be built so that machines do more of the repairs, or are people working outside still the best way? What are the strongest reasons on each side?",
    "jobs": [
-    "Meteorologist",
-    "Oceanographer",
-    "Climate scientist"
+    "Astronaut",
+    "Spacecraft engineer",
+    "Flight controller"
    ]
   },
-  "in-himachal-christmas-snow": {
-   "ctx": "An orange warning for heavy rain and snowfall covers Himachal Pradesh on 25, 26 and 27 December, as reported by PTI and Business Today, with snow forecast in the middle and higher hills, including Lahaul-Spiti. A fresh western disturbance, a kind of weather system, was expected to affect northwest India from the night of 23 December. The state has told its departments to prepare for snow and for holiday visitors, PTI reports.",
-   "ask": "Snow draws holiday visitors to hill towns, but heavy snow can also disrupt roads. When a weather warning is in place, should hill states encourage visitors to come and enjoy the snow, or ask them to wait? What are the strongest reasons on each side?",
-   "jobs": [
-    "Meteorologist",
-    "Disaster management officer",
-    "Highway engineer"
-   ]
-  },
-  "g-mystery-birds-dinosaur-age": {
-   "ctx": "The birds belong to a group called Palintropiformes, which the scientists say lived alongside dinosaurs in the Late Cretaceous, across North America and Asia. The study, led by Lauren Wilson of Princeton University, was published in the journal Proceedings of the National Academy of Sciences on 21 December. The largest bird weighed about 4.4 kg, more than 10 times heavier than the smallest.",
-   "ask": "Apsaravis had no known relatives for about 25 years, until new fossils were studied. Should scientists spend more effort searching for new fossils, or studying again the fossils they already have?",
-   "jobs": [
-    "Palaeontologist",
-    "Museum curator",
-    "Scientific illustrator"
-   ]
-  },
-  "in-pvl-ahmedabad-champions": {
-   "ctx": "The final of Prime Volleyball League Season 5 was played on Wednesday 23 December 2026, the news agencies PTI and IANS report. Ahmedabad Defenders beat Bengaluru Torpedoes 3-0, with set scores of 15-13, 15-11 and 17-15.",
-   "ask": "Should newspapers, television and schools give leagues in sports such as volleyball as much attention as a country's most popular sport, or is it fair for attention to follow what most fans already watch?",
-   "jobs": [
-    "Sports coach",
-    "Sports physiotherapist",
-    "Sports journalist"
-   ]
-  },
-  "g-ukraine-holiday-ceasefire": {
-   "ctx": "Russia's Defence Ministry announced three holiday pauses in fighting on 14 December, and Ukraine's president has said Ukraine is ready to keep to the ceasefire. The pauses were brokered by the United States. The first, timed for Christmas, is due to last 48 hours from 00:01 Moscow time on 24 December, and two more are planned around New Year and in early January.",
-   "ask": "A short ceasefire gives quiet days but does not end a war. Are short, agreed pauses a useful step towards longer peace talks, or do they change little because fighting can start again? What are the strongest reasons on each side?",
+  "g-hormuz-safe-passage": {
+   "ctx": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and, from there, to the world's oceans. Most of the oil and gas that passes through it goes to buyers in Asia. The UN's safe-passage plan for fertiliser ships still needs approval from both Iran and the United States.",
+   "ask": "Should a safe-passage plan start small, with only a few fertiliser ships a day, or should diplomats wait until they can agree a plan that covers all ships? What are the strongest reasons on each side?",
    "jobs": [
     "Diplomat",
-    "Mediator",
-    "Foreign correspondent"
+    "Merchant navy officer",
+    "Energy analyst"
    ]
   },
-  "g-robot-meets-robotaxi": {
-   "ctx": "Hyundai Motor Group says Motional, its US autonomous driving company, has launched fully driverless commercial robotaxi rides in Las Vegas. Hyundai has released a promotional teaser video in which Atlas, the humanoid robot made by Boston Dynamics, meets one of the robotaxis. The video is the company's own advertising, so it shows what the company chooses to show.",
-   "ask": "Taxis with no driver could offer rides at any hour, but people who drive taxis for a living could lose work, and some riders may not trust a car with nobody at the wheel. Should cities welcome robotaxis quickly, or bring them in slowly?",
-   "jobs": [
-    "Robotics engineer",
-    "Self-driving car software engineer",
-    "Transport planner"
-   ]
-  },
-  "g-norad-santa-tracker": {
-   "ctx": "NORAD's Santa tracker has run since 1955, when a child misdialled and reached the Continental Air Defense Command (CONAD), the organisation that came before NORAD, according to MOAA and Fox 13. NORAD was formed three years later, in 1958, and took on the tracking. Today the tracker has a website, a mobile app and, on 24 December, a phone line with live operators.",
-   "ask": "NORAD is a military command with a serious job, and it also runs a cheerful public tradition every year. Is this a good way for such an organisation to connect with the public, or should it keep to its main work?",
-   "jobs": [
-    "Air traffic controller",
-    "Radar technician",
-    "Public affairs officer"
-   ]
-  },
-  "in-battery-aadhaar": {
-   "ctx": "A whitepaper by The Energy and Resources Institute (TERI) and Mercedes-Benz Research and Development India says India's demand for lithium-ion batteries is expected to rise from 16 GWh in 2023 to about 248 GWh by 2035. It says about 36 kilotonnes of these batteries reached the end of their life in 2025, and only about 5 kilotonnes entered formal recycling. The whitepaper is about Battery Aadhaar, a proposed digital identity for batteries, which is a proposal and not a government rule.",
-   "ask": "A digital identity could help follow batteries to recyclers, but it also means more record-keeping for the people who make and sell them. Is it better to track batteries with digital records, or to find simpler ways to get people to return used batteries?",
-   "jobs": [
-    "Battery engineer",
-    "Recycling plant manager",
-    "Environmental policy researcher"
-   ]
-  },
-  "g-schoningen-ancient-dna": {
-   "ctx": "Schöningen in Germany was once the shore of a lake. The University of Tübingen says wooden spears, stone artefacts and more than 20,000 large mammal remains have been found there. The new study, in the journal Current Biology, recovered DNA from four kinds of animal that lived about 300,000 years ago.",
-   "ask": "Scientists took samples from rare, very old bones to read their DNA. When is it right to sample a rare find to learn from it now, and when should it be left untouched for future scientists?",
-   "jobs": [
-    "Geneticist",
-    "Archaeologist",
-    "Zoologist"
-   ]
-  },
-  "g-boxing-day-tests-preview": {
-   "ctx": "The Melbourne Cricket Ground uses the name Boxing Day Test for its Test match starting on 26 December. This year Australia host New Zealand there in the third Test of their series. On the same day, South Africa and England are due to begin the second Test of a three-match series at Centurion, after England won the first Test at the Wanderers in Johannesburg by 218 runs to lead 1-0.",
-   "ask": "Is a series of several matches a fairer way to find the better team than one single final, or does a single match matter more because every moment counts?",
+  "in-jaiswal-third-vht-century": {
+   "ctx": "Jaiswal plays for Mumbai. His run of centuries began on 19 December, when PTI reported his unbeaten 106 off 100 balls as Mumbai beat Jharkhand by seven wickets. He then made 166 not out against Saurashtra before his third century in a row against Hyderabad.",
+   "ask": "When a player scores lots of runs in matches at home in India, should selectors pick them for the national team straight away, or should they also weigh other things, such as how the player does against the strongest teams?",
    "jobs": [
     "Cricket coach",
-    "Cricket groundskeeper",
-    "Sports journalist"
+    "Sports journalist",
+    "Cricket statistician"
    ]
   },
-  "in-meity-chips-review": {
-   "ctx": "India's Ministry of Electronics and Information Technology published its review of 2026 on 22 December. The ministry says five chip units have started commercial production, 12 chip projects have been approved across six states, and 20 Indian AI models have been selected for development. It also says DigiLocker has more than 78 crore users; all of these figures are the ministry's own.",
-   "ask": "Chips can be made at home or bought from other countries. Is it better for a country to build its own chip factories, which takes a lot of time and effort, or to buy chips from places that already make them well?",
+  "g-curiosity-longest-mars-mission": {
+   "ctx": "Curiosity landed in Gale Crater on Mars in August 2012. On 23 December 2026, its 5,112th sol, it passed Opportunity's record by one sol to become the longest-operating mission on the surface of Mars. It has climbed 1 kilometre up Mount Sharp, a height it reached on 26 August 2026.",
+   "ask": "Curiosity is an older rover that still works well. Should space agencies keep spending money to run older machines that still work, or put more of that money into new missions with newer tools? What are good reasons on each side?",
    "jobs": [
-    "Chip design engineer",
-    "Semiconductor process technician",
-    "AI researcher"
+    "Robotics engineer",
+    "Planetary geologist",
+    "Mission operations engineer"
    ]
   },
-  "g-christmas-week-planets": {
-   "ctx": "Sky guides published in December say Venus is visible before sunrise on 25 December and Saturn is an evening planet, seen after sunset. Jupiter is in the constellation Leo, close to the star Regulus, with Mars nearby. The Moon is almost full at Christmas, in Gemini near the star Pollux. It passes Jupiter and Mars from 26 to 28 December.",
-   "ask": "Sky guides and apps tell people when and where to look. Is it better to learn the night sky by following a guide, or by going outside and working out for yourself what you are seeing?",
+  "g-bethlehem-christmas-eve": {
+   "ctx": "The procession from Jerusalem to Bethlehem is a Christmas Eve tradition, and scouts march in it playing bagpipes. Midnight Mass is held at St Catherine's Church, next to the Church of the Nativity.",
+   "ask": "Bethlehem's tourism is slowly recovering. What are the good sides, and the harder sides, of a town depending on visitors at special times of year?",
    "jobs": [
-    "Astronomer",
-    "Planetarium educator",
-    "Science writer"
+    "Tour guide",
+    "Musician",
+    "Events manager"
    ]
   }
  },
  "keys": {
-  "g-el-nino-peak": {
+  "g-iss-christmas-eve-spacewalk": {
    "type": "number",
-   "v": "1950",
-   "l": "The year modern records began. The UN weather agency says this El Niño is the strongest since then"
+   "v": "780 pounds",
+   "l": "How much the spare cooling pump weighs (354 kg)"
   },
-  "in-himachal-christmas-snow": {
+  "g-hormuz-safe-passage": {
    "type": "number",
-   "v": "3 days",
-   "l": "The orange warning for heavy rain and snow in Himachal Pradesh covers 25, 26 and 27 December"
+   "v": "33 km",
+   "l": "About how wide the Strait of Hormuz is at its narrowest point"
   },
-  "g-mystery-birds-dinosaur-age": {
+  "in-jaiswal-third-vht-century": {
    "type": "number",
-   "v": "4.4 kg",
-   "l": "About how heavy the largest of these birds was, like a peacock"
+   "v": "3",
+   "l": "Centuries in a row for Yashasvi Jaiswal in the Vijay Hazare Trophy"
   },
-  "in-pvl-ahmedabad-champions": {
+  "g-curiosity-longest-mars-mission": {
    "type": "number",
-   "v": "3-0",
-   "l": "Sets: the score by which Ahmedabad Defenders beat Bengaluru Torpedoes in the final"
+   "v": "5,112",
+   "l": "Sols (Martian days) Curiosity had worked on Mars by 23 December 2026"
   },
-  "g-ukraine-holiday-ceasefire": {
+  "g-bethlehem-christmas-eve": {
    "type": "number",
-   "v": "48 hours",
-   "l": "How long the holiday pause in fighting is due to last"
-  },
-  "g-norad-santa-tracker": {
-   "type": "number",
-   "v": "1955",
-   "l": "The year a child's wrong-number call began the Santa tracking tradition"
-  },
-  "in-battery-aadhaar": {
-   "type": "number",
-   "v": "About 5 of 36 kilotonnes",
-   "l": "Lithium-ion batteries that entered formal recycling in India in 2025, out of those that reached the end of their life, the report says"
-  },
-  "g-schoningen-ancient-dna": {
-   "type": "number",
-   "v": "300,000",
-   "l": "Years: about how old the animal bones with DNA from Schöningen are"
-  },
-  "g-boxing-day-tests-preview": {
-   "type": "number",
-   "v": "218 runs",
-   "l": "England's win over South Africa in the first Test"
-  },
-  "in-meity-chips-review": {
-   "type": "number",
-   "v": "12 projects",
-   "l": "Chip projects approved across six states, the ministry says"
-  },
-  "g-christmas-week-planets": {
-   "type": "number",
-   "v": "4",
-   "l": "Planets to look for this Christmas week: Venus, Saturn, Jupiter and Mars"
+   "v": "2nd",
+   "l": "Year of public Christmas celebrations in Bethlehem since they returned"
   }
  },
  "xkeys": {
-  "g-el-nino-peak": {
+  "g-iss-christmas-eve-spacewalk": {
    "type": "check",
-   "q": "Which ocean is warmer than usual during El Niño?",
+   "q": "When will the spare pump be fitted?",
    "a": [
-    "The Pacific Ocean",
-    "The Arctic Ocean"
+    "On Saturday",
+    "Next year"
    ],
    "c": 0,
-   "right": "Right! In El Niño, a big part of the Pacific Ocean is warmer than usual.",
-   "wrong": "Not quite. In El Niño, a big part of the Pacific Ocean is warmer than usual."
+   "right": "Right! Astronauts plan to fit it on Saturday.",
+   "wrong": "Not quite. Astronauts plan to fit it on Saturday."
   },
-  "in-himachal-christmas-snow": {
+  "g-hormuz-safe-passage": {
    "type": "check",
-   "q": "What may fall in Himachal Pradesh from Christmas Day?",
+   "q": "What would ships in the UN plan carry?",
    "a": [
-    "Snow",
-    "Autumn leaves"
+    "Fertiliser",
+    "Toys"
    ],
    "c": 0,
-   "right": "Right! Snow may fall in Himachal Pradesh from Christmas Day.",
-   "wrong": "Not quite. Snow may fall in Himachal Pradesh from Christmas Day."
+   "right": "Right! The plan is for ships carrying fertiliser, which helps farmers grow crops.",
+   "wrong": "Not quite. The plan is for ships carrying fertiliser, which helps farmers grow crops."
   },
-  "g-mystery-birds-dinosaur-age": {
+  "in-jaiswal-third-vht-century": {
    "type": "check",
-   "q": "What did these birds live beside?",
+   "q": "How many centuries in a row has Jaiswal scored?",
    "a": [
-    "Dinosaurs",
-    "Robots"
+    "Three",
+    "One"
    ],
    "c": 0,
-   "right": "Right! These birds lived beside dinosaurs long ago.",
-   "wrong": "Not quite. These birds lived beside dinosaurs long ago."
+   "right": "Right! He scored three centuries in a row.",
+   "wrong": "Not quite. He scored three centuries in a row."
   },
-  "in-pvl-ahmedabad-champions": {
+  "g-curiosity-longest-mars-mission": {
    "type": "check",
-   "q": "Which team won the volleyball final?",
+   "q": "Which rover has now worked longest on Mars?",
    "a": [
-    "Ahmedabad Defenders",
-    "Bengaluru Torpedoes"
-   ],
-   "c": 0,
-   "right": "Right! Ahmedabad Defenders won all three sets.",
-   "wrong": "Not quite. Ahmedabad Defenders won all three sets."
-  },
-  "g-robot-meets-robotaxi": {
-   "type": "check",
-   "q": "Who drives a robotaxi?",
-   "a": [
-    "Nobody. The car drives itself",
-    "A person in the front seat"
-   ],
-   "c": 0,
-   "right": "Right! A robotaxi drives itself, with no driver.",
-   "wrong": "Not quite. A robotaxi drives itself, with no driver."
-  },
-  "g-norad-santa-tracker": {
-   "type": "check",
-   "q": "How did the Santa tracking tradition begin?",
-   "a": [
-    "With a wrong-number phone call",
-    "With a letter in the post"
-   ],
-   "c": 0,
-   "right": "Right! In 1955 a child rang a wrong number by mistake.",
-   "wrong": "Not quite. In 1955 a child rang a wrong number by mistake."
-  },
-  "in-battery-aadhaar": {
-   "type": "check",
-   "q": "What is Battery Aadhaar?",
-   "a": [
-    "An idea for a digital identity for batteries",
-    "A new kind of toy battery"
-   ],
-   "c": 0,
-   "right": "Right! Battery Aadhaar is an idea for a digital identity for batteries.",
-   "wrong": "Not quite. Battery Aadhaar is an idea for a digital identity for batteries."
-  },
-  "g-schoningen-ancient-dna": {
-   "type": "check",
-   "q": "About how old are the bones?",
-   "a": [
-    "About 300 years",
-    "About 300,000 years"
+    "Opportunity",
+    "Curiosity"
    ],
    "c": 1,
-   "right": "Right! The bones are about 300,000 years old.",
-   "wrong": "Not quite. The bones are about 300,000 years old."
+   "right": "Right! Curiosity has now worked on the surface of Mars longer than any other mission.",
+   "wrong": "Not quite. Curiosity has now worked on the surface of Mars longer than any other mission."
   },
-  "g-boxing-day-tests-preview": {
+  "g-bethlehem-christmas-eve": {
    "type": "check",
-   "q": "Which team won the first Test between England and South Africa?",
+   "q": "What did the scouts play in the parade?",
    "a": [
-    "England",
-    "South Africa"
+    "Bagpipes",
+    "Pianos"
    ],
    "c": 0,
-   "right": "Right! England won the first Test by 218 runs.",
-   "wrong": "Not quite. England won the first Test by 218 runs."
-  },
-  "in-meity-chips-review": {
-   "type": "check",
-   "q": "How much is one crore?",
-   "a": [
-    "10 million",
-    "10 thousand"
-   ],
-   "c": 0,
-   "right": "Right! One crore is 10 million.",
-   "wrong": "Not quite. One crore is 10 million."
-  },
-  "g-christmas-week-planets": {
-   "type": "check",
-   "q": "What passes Jupiter and Mars from 26 to 28 December?",
-   "a": [
-    "The Moon",
-    "A rainbow"
-   ],
-   "c": 0,
-   "right": "Right! The Moon passes Jupiter and Mars.",
-   "wrong": "Not quite. The Moon passes Jupiter and Mars."
+   "right": "Right! The scouts played bagpipes.",
+   "wrong": "Not quite. The scouts played bagpipes."
   }
  },
  "today": {
@@ -1348,12 +678,6 @@
    "c": 1
   }
  },
- "hiddenWords": [
-  {
-   "k": "fossil",
-   "o": "Fossil comes from the Latin word fossilis, which means dug up or obtained by digging. It comes from fodere, a Latin word that means to dig."
-  }
- ],
  "backThen": {
   "y": 1968,
   "t": "Apollo 8 enters orbit around the Moon",
@@ -1361,6 +685,16 @@
   "x": "On this day in 1968, a spacecraft called Apollo 8 began to circle the Moon. Going around the Moon like this is called an orbit. Three astronauts were on board. Their names were Frank Borman, James Lovell and William Anders. William Anders took a photograph that is known as Earthrise. That evening, the crew showed pictures of the Earth and the Moon in a live broadcast.",
   "why": "The Earthrise photograph is still remembered: the US National Archives calls it the most lasting image of the mission. The Archives also says the crew looked for possible landing sites for later missions."
  },
+ "hiddenWords": [
+  {
+   "k": "fossil",
+   "o": "Fossil comes from the Latin word fossilis, which means dug up or obtained by digging. It comes from fodere, a Latin word that means to dig."
+  },
+  {
+   "k": "jai-century",
+   "o": "Century comes from the Latin word centuria, a group of one hundred. It comes from centum, the Latin word for hundred."
+  }
+ ],
  "puzzles": {
   "week": "2026-12-21",
   "sudoku": {

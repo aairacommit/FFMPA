@@ -1,936 +1,1366 @@
 {
  "schema": 1,
- "date": "2026-12-23",
- "edition": "pm",
+ "date": "2026-12-24",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-khelo-youth-games-final",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏅",
-   "date": "2026-12-22",
+   "id": "g-el-nino-peak",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌊",
+   "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "Maharashtra wins the Khelo India Youth Games again",
+    "t": "The Pacific Ocean is extra warm, and scientists are watching",
     "b": [
-     "Young athletes from many states took part in big sports games. They were the [[kiyg-games|Khelo India Youth Games]]. The games ended on Tuesday in [[kiyg-hyderabad|Hyderabad]].",
-     "Athletes win medals for their states. A [[kiyg-table|medal table]] puts the states in order. Maharashtra came first with 143 medals. It has now won four times in a row.",
-     "Haryana came second and Rajasthan came third. Two swimmers from Maharashtra won seven gold medals each."
+     "A big part of the [[nino-pacific|Pacific Ocean]] is warmer than usual. This is called [[nino-elnino|El Niño]].",
+     "It can change the weather in many places. The [[nino-wmo|UN weather agency]] says this one is the strongest since 1950.",
+     "Reports say it will be strongest around January. Scientists watch the ocean with [[nino-buoy|buoys]], ships and satellites."
     ]
    },
    "o": {
-    "t": "Maharashtra wins fourth Khelo India Youth Games title in a row",
+    "t": "Strongest El Niño since 1950 to peak around January, UN agency says",
     "b": [
-     "The 8th [[kiyg-games|Khelo India Youth Games]], national games where young athletes compete for their states, were held in [[kiyg-telangana|Telangana]] from 11 to 22 December 2026. President Droupadi Murmu attended the closing ceremony on Tuesday 22 December at Gachibowli Stadium in [[kiyg-hyderabad|Hyderabad]], with Telangana Chief Minister Revanth Reddy and Raksha Khadse, a sports minister in India's national government.",
-     "Maharashtra topped the [[kiyg-table|medal table]], the list that ranks teams by their medals, with 58 gold, 35 silver and 50 bronze: 143 in total. It was the [[kiyg-defending|defending champion]], meaning it won last time, and this is its fourth overall title in a row. Haryana was second with 49 gold, 25 silver and 31 bronze, and Rajasthan third with 22 gold, 18 silver and 17 bronze.",
-     "Two swimmers from Maharashtra won seven gold medals each. Host Telangana finished 10th. The 7th Games, the last ones, were held in Bihar."
+     "The [[nino-wmo|World Meteorological Organization]] (WMO), the United Nations weather agency, says the current [[nino-elnino|El Niño]] is the strongest since modern records began in 1950. It is expected to peak, meaning reach its strongest point, around January, according to the WMO and the news agency AFP. The WMO is led by Celeste Saulo.",
+     "El Niño is the name for unusually warm water at the surface of the central and eastern [[nino-pacific|Pacific Ocean]], near the [[nino-equator|equator]]. It can affect weather around the world. It can bring extra rain to parts of South America and drier weather to places such as Australia and Indonesia.",
+     "Scientists keep track of El Niño by measuring the ocean with satellites, ships and [[nino-buoy|buoys]], which are floating instruments."
     ]
    },
-   "think": "Maharashtra has now won the title four times in a row. What do you think helps a team keep doing well, time after time?",
+   "think": "Scientists watch the ocean to learn what the weather may do. What would you like to know in advance about next month's weather, and why?",
    "quiz": {
-    "q": "Which state came first in the 2026 Khelo India Youth Games?",
+    "q": "The UN weather agency says this El Niño is the strongest since which year?",
     "a": [
-     "Haryana",
-     "Maharashtra",
-     "Rajasthan",
-     "Telangana"
+     "1900",
+     "1950",
+     "2000",
+     "2020"
     ],
     "c": 1
    },
    "src": [
     [
-     "IANS, 22 Dec",
-     "https://ianslive.in/kiyg-2026-president-droupadi-murmu-graces-closing-ceremony-maharashtra-champions-for-fourth-straight-time-ld--20261222220314"
+     "Al Jazeera/AFP, 23 Dec",
+     "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
     ],
     [
-     "ANI via Asianet Newsable, 22 Dec",
-     "https://newsable.asianetnews.com/sports/maharashtra-wins-fourth-straight-khelo-india-youth-games-2026-title-articleshow-5mpfw9v"
+     "WMO, 3 Dec",
+     "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
     ],
     [
-     "ANI via The Tribune, 22 Dec",
-     "https://tribuneindia.com/news/sports/our-daughters-can-accomplish-anything-president-murmu-urges-parents-to-encourage-girls-in-sports-at-kiyg-closing-ceremony"
+     "NOAA, Understanding El Niño",
+     "https://www.noaa.gov/understanding-el-nino"
     ],
     [
-     "PTI via ThePrint, 16 Dec",
-     "https://theprint.in/sport/swimmers-aditi-saanvi-sign-off-with-7-gold-each-boxer-gunjan-leads-haryanas-gold-rush/3128540/"
+     "India Meteorological Department, ENSO FAQ",
+     "https://mausam.imd.gov.in/imd_latest/FAQ_ENSO_IOD.pdf"
     ],
     [
-     "News On AIR, 22 Dec",
-     "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/"
+     "WMO, El Niño and La Niña",
+     "https://wmo.int/topics/el-nino-la-nina"
     ]
-   ],
-   "where": {
-    "n": "Hyderabad, Telangana",
-    "lat": 17.4,
-    "lon": 78.5
-   }
+   ]
   },
   {
-   "id": "g-cold-supermoon",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌕",
+   "id": "in-himachal-christmas-snow",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "❄️",
    "date": "2026-12-23",
-   "kind": "calendar",
-   "when": "Tonight and Thursday 24 December",
+   "kind": "news",
    "x": {
-    "t": "Look up tonight for December's supermoon",
+    "t": "Snow may be on the way for Himachal's hills at Christmas",
     "b": [
-     "Tonight's full Moon is a [[moon-super|supermoon]]. It is the closest full Moon to Earth since January 2018.",
-     "The Moon goes around Earth on a path shaped like an oval. So sometimes it is a bit closer to us. A supermoon is a full Moon near its closest point to us.",
-     "It can look a little bigger and brighter than usual. NASA suggests looking east around sunset."
+     "Snow may fall in the hills of [[snow-himachal|Himachal Pradesh]] from Christmas Day. The [[snow-imd|weather office]] has given an orange warning.",
+     "The warning is for heavy rain and snow on 25, 26 and 27 December.",
+     "Helpers are getting ready. Reports say workers have been asked to keep [[snow-cutter|snow cutters]] ready to clear the roads. A snow cutter is a machine that clears snow."
     ]
    },
    "o": {
-    "t": "December's Cold Moon is the closest full Moon since 2018",
+    "t": "Orange warning for Christmas snow and rain in Himachal Pradesh",
     "b": [
-     "December's full Moon, traditionally called the Cold Moon, is a [[moon-super|supermoon]]. It becomes exactly full at 01:28 [[moon-utc|UTC]] on Thursday 24 December, which is 6:58 am on Thursday in India Standard Time (IST). UTC is the time standard used around the world as a shared reference clock.",
-     "The Moon's [[moon-orbit|orbit]], its path around Earth, is slightly oval rather than a perfect circle, so its distance from us changes. The closest point is called [[moon-perigee|perigee]]. A supermoon is a full Moon that happens near perigee. At full phase, this one will be about 356,740 kilometres from Earth, the closest full Moon since January 2018.",
-     "A supermoon can look a little bigger and brighter than an average full Moon, though the difference is subtle. NASA suggests looking east around sunset on 23 December to spot it."
+     "The [[snow-imd|weather office]] has issued an orange warning for heavy rain and snowfall in [[snow-himachal|Himachal Pradesh]] on 25, 26 and 27 December, the news agency PTI and Business Today report. Snow is forecast in the middle and higher hills, including Lahaul-Spiti.",
+     "The cause is a [[snow-wd|western disturbance]], a kind of weather system. A fresh one was expected to affect northwest India from the night of 23 December, the news agencies PTI and ANI report. In [[snow-kashmir|Kashmir]], a 40-day harsh winter period, called Chillai Kalan, began on 21 December.",
+     "Himachal's government has told its departments to prepare for snow and holiday visitors, PTI reports. ANI says road workers have been asked to keep [[snow-cutter|snow cutters]] ready. These are machines that clear snow from roads. Districts have been told to run emergency centres 24 hours a day. ANI also reports advice to dress warmly and avoid unnecessary travel."
     ]
    },
-   "think": "If you look at the Moon tonight, what do you notice? How could you check whether it looks different on another night?",
+   "think": "Helpers get snow machines ready before the snow falls. What does your family get ready before a big change in the weather?",
    "quiz": {
-    "q": "What is the closest point of the Moon's path around Earth called?",
+    "q": "Which days does the orange warning for Himachal Pradesh cover?",
     "a": [
-     "Eclipse",
-     "Horizon",
-     "Perigee",
-     "Equator"
+     "22, 23 and 24 December",
+     "25, 26 and 27 December",
+     "29, 30 and 31 December",
+     "1, 2 and 3 January"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "PTI via The Hans India, 21 Dec",
+     "https://www.thehansindia.com/news/national/white-christmas-in-himachal-raises-tourism-prospects-as-imd-forecasts-fresh-snowfall-1154170"
+    ],
+    [
+     "Business Today, 23 Dec",
+     "https://www.businesstoday.in/latest/photo/dreaming-of-a-white-christmas-these-himachal-hill-stations-could-turn-into-winter-wonderlands-575327-2026-12-23"
+    ],
+    [
+     "ANI via webindia123, 23 Dec",
+     "https://news.webindia123.com/news/Articles/India/20261223/4536739.html"
+    ],
+    [
+     "IANS via Telangana Today, 21 Dec",
+     "https://telanganatoday.com/chillai-kalan-begins-with-rain-snow-in-j-k"
+    ]
+   ]
+  },
+  {
+   "id": "g-mystery-birds-dinosaur-age",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🦴",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "Mystery birds lived beside the dinosaurs",
+    "b": [
+     "Scientists have studied new [[fossil|fossils]] of birds. These birds lived beside dinosaurs long ago.",
+     "The birds belong to one group. The scientists say the biggest was heavy like a peacock.",
+     "One fossil bird from Mongolia is called [[bird-apsaravis|Apsaravis]]. For about 25 years, nobody knew its relatives. Now scientists say it belongs to this [[bird-group|group of birds]]."
+    ]
+   },
+   "o": {
+    "t": "New fossils give a puzzling bird from Mongolia a family",
+    "b": [
+     "Scientists have described new [[fossil|fossils]] of birds that lived alongside dinosaurs, in a time called the [[bird-cretaceous|Late Cretaceous]]. The University of Reading says the fossils come from Canada and the United States. Lauren Wilson of Princeton University led the study, published on 21 December in the journal Proceedings of the National Academy of Sciences.",
+     "The birds belong to a [[bird-group|group called Palintropiformes]], which the scientists say lived across North America and Asia. A fossil bird from Mongolia called [[bird-apsaravis|Apsaravis]] had no known relatives for about 25 years. The new fossils show it belongs to this group.",
+     "Apsaravis weighed about as much as a partridge. The largest bird weighed about 4.4 kilograms, like a peacock, and was more than 10 times heavier than the smallest. The scientists think the birds probably lived on land rather than near water, and that some may have had only a limited ability to fly."
+    ]
+   },
+   "think": "A fossil bird had no known relatives for about 25 years. What puzzle would you be happy to wait a long time to solve?",
+   "quiz": {
+    "q": "Where is the fossil bird Apsaravis from?",
+    "a": [
+     "Australia",
+     "Mongolia",
+     "Egypt",
+     "Brazil"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "University of Reading via Mirage News, 22 Dec",
+     "https://www.miragenews.com/mystery-prehistoric-birds-more-widespread-than-1798616/"
+    ],
+    [
+     "Sci.News, 22 Dec",
+     "https://www.sci.news/paleontology/palintropiformes-15285.html"
+    ]
+   ]
+  },
+  {
+   "id": "in-pvl-ahmedabad-champions",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏐",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "Ahmedabad Defenders win the volleyball league final",
+    "b": [
+     "Ahmedabad Defenders are the new champions of the [[pvl-league|Prime Volleyball League]]. They won the [[pvl-final|final]] on Wednesday.",
+     "They beat Bengaluru Torpedoes. A volleyball match is played in parts called [[pvl-set|sets]]. Ahmedabad won all three sets.",
+     "Two of the sets were very close. Ahmedabad won each of those by just two points. Now they are the Season 5 champions."
+    ]
+   },
+   "o": {
+    "t": "Ahmedabad Defenders win Prime Volleyball League final 3-0",
+    "b": [
+     "Ahmedabad Defenders won the [[pvl-final|final]] of the [[pvl-league|Prime Volleyball League]] on Wednesday 23 December, the news agencies PTI and IANS report. They beat Bengaluru Torpedoes 3-0. This was Season 5 of the league. A final is the last match of a competition, the one that decides the [[pvl-champion|champion]].",
+     "A volleyball match is played in parts called [[pvl-set|sets]]. The score of 3-0 means Ahmedabad won three sets and Bengaluru won none. The set scores were 15-13, 15-11 and 17-15. So the first and third sets were each decided by just two points, even though the overall score looks one-sided.",
+     "The result makes Ahmedabad Defenders the Season 5 champions. Bengaluru Torpedoes finish as runners-up, the name for the team that loses a final."
+    ]
+   },
+   "think": "Two of the sets were decided by just two points. What helps you stay calm when a game is very close?",
+   "quiz": {
+    "q": "How many sets did Ahmedabad Defenders win in the final?",
+    "a": [
+     "One",
+     "Two",
+     "Three",
+     "Five"
     ],
     "c": 2
    },
    "src": [
     [
-     "Forbes, 17 Dec",
-     "https://www.forbes.com/sites/jamiecartereurope/2026/12/17/full-moon-december-2026-exactly-when-to-see-a-cold-supermoon-rise/"
+     "The Bridge (PTI), 23 Dec",
+     "https://thebridge.in/volleyball/ahmedabad-defenders-win-pvl-season-5-title-58769"
     ],
     [
-     "BBC Sky at Night Magazine, 21 Dec",
-     "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
-    ],
-    [
-     "AccuWeather, Dec",
-     "https://www.accuweather.com/en/space-news/last-supermoon-of-2026-will-be-the-closest-full-moon-since-2018/1974434"
-    ],
-    [
-     "NASA, December skywatching",
-     "https://science.nasa.gov/solar-system/whats-up-december-2026-skywatching-tips-from-nasa/"
-    ],
-    [
-     "US Naval Observatory, Universal Time explainer",
-     "https://aa.usno.navy.mil/faq/UT"
+     "IANS, 23 Dec",
+     "https://ianslive.in/pvl-season-5-ahmedabad-defenders-overcome-bengaluru-torpedoes-in-final-crowned-champions--20261223212438"
     ]
    ]
   },
   {
-   "id": "in-north-india-fog-cold",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌫️",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "Foggy mornings in north India, with rain and snow on the way",
-    "b": [
-     "Experts say thick [[fog-fog|fog]] is likely in the mornings. It is expected in parts of [[fog-up|Uttar Pradesh]] and Bihar.",
-     "Fog is like a cloud near the ground. It makes it hard to see far. So drivers are told to take extra care.",
-     "Weather systems called [[fog-wd|western disturbances]] are coming from the west. They bring rain and snow to the hills. Elsewhere in the northwest, nights should slowly get less cold."
-    ]
-   },
-   "o": {
-    "t": "Dense fog in Uttar Pradesh and Bihar, with rain and snow ahead",
-    "b": [
-     "The [[fog-imd|India Meteorological Department]], India's weather service, has forecast dense fog in parts of [[fog-up|Uttar Pradesh]] and Bihar. [[fog-fog|Fog]] is like a cloud at ground level: it is made of tiny water droplets in the air and cuts how far you can see.",
-     "A series of [[fog-wd|western disturbances]] is affecting the western Himalayan region. A western disturbance is a weather system that comes from the west, some from as far away as the Mediterranean Sea, and travels east, bringing rain and snow to north India. Rain or snow is expected in Jammu and Kashmir and Uttarakhand, with heavy rain at some places in Punjab around the weekend.",
-     "Outside Uttar Pradesh, minimum temperatures in northwest India, the lowest of the night and early morning, are expected to rise gradually by 3 to 5 degrees Celsius over the coming days, so nights there should feel less cold."
-    ]
-   },
-   "think": "Fog makes it hard to see far. What are some ways people can help each other stay safe on a foggy morning?",
-   "quiz": {
-    "q": "What is fog made of?",
-    "a": [
-     "Dust from a desert",
-     "Tiny water droplets in the air",
-     "Smoke from fires",
-     "Falling snowflakes"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "News24, 23 Dec",
-     "https://news24online.com/india/imd-weather-alert-rain-snowfall-dense-fog/965287"
-    ],
-    [
-     "The Week, 23 Dec",
-     "https://www.theweek.in/news/india/2026/12/23/imd-forecast-dense-fog-in-northeast-delhi-ncr-cold-day.html"
-    ],
-    [
-     "India TV, 22 Dec",
-     "https://www.indiatvnews.com/news/india/rain-snowfall-and-hailstorms-likely-across-north-india-over-christmas-dense-fog-to-grip-up-and-bihar-2026-12-22-1062512"
-    ],
-    [
-     "Met Office, fog explainer",
-     "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog"
-    ],
-    [
-     "Down To Earth, western disturbances explainer",
-     "https://www.downtoearth.org.in/climate-change/what-are-western-disturbances-how-do-they-impact-rain-and-snowfall-in-india--93820"
-    ],
-    [
-     "Weather and Climate Dynamics, 9 Jan 2025",
-     "https://wcd.copernicus.org/articles/6/43/2025/"
-    ],
-    [
-     "National Geographic Education, fog explainer",
-     "https://education.nationalgeographic.org/resource/fog"
-    ]
-   ],
-   "where": {
-    "n": "Uttar Pradesh, India",
-    "lat": 26.8,
-    "lon": 80.9
-   }
-  },
-  {
-   "id": "g-south-sudan-famine-help",
+   "id": "g-ukraine-holiday-ceasefire",
    "scope": "global",
    "cat": "world",
-   "emoji": "🤝",
-   "date": "2026-12-21",
+   "emoji": "🕊️",
+   "date": "2026-12-24",
    "kind": "news",
    "x": {
-    "t": "Helpers work to bring food to families in South Sudan",
+    "t": "Two countries agree to pause fighting for 48 hours",
     "b": [
-     "Many families in [[ssd-southsudan|South Sudan]] need more food. Helpers are working to bring it.",
-     "Fighting has made it hard for help to reach some places. Some areas have also had little rain.",
-     "[[ssd-un|United Nations]] groups that bring food and help children are already at work. The country's leader has ordered that help be let through. Experts have warned about it, so the world can try to help in time."
+     "[[truce-russia|Russia]] and [[truce-ukraine|Ukraine]] are two countries. They have been at war.",
+     "They agreed to a [[truce-ceasefire|ceasefire]]. That means both sides stop fighting for a while. This pause is planned to last 48 hours.",
+     "Reports say it began late on Wednesday. Two more pauses are planned soon."
     ]
    },
    "o": {
-    "t": "UN agencies work to prevent famine in parts of South Sudan",
+    "t": "A 48-hour holiday pause in fighting begins in Ukraine, reports say",
     "b": [
-     "UN agencies are working to prevent [[ssd-famine|famine]] in [[ssd-southsudan|South Sudan]]. A famine is when people across an area cannot get nearly enough food. Independent experts linked to the [[ssd-ipc|IPC]], a system that measures how serious hunger is, expect famine by the end of March 2027 in three counties, or local areas, of [[ssd-jonglei|Jonglei State]]: Nyirol, Uror and Akobo West.",
-     "Conflict, meaning fighting, forces families to leave home and blocks help. Dry spells linked to El Niño, a natural weather pattern, add to the problem. A record 8.7 million people, more than half the population, could face crisis-level hunger or worse by July 2027.",
-     "The UN food agency, the World Food Programme (WFP), says famine prevention work is under way. WFP, the children's agency UNICEF and the food and farming agency FAO have warned together. South Sudan's president has made an order on humanitarian access, meaning letting aid through."
+     "A 48-hour [[truce-ceasefire|ceasefire]] between [[truce-russia|Russia]] and [[truce-ukraine|Ukraine]] began late on Wednesday 23 December, according to Russia's [[truce-mod|Defence Ministry]] and news reports. That was 00:01 on 24 December in Moscow time. On Thursday morning it was not yet clear whether it was holding, meaning whether both sides were keeping to it.",
+     "A ceasefire is an agreed pause in fighting. It is not a peace agreement, and it does not end a war. Russia's Defence Ministry announced the pauses on 14 December, and Ukraine's president has said Ukraine is ready to keep to the ceasefire. The United States [[truce-broker|brokered]] them, meaning it helped the two sides to agree. Each side has said it will observe the pause, and each has said it will respond if the other breaks it.",
+     "This pause is timed for Christmas. Two more are planned, one around New Year and one in early January."
     ]
    },
-   "think": "Experts gave this warning before famine takes hold, so people can try to help in time. Why do you think it helps to act before a problem gets bigger?",
+   "think": "A ceasefire is a pause, not an ending. Why might even a short pause matter to families on both sides?",
    "quiz": {
-    "q": "Which UN agency says famine prevention work is under way in South Sudan?",
+    "q": "What is a ceasefire?",
     "a": [
-     "The International Cricket Council",
-     "The World Food Programme (WFP)",
-     "The European Space Agency",
-     "The World Health Organization"
+     "A peace agreement that ends a war",
+     "An agreed pause in fighting",
+     "A new border between two countries",
+     "A meeting of world leaders"
     ],
     "c": 1
    },
    "src": [
     [
-     "UN News, 21 Dec",
-     "https://news.un.org/en/story/2026/12/1169040"
+     "Xinhua, 24 Dec",
+     "https://english.news.cn/20261224/22cccef656854b409747944acb553fbf/c.html"
     ],
     [
-     "Al Jazeera, 22 Dec",
-     "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+     "Euronews via Newswav, 23 Dec",
+     "https://newswav.com/article/fragile-christmas-truce-begins-after-deadly-russian-strikes-on-ukraine-A2612_vEa5wA"
     ],
     [
-     "NRC, 22 Dec",
-     "https://www.nrc.no/news/2026/south-sudan-famine-projected-as-access-restrictions-hold-back-aid"
+     "Ukrinform, 23 Dec",
+     "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
     ],
     [
-     "Reuters via Arab News, 21 Dec",
-     "https://www.arabnews.com/world/parts-of-south-sudan-could-face-famine-as-early-as-this-month-sources-say-3017216"
+     "Kyiv Independent, 14 Dec",
+     "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
     ],
     [
-     "WFP, FAO and UNICEF joint release, 21 Dec",
-     "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
+     "TASS, 14 Dec",
+     "https://tass.com/defense/2234743"
     ],
     [
-     "Vatican News, 11 Dec",
-     "https://www.vaticannews.va/en/world/news/2026-12/south-sudan-un-agencies-appeal-hunger-violence-instability.print.html"
+     "CBS News, 14 Dec",
+     "https://cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays"
     ]
    ],
    "where": {
-    "n": "Jonglei State, South Sudan",
-    "lat": 7.5,
-    "lon": 32.0
+    "n": "Ukraine",
+    "lat": 48.4,
+    "lon": 31.2
    },
    "olderOnly": true,
    "sensitive": "conflict"
   },
   {
-   "id": "g-rocket-lab-loxsat",
+   "id": "g-robot-meets-robotaxi",
    "scope": "global",
    "cat": "tech",
-   "emoji": "⛽",
+   "emoji": "🚕",
    "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "A rocket carries a test for fuel stations in space",
+    "t": "Taxis with no driver carry people in Las Vegas, company says",
     "b": [
-     "[[lox-rocketlab|Rocket Lab]] says its [[rocket|rocket]] lifted off from New Zealand on Wednesday. It carried a test called LOXSAT. The company says the launch was a success.",
-     "LOXSAT will test how to keep [[lox-lox|liquid oxygen]] in space. It must stay super cold. The tests will last nine months.",
-     "One day, spaceships might fill up at [[lox-depot|fuel stations in space]]. Then they could fly to the Moon and Mars."
+     "Some taxis in [[taxi-vegas|Las Vegas]] have no driver. They are called [[taxi-robotaxi|robotaxis]]. The car drives itself. The car group Hyundai says they now carry passengers.",
+     "Hyundai has made a short video advert. In it, a [[taxi-humanoid|humanoid robot]] called [[taxi-atlas|Atlas]] meets a robotaxi. Then the taxi drives off on its own. An advert shows what a company wants people to see."
     ]
    },
    "o": {
-    "t": "Rocket Lab launches LOXSAT to test super-cold propellant in space",
+    "t": "Driverless taxis now carry riders in Las Vegas, Hyundai says",
     "b": [
-     "The company [[lox-rocketlab|Rocket Lab]] says it launched its Electron rocket on Wednesday 23 December from Launch Complex 1 on the [[lox-mahia|Mahia Peninsula]], New Zealand. It carried LOXSAT. The company Eta Space built it with support from NASA, the US space agency.",
-     "Rocket Lab says LOXSAT is now in orbit about 450 km above Earth. Over nine months, it will test ways to store, control and move [[lox-lox|liquid oxygen]] there. Liquid oxygen is a [[lox-cryo|cryogenic]], or super-cold, propellant: something rockets use to push themselves along. NASA says it must be kept colder than about minus 300 degrees Fahrenheit (about minus 184 degrees Celsius). Rocket Lab says its Photon spacecraft gives LOXSAT power, propulsion (a push to move) and control.",
-     "The tests could help build [[lox-depot|fuel depots]] in space, which NASA compares to gas stations. Spacecraft could refuel at them before travelling to the Moon, Mars and beyond."
+     "Cars with no driver are now carrying passengers in [[taxi-vegas|Las Vegas]], a city in the United States, Hyundai Motor Group says. It calls this a commercial service. The cars are called [[taxi-robotaxi|robotaxis]]: taxis that drive themselves, with nobody at the wheel. They are run by Motional, the [[taxi-autonomous|autonomous driving]] company of Hyundai Motor Group in the US. Autonomous means working by itself. The rides began on 2 December, the newspaper Kyunghyang Shinmun reports.",
+     "This week Hyundai Motor Group released a short video. In it, [[taxi-atlas|Atlas]] meets a Motional robotaxi, and the taxi then drives off on its own. Atlas is a [[taxi-humanoid|humanoid robot]], which means a robot shaped like a human body. It is made by the company Boston Dynamics.",
+     "The video is a teaser: a short advert made by the company itself, not a test by outside experts. An advert shows what the company chooses to show."
     ]
    },
-   "think": "Spaceships might one day stop to fill up on the way to the Moon. If you could plan one stop on a long trip, where would it be and why?",
+   "think": "Would you like to ride in a taxi with no driver? What would you want to know before you got in?",
    "quiz": {
-    "q": "How long will LOXSAT's tests last?",
+    "q": "In which city does Hyundai say Motional's driverless taxis now carry passengers?",
     "a": [
-     "Nine days",
-     "Nine weeks",
-     "Nine months",
-     "Nine years"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Rocket Lab, 23 Dec",
-     "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
-    ],
-    [
-     "Benzinga, 23 Dec",
-     "https://benzinga.com/markets/large-cap/26/12/64398598/rocket-lab-delivers-nasa-backed-mission-to-advance-space-refueling"
-    ],
-    [
-     "NASA, 18 Dec",
-     "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies"
-    ],
-    [
-     "NASA, LOXSAT page",
-     "https://www.nasa.gov/space-travel-technology/liquid-oxygen-flight-demonstration/"
-    ]
-   ],
-   "where": {
-    "n": "Mahia Peninsula, New Zealand",
-    "lat": -39.3,
-    "lon": 177.9
-   }
-  },
-  {
-   "id": "g-roblox-ftc-lawsuit",
-   "scope": "global",
-   "cat": "business",
-   "emoji": "🎮",
-   "date": "2026-12-22",
-   "kind": "news",
-   "x": {
-    "t": "A US government group asks a court to look at Roblox",
-    "b": [
-     "[[rbx-roblox|Roblox]] is an online place where people play games. It has settings to help keep players safe.",
-     "A US government group says Roblox did not keep its safety promises to parents. So it has asked a [[rbx-court|court]] to look at the case.",
-     "Roblox disagrees. It says players must check their age before they can chat. It says it will keep adding ways to protect players. The court will decide."
-    ]
-   },
-   "o": {
-    "t": "US agency takes Roblox to court over child safety promises",
-    "b": [
-     "The [[rbx-ftc|Federal Trade Commission]] (FTC), a US government agency that protects consumers, has filed a [[rbx-lawsuit|lawsuit]] against [[rbx-roblox|Roblox]] and its chief executive, the company's leader, David Baszucki. Consumers are people who buy or use products and services. A lawsuit is a claim brought to a [[rbx-court|court]]. The case was filed on Monday 21 December in a federal, or national, court in [[rbx-utah|Utah]].",
-     "The FTC says Roblox misled parents, meaning it gave them the wrong idea, about how safe the platform is for children.",
-     "Roblox says it disagrees with what it calls \"flawed claims\". It says it was one of the first platforms to require an age check before players can chat, and that it will keep adding protections. Nothing has been decided yet. The court will hear from both sides."
-    ]
-   },
-   "think": "Many games and apps have safety settings, such as who can chat with you. Which settings could you check together with a parent or another trusted adult?",
-   "quiz": {
-    "q": "What does Roblox say about the FTC's claims?",
-    "a": [
-     "It agrees with all of them",
-     "It says the court has already decided",
-     "It disagrees with them",
-     "It says it will stop making games"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "TechCrunch, 22 Dec",
-     "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
-    ],
-    [
-     "ABC News, 22 Dec",
-     "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
-    ],
-    [
-     "FTC, about the agency",
-     "https://www.ftc.gov/about-ftc/mission"
-    ]
-   ],
-   "where": {
-    "n": "Utah, United States",
-    "lat": 39.3,
-    "lon": -111.1
-   },
-   "olderOnly": true
-  },
-  {
-   "id": "g-colturi-courchevel-slalom",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "⛷️",
-   "date": "2026-12-22",
-   "kind": "news",
-   "x": {
-    "t": "A 20-year-old skier wins a night race in France",
-    "b": [
-     "[[colt-colturi|Lara Colturi]] is a 20-year-old skier. She races for [[colt-albania|Albania]]. On Tuesday night she won a [[colt-slalom|slalom]] race in Courchevel, France.",
-     "In a slalom, skiers race down the slope twice. The two times are added up. The lowest total wins.",
-     "Lara won by more than one second. It was her second World Cup win."
-    ]
-   },
-   "o": {
-    "t": "Lara Colturi wins Courchevel slalom by more than a second",
-    "b": [
-     "[[colt-colturi|Lara Colturi]], a 20-year-old skier who races for [[colt-albania|Albania]], won the women's World Cup [[colt-slalom|slalom]] at [[colt-courchevel|Courchevel]], France, on Tuesday 22 December. It was a night race. Colturi was born in Italy.",
-     "In a slalom, skiers make two runs down the course, and the two times are added together. The lowest total wins. Colturi's total was 1.07 seconds faster than that of Camille Rast of Switzerland, who came second. Katharina Truppe of Austria was third.",
-     "This was Colturi's second [[colt-worldcup|World Cup]] win. Her first was also a slalom, at Gurgl, earlier this season, and it was Albania's first ever World Cup win. She now leads the women's overall World Cup standings, the table that ranks skiers on their results across the season."
-    ]
-   },
-   "think": "Lara needed two good runs, not just one, to win. When have you had to do well more than once to finish something?",
-   "quiz": {
-    "q": "How many runs are added together to find the winner of a slalom race?",
-    "a": [
-     "One",
-     "Two",
-     "Three",
-     "Four"
+     "Mumbai",
+     "Las Vegas",
+     "London",
+     "Tokyo"
     ],
     "c": 1
    },
    "src": [
     [
-     "AP via The Bryan Times, 22 Dec",
-     "https://www.bryantimes.com/sports/ap_sports/lara-colturi-wins-courchevel-slalom-in-dominant-style-to-extend-breakout-world-cup-ski-season/article_95d1fd61-0f62-5fe5-b9a6-edc9fc674317.html"
+     "Hyundai Motor Group via PR Newswire, 23 Dec",
+     "https://www.prnewswire.com/news-releases/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas-302974079.html"
     ],
     [
-     "Race Ski Magazine, 22 Dec",
-     "https://raceskimagazine.it/lara-colturi-domina-a-courchevel-bellitalia-in-slalom-5-azzurre-a-punti/"
-    ],
-    [
-     "Dukagjini, 22 Dec",
-     "https://www.dukagjini.com/en/2026/12/lara-colturi-history-courchevel-albanian-continues-dominance-slalom/"
-    ],
-    [
-     "Reuters via Flashscore, Gurgl win",
-     "https://www.flashscore.com/news/alpine-skiing-gurgl-slalom-women-albania-s-colturi-picks-up-first-world-cup-win-with-sweden-s-hector-second/GW2raNno/"
-    ],
-    [
-     "Ski Racing, Courchevel preview",
-     "https://skiracing.com/courchevel-womens-slalom-2026-start-list/"
-    ],
-    [
-     "Olympics.com, profile",
-     "https://olympics.com/en/news/ski-phenom-lara-colturi-albania-youngest-world-cup-debutant"
-    ],
-    [
-     "Blue News, 21 Nov",
-     "https://www.bluewin.ch/en/sport/ski/first-world-cup-victory-for-his-adopted-country-colturi-brings-joy-to-albania-li.3681981"
+     "The Kyunghyang Shinmun, 23 Dec",
+     "https://www.khan.co.kr/en/article/202612231039007/"
     ]
    ],
    "where": {
-    "n": "Courchevel, France",
-    "lat": 45.4,
-    "lon": 6.6
+    "n": "Las Vegas, United States",
+    "lat": 36.2,
+    "lon": -115.1
    }
+  },
+  {
+   "id": "g-norad-santa-tracker",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎅",
+   "date": "2026-12-24",
+   "kind": "calendar",
+   "when": "Today, Thursday 24 December",
+   "x": {
+    "t": "NORAD runs its Santa tracker again this Christmas Eve",
+    "b": [
+     "Today is Christmas Eve. A military group called [[santa-norad|NORAD]] runs its Santa tracker today.",
+     "This [[santa-tradition|tradition]] began in 1955. A child rang a wrong number by mistake. The call reached an air defence centre.",
+     "Now NORAD's website shows Santa's Christmas Eve trip. There is an app too. People also answer a phone line."
+    ]
+   },
+   "o": {
+    "t": "How a wrong-number call in 1955 began NORAD's Santa tracker",
+    "b": [
+     "Today, 24 December, is Christmas Eve, and [[santa-norad|NORAD]] is running its Santa tracker. NORAD is the air defence command of the United States and Canada. Its operations centre for the tracker is in Colorado. NORAD's website shows Santa's Christmas Eve trip, and there is a mobile app too.",
+     "The [[santa-tradition|tradition]] has run since 1955. That year, a child [[santa-misdial|misdialled]], which means rang a wrong number by mistake. The call reached the Continental Air Defense Command, or [[santa-conad|CONAD]], the organisation that came before NORAD.",
+     "NORAD was formed three years later, in 1958, and took on the tracking. It has continued since then. On 24 December there is also a phone line answered by live operators, which means real people pick up the calls."
+    ]
+   },
+   "think": "This tradition began with a mistake. Can you think of a mistake that turned into something good?",
+   "quiz": {
+    "q": "In which year did the Santa tracking tradition begin?",
+    "a": [
+     "1955",
+     "1905",
+     "1985",
+     "2005"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "MOAA, 1 Dec",
+     "https://www.moaa.org/content/publications-and-media/news-articles/2026-news-articles/reads/norad-readies-for-71st-santa-tracking-season/"
+    ],
+    [
+     "Fox 13 Tampa Bay, 14 Dec",
+     "https://www.fox13news.com/news/norad-santa-tracker-2026-how-track-santa-phone-number-history-behind"
+    ],
+    [
+     "Stars and Stripes, 1 Dec",
+     "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html"
+    ],
+    [
+     "Fox News, 20 Dec",
+     "https://www.foxnews.com/us/norad-puts-santa-claus-its-radar-beloved-christmas-eve-military-tradition-enters-its-71st-year"
+    ]
+   ]
+  },
+  {
+   "id": "in-battery-aadhaar",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "🔋",
+   "date": "2026-12-21",
+   "kind": "news",
+   "x": {
+    "t": "What happens to used batteries? A new report asks",
+    "b": [
+     "Batteries stop working one day. A new [[batt-whitepaper|report]] looks at used [[batt-liion|lithium-ion batteries]] in India.",
+     "It says a lot of these batteries were used up in 2025. Only a small part went for proper [[batt-recycle|recycling]].",
+     "The report is about an idea called Battery Aadhaar. It would give batteries a digital identity. That means a record kept on computers. It is an idea, not a government rule."
+    ]
+   },
+   "o": {
+    "t": "Battery Aadhaar: report looks at a digital identity for batteries",
+    "b": [
+     "What happens to a battery when it stops working? A [[batt-whitepaper|whitepaper]], or detailed report, asks that question for India. It was written by The Energy and Resources Institute (TERI) and Mercedes-Benz Research and Development India. It was reported on 21 December.",
+     "The report says India's demand for [[batt-liion|lithium-ion batteries]] is expected to rise from 16 GWh in 2023 to about 248 GWh by 2035. GWh, or gigawatt-hour, is a unit of energy. It says about 36 [[batt-kilotonne|kilotonnes]] of these batteries reached the end of their life in 2025. A kilotonne is 1,000 tonnes. Only about 5 kilotonnes entered formal [[batt-recycle|recycling]].",
+     "The whitepaper is about Battery Aadhaar, a proposed digital identity, or computer record, for batteries. It is a proposal, not a government rule. Vibha Dhawan, Director General of TERI, said the idea could support the reuse of batteries. She said it needs clear responsibilities and data systems that work together."
+    ]
+   },
+   "think": "Think of something at home that runs on a battery. What do you think should happen to the battery when it stops working?",
+   "quiz": {
+    "q": "According to the report, about how many kilotonnes of lithium-ion batteries entered formal recycling in 2025?",
+    "a": [
+     "About 5",
+     "About 16",
+     "About 36",
+     "About 248"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Free Press Journal (IANS), 21 Dec",
+     "https://freepressjournal.in/tech/battery-lifecycle-management-key-as-lithium-ion-demand-to-hit-248gwh-by-2035-report"
+    ],
+    [
+     "Autocar Professional, 21 Dec",
+     "https://www.autocarpro.in/news/battery-aadhaar-framework-reviewed-by-mbrdi-and-teri-study-136723?amp=1"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "g-schoningen-ancient-dna",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🧬",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "Scientists find DNA in animal bones 300,000 years old",
+    "b": [
+     "Scientists have found very old [[dna-dna|DNA]] in animal bones. The bones are about 300,000 years old.",
+     "DNA is like a set of instructions inside every living thing. The bones came from [[dna-elephant|an elephant]], [[dna-aurochs|wild cattle]] and deer. They lay by an old lake in [[dna-schoningen|Schöningen]], Germany.",
+     "The DNA was in a very hard bone near the ear. Scientists use it to learn about animal families."
+    ]
+   },
+   "o": {
+    "t": "DNA about 300,000 years old found in animal bones in Germany",
+    "b": [
+     "Scientists have recovered [[dna-ancient|ancient DNA]] from animals that lived about 300,000 years ago. [[dna-dna|DNA]] is the set of instructions inside every living thing. Ancient DNA comes from plants or animals that lived long ago. The bones were found at [[dna-schoningen|Schöningen]] in Germany, by a former lake.",
+     "The animals were a [[dna-elephant|straight-tusked elephant]], red deer, roe deer and [[dna-aurochs|aurochs]], which are wild cattle. The DNA came from the bone around the inner ear, which the University of Tübingen says is the hardest bone in a mammal's skeleton. The team says it is the first ancient DNA published for the European roe deer.",
+     "DNA from three aurochs suggests that aurochs and cattle last shared an ancestor about 440,000 years ago, about 100,000 years earlier than scientists thought. The red deer DNA is about 200,000 years older than earlier genetic finds for that animal. The study appears in the journal Current Biology."
+    ]
+   },
+   "think": "If you could read the DNA of any animal from long ago, which would you choose, and what would you want to find out?",
+   "quiz": {
+    "q": "Which bone did the DNA come from?",
+    "a": [
+     "A leg bone",
+     "A tusk",
+     "The bone around the inner ear",
+     "A rib"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "University of Tübingen via EurekAlert, 22 Dec",
+     "https://www.eurekalert.org/news-releases/1156646"
+    ],
+    [
+     "Sci.News, 22 Dec",
+     "https://www.sci.news/genetics/schoningen-animal-mtdna-15286.html"
+    ],
+    [
+     "TierWelt, 23 Dec",
+     "https://www.tierwelt.ch/artikel/wildtiere-zoo/300000-jahre-alte-dna-was-auerochse-reh-und-waldelefant-verraten"
+    ]
+   ]
+  },
+  {
+   "id": "g-boxing-day-tests-preview",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-24",
+   "kind": "calendar",
+   "when": "From 26 December",
+   "x": {
+    "t": "Two big cricket Tests are due to start on Saturday",
+    "b": [
+     "Two cricket [[bdt-test|Tests]] are due to start on Saturday 26 December. A Test is a cricket match between two countries' teams.",
+     "Australia are due to play New Zealand at the [[bdt-mcg|Melbourne Cricket Ground]]. The ground calls it the Boxing Day Test.",
+     "England are due to play South Africa at [[bdt-centurion|Centurion]]. England won the first Test by 218 runs. The second one is due to start on Saturday."
+    ]
+   },
+   "o": {
+    "t": "Two cricket Tests are due to start on Saturday 26 December",
+    "b": [
+     "Two cricket [[bdt-test|Test]] matches are due to start on Saturday 26 December 2026. A Test is a cricket match between the teams of two countries. Australia are due to play New Zealand at the [[bdt-mcg|Melbourne Cricket Ground]], known as the MCG. It is the third Test of their [[bdt-series|series]], a set of matches between the same two teams. The MCG calls it the Boxing Day Test.",
+     "South Africa are due to play England in the second Test at [[bdt-centurion|Centurion]] in South Africa. Their series has three matches. England won the first Test by 218 runs at the Wanderers ground in Johannesburg, so they lead the series 1-0, or one win to none.",
+     "South Africa's captain, the player who leads the team, is [[bdt-bavuma|Temba Bavuma]]. Both Tests are due to begin on Saturday."
+    ]
+   },
+   "think": "England won the first Test by a lot of runs. If your team lost its first game by a lot, what would you say to your teammates before the next one?",
+   "quiz": {
+    "q": "By how many runs did England win the first Test against South Africa?",
+    "a": [
+     "18 runs",
+     "118 runs",
+     "218 runs",
+     "318 runs"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Melbourne Cricket Ground, event page",
+     "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-3-australia-v-new-zealand"
+    ],
+    [
+     "Wisden, match page",
+     "https://www.wisden.com/live-cricket-scores/australia-vs-new-zealand-match-test-aunz12262026270223"
+    ],
+    [
+     "Al Jazeera, 20 Dec",
+     "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson"
+    ],
+    [
+     "IOL, 21 Dec",
+     "https://iol.co.za/sundayindependent/sport/2026-12-21-england-thrash-proteas-by-218-runs-to-take-1-0-series-lead/"
+    ]
+   ]
+  },
+  {
+   "id": "in-meity-chips-review",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "📱",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "A ministry looks back at India's year in chips",
+    "b": [
+     "[[meit-chip|Chips]] are tiny parts inside phones, toys and cars. A government [[meit-ministry|ministry]] has looked back at 2026.",
+     "The ministry says five chip units have started making chips to sell. A unit is a place that makes them. It says 12 chip projects have been allowed to go ahead.",
+     "It also says [[meit-digilocker|DigiLocker]], a digital service for documents, has more than 78 [[meit-crore|crore]] users. One crore is 10 million."
+    ]
+   },
+   "o": {
+    "t": "India's ministry reviews 2026: chips, AI models and DigiLocker",
+    "b": [
+     "[[meit-chip|Chips]], also called semiconductors, are tiny electronic parts inside phones, toys and cars. On 22 December, India's [[meit-ministry|Ministry of Electronics and Information Technology]] published its review of 2026. It lists what India is building. Every figure here is the ministry's own.",
+     "The ministry says five chip units have started commercial production, which means making chips to sell. A unit is a place that makes chips. It says 12 chip projects have been approved across six states. It also names DHRUV64, a processor the ministry calls indigenous, which means home-grown. A processor is a kind of chip.",
+     "The ministry says 20 Indian [[meit-ai|AI]] models have been selected for development. AI is short for artificial intelligence. Selected means chosen. It also says [[meit-digilocker|DigiLocker]], a digital service for documents, has more than 78 [[meit-crore|crore]] users. One crore is 10 million, so that is about 780 million users."
+    ]
+   },
+   "think": "Chips are inside phones, toys and cars. How many things in your home do you think have a chip inside them?",
+   "quiz": {
+    "q": "How many chip units does the ministry say have started commercial production?",
+    "a": [
+     "Five",
+     "Six",
+     "12",
+     "20"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Press Information Bureau, 22 Dec",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&reg=48&lang=2"
+    ],
+    [
+     "Indian Television Dot Com, 23 Dec",
+     "https://indiantelevision.com/technology/meitys-2026-review-puts-ai-chips-and-digital-infrastructure-in-focus/"
+    ],
+    [
+     "SocialNews.XYZ (IANS), 22 Dec",
+     "https://www.socialnews.xyz/2026/12/22/chips-to-ai-india-advances-digital-transformation-tech-self-reliance-in-2026"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "g-christmas-week-planets",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🪐",
+   "date": "2026-12-24",
+   "kind": "calendar",
+   "when": "This week, until Monday 28 December",
+   "x": {
+    "t": "Four planets to look for this Christmas week",
+    "b": [
+     "Four [[cwp-planet|planets]] are in the sky this holiday week. Sky guides say when to look.",
+     "Venus shines before sunrise. Saturn shows after sunset. Jupiter and Mars are in the same part of the sky.",
+     "Jupiter is near a star called [[cwp-regulus|Regulus]]. The Moon passes Jupiter and Mars from 26 to 28 December."
+    ]
+   },
+   "o": {
+    "t": "Venus, Saturn, Jupiter and Mars share the Christmas week sky",
+    "b": [
+     "Four [[cwp-planet|planets]] can be found in the sky over the Christmas holidays, according to sky guides from Star Walk and the website When the Curves Line Up. Venus can be seen in the morning sky before sunrise on 25 December. Saturn is an evening planet: it shows after sunset.",
+     "Jupiter and Mars are in the same part of the sky. Both guides place Jupiter in [[cwp-leo|Leo]]. Leo is a constellation, which is a group of stars that people see as a pattern. Jupiter sits close to [[cwp-regulus|Regulus]], a star in Leo, and Mars is nearby.",
+     "The Moon joins in too. It is full or almost full at Christmas. It is in another constellation, Gemini, near the star Pollux. Then, from 26 to 28 December, the Moon passes Jupiter and Mars."
+    ]
+   },
+   "think": "If you could look closely at one planet this week, which would you choose, and what would you want to find out?",
+   "quiz": {
+    "q": "Which star is Jupiter close to this week?",
+    "a": [
+     "Regulus",
+     "Pollux",
+     "Sirius",
+     "The North Star"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Star Walk, 11 Dec",
+     "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+    ],
+    [
+     "When the Curves Line Up, 16 Dec",
+     "https://whenthecurveslineup.com/2026/12/16/2026-december-25-christmas-morning-sky-moon-jupiter-mars-venus/"
+    ],
+    [
+     "Astronomy magazine, 18 Dec",
+     "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/"
+    ]
+   ]
   }
  ],
  "glossary": {
-  "kiyg-games": [
-   "Khelo India Youth Games",
-   "words",
-   "Sports games in India for young athletes. Teams from different states take part.",
-   "National games in India where young athletes compete for their states. The 2026 Games were the 8th."
-  ],
-  "kiyg-hyderabad": [
-   "Hyderabad",
-   "places",
-   "A city in Telangana, a state in India.",
-   "A city in the Indian state of Telangana."
-  ],
-  "kiyg-telangana": [
-   "Telangana",
-   "places",
-   "A state in India.",
-   "A state in India. It hosted the 2026 Khelo India Youth Games."
-  ],
-  "kiyg-table": [
-   "Medal table",
-   "words",
-   "A list that puts teams in order by the medals they win.",
-   "A list that ranks teams by the gold, silver and bronze medals they win."
-  ],
-  "kiyg-defending": [
-   "Defending champion",
-   "words",
-   "The team or player who won last time.",
-   "The team or player who won the last time the contest was held."
-  ],
-  "fog-fog": [
-   "Fog",
+  "nino-elnino": [
+   "El Niño",
    "science",
-   "A cloud near the ground. It makes it hard to see far.",
-   "A cloud at ground level, made of tiny water droplets in the air, which cuts how far you can see."
+   "A time when part of the Pacific Ocean is warmer than usual. It can change the weather.",
+   "Unusually warm water at the surface of the central and eastern Pacific Ocean, near the equator. It can affect weather around the world."
   ],
-  "fog-wd": [
-   "Western disturbance",
-   "science",
-   "A weather system from the west. It brings rain and snow to north India.",
-   "A weather system that comes from the west, some from as far away as the Mediterranean Sea, and travels east, bringing rain and snow to north India."
+  "nino-pacific": [
+   "Pacific Ocean",
+   "places",
+   "The biggest ocean on Earth.",
+   "The largest ocean on Earth. It lies between Asia and Australia on one side and the Americas on the other."
   ],
-  "fog-imd": [
+  "nino-wmo": [
+   "World Meteorological Organization",
+   "civics",
+   "The United Nations group that studies the weather around the world.",
+   "The United Nations weather agency, known as the WMO. Its head is Celeste Saulo."
+  ],
+  "nino-buoy": [
+   "Buoy",
+   "tech",
+   "A floating object in the sea. Some buoys carry tools that measure the water.",
+   "A floating object at sea. Scientists fit some buoys with instruments that measure things such as water temperature and wind."
+  ],
+  "nino-equator": [
+   "Equator",
+   "places",
+   "An imaginary line around the middle of the Earth.",
+   "An imaginary line around the middle of the Earth, halfway between the North Pole and the South Pole."
+  ],
+  "snow-kashmir": [
+   "Kashmir",
+   "places",
+   "A mountain region in the north of India.",
+   "A valley and mountain region in Jammu and Kashmir, in the north of India."
+  ],
+  "snow-himachal": [
+   "Himachal Pradesh",
+   "places",
+   "A state in the mountains of north India.",
+   "A state in the Himalaya mountains of north India."
+  ],
+  "snow-imd": [
    "India Meteorological Department",
    "civics",
    "India's weather service. It tells people what weather to expect.",
-   "India's weather service, known as the IMD, which issues weather forecasts."
+   "India's weather service, known as the IMD, which issues weather forecasts and warnings."
   ],
-  "fog-up": [
-   "Uttar Pradesh",
-   "places",
-   "A state in north India.",
-   "A state in north India."
-  ],
-  "moon-super": [
-   "Supermoon",
-   "science",
-   "A full Moon when the Moon is near its closest point to Earth.",
-   "A full Moon that happens near perigee, the closest point of the Moon's orbit around Earth."
-  ],
-  "moon-orbit": [
-   "Orbit",
-   "science",
-   "The path one thing takes around another in space.",
-   "The path an object in space takes around another, such as the Moon's path around Earth."
-  ],
-  "moon-perigee": [
-   "Perigee",
-   "science",
-   "The point where the Moon is closest to Earth.",
-   "The point in the Moon's orbit where it is closest to Earth."
-  ],
-  "moon-utc": [
-   "UTC",
-   "science",
-   "A time used around the world as a shared clock.",
-   "Coordinated Universal Time, the time standard used around the world as a shared reference."
-  ],
-  "ssd-southsudan": [
-   "South Sudan",
-   "places",
-   "A country in Africa.",
-   "A country in Africa. It became independent from Sudan in 2011."
-  ],
-  "ssd-un": [
-   "United Nations",
-   "civics",
-   "A group that most of the world's countries belong to. They work together.",
-   "An organisation that most of the world's countries belong to. Its agencies include ones that bring food and help children."
-  ],
-  "ssd-famine": [
-   "Famine",
-   "words",
-   "When people in a place cannot get nearly enough food.",
-   "The most serious level of food shortage, when people across an area cannot get nearly enough food."
-  ],
-  "ssd-ipc": [
-   "IPC",
-   "civics",
-   "A system that checks how much food people have.",
-   "A system that measures how serious hunger is in an area. Independent experts linked to it, called the Famine Review Committee, judge whether there is, or will be, a famine."
-  ],
-  "ssd-jonglei": [
-   "Jonglei State",
-   "places",
-   "A part of South Sudan.",
-   "A state, or region, of South Sudan."
-  ],
-  "rbx-roblox": [
-   "Roblox",
+  "snow-cutter": [
+   "Snow cutter",
    "tech",
-   "An online place where people play games.",
-   "A company that runs an online platform where people play and make games."
+   "A machine that clears snow off roads.",
+   "A machine that cuts through snow and clears it from roads so that traffic can move."
   ],
-  "rbx-court": [
-   "Court",
-   "civics",
-   "A place where a judge listens to both sides and decides.",
-   "A place where judges hear both sides of a disagreement and make a decision based on the law."
+  "truce-ceasefire": [
+   "Ceasefire",
+   "words",
+   "When two sides in a war agree to stop fighting for a while.",
+   "An agreed pause in fighting. It is not a peace agreement and it does not end a war."
   ],
-  "rbx-ftc": [
-   "Federal Trade Commission",
-   "civics",
-   "A part of the US government that looks after shoppers and users.",
-   "The FTC, a US government agency that protects consumers, the people who buy or use products and services."
-  ],
-  "rbx-lawsuit": [
-   "Lawsuit",
-   "civics",
-   "When someone asks a court to decide a disagreement.",
-   "A claim that one side brings to a court. It is not a decision: the court decides."
-  ],
-  "rbx-utah": [
-   "Utah",
+  "truce-russia": [
+   "Russia",
    "places",
-   "A state in the United States.",
-   "A state in the western United States."
+   "A very big country. Part of it is in Europe and part is in Asia.",
+   "The largest country in the world by area, stretching across Europe and Asia. Its capital is Moscow."
   ],
-  "lox-rocketlab": [
-   "Rocket Lab",
-   "tech",
-   "A company that builds and launches rockets.",
-   "A space company that builds and launches Electron rockets and also makes spacecraft, such as Photon."
-  ],
-  "lox-mahia": [
-   "Mahia Peninsula",
+  "truce-ukraine": [
+   "Ukraine",
    "places",
-   "A piece of land in New Zealand with sea on most sides. Rockets lift off from there.",
-   "A peninsula (land with water on most sides) in New Zealand, where Rocket Lab's Launch Complex 1 is."
+   "A country in Europe, next to Russia.",
+   "A country in eastern Europe that shares a border with Russia. Its capital is Kyiv."
   ],
-  "lox-lox": [
-   "Liquid oxygen",
+  "truce-mod": [
+   "Defence Ministry",
+   "civics",
+   "The part of a government that looks after the army.",
+   "The part of a country's government that is in charge of its armed forces."
+  ],
+  "truce-broker": [
+   "Broker",
+   "words",
+   "To help two sides reach an agreement.",
+   "To help two sides reach an agreement by talking with both of them."
+  ],
+  "fossil": [
+   "Fossil",
    "science",
-   "Oxygen made so cold that it turns into a liquid. Rockets use it.",
-   "Oxygen cooled until it becomes a liquid. Rockets use it as a propellant, and it must be kept super cold."
+   "What is left of a plant or animal from very long ago, often kept in rock.",
+   "The remains or traces of a plant or animal that lived very long ago, usually preserved in rock."
   ],
-  "lox-cryo": [
-   "Cryogenic",
-   "words",
-   "Very, very cold.",
-   "Kept at extremely low temperatures. Liquid oxygen is a cryogenic propellant."
-  ],
-  "lox-depot": [
-   "Fuel depot in space",
-   "tech",
-   "A place in space where spaceships could fill up, like a fuel station.",
-   "A planned store of propellant in space, where spacecraft could refuel before travelling further, for example to the Moon or Mars."
-  ],
-  "colt-colturi": [
-   "Lara Colturi",
-   "people",
-   "A young skier who races for Albania.",
-   "A 20-year-old ski racer who competes for Albania. She was born in Italy."
-  ],
-  "colt-albania": [
-   "Albania",
-   "places",
-   "A country in Europe.",
-   "A country in south-eastern Europe."
-  ],
-  "colt-slalom": [
-   "Slalom",
-   "words",
-   "A ski race with lots of quick turns. Skiers race down twice.",
-   "A ski race with many quick turns down a slope. Skiers make two runs, and the lowest total time wins."
-  ],
-  "colt-courchevel": [
-   "Courchevel",
-   "places",
-   "A place in the mountains of France where ski races are held.",
-   "A ski area in the mountains of France that hosts World Cup ski races."
-  ],
-  "colt-worldcup": [
-   "World Cup (skiing)",
-   "words",
-   "A set of top ski races held over a season.",
-   "A season-long series of top international ski races. Skiers are ranked in standings on their results."
-  ],
-  "monsoon": [
-   "Monsoon",
+  "bird-apsaravis": [
+   "Apsaravis",
    "science",
-   "The season of heavy rains.",
-   "The season of heavy rains. Many farmers in India sow crops such as rice when the monsoon rains arrive."
+   "A bird from long ago. Its fossil was found in Mongolia.",
+   "A fossil bird from Mongolia. For about 25 years scientists knew of no relatives for it."
   ],
-  "wicket": [
-   "Wicket",
+  "bird-group": [
+   "Palintropiformes",
+   "science",
+   "The name of a group of birds that lived beside dinosaurs.",
+   "A group of birds that lived alongside dinosaurs. Scientists say they lived across North America and Asia."
+  ],
+  "bird-cretaceous": [
+   "Late Cretaceous",
+   "science",
+   "A time very long ago when dinosaurs were alive.",
+   "The name scientists give to a time very long ago when dinosaurs were still alive."
+  ],
+  "dna-dna": [
+   "DNA",
+   "science",
+   "A set of instructions inside every living thing.",
+   "The set of instructions inside every living thing."
+  ],
+  "dna-ancient": [
+   "Ancient DNA",
+   "science",
+   "DNA from plants or animals that lived long ago.",
+   "DNA that comes from plants or animals that lived long ago, for example from very old bones."
+  ],
+  "dna-schoningen": [
+   "Schöningen",
+   "places",
+   "A place in Germany. Very old animal bones were found there.",
+   "A place in Germany, once the shore of a lake, where animal bones about 300,000 years old were found."
+  ],
+  "dna-aurochs": [
+   "Aurochs",
+   "science",
+   "A kind of wild cattle that lived long ago.",
+   "A kind of wild cattle that lived long ago. Its DNA shows it shared an ancestor with cattle."
+  ],
+  "dna-elephant": [
+   "Straight-tusked elephant",
+   "science",
+   "A kind of elephant that lived long ago.",
+   "A kind of elephant that lived long ago, including about 300,000 years ago in what is now Germany."
+  ],
+  "cwp-planet": [
+   "Planet",
+   "science",
+   "A big round world that travels around a star, as Earth travels around the Sun.",
+   "A large, round world that travels around a star. Venus, Mars, Jupiter and Saturn are planets, and so is Earth."
+  ],
+  "cwp-leo": [
+   "Leo",
+   "science",
+   "A group of stars that people see as a pattern in the sky.",
+   "A constellation: a group of stars that people see as a pattern in the sky."
+  ],
+  "cwp-regulus": [
+   "Regulus",
+   "science",
+   "A star in the group of stars called Leo.",
+   "A star in the constellation Leo. Jupiter is close to it in the sky this week."
+  ],
+  "pvl-league": [
+   "Prime Volleyball League",
    "words",
-   "In cricket, the wooden sticks behind the batter. When a batter is out, we say a wicket has fallen.",
-   "In cricket, the set of wooden stumps that the batter guards. The word also means a batter getting out: a bowler who gets a batter out has taken a wicket."
+   "A volleyball competition in India. Teams play each other to become champions.",
+   "A volleyball league in India, often shortened to PVL. A league is a competition in which a group of teams play one another over a season."
+  ],
+  "pvl-final": [
+   "Final",
+   "words",
+   "The last match of a competition. The winner becomes the champion.",
+   "The last match of a competition, played to decide the champion."
+  ],
+  "pvl-set": [
+   "Set",
+   "words",
+   "One part of a volleyball match.",
+   "One part of a volleyball match. A match score such as 3-0 counts the sets each team won."
+  ],
+  "pvl-champion": [
+   "Champion",
+   "words",
+   "The winner of a whole competition.",
+   "The team or person that wins a whole competition, not just one match."
+  ],
+  "santa-norad": [
+   "NORAD",
+   "civics",
+   "A military group from the United States and Canada. Its job is air defence.",
+   "The air defence command of the United States and Canada. Air defence means watching and protecting the skies."
+  ],
+  "santa-conad": [
+   "CONAD",
+   "civics",
+   "The air defence group that came before NORAD.",
+   "The Continental Air Defense Command, the organisation that came before NORAD."
+  ],
+  "santa-tradition": [
+   "Tradition",
+   "words",
+   "Something people do again and again, year after year.",
+   "A custom that people keep up over many years."
+  ],
+  "santa-misdial": [
+   "Misdial",
+   "words",
+   "To ring a wrong phone number by mistake.",
+   "To ring a wrong phone number by mistake."
+  ],
+  "batt-whitepaper": [
+   "Whitepaper",
+   "words",
+   "A long report that looks closely at one problem and at ideas for fixing it.",
+   "A detailed report on one subject. It sets out facts and suggests what could be done. It is not a law or a rule."
+  ],
+  "batt-liion": [
+   "Lithium-ion battery",
+   "tech",
+   "A kind of battery that can be charged again and again.",
+   "A kind of rechargeable battery. It can be charged and used many times before it reaches the end of its life."
+  ],
+  "batt-kilotonne": [
+   "Kilotonne",
+   "words",
+   "A way to count very heavy things. One kilotonne is 1,000 tonnes.",
+   "A unit of weight. One kilotonne is 1,000 tonnes, and one tonne is 1,000 kilograms."
+  ],
+  "batt-recycle": [
+   "Recycling",
+   "science",
+   "Taking old things apart so the materials can be used again.",
+   "Collecting used things and processing them so their materials can be used again. Formal recycling means it is done through proper, recognised recyclers."
+  ],
+  "meit-chip": [
+   "Chip (semiconductor)",
+   "tech",
+   "A tiny electronic part inside phones, toys and cars.",
+   "A tiny electronic part, also called a semiconductor chip. Chips are inside phones, toys, cars and many other devices."
+  ],
+  "meit-ministry": [
+   "Ministry of Electronics and Information Technology",
+   "civics",
+   "A part of India's government that looks after electronics and computers.",
+   "The ministry of India's government that deals with electronics and information technology. It is often called MeitY for short."
+  ],
+  "meit-digilocker": [
+   "DigiLocker",
+   "tech",
+   "A digital service in India for keeping documents.",
+   "A digital service in India for documents. The ministry counts it among India's digital services."
+  ],
+  "meit-crore": [
+   "Crore",
+   "words",
+   "A number word used in India. One crore is 10 million.",
+   "A number word used in India. One crore is 10 million, which is written 1,00,00,000 in the Indian system."
+  ],
+  "meit-ai": [
+   "Artificial intelligence (AI)",
+   "tech",
+   "Computer programs that can do some tasks that need thinking.",
+   "Computer programs that can do tasks that usually need human thinking, such as understanding language. A single such program is often called an AI model."
+  ],
+  "snow-wd": [
+   "Western disturbance",
+   "science",
+   "A kind of weather system. This one may bring rain and snow to north India.",
+   "A kind of weather system. A fresh one is expected to bring rain and snow to northwest India."
   ],
   "rocket": [
    "Rocket",
    "tech",
    "A machine that shoots up into the sky by pushing hot gas out behind it.",
    "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
+  ],
+  "bs-booster": [
+   "booster",
+   "tech",
+   "The bottom part of a rocket. It lifts the rocket off the ground.",
+   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
+  ],
+  "bs-countdown": [
+   "countdown",
+   "tech",
+   "Counting backwards to zero before a rocket lifts off.",
+   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
+  ],
+  "bs-scrub": [
+   "scrub",
+   "words",
+   "To call off a rocket launch and try again another time.",
+   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
+  ],
+  "bs-launch-window": [
+   "launch window",
+   "tech",
+   "The time when a rocket is allowed to lift off.",
+   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
+  ],
+  "bdt-test": [
+   "Test match",
+   "words",
+   "A kind of cricket match between two countries' teams.",
+   "A kind of cricket match played between the teams of two countries."
+  ],
+  "bdt-mcg": [
+   "Melbourne Cricket Ground",
+   "places",
+   "A cricket ground in Melbourne, Australia. People call it the MCG.",
+   "A cricket ground in Melbourne, Australia, known as the MCG. It calls its Test match starting on 26 December the Boxing Day Test."
+  ],
+  "bdt-centurion": [
+   "Centurion",
+   "places",
+   "A place in South Africa where cricket is played.",
+   "A place in South Africa where South Africa and England are due to play the second Test of their series."
+  ],
+  "bdt-series": [
+   "Series",
+   "words",
+   "A set of matches between the same two teams.",
+   "A set of matches between the same two teams. South Africa and England are playing a three-match Test series."
+  ],
+  "bdt-bavuma": [
+   "Temba Bavuma",
+   "people",
+   "The captain of South Africa's Test cricket team.",
+   "The captain of South Africa's Test cricket team. A captain is the player who leads the team."
+  ],
+  "taxi-robotaxi": [
+   "Robotaxi",
+   "tech",
+   "A taxi with no driver. The car drives itself.",
+   "A taxi that drives itself, with no person at the wheel."
+  ],
+  "taxi-humanoid": [
+   "Humanoid robot",
+   "tech",
+   "A robot shaped like a person.",
+   "A robot built in the shape of a human body. Humanoid means human-like."
+  ],
+  "taxi-atlas": [
+   "Atlas",
+   "tech",
+   "A robot shaped like a person. A company called Boston Dynamics makes it.",
+   "A humanoid robot made by the company Boston Dynamics."
+  ],
+  "taxi-vegas": [
+   "Las Vegas",
+   "places",
+   "A city in the United States.",
+   "A city in the United States, where Hyundai Motor Group says Motional's driverless taxis carry passengers."
+  ],
+  "taxi-autonomous": [
+   "Autonomous driving",
+   "words",
+   "When a car drives itself.",
+   "Driving done by the car itself, with no human driver. Autonomous means working by itself."
   ]
  },
  "deep": {
-  "in-khelo-youth-games-final": {
-   "ctx": "The 8th Khelo India Youth Games were held in Telangana from 11 to 22 December 2026, after the 7th Games in Bihar. Maharashtra, the defending champion, won its fourth overall title in a row with 143 medals, including 58 gold, ahead of Haryana and Rajasthan, while host Telangana finished 10th.",
-   "ask": "A medal table ranks states by the medals their athletes win. Is a medal table a fair way to judge how well a state supports young athletes, or should youth games be judged in other ways too, such as how many young people take part and improve?",
+  "g-el-nino-peak": {
+   "ctx": "El Niño is marked by unusually warm surface water in the central and eastern Pacific Ocean near the equator, and it can affect weather around the world. The World Meteorological Organization, led by Celeste Saulo, says the current El Niño is the strongest since modern records began in 1950. Scientists follow it with satellites, ships and buoys.",
+   "ask": "Forecasts of events like El Niño are never certain. Should governments spend money preparing early for weather that may not arrive, or wait until the forecasts are more sure? What are the strongest reasons on each side?",
+   "jobs": [
+    "Meteorologist",
+    "Oceanographer",
+    "Climate scientist"
+   ]
+  },
+  "in-himachal-christmas-snow": {
+   "ctx": "An orange warning for heavy rain and snowfall covers Himachal Pradesh on 25, 26 and 27 December, as reported by PTI and Business Today, with snow forecast in the middle and higher hills, including Lahaul-Spiti. A fresh western disturbance, a kind of weather system, was expected to affect northwest India from the night of 23 December. The state has told its departments to prepare for snow and for holiday visitors, PTI reports.",
+   "ask": "Snow draws holiday visitors to hill towns, but heavy snow can also disrupt roads. When a weather warning is in place, should hill states encourage visitors to come and enjoy the snow, or ask them to wait? What are the strongest reasons on each side?",
+   "jobs": [
+    "Meteorologist",
+    "Disaster management officer",
+    "Highway engineer"
+   ]
+  },
+  "g-mystery-birds-dinosaur-age": {
+   "ctx": "The birds belong to a group called Palintropiformes, which the scientists say lived alongside dinosaurs in the Late Cretaceous, across North America and Asia. The study, led by Lauren Wilson of Princeton University, was published in the journal Proceedings of the National Academy of Sciences on 21 December. The largest bird weighed about 4.4 kg, more than 10 times heavier than the smallest.",
+   "ask": "Apsaravis had no known relatives for about 25 years, until new fossils were studied. Should scientists spend more effort searching for new fossils, or studying again the fossils they already have?",
+   "jobs": [
+    "Palaeontologist",
+    "Museum curator",
+    "Scientific illustrator"
+   ]
+  },
+  "in-pvl-ahmedabad-champions": {
+   "ctx": "The final of Prime Volleyball League Season 5 was played on Wednesday 23 December 2026, the news agencies PTI and IANS report. Ahmedabad Defenders beat Bengaluru Torpedoes 3-0, with set scores of 15-13, 15-11 and 17-15.",
+   "ask": "Should newspapers, television and schools give leagues in sports such as volleyball as much attention as a country's most popular sport, or is it fair for attention to follow what most fans already watch?",
    "jobs": [
     "Sports coach",
     "Sports physiotherapist",
-    "Sports event manager"
+    "Sports journalist"
    ]
   },
-  "g-cold-supermoon": {
-   "ctx": "December's full Moon, traditionally called the Cold Moon, is exactly full at 01:28 UTC on Thursday 24 December 2026, which is 6:58 am IST. Because the Moon's orbit is slightly oval, this full Moon happens near perigee, about 356,740 km from Earth, making it the closest full Moon since January 2018.",
-   "ask": "The word 'supermoon' is popular, but the difference in size and brightness is subtle. Does an exciting name help get more people looking at the sky, or does it make people expect more than they will see?",
+  "g-ukraine-holiday-ceasefire": {
+   "ctx": "Russia's Defence Ministry announced three holiday pauses in fighting on 14 December, and Ukraine's president has said Ukraine is ready to keep to the ceasefire. The pauses were brokered by the United States. The first, timed for Christmas, is due to last 48 hours from 00:01 Moscow time on 24 December, and two more are planned around New Year and in early January.",
+   "ask": "A short ceasefire gives quiet days but does not end a war. Are short, agreed pauses a useful step towards longer peace talks, or do they change little because fighting can start again? What are the strongest reasons on each side?",
+   "jobs": [
+    "Diplomat",
+    "Mediator",
+    "Foreign correspondent"
+   ]
+  },
+  "g-robot-meets-robotaxi": {
+   "ctx": "Hyundai Motor Group says Motional, its US autonomous driving company, has launched fully driverless commercial robotaxi rides in Las Vegas. Hyundai has released a promotional teaser video in which Atlas, the humanoid robot made by Boston Dynamics, meets one of the robotaxis. The video is the company's own advertising, so it shows what the company chooses to show.",
+   "ask": "Taxis with no driver could offer rides at any hour, but people who drive taxis for a living could lose work, and some riders may not trust a car with nobody at the wheel. Should cities welcome robotaxis quickly, or bring them in slowly?",
+   "jobs": [
+    "Robotics engineer",
+    "Self-driving car software engineer",
+    "Transport planner"
+   ]
+  },
+  "g-norad-santa-tracker": {
+   "ctx": "NORAD's Santa tracker has run since 1955, when a child misdialled and reached the Continental Air Defense Command (CONAD), the organisation that came before NORAD, according to MOAA and Fox 13. NORAD was formed three years later, in 1958, and took on the tracking. Today the tracker has a website, a mobile app and, on 24 December, a phone line with live operators.",
+   "ask": "NORAD is a military command with a serious job, and it also runs a cheerful public tradition every year. Is this a good way for such an organisation to connect with the public, or should it keep to its main work?",
+   "jobs": [
+    "Air traffic controller",
+    "Radar technician",
+    "Public affairs officer"
+   ]
+  },
+  "in-battery-aadhaar": {
+   "ctx": "A whitepaper by The Energy and Resources Institute (TERI) and Mercedes-Benz Research and Development India says India's demand for lithium-ion batteries is expected to rise from 16 GWh in 2023 to about 248 GWh by 2035. It says about 36 kilotonnes of these batteries reached the end of their life in 2025, and only about 5 kilotonnes entered formal recycling. The whitepaper is about Battery Aadhaar, a proposed digital identity for batteries, which is a proposal and not a government rule.",
+   "ask": "A digital identity could help follow batteries to recyclers, but it also means more record-keeping for the people who make and sell them. Is it better to track batteries with digital records, or to find simpler ways to get people to return used batteries?",
+   "jobs": [
+    "Battery engineer",
+    "Recycling plant manager",
+    "Environmental policy researcher"
+   ]
+  },
+  "g-schoningen-ancient-dna": {
+   "ctx": "Schöningen in Germany was once the shore of a lake. The University of Tübingen says wooden spears, stone artefacts and more than 20,000 large mammal remains have been found there. The new study, in the journal Current Biology, recovered DNA from four kinds of animal that lived about 300,000 years ago.",
+   "ask": "Scientists took samples from rare, very old bones to read their DNA. When is it right to sample a rare find to learn from it now, and when should it be left untouched for future scientists?",
+   "jobs": [
+    "Geneticist",
+    "Archaeologist",
+    "Zoologist"
+   ]
+  },
+  "g-boxing-day-tests-preview": {
+   "ctx": "The Melbourne Cricket Ground uses the name Boxing Day Test for its Test match starting on 26 December. This year Australia host New Zealand there in the third Test of their series. On the same day, South Africa and England are due to begin the second Test of a three-match series at Centurion, after England won the first Test at the Wanderers in Johannesburg by 218 runs to lead 1-0.",
+   "ask": "Is a series of several matches a fairer way to find the better team than one single final, or does a single match matter more because every moment counts?",
+   "jobs": [
+    "Cricket coach",
+    "Cricket groundskeeper",
+    "Sports journalist"
+   ]
+  },
+  "in-meity-chips-review": {
+   "ctx": "India's Ministry of Electronics and Information Technology published its review of 2026 on 22 December. The ministry says five chip units have started commercial production, 12 chip projects have been approved across six states, and 20 Indian AI models have been selected for development. It also says DigiLocker has more than 78 crore users; all of these figures are the ministry's own.",
+   "ask": "Chips can be made at home or bought from other countries. Is it better for a country to build its own chip factories, which takes a lot of time and effort, or to buy chips from places that already make them well?",
+   "jobs": [
+    "Chip design engineer",
+    "Semiconductor process technician",
+    "AI researcher"
+   ]
+  },
+  "g-christmas-week-planets": {
+   "ctx": "Sky guides published in December say Venus is visible before sunrise on 25 December and Saturn is an evening planet, seen after sunset. Jupiter is in the constellation Leo, close to the star Regulus, with Mars nearby. The Moon is almost full at Christmas, in Gemini near the star Pollux. It passes Jupiter and Mars from 26 to 28 December.",
+   "ask": "Sky guides and apps tell people when and where to look. Is it better to learn the night sky by following a guide, or by going outside and working out for yourself what you are seeing?",
    "jobs": [
     "Astronomer",
     "Planetarium educator",
-    "Astrophotographer"
-   ]
-  },
-  "in-north-india-fog-cold": {
-   "ctx": "The India Meteorological Department has forecast dense fog in parts of Uttar Pradesh and Bihar, while a series of western disturbances is affecting the western Himalayan region. Rain or snow is expected in Jammu and Kashmir and Uttarakhand, with heavy rain at some places in Punjab around the weekend. Minimum temperatures in northwest India, except Uttar Pradesh, are expected to rise gradually by 3 to 5 degrees Celsius over the coming days.",
-   "ask": "When dense fog is forecast, should people change their plans and travel less, or is it enough to travel more carefully? What should families think about when they decide?",
-   "jobs": [
-    "Meteorologist",
-    "Air traffic controller",
-    "Train driver"
-   ]
-  },
-  "g-south-sudan-famine-help": {
-   "ctx": "South Sudan became independent from Sudan in 2011. The IPC is a system that measures how serious hunger is, and the famine finding for three counties in Jonglei State came from independent experts linked to it, called the Famine Review Committee. Three UN agencies, FAO, UNICEF and WFP, have warned together, and WFP says famine prevention efforts are under way.",
-   "ask": "Experts warned that famine could come within weeks or months. Should countries and aid groups spend large amounts on acting early, before a crisis is certain, or keep more of their help for places where people need it right now? What are the strongest reasons on each side?",
-   "jobs": [
-    "Aid worker",
-    "Logistics coordinator",
-    "Agricultural scientist"
-   ]
-  },
-  "g-rocket-lab-loxsat": {
-   "ctx": "Liquid oxygen is a rocket propellant that, NASA says, must be kept colder than about minus 300 degrees Fahrenheit, which is about minus 184 degrees Celsius, so storing and moving it in space is hard. LOXSAT, built by Eta Space with NASA support and launched by Rocket Lab from New Zealand, according to the company, will spend nine months in orbit above Earth testing ways to do this. The results could help build fuel depots in space where spacecraft refuel before heading to the Moon, Mars and beyond.",
-   "ask": "Fuel depots in space are still being tested. Should space agencies spend time and effort on refuelling in space so ships can go further, or focus on rockets that carry all the propellant they need from launch?",
-   "jobs": [
-    "Aerospace engineer",
-    "Cryogenic engineer",
-    "Spacecraft operations engineer"
-   ]
-  },
-  "g-roblox-ftc-lawsuit": {
-   "ctx": "The FTC is a US government agency that protects consumers, the people who buy or use products and services. It has sued Roblox and its chief executive, David Baszucki, in a federal court in Utah, saying the company misled parents about child safety. Roblox disagrees and says it will keep adding protections; a lawsuit is a claim, and only the court can decide it.",
-   "ask": "When an online platform makes safety promises, who should do the most to check they are kept: the company itself, government agencies and courts, or families using the settings? What are the strongest reasons for each?",
-   "jobs": [
-    "Consumer protection lawyer",
-    "Trust and safety specialist",
-    "Game designer"
-   ]
-  },
-  "g-colturi-courchevel-slalom": {
-   "ctx": "Lara Colturi, 20, skis for Albania, though she was born in Italy. Her first World Cup win, a slalom at Gurgl, earlier this season, was Albania's first ever World Cup win, and her night win at Courchevel by 1.07 seconds was her second. She now leads the women's overall World Cup standings.",
-   "ask": "A slalom adds together the times from two runs. Is that the fairest way to find the best skier on the day, or should one great run be enough to win?",
-   "jobs": [
-    "Ski coach",
-    "Sports timing technician",
-    "Sports physiotherapist"
+    "Science writer"
    ]
   }
  },
  "keys": {
-  "in-khelo-youth-games-final": {
+  "g-el-nino-peak": {
    "type": "number",
-   "v": "143",
-   "l": "Medals won by Maharashtra, including 58 gold"
+   "v": "1950",
+   "l": "The year modern records began. The UN weather agency says this El Niño is the strongest since then"
   },
-  "g-south-sudan-famine-help": {
+  "in-himachal-christmas-snow": {
    "type": "number",
-   "v": "3",
-   "l": "Areas (counties) of Jonglei State where famine is expected by the end of March 2027"
+   "v": "3 days",
+   "l": "The orange warning for heavy rain and snow in Himachal Pradesh covers 25, 26 and 27 December"
   },
-  "g-cold-supermoon": {
+  "g-mystery-birds-dinosaur-age": {
    "type": "number",
-   "v": "356,740",
-   "l": "Kilometres: about how far the supermoon is from Earth at full phase"
+   "v": "4.4 kg",
+   "l": "About how heavy the largest of these birds was, like a peacock"
   },
-  "in-north-india-fog-cold": {
+  "in-pvl-ahmedabad-champions": {
    "type": "number",
-   "v": "3 to 5",
-   "l": "Degrees Celsius: expected rise in minimum temperatures in northwest India, except Uttar Pradesh"
+   "v": "3-0",
+   "l": "Sets: the score by which Ahmedabad Defenders beat Bengaluru Torpedoes in the final"
   },
-  "g-rocket-lab-loxsat": {
+  "g-ukraine-holiday-ceasefire": {
    "type": "number",
-   "v": "9 months",
-   "l": "How long LOXSAT will test storing and moving liquid oxygen in space"
+   "v": "48 hours",
+   "l": "How long the holiday pause in fighting is due to last"
   },
-  "g-colturi-courchevel-slalom": {
+  "g-norad-santa-tracker": {
    "type": "number",
-   "v": "1.07 seconds",
-   "l": "Lara Colturi's winning margin over Camille Rast"
+   "v": "1955",
+   "l": "The year a child's wrong-number call began the Santa tracking tradition"
+  },
+  "in-battery-aadhaar": {
+   "type": "number",
+   "v": "About 5 of 36 kilotonnes",
+   "l": "Lithium-ion batteries that entered formal recycling in India in 2025, out of those that reached the end of their life, the report says"
+  },
+  "g-schoningen-ancient-dna": {
+   "type": "number",
+   "v": "300,000",
+   "l": "Years: about how old the animal bones with DNA from Schöningen are"
+  },
+  "g-boxing-day-tests-preview": {
+   "type": "number",
+   "v": "218 runs",
+   "l": "England's win over South Africa in the first Test"
+  },
+  "in-meity-chips-review": {
+   "type": "number",
+   "v": "12 projects",
+   "l": "Chip projects approved across six states, the ministry says"
+  },
+  "g-christmas-week-planets": {
+   "type": "number",
+   "v": "4",
+   "l": "Planets to look for this Christmas week: Venus, Saturn, Jupiter and Mars"
   }
  },
  "xkeys": {
-  "in-khelo-youth-games-final": {
+  "g-el-nino-peak": {
    "type": "check",
-   "q": "Which state came first in the Khelo India Youth Games?",
+   "q": "Which ocean is warmer than usual during El Niño?",
    "a": [
-    "Maharashtra",
-    "Haryana"
+    "The Pacific Ocean",
+    "The Arctic Ocean"
    ],
    "c": 0,
-   "right": "Right! Maharashtra came first with 143 medals.",
-   "wrong": "Not quite. Maharashtra came first with 143 medals."
+   "right": "Right! In El Niño, a big part of the Pacific Ocean is warmer than usual.",
+   "wrong": "Not quite. In El Niño, a big part of the Pacific Ocean is warmer than usual."
   },
-  "g-south-sudan-famine-help": {
+  "in-himachal-christmas-snow": {
    "type": "check",
-   "q": "What are helpers working to bring to families?",
+   "q": "What may fall in Himachal Pradesh from Christmas Day?",
    "a": [
-    "Food",
-    "Toys"
+    "Snow",
+    "Autumn leaves"
    ],
    "c": 0,
-   "right": "Right! Helpers are working to bring food to families.",
-   "wrong": "Not quite. Helpers are working to bring food to families."
+   "right": "Right! Snow may fall in Himachal Pradesh from Christmas Day.",
+   "wrong": "Not quite. Snow may fall in Himachal Pradesh from Christmas Day."
   },
-  "g-cold-supermoon": {
+  "g-mystery-birds-dinosaur-age": {
    "type": "check",
-   "q": "What shape is the Moon's path around Earth?",
+   "q": "What did these birds live beside?",
    "a": [
-    "An oval",
-    "A square"
+    "Dinosaurs",
+    "Robots"
    ],
    "c": 0,
-   "right": "Right! The Moon's path is shaped like an oval.",
-   "wrong": "Not quite. The Moon's path is shaped like an oval."
+   "right": "Right! These birds lived beside dinosaurs long ago.",
+   "wrong": "Not quite. These birds lived beside dinosaurs long ago."
   },
-  "in-north-india-fog-cold": {
+  "in-pvl-ahmedabad-champions": {
    "type": "check",
-   "q": "What is fog like?",
+   "q": "Which team won the volleyball final?",
    "a": [
-    "A cloud near the ground",
-    "A strong wind"
+    "Ahmedabad Defenders",
+    "Bengaluru Torpedoes"
    ],
    "c": 0,
-   "right": "Right! Fog is like a cloud near the ground.",
-   "wrong": "Not quite. Fog is like a cloud near the ground."
+   "right": "Right! Ahmedabad Defenders won all three sets.",
+   "wrong": "Not quite. Ahmedabad Defenders won all three sets."
   },
-  "g-rocket-lab-loxsat": {
+  "g-robot-meets-robotaxi": {
    "type": "check",
-   "q": "What will LOXSAT learn to keep in space?",
+   "q": "Who drives a robotaxi?",
    "a": [
-    "Very cold liquid oxygen",
-    "Warm drinking water"
+    "Nobody. The car drives itself",
+    "A person in the front seat"
    ],
    "c": 0,
-   "right": "Right! LOXSAT will test how to keep super-cold liquid oxygen in space.",
-   "wrong": "Not quite. LOXSAT will test how to keep super-cold liquid oxygen in space."
+   "right": "Right! A robotaxi drives itself, with no driver.",
+   "wrong": "Not quite. A robotaxi drives itself, with no driver."
   },
-  "g-colturi-courchevel-slalom": {
+  "g-norad-santa-tracker": {
    "type": "check",
-   "q": "Who wins a slalom race?",
+   "q": "How did the Santa tracking tradition begin?",
    "a": [
-    "Lowest total time from two runs",
-    "Fastest time from one run"
+    "With a wrong-number phone call",
+    "With a letter in the post"
    ],
    "c": 0,
-   "right": "Right! Skiers race twice, and the lowest total time wins.",
-   "wrong": "Not quite. Skiers race twice, and the lowest total time wins."
+   "right": "Right! In 1955 a child rang a wrong number by mistake.",
+   "wrong": "Not quite. In 1955 a child rang a wrong number by mistake."
   },
-  "g-roblox-ftc-lawsuit": {
+  "in-battery-aadhaar": {
    "type": "check",
-   "q": "Who will decide this case?",
+   "q": "What is Battery Aadhaar?",
    "a": [
-    "The game players",
-    "A court"
+    "An idea for a digital identity for batteries",
+    "A new kind of toy battery"
+   ],
+   "c": 0,
+   "right": "Right! Battery Aadhaar is an idea for a digital identity for batteries.",
+   "wrong": "Not quite. Battery Aadhaar is an idea for a digital identity for batteries."
+  },
+  "g-schoningen-ancient-dna": {
+   "type": "check",
+   "q": "About how old are the bones?",
+   "a": [
+    "About 300 years",
+    "About 300,000 years"
    ],
    "c": 1,
-   "right": "Right! A court will decide. Until then, it is a claim.",
-   "wrong": "Not quite. A court will decide. Until then, it is a claim."
+   "right": "Right! The bones are about 300,000 years old.",
+   "wrong": "Not quite. The bones are about 300,000 years old."
+  },
+  "g-boxing-day-tests-preview": {
+   "type": "check",
+   "q": "Which team won the first Test between England and South Africa?",
+   "a": [
+    "England",
+    "South Africa"
+   ],
+   "c": 0,
+   "right": "Right! England won the first Test by 218 runs.",
+   "wrong": "Not quite. England won the first Test by 218 runs."
+  },
+  "in-meity-chips-review": {
+   "type": "check",
+   "q": "How much is one crore?",
+   "a": [
+    "10 million",
+    "10 thousand"
+   ],
+   "c": 0,
+   "right": "Right! One crore is 10 million.",
+   "wrong": "Not quite. One crore is 10 million."
+  },
+  "g-christmas-week-planets": {
+   "type": "check",
+   "q": "What passes Jupiter and Mars from 26 to 28 December?",
+   "a": [
+    "The Moon",
+    "A rainbow"
+   ],
+   "c": 0,
+   "right": "Right! The Moon passes Jupiter and Mars.",
+   "wrong": "Not quite. The Moon passes Jupiter and Mars."
   }
  },
  "today": {
   "days": [
    {
-    "name": "Kisan Diwas (National Farmers' Day)",
-    "what": "India marks Kisan Diwas, or National Farmers' Day, on 23 December each year. It honours farmers, who grow the country's food. It is the birthday of Chaudhary Charan Singh, India's fifth Prime Minister. The day has been marked since 2001.",
+    "name": "National Consumer Day",
+    "what": "India marks National Consumer Day on 24 December each year. It is the date on which a law, the Consumer Protection Act, 1986, received the President's assent. Assent means approval. A consumer is a person who buys or uses things.",
     "where": [
      "IN"
     ]
+   },
+   {
+    "name": "Christmas Eve",
+    "what": "Christmas Eve is 24 December, the day before Christmas Day. It is marked in many countries around the world."
    }
   ],
   "born": [
    {
-    "name": "Chaudhary Charan Singh",
-    "year": 1902,
-    "what": "India's fifth Prime Minister, born at Noorpur in Meerut district, Uttar Pradesh. Kisan Diwas marks his birthday.",
+    "name": "Neeraj Chopra",
+    "year": 1997,
+    "what": "An Indian javelin thrower, born on 24 December 1997, from Khandra in Haryana. He won gold at the Tokyo Olympics and was the first Indian athlete to win Olympic gold in track and field. He became world champion in 2023.",
     "where": [
      "IN"
     ]
    },
    {
-    "name": "Jean-François Champollion",
-    "year": 1790,
-    "what": "A French scholar, born in Figeac, France. He worked out how to read hieroglyphs, the picture writing of ancient Egypt, and announced it in 1822. The Rosetta Stone helped him."
-   },
-   {
-    "name": "Robert Kahn",
-    "year": 1938,
-    "what": "An American engineer, born in New York City. With Vinton Cerf he developed TCP/IP, the basic rules that computers use to talk to each other on the internet."
+    "name": "James Prescott Joule",
+    "year": 1818,
+    "what": "A physicist, born in Salford, England. He showed that heat is a form of energy. The unit of energy, the joule, is named after him."
    }
   ]
  },
  "learn": {
   "subject": "Geography",
   "cat": "planet",
-  "link": "Linked to Kisan Diwas: 23 December is National Farmers' Day in India",
+  "link": "From today's El Niño story: the UN weather agency says a very strong El Niño will peak around January",
   "x": {
-   "t": "Why do farmers sow at two different times?",
+   "t": "What is El Niño?",
    "b": [
-    "India has two main crop seasons. They are called kharif and rabi.",
-    "Kharif crops are sown, or planted, when the monsoon rains come, around June. They need lots of water. Rice, maize and cotton are kharif crops. Farmers harvest them in autumn.",
-    "Rabi crops are sown at the start of winter. Wheat, gram and mustard are rabi crops. Farmers harvest them in spring."
+    "El Niño is a time when part of the Pacific Ocean gets unusually warm. It happens every two to seven years.",
+    "The name means little boy in Spanish. Fishers off South America noticed the warm water around Christmas.",
+    "El Niño can change weather in many places. Some places often get more rain. Others often turn drier. In India, it generally weakens the monsoon, the season of rains."
    ],
-   "remember": "Kharif crops grow with the monsoon rains. Rabi crops grow in winter.",
-   "q": "Which of these is a kharif crop?",
+   "remember": "El Niño is unusually warm water in part of the Pacific Ocean. It can change weather far away.",
+   "q": "What does the name El Niño mean in Spanish?",
    "a": [
-    "Wheat",
-    "Rice",
-    "Mustard"
+    "Big wind",
+    "Warm sea",
+    "Little boy"
    ],
-   "c": 1
+   "c": 2
   },
   "o": {
-   "t": "Kharif and rabi: India's two main crop seasons",
+   "t": "El Niño: when part of the Pacific Ocean warms up",
    "b": [
-    "India has two main crop seasons, called kharif and rabi. They follow the monsoon, the season of heavy rains. Both words come from Arabic: kharif means autumn and rabi means spring, the times when each crop is harvested.",
-    "Kharif crops are sown when the monsoon rains arrive, around June, and harvested in autumn, around September and October. They need a lot of water and depend on the monsoon rain. Rice, maize and cotton are kharif crops.",
-    "Rabi crops are sown at the start of winter, around October to December, and harvested in spring, around March and April. They need less water. Because the monsoon is over, they usually rely on irrigation, which means bringing water to the fields. Wheat, barley, gram (chickpea) and mustard are rabi crops."
+    "El Niño is the name for unusually warm water at the surface of the central and eastern Pacific Ocean, near the equator. It returns every two to seven years. It usually lasts about nine months to a year, sometimes up to 18 months. Its cooler opposite is called La Niña.",
+    "During El Niño, the trade winds become weaker. These winds blow from east to west along the equator. The name El Niño means little boy in Spanish. It comes from fishers off South America, who noticed the warm water around Christmas.",
+    "El Niño can affect weather around the world. It often brings more rain to parts of South America, and tends to bring drier weather to Australia, Indonesia and parts of South Asia. India's weather office says it generally weakens the summer monsoon, the season of rains. Scientists watch the Pacific with buoys (floating instruments), satellites and ships."
    ],
-   "remember": "Kharif: sown with the monsoon rains, harvested in autumn. Rabi: sown at the start of winter, harvested in spring.",
-   "q": "Why do rabi crops usually rely on irrigation?",
+   "remember": "El Niño: unusually warm water in the central and eastern Pacific, every two to seven years. It can shift rain and dry weather far away.",
+   "q": "What happens to the trade winds during El Niño?",
    "a": [
-    "Because the monsoon rains are over",
-    "Because they are grown in rivers",
-    "Because they need more water than rice"
+    "They become stronger",
+    "They become weaker",
+    "They stop for 18 months"
    ],
-   "c": 0
+   "c": 1
   }
- },
- "backThen": {
-  "y": 1954,
-  "t": "The first successful kidney transplant",
-  "o": "On 23 December 1954, doctors at the Peter Bent Brigham Hospital in Boston, in the United States, carried out the first successful kidney transplant. A transplant is an operation that moves a healthy body part from one person to another. Ronald Herrick gave one of his kidneys to his twin brother, Richard. The surgeon was Dr Joseph Murray, who received the Nobel Prize in Physiology or Medicine in 1990.",
-  "x": "On this day in 1954, doctors in Boston did something new. A man named Ronald Herrick gave one of his kidneys to his twin brother, Richard. Kidneys help keep the inside of your body clean. A doctor named Joseph Murray did the operation. It was the first kidney transplant that worked. A transplant moves a healthy body part from one person to another.",
-  "why": "The operation showed that organ transplants could work. Transplants are now a part of medicine in many countries."
  },
  "hiddenWords": [
   {
-   "k": "monsoon",
-   "o": "Monsoon comes from the Arabic word mawsim, which means season. It reached English in the 1580s through Portuguese and Dutch."
-  },
-  {
-   "k": "wicket",
-   "o": "Wicket comes from wiket, a word in Anglo-French, the French once used in England. It first meant a small door or gate."
-  },
-  {
-   "k": "rocket",
-   "o": "Rocket comes from an Italian word that goes back to rocca, the Italian word for a distaff. A distaff is a stick used in spinning thread."
+   "k": "fossil",
+   "o": "Fossil comes from the Latin word fossilis, which means dug up or obtained by digging. It comes from fodere, a Latin word that means to dig."
   }
  ],
+ "backThen": {
+  "y": 1968,
+  "t": "Apollo 8 enters orbit around the Moon",
+  "o": "On 24 December 1968, the Apollo 8 spacecraft entered orbit around the Moon. An orbit is the path one object follows around another. Apollo 8 had launched three days earlier, on 21 December, with three astronauts on board: Frank Borman, James Lovell and William Anders. During the mission, Anders took the photograph known as Earthrise. That evening, the crew made a live broadcast from lunar orbit, showing pictures of the Earth and the Moon as seen from their spacecraft.",
+  "x": "On this day in 1968, a spacecraft called Apollo 8 began to circle the Moon. Going around the Moon like this is called an orbit. Three astronauts were on board. Their names were Frank Borman, James Lovell and William Anders. William Anders took a photograph that is known as Earthrise. That evening, the crew showed pictures of the Earth and the Moon in a live broadcast.",
+  "why": "The Earthrise photograph is still remembered: the US National Archives calls it the most lasting image of the mission. The Archives also says the crew looked for possible landing sites for later missions."
+ },
  "puzzles": {
   "week": "2026-12-21",
   "sudoku": {
@@ -1414,7 +1844,8 @@
    {
     "d": "2026-12-24",
     "h": "Why reuse a rocket?",
-    "lock": "Thursday: why reuse matters, from rockets that are thrown away to rockets that fly again."
+    "o": "Rockets usually throw parts away after a single flight. After launch, an ordinary rocket's parts fall into the sea or burn up in the air. People compare this with an airline throwing away its aeroplane after every flight. Reuse means flying the same rocket again. SpaceX and reporters say this could let rockets launch more often and at lower cost. For now that is a hope, not a result. The idea is not new. The Space Shuttle first flew on 12 April 1981 and flew 135 missions. Its spacecraft, called orbiters, and its boosters were reused, but its external tank, on the outside, was not. A SpaceX Falcon 9 booster first landed on 21 December 2015, and a used one first flew again on 30 March 2017. By August 2026, one booster had flown 37 times. But Falcon 9's upper part, its second stage, is thrown away every flight. So Flight 16 is a new step: the first time both stages, or parts, of an orbital rocket, one that reaches orbit, came back and were recovered on one mission. Still, caught is not the same as reused. Neither part has flown again, and SpaceX has not said how much work they need or when they will fly. Its chief, Elon Musk, says both are in good shape and will fly again. The Shuttle also showed that reuse alone did not make flights frequent. Tomorrow: what happens next?",
+    "x": "Rockets usually throw away parts after one flight. The parts fall into the sea or burn up in the air. People compare this to throwing away a plane after one flight. Reuse means flying a rocket again. SpaceX hopes this will cost less. It hopes to launch more often too. The Space Shuttle first flew in 1981. Some of its parts flew many times. A booster on another SpaceX rocket has flown 37 times. This week, both parts of Starship came back. That is a new step. But caught is not the same as reused. The two parts have not flown again yet."
    },
    {
     "d": "2026-12-25",

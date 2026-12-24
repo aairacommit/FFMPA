@@ -1,300 +1,773 @@
 {
  "schema": 1,
- "date": "2026-12-24",
- "edition": "pm",
+ "date": "2026-12-25",
+ "edition": "am",
  "countries": [
   "IN"
  ],
- "short": true,
  "stories": [
   {
-   "id": "g-iss-christmas-eve-spacewalk",
+   "id": "g-un-first-woman-leader",
    "scope": "global",
-   "cat": "space",
-   "emoji": "🚀",
-   "date": "2026-12-24",
+   "cat": "civics",
+   "emoji": "🌐",
+   "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "Astronauts spend Christmas Eve fixing the space station",
+    "t": "A woman will lead the United Nations for the first time",
     "b": [
-     "Two astronauts stepped outside the [[iss-station|space station]] on Christmas Eve. This is called a [[iss-spacewalk|spacewalk]]. Their names are Anil Menon and Joshua Kutryk.",
-     "The station has two [[iss-loop|cooling loops]] that keep it cool. A pump in one loop stopped working on Monday. The other loop still works normally. NASA says the crew is safe.",
-     "A spare pump is already on board. Astronauts plan to fit it on Saturday."
+     "The [[un-un|United Nations]], or UN, has 193 member countries. A woman will lead it for the first time.",
+     "Her name is Catherine Pollard. She comes from Guyana, a country in South America.",
+     "She is a [[un-caretaker|caretaker]] leader. That means she leads for a short time. The countries have not finished choosing the next long-term leader. She starts on 1 January and stays for two months."
     ]
    },
    "o": {
-    "t": "Christmas Eve spacewalk starts repair of space station cooling loop",
+    "t": "Catherine Pollard will be the first woman to lead the United Nations",
     "b": [
-     "NASA astronaut Anil Menon and Joshua Kutryk of the [[iss-csa|Canadian Space Agency]] began a [[iss-spacewalk|spacewalk]], meaning work outside in spacesuits, at the [[iss-station|International Space Station]] on Christmas Eve. NASA says it began at 7:22 a.m. US Eastern time on 24 December (17:52 in India) and was planned to last about seven hours. It is Menon's sixth spacewalk and Kutryk's third.",
-     "They are starting to replace a failed pump in one of the station's two outside [[iss-loop|cooling loops]], which carry a chemical called ammonia. That loop shut down on Monday 21 December. The other loop is working normally, the crew is safe and the station is stable.",
-     "A spare pump, weighing 780 pounds (354 kg), is already on board. Astronauts plan to fit it on a second spacewalk on Saturday 26 December, with a possible third on 29 December. This is the 287th spacewalk to build and maintain the station."
+     "For the first time, a woman will lead the [[un-un|United Nations]] (UN). On Wednesday 23 December in New York, the UN [[un-assembly|General Assembly]], which has 193 member countries, appointed Catherine Pollard as [[un-caretaker|caretaker]] [[un-sg|Secretary-General]], the title of the UN's leader. A caretaker does a job for a short time until a permanent person is chosen.",
+     "The leader is chosen in two steps. A UN body called the [[un-council|Security Council]] recommends a person, and then the General Assembly appoints them. The current Secretary-General, António Guterres, finishes on 31 December 2026, but the process of choosing the next one is not finished.",
+     "Pollard is from Guyana, a country in South America, and joined the UN in 1989. She spoke of a \"profound sense of humility\". Her term is two months, starting on 1 January 2027, and she will not be considered for the permanent job."
     ]
    },
-   "think": "The astronauts are working on Christmas Eve to look after their home in space. What jobs on Earth carry on during holidays, and why do they matter?",
+   "think": "A caretaker looks after a job for a short time. If you led your class for just two weeks, what would you try to do, and what would you leave for the next leader?",
    "quiz": {
-    "q": "Where is the spare pump for the repair?",
+    "q": "Who appoints the UN Secretary-General after the Security Council recommends a person?",
     "a": [
-     "Already on board the space station",
-     "On a rocket waiting to launch",
-     "In a factory on Earth",
-     "On the Moon"
+     "The General Assembly",
+     "The caretaker",
+     "The country of Guyana",
+     "The Secretary-General who is leaving"
     ],
     "c": 0
    },
    "src": [
     [
-     "NASA, 24 Dec",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+     "UN News, 23 Dec",
+     "https://news.un.org/en/story/2026/12/1169065"
     ],
     [
-     "NASA, 22 Dec",
-     "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
-    ],
-    [
-     "Spaceflight Now, 24 Dec",
-     "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
-    ],
-    [
-     "The Next Web, 23 Dec",
-     "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair"
-    ],
-    [
-     "WESH, 23 Dec",
-     "https://www.wesh.com/article/christmas-eve-spacewalk-replace-failed-cooling-pump/74785481"
-    ],
-    [
-     "Space.com, 24 Dec 2013",
-     "https://www.space.com/24079-space-station-astronauts-christmas-eve-spacewalk.html"
+     "Associated Press via Courthouse News, 23 Dec",
+     "https://www.courthousenews.com/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961"
     ]
-   ]
+   ],
+   "where": {
+    "n": "New York, USA",
+    "lat": 40.7,
+    "lon": -74.0
+   }
   },
   {
-   "id": "g-hormuz-safe-passage",
+   "id": "g-iss-spacewalk-stuck-connector",
    "scope": "global",
-   "cat": "business",
-   "emoji": "🚢",
-   "date": "2026-12-23",
+   "cat": "space",
+   "emoji": "🔧",
+   "date": "2026-12-24",
    "kind": "news",
    "x": {
-    "t": "A plan to help ships pass safely through a narrow sea",
+    "t": "Space station repair is half done after a part got stuck",
     "b": [
-     "The [[hz-strait|Strait of Hormuz]] is a narrow strip of sea. It is about 33 km wide at its narrowest.",
-     "Usually, many big ships carry oil through it. Most of it goes to countries in Asia. This year, it has not always been safe for ships there.",
-     "[[hz-unops|A UN team]] has a plan to help. Ships carrying [[hz-fertiliser|fertiliser]] would pass safely. The plan could start with five ships a day."
+     "Two [[astronaut|astronauts]] worked outside the space station on Christmas Eve. This is called a [[sw-spacewalk|spacewalk]].",
+     "They began to take out a broken pump. But one [[sw-connector|connector]] on a pipe was stuck.",
+     "So they stopped and did other jobs. Engineers on Earth are planning the next try. The crew is safe. The station's other [[sw-loop|cooling loop]] works normally."
     ]
    },
    "o": {
-    "t": "Why a narrow sea lane matters, and a UN plan for safe passage",
+    "t": "Stuck connector leaves space station pump repair half done",
     "b": [
-     "The [[hz-strait|Strait of Hormuz]] is a narrow waterway linking the Persian Gulf to the Gulf of Oman. It lies between [[hz-iran|Iran]] and Oman and is about 33 km (21 miles) wide at its narrowest.",
-     "Before the war, about a fifth of the world's oil passed through it, as did about a fifth of the world's [[hz-lng|LNG]], or liquefied natural gas. Most goes to Asia. Since a conflict involving Iran, the United States and Israel began on 28 February 2026, ships in the region have been hit.",
-     "This week, Jorge Moreira da Silva, head of [[hz-unops|UNOPS]], the UN Office for Project Services, met Iran's foreign minister, Abbas Araghchi, in Tehran. They discussed a plan for safe passage of ships carrying [[hz-fertiliser|fertiliser]], starting with five a day. It still needs both Iran and the US to agree. If they do, it could begin within seven to 10 days."
+     "NASA [[astronaut|astronaut]] Anil Menon and Joshua Kutryk of the Canadian Space Agency did a [[sw-spacewalk|spacewalk]], meaning work outside in spacesuits, at the International Space Station on 24 December. It lasted 6 hours 20 minutes. They began replacing a pump that stopped on 21 December in one of the station's outside [[sw-loop|cooling loops]].",
+     "They removed two of the four fluid lines, which carry ammonia for cooling, from the failed pump. But one fluid-line [[sw-connector|connector]] was stuck and could not be removed. [[sw-mission-control|Mission control]], the team guiding the crew from the ground, moved the astronauts on to other tasks.",
+     "Repairs in space do not always go to plan. Engineers will now use photos and data from the spacewalk to plan how to free the connector. The date of the next spacewalk has not been set. The crew is safe and the other cooling loop is working normally."
     ]
    },
-   "think": "Why might a narrow strip of sea far away matter to families in other countries?",
+   "think": "The astronauts stopped when a part got stuck, instead of forcing it. When is stopping to make a new plan the smart thing to do?",
    "quiz": {
-    "q": "How many fertiliser ships a day would the UN plan start with?",
+    "q": "Why could the astronauts not finish taking out the failed pump?",
     "a": [
-     "Two",
-     "Five",
-     "Twenty",
-     "Thirty-three"
+     "The spare pump was missing",
+     "One fluid-line connector was stuck",
+     "The spacewalk was called off before it began",
+     "The pump had already been fixed"
     ],
     "c": 1
    },
    "src": [
     [
-     "AP via WTOP, explainer",
-     "https://wtop.com/world/2026/03/what-to-know-about-the-strait-of-hormuz-a-key-passageway-essential-for-global-energy-supply"
+     "NASA, 24 Dec",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
     ],
     [
-     "Gulf News, explainer, 10 Mar",
-     "https://gulfnews.com/world/mena/strait-of-hormuz-explained-why-the-iran-war-threatens-global-energy-flows-1.500469914"
+     "The National News Desk, 24 Dec",
+     "https://kmph.com/news/nation-world/space-station-cooling-failure-sends-astronauts-outside-on-christmas-eve-spacewalk"
     ],
     [
-     "Euronews, 23 Dec",
-     "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+     "CBS News, 24 Dec",
+     "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
     ],
     [
-     "Gulf News, 23 Dec",
-     "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
-    ],
-    [
-     "Arab News, 22 Dec",
-     "https://www.arabnews.com/middle-east/2026-year-in-review-how-closure-of-the-strait-of-hormuz-disrupted-the-global-economy-3017383"
-    ],
-    [
-     "Reuters via Geo News, 15 Oct",
-     "https://www.geo.tv/latest/686611-failure-to-activate-hormuz-fertilizer-plan-could-trigger-food-crisis-un-official-says"
+     "Al Jazeera, 24 Dec",
+     "https://aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
     ]
-   ],
-   "where": {
-    "n": "Strait of Hormuz",
-    "lat": 26.6,
-    "lon": 56.3
-   },
-   "olderOnly": true,
-   "sensitive": "conflict"
+   ]
   },
   {
-   "id": "in-jaiswal-third-vht-century",
+   "id": "in-india-2000th-international",
    "scope": "IN",
    "cat": "sports",
    "emoji": "🏏",
    "date": "2026-12-24",
    "kind": "news",
    "x": {
-    "t": "Cricket star scores three centuries in a row",
+    "t": "India play their 2,000th cricket match, and win it",
     "b": [
-     "[[jai-jaiswal|Yashasvi Jaiswal]] is a cricket player. On Thursday he scored another century for his team, Mumbai.",
-     "It was his third [[jai-century|century]] in a row. A century means 100 runs or more. Before this, he scored 106 and 166.",
-     "Mumbai beat Hyderabad in [[jai-bengaluru|Bengaluru]]. Jaiswal was still batting when his team won."
+     "India's men's cricket team played a very special match on Thursday. It was their 2,000th [[cri-international|international match]].",
+     "That means a match against another country's team. Only England and Australia reached 2,000 before India.",
+     "India beat Sri Lanka by 30 runs in [[cri-cuttack|Cuttack]]. [[cri-kishan|Ishan Kishan]] scored 82 runs. India have now won the [[cri-series|series]], a set of three matches."
     ]
    },
    "o": {
-    "t": "Yashasvi Jaiswal hits a third century in a row for Mumbai",
+    "t": "India win their 2,000th international match and the series",
     "b": [
-     "[[jai-jaiswal|Yashasvi Jaiswal]] scored his third [[jai-century|century]] in a row on Thursday 24 December. A century is a score of 100 runs or more. It came in the [[jai-vht|Vijay Hazare Trophy]], India's national one-day cricket competition. He faced 106 balls, hit 11 fours and five sixes, and was still batting at the end, which is called [[jai-notout|not out]].",
-     "His team, Mumbai, beat Hyderabad in [[jai-bengaluru|Bengaluru]]. Hyderabad were all out for 230 in 48.1 overs. Mumbai reached their target of 231 in 37 overs. An over is a set of six balls. Jaiswal and Musheer Khan, who made 50, added 145 runs together.",
-     "Jaiswal's two earlier centuries in this competition were 106 not out against Jharkhand and 166 not out against Saurashtra. Reports say he now has 511 runs from five turns at batting."
+     "India's men's cricket team played their 2,000th [[cri-international|international match]] on Thursday 24 December, and won it. An international match is one between the teams of two countries. India are only the third team to reach 2,000, after England and Australia. A total that big is built up slowly, match by match, over many years.",
+     "The match was against Sri Lanka in [[cri-cuttack|Cuttack]], in Odisha. It was a [[cri-t20|T20]], a short form of cricket in which each side bats for 20 overs. India scored 191 for 8, which means 191 runs with eight batters out. [[cri-kishan|Ishan Kishan]] made 82 off 54 balls. Sri Lanka made 161 for 7, so India won by 30 runs.",
+     "India now lead the three-match [[cri-series|series]] 2-0. A series is a set of matches between the same two teams. That means India have already won it, with one match still to play."
     ]
    },
-   "think": "Doing well three times in a row takes practice and patience. What helps you keep trying your best again and again?",
+   "think": "India's team reached 2,000 matches one match at a time. What big thing would you like to build up little by little?",
    "quiz": {
-    "q": "How many balls did Jaiswal face against Hyderabad?",
+    "q": "By how many runs did India beat Sri Lanka?",
     "a": [
-     "50",
-     "106",
-     "166",
-     "230"
+     "8",
+     "30",
+     "54",
+     "82"
     ],
     "c": 1
    },
    "src": [
     [
-     "IANS, 24 Dec",
-     "https://ianslive.in/vijay-hazare-trophy-yashasvi-slams-third-straight-century-as-mumbai-beat-hyderabad--20261224164800"
+     "AP via myMotherLode, 24 Dec",
+     "https://mymotherlode.com/news/world/11413979/india-celebrates-2000th-cricket-international-with-t20-series-clinching-win-over-sri-lanka.html"
     ],
     [
-     "CricToday, 24 Dec",
-     "https://crictoday.com/news/133-166-106-yashasvi-jaiswal-scores-three-consecutive-hundreds-in-vijay-hazare-trophy-2026-12944570"
+     "PTI via Deccan Herald, 25 Dec",
+     "https://www.deccanherald.com/sports/cricket/kishans-fiery-82-seals-t20i-series-for-india-against-sri-lanka-4266941"
     ],
     [
-     "Rajasthan Royals, 24 Dec",
-     "https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-yashasvi-jaiswal-century-mumbai-hyderabad-report"
+     "ANI via The Tribune, 24 Dec",
+     "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match"
     ],
     [
-     "PTI via The Week, 19 Dec",
-     "https://www.theweek.in/wire-updates/sports/2026/12/19/jaiswal-sarfaraz-power-mumbai-to-third-straight-win.html"
+     "ESPNcricinfo, 24 Dec",
+     "https://www.espn.com/cricket/series/24286/report/1529239/india-vs-sri-lanka-2nd-t20i-24286"
+    ],
+    [
+     "IANS via The Hawk, 24 Dec",
+     "https://www.thehawk.in/news/sports/cricket/2nd-t20i-unchanged-india-put-to-bat-first-in-2000th-international"
     ]
    ],
    "where": {
-    "n": "Bengaluru, India",
-    "lat": 13.0,
-    "lon": 77.6
+    "n": "Cuttack, Odisha",
+    "lat": 20.5,
+    "lon": 85.9
    }
   },
   {
-   "id": "g-curiosity-longest-mars-mission",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🤖",
+   "id": "in-gaganyaan-g1-2027",
+   "scope": "IN",
+   "cat": "space",
+   "emoji": "🚀",
    "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "Curiosity rover sets a new record on Mars",
+    "t": "India plans three test flights before astronauts fly",
     "b": [
-     "[[cur-curiosity|Curiosity]] is a robot rover that explores Mars. It has now worked on the surface of Mars longer than any other mission.",
-     "On 23 December, it reached its 5,112th [[cur-sol|sol]]. A sol is a day on Mars. That is one sol more than the old record, held by the rover [[cur-opportunity|Opportunity]].",
-     "Curiosity has climbed 1 kilometre up a mountain called [[cur-sharp|Mount Sharp]]. It also took a new selfie."
+     "India wants to send [[astronaut|astronauts]] to space. The plan is called [[gag-gaganyaan|Gaganyaan]].",
+     "First, three test flights will go up with no people inside. The first is planned for early 2027.",
+     "The tests check that everything works. One check is the [[gag-parachute|parachutes]] that slow the crew's cabin. Astronauts are planned to fly in 2028."
     ]
    },
    "o": {
-    "t": "Curiosity becomes the longest-operating mission on Mars's surface",
+    "t": "Gaganyaan: three test flights without crew, then astronauts",
     "b": [
-     "NASA's [[cur-curiosity|Curiosity]] rover, a robot explorer, has become the longest-operating mission on the surface of Mars. On 23 December 2026, Curiosity reached its 5,112th [[cur-sol|sol]], or Martian day. That is one sol more than NASA's [[cur-opportunity|Opportunity]] rover, which held the record before.",
-     "Curiosity landed in [[cur-gale|Gale Crater]] in August 2012. Since then it has climbed 1 kilometre (3,281 feet) up a mountain called [[cur-sharp|Mount Sharp]]. It reached that height on 26 August 2026.",
-     "NASA has also shared a new selfie of the rover. A camera on its robotic arm took 57 pictures of the rover on 11 December. Another camera added pictures of the scenery on 17 December, and they were joined into one image. It is Curiosity's first selfie in about five years, and the rover is still at work on Mars."
+     "[[gag-gaganyaan|Gaganyaan]] is India's programme to send people to space. On 23 December, minister Dr Jitendra Singh gave the details in writing in the Lok Sabha, the lower house of India's Parliament. The first [[gag-uncrewed|uncrewed]] mission, meaning with no people on board, is called G1. It is targeted for the first quarter of 2027.",
+     "Two more uncrewed missions, G2 and G3, come next. Only then comes H1, the first mission with [[astronaut|astronauts]], targeted for 2028. Why fly without people first? So that every part can be checked before a crew climbs in.",
+     "More than 8,000 qualification tests, which check that parts are fit to fly, are complete. The HLVM3 rocket's stages and the [[gag-escape|Crew Escape System]] are ready for G1. Two air-drop tests checked the [[gag-parachute|parachute]] system that slows the Crew Module, the part that carries the crew. The astronauts, called Gaganyatris, are now in mission-specific training."
     ]
    },
-   "think": "If you could send a robot to explore anywhere, where would you send it, and what would you want it to find out?",
+   "think": "Why is it wise to test something many times before people use it? Can you think of an example from your own life?",
    "quiz": {
-    "q": "What is a sol?",
+    "q": "What is the name of the first Gaganyaan mission planned to carry astronauts?",
     "a": [
-     "A day on Mars",
-     "A kind of rover",
-     "A crater on Mars",
-     "A camera on a rover"
+     "G1",
+     "G3",
+     "H1",
+     "HLVM3"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Press Information Bureau, 23 Dec",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&amp=&reg=3&amp=&lang=1"
+    ],
+    [
+     "The Federal, 23 Dec",
+     "https://thefederal.com/category/news/gaganyaan-delay-2027-267231"
+    ],
+    [
+     "DD India, 23 Dec",
+     "https://ddindia.co.in/2026/12/indias-first-human-space-mission-gaganyaan-scheduled-for-2028-jitendra-singh"
+    ],
+    [
+     "Madhyamam, 23 Dec",
+     "https://madhyamamonline.com/india/gaganyaans-first-uncrewed-mission-delayed-to-april-2027-1584790"
+    ]
+   ]
+  },
+  {
+   "id": "g-kenya-ebola-outbreak-over",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🩺",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "Kenya's health workers stop the spread of a serious illness",
+    "b": [
+     "Health workers in Kenya have good news. An [[ken-outbreak|outbreak]] of [[ken-ebola|Ebola]], a serious illness, is over.",
+     "The workers found 135 people who had been near someone ill. These people are called [[ken-contact|contacts]]. The workers kept following them. The illness did not spread more widely.",
+     "Then Kenya counted 42 days in a row. No new case was found. So the outbreak was declared over."
+    ]
+   },
+   "o": {
+    "t": "Kenya declares Ebola outbreak over after 42 days with no new case",
+    "b": [
+     "Health workers in Kenya have seen an [[ken-outbreak|outbreak]], meaning the spread of a disease among people, come to an end. On 23 December, Kenya's Ministry of Health declared the country's outbreak of [[ken-ebola|Ebola]], a serious illness, over. Health Cabinet Secretary Aden Duale made the announcement.",
+     "How was it stopped? Health workers identified and followed 135 [[ken-contact|contacts]], people who had been near someone who was ill. All the cases were in one linked group and the disease did not spread more widely. There were nine cases, and seven people recovered. The first patient had travelled from the Democratic Republic of the Congo to Nairobi, in Kenya.",
+     "An outbreak is declared over only after 42 days in a row with no new confirmed case. Kenya reached that mark. The [[ken-who|World Health Organization]] (WHO) commended Kenya, which means it praised the country."
+    ]
+   },
+   "think": "Health workers followed 135 people to keep everyone safe. Why do you think patient, careful work like this matters so much when an illness appears?",
+   "quiz": {
+    "q": "How many contacts did health workers identify and follow?",
+    "a": [
+     "135",
+     "42",
+     "9",
+     "7"
     ],
     "c": 0
    },
    "src": [
     [
-     "NASA, 23 Dec",
-     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+     "Kenya Ministry of Health, 23 Dec",
+     "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"
     ],
     [
-     "KTLA via AOL, 23 Dec",
-     "https://www.aol.com/articles/nasa-curiosity-mars-rover-sang-183218000.html"
+     "UN News, 23 Dec",
+     "https://news.un.org/en/story/2026/12/1169060"
     ],
     [
-     "Jalopnik, 23 Dec",
-     "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/"
+     "USA TODAY via Yahoo, 23 Dec",
+     "https://www.yahoo.com/news/world/articles/kenya-declares-ebola-outbreak-over-140545567.html"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Nairobi, Kenya",
+    "lat": -1.3,
+    "lon": 36.8
+   }
   },
   {
-   "id": "g-bethlehem-christmas-eve",
+   "id": "g-mistletoe-genome-record",
    "scope": "global",
-   "cat": "culture",
-   "emoji": "🎄",
-   "date": "2026-12-24",
+   "cat": "science",
+   "emoji": "🧬",
+   "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "Scouts with bagpipes join a Christmas Eve parade to Bethlehem",
+    "t": "Christmas plant mistletoe wins a world record",
     "b": [
-     "[[beth-bethlehem|Bethlehem]] is a town. Christians believe Jesus was born there.",
-     "On Christmas Eve, a church leader led a parade there from [[beth-jerusalem|Jerusalem]]. Scouts played bagpipes as they marched.",
-     "The town's big square, [[beth-manger|Manger Square]], was decorated for Christmas. Later tonight, people will gather in a church for a special service at midnight."
+     "[[mis-mistletoe|Mistletoe]] is a plant many people hang up at Christmas. Now it has a world record.",
+     "Every living thing has [[mis-dna|DNA]]. DNA is like a book of instructions inside it. The whole book is called a [[mis-genome|genome]].",
+     "Mistletoe's genome has 94 billion letters. It is the biggest genome ever read in full."
     ]
    },
    "o": {
-    "t": "Christmas Eve procession arrives in Bethlehem with bagpipes",
+    "t": "Mistletoe sets a world record for the largest genome ever read",
     "b": [
-     "Cardinal [[beth-pizzaballa|Pierbattista Pizzaballa]], the most senior Catholic leader in the Holy Land, led the traditional Christmas Eve procession from [[beth-jerusalem|Jerusalem]] to [[beth-bethlehem|Bethlehem]] around midday on 24 December. A procession is a group of people moving along together as part of a ceremony. Scouts in the procession played bagpipes.",
-     "Celebrations centred on [[beth-manger|Manger Square]], which was decorated for Christmas.",
-     "This is the second year of public Christmas celebrations in Bethlehem, after two years when they were cancelled. Tourism, meaning people travelling to visit a place, is slowly recovering. Tonight, Midnight Mass, a Christmas church service, will be held at St Catherine's Church, next to the [[beth-nativity|Church of the Nativity]]."
+     "European [[mis-mistletoe|mistletoe]], a plant many people hang up at Christmas, has received a Guinness World Records title. It is for the largest [[mis-genome|genome]] ever sequenced and assembled, which means read and pieced together in full. A genome is all the [[mis-dna|DNA]] instructions in a living thing.",
+     "Mistletoe's genome has 94 billion letters of DNA. That is more than 30 times the size of the human genome. One mistletoe cell, a tiny building block of the plant, holds about 60 metres of DNA. The previous record holder was the South American lungfish.",
+     "The work was part of the Darwin Tree of Life project. It involved the Wellcome Sanger Institute and the [[mis-kew|Royal Botanic Gardens, Kew]], in the UK. So people hanging up mistletoe this Christmas are hanging up a record holder."
     ]
    },
-   "think": "What traditions does your family or town have for a special festival, and why do you think they matter?",
+   "think": "Mistletoe is a small plant with a huge book of instructions. Does a living thing have to be big to be amazing? What small things amaze you?",
    "quiz": {
-    "q": "What did the scouts play in the Christmas Eve procession?",
+    "q": "Which living thing held the record before mistletoe?",
     "a": [
-     "Guitars",
-     "Bagpipes",
-     "Violins",
-     "Pianos"
+     "The blue whale",
+     "The oak tree",
+     "The human",
+     "The South American lungfish"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "AFP via CP24, 23 Dec",
+     "https://www.cp24.com/news/world/2026/12/23/festive-mistletoe-wins-record-for-largest-genome-ever-assembled/"
+    ],
+    [
+     "Wellcome Sanger Institute, 23 Dec",
+     "https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/"
+    ],
+    [
+     "Royal Botanic Gardens, Kew, 23 Dec",
+     "https://www.kew.org/about-us/press-media/press-releases/mistletoe"
+    ]
+   ],
+   "where": {
+    "n": "Kew, London, UK",
+    "lat": 51.5,
+    "lon": -0.3
+   }
+  },
+  {
+   "id": "g-pygmy-hippo-calf-richmond",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🦛",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "A baby pygmy hippo is born at a zoo in the USA",
+    "b": [
+     "A baby [[hip-pygmy-hippo|pygmy hippo]] was born on 21 December. He was born at [[hip-zoo|Metro Richmond Zoo]] in Virginia, USA.",
+     "His mother is Iris and his father is Corwin. He has a big sister called Poppy. He has no name yet.",
+     "Pygmy hippos are [[hip-endangered|endangered]]. That means few are left in the wild. The zoo says fewer than 2,500 remain."
+    ]
+   },
+   "o": {
+    "t": "Endangered pygmy hippo calf is born at a zoo in Virginia, USA",
+    "b": [
+     "A male [[hip-pygmy-hippo|pygmy hippo]] [[hip-calf|calf]], which is a baby hippo, was born on Monday 21 December 2026 at [[hip-zoo|Metro Richmond Zoo]] in Virginia, USA. His mother is Iris and his father is Corwin. He weighed 13 pounds at his first check and does not have a name yet.",
+     "He is the pair's fourth calf and their first son. He has an older sister called Poppy, who now lives on her own at the zoo.",
+     "The birth matters because pygmy hippos are [[hip-endangered|endangered]], which means few are left in the wild. The zoo says fewer than 2,500 remain there. For now, mother and calf are bonding, which means getting to know each other, away from visitors. The zoo will say when people can see them."
+    ]
+   },
+   "think": "Why do you think the zoo is keeping the mother and her baby away from visitors for now?",
+   "quiz": {
+    "q": "How many pygmy hippos does the zoo say are left in the wild?",
+    "a": [
+     "Fewer than 250",
+     "Fewer than 2,500",
+     "About 25,000",
+     "More than 250,000"
     ],
     "c": 1
    },
    "src": [
     [
-     "dpa via Yahoo News, 24 Dec",
-     "https://www.yahoo.com/news/world/articles/cardinal-leads-procession-bethlehem-start-110334108.html"
+     "ABC News, 24 Dec",
+     "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200"
     ],
     [
-     "AP via ABC News, 24 Dec",
-     "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997"
+     "WTVR CBS 6, 24 Dec",
+     "https://www.wtvr.com/news/local-news/baby-pygmy-hippo-born-dec-24-2026"
     ],
     [
-     "The Pillar, 24 Dec",
-     "https://www.pillarcatholic.com/p/how-holy-land-christians-will-celebrate"
+     "The National Desk, 24 Dec",
+     "https://thenationaldesk.com/news/americas-news-now/rare-hippo-born-days-before-christmas-at-virginia-zoo"
     ]
    ],
    "where": {
-    "n": "Bethlehem",
-    "lat": 31.7,
-    "lon": 35.2
+    "n": "Virginia, USA",
+    "lat": 37.5,
+    "lon": -78.9
+   }
+  },
+  {
+   "id": "in-space-city-tirupati",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "🧱",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "A Space City for space companies is planned in India",
+    "b": [
+     "A [[sc-space-city|Space City]] is planned in Andhra Pradesh. It is a big area for space companies.",
+     "On 25 December, [[sc-foundation-stone|foundation stones]] are due to be laid there. A foundation stone is the first stone. It marks the start of building.",
+     "The site is near India's [[sc-spaceport|spaceport]], where rockets launch. Today, companies build rockets too, not only governments."
+    ]
+   },
+   "o": {
+    "t": "Foundation stones due for Space City near India's spaceport",
+    "b": [
+     "A [[sc-space-city|Space City]] for private space companies is planned at Routhusuramala in Tirupati district, Andhra Pradesh. On 25 December, Chief Minister N. Chandrababu Naidu is due to lay [[sc-foundation-stone|foundation stones]] for projects of two companies, Skyroot Aerospace and EtherealX. A foundation stone is the first stone, laid to mark the start of building.",
+     "Space City covers about 4,918 [[sc-acre|acres]], a measure of land. It is being developed by APIIC, a state government industry body. The site was chosen because it is near the Satish Dhawan Space Centre at Sriharikota, India's [[sc-spaceport|spaceport]], where rockets are launched.",
+     "Space is no longer only for governments: private companies build rockets too. Estimates for the whole park are possible investment of Rs 11,065 [[sc-crore|crore]] (one crore is ten million) and about 8,300 jobs. These are estimates, not promises. A 45 km, four-lane cargo road to the spaceport is also proposed."
+    ]
+   },
+   "think": "If you started a company that makes something for space, what would it make, and why might you build it near a launch site?",
+   "quiz": {
+    "q": "Why was the site for Space City chosen?",
+    "a": [
+     "It is near India's spaceport at Sriharikota",
+     "It is the highest place in India",
+     "It is next to the national capital",
+     "It already has a rocket factory"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Deccan Chronicle, 22 Dec",
+     "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-to-lay-stones-for-space-city-projects-at-routhusuramala-2016273"
+    ],
+    [
+     "The Hans India, 22 Dec",
+     "https://www.thehansindia.com/news/cities/tirupathi/tirupati-set-to-emerge-as-hub-for-private-space-industry-1154239"
+    ],
+    [
+     "The Hans India, 24 Dec",
+     "https://www.thehansindia.com/news/cities/tirupathi/jc-govinda-rao-and-sp-l-subba-rayudu-review-security-arrangements-for-cms-visit-1155022"
+    ]
+   ],
+   "where": {
+    "n": "Tirupati district, Andhra Pradesh",
+    "lat": 13.6,
+    "lon": 79.4
+   }
+  },
+  {
+   "id": "g-ukraine-pause-first-day",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🕊️",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "A holiday pause in fighting was holding on its first day",
+    "b": [
+     "Russia and Ukraine agreed to pause their fighting for the holidays. A pause like this is called a [[ukr-ceasefire|ceasefire]]. The United States helped arrange it.",
+     "The pause lasts 48 hours. On its first day it was mostly holding. Each side said the other had broken it.",
+     "Ukraine's president wants one longer pause. Russia says only the three planned pauses exist. Leaders in Europe asked for a longer pause."
+    ]
+   },
+   "o": {
+    "t": "Ukraine holiday pause was largely holding on its first day",
+    "b": [
+     "A 48-hour [[ukr-ceasefire|ceasefire]], meaning an agreed pause in fighting, between Russia and Ukraine was reported to be largely holding on its first day. It began late on 23 December, arranged with help from the United States. It is the first of three planned pauses, for Christmas, New Year and Orthodox Christmas.",
+     "Each side accused the other of breaking it. Russia's [[ukr-ministry|defence ministry]] said it was \"strictly observing\" the pause. A ceasefire needs both sides to keep to it, so it can be [[ukr-fragile|fragile]], meaning easily broken.",
+     "Ukraine's President Volodymyr Zelenskyy proposed joining the three pauses into one unbroken [[ukr-truce|truce]]. He said: \"it would be even better not to return to war after these ceasefires.\" Russia said only the three agreed pauses exist. Leaders of France, Germany, Italy, Poland, the UK and the European Union called for a \"full and continuous ceasefire\" from 24 December to 8 January."
+    ]
+   },
+   "think": "When two people agree to stop arguing for a while, what helps them keep that promise, and what could help the calm last longer?",
+   "quiz": {
+    "q": "What did Ukraine's president propose?",
+    "a": [
+     "Joining the three pauses into one unbroken truce",
+     "Ending the first pause early",
+     "Adding a fourth pause",
+     "Making each pause shorter"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Associated Press via Philadelphia Inquirer, 24 Dec",
+     "https://www.inquirer.com/news/nation-world/russia-ukraine-christmas-truce-us-20261224.html"
+    ],
+    [
+     "Reuters via SBS News, 25 Dec",
+     "https://sbs.com.au/news/article/christmas-truce-holds-despite-russia-and-ukraine-accusing-each-other-of-violations/j1gf86oe8"
+    ],
+    [
+     "Al Jazeera, 24 Dec",
+     "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold"
+    ]
+   ],
+   "where": {
+    "n": "Ukraine",
+    "lat": 49.0,
+    "lon": 32.0
+   },
+   "olderOnly": true,
+   "sensitive": "conflict"
+  },
+  {
+   "id": "in-chennai-total-chess-tour",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "♟️",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "Chennai will host the start of a big new chess contest",
+    "b": [
+     "A big new chess contest is coming to [[chs-chennai|Chennai]]. It will start there in March 2027.",
+     "It is called the [[chs-tour|Total Chess World Championship Tour]]. Players will play chess at three speeds. Two of them, rapid and blitz, are faster kinds of chess.",
+     "At the end, one player becomes the [[champion|champion]]. Chess star [[chs-anand|Viswanathan Anand]] is from Chennai. He welcomed the news."
+    ]
+   },
+   "o": {
+    "t": "Chennai to host the first round of a new world chess tour",
+    "b": [
+     "[[chs-chennai|Chennai]] will host the opening round of a new world chess competition in March 2027. It is called the [[chs-tour|Total Chess World Championship Tour]], and 2027 is its first season. A tour is a competition made up of several rounds. The deal with the Tamil Nadu government lasts three years. [[chs-anand|Viswanathan Anand]], the former world [[champion|champion]] from Chennai, welcomed the news.",
+     "The season has four rounds. Players compete in three [[chs-format|formats]], or ways of playing: Fast Classic, Rapid and Blitz. Rapid and blitz are faster forms of the game. The fourth round is a grand finale, which crowns one combined world champion.",
+     "Before then, there is more fast chess to follow. The World Rapid and Blitz Championships begin on Saturday 26 December in Istanbul and run until 30 December. India's Arjun Erigaisi, R Praggnanandhaa and Harika Dronavalli are all entered."
+    ]
+   },
+   "think": "Some people think best slowly and some think best quickly. Which are you, and when does each way help?",
+   "quiz": {
+    "q": "How many rounds does a season of the new chess tour have?",
+    "a": [
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "FIDE, 23 Dec",
+     "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/"
+    ],
+    [
+     "ANI via Asianet Newsable, 23 Dec",
+     "https://newsable.asianetnews.com/sports/chennai-named-host-city-for-2027-total-chess-world-championship-tour-articleshow-gz2nxwq"
+    ],
+    [
+     "ChessBase India, 23 Dec",
+     "https://chessbase.in/news-bites/total-chess-comes-to-chennai-in-march-2027"
+    ],
+    [
+     "FIDE, 28 Nov",
+     "https://www.fide.com/powerhouse-at-the-fide-world-rapid-blitz-championships-2026-registration-deadline-approaching/"
+    ],
+    [
+     "The Week in Chess, 23 Dec",
+     "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026"
+    ]
+   ],
+   "where": {
+    "n": "Chennai, Tamil Nadu",
+    "lat": 13.1,
+    "lon": 80.3
+   }
+  },
+  {
+   "id": "g-rassat-campiglio-slalom",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "⛷️",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "French skier wins a very close race in Italy",
+    "b": [
+     "[[ski-rassat|Paco Rassat]] is a skier from France. On Wednesday he won a big ski race in Italy.",
+     "The race was a [[ski-slalom|slalom]]. Each skier goes down the course two times. The two times are added together.",
+     "Lucas Pinheiro Braathen of Brazil was fastest the first time. Then Rassat passed him. Rassat won by less than half a second."
+    ]
+   },
+   "o": {
+    "t": "France's Paco Rassat wins World Cup slalom in Italy",
+    "b": [
+     "France's [[ski-rassat|Paco Rassat]] won a [[ski-worldcup|World Cup]] ski race at [[ski-campiglio|Madonna di Campiglio]] in Italy on Wednesday 23 December. The World Cup is a series of races, with standings that add up how each skier does overall. It was Rassat's third World Cup win.",
+     "The race was a [[ski-slalom|slalom]]. Each skier makes two runs down the course and the two times are added. So the leader after the first run can still be caught. Lucas Pinheiro Braathen of Brazil led after the first run but finished second, 0.43 seconds behind Rassat's total of 1 minute 40.47 seconds.",
+     "The gaps were tiny. The top three finishers make the [[ski-podium|podium]]. Tanguy Nef of Switzerland was third. Clément Noël of France was fourth, just four hundredths of a second behind Nef. The next men's races are in Bormio, Italy, on 28 and 29 December."
+    ]
+   },
+   "think": "Rassat was behind after the first run but kept going. When have you caught up after a slow start?",
+   "quiz": {
+    "q": "How far behind the winner did Lucas Pinheiro Braathen finish?",
+    "a": [
+     "0.04 seconds",
+     "0.43 seconds",
+     "1.05 seconds",
+     "3 seconds"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "AFP via Yahoo Sports, 23 Dec",
+     "https://uk.sports.yahoo.com/news/frances-rassat-wins-madonna-di-222858288.html"
+    ],
+    [
+     "ANSA, 23 Dec",
+     "https://www.ansa.it/sito/notizie/sport/sci/2026/12/23/cdm-al-francese-rassat-lo-slalom-di-madonna-di-campiglio_fa4f77c3-b422-44ce-91f9-4dae69bcb935.html"
+    ],
+    [
+     "Sky Sport Italia, 23 Dec",
+     "https://sport.sky.it/altri-sport/sci/2026/12/23/coppa-mondo-sci-slalom-maschile-madonna-di-campiglio-risultati-oggi"
+    ],
+    [
+     "Ski Racing Media, 23 Dec",
+     "https://skiracing.com/paco-rassat-madonna-di-campiglio-slalom-2026/"
+    ]
+   ],
+   "where": {
+    "n": "Madonna di Campiglio, Italy",
+    "lat": 46.2,
+    "lon": 10.8
+   }
+  },
+  {
+   "id": "in-catfish-genome-ccmb",
+   "scope": "IN",
+   "cat": "science",
+   "emoji": "🐟",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "Scientists learn how a tough catfish lives in dirty water",
+    "b": [
+     "The [[cat-african-catfish|African catfish]] is a tough fish. It can live in dirty water with little oxygen.",
+     "It is an [[cat-invasive|invasive species]] in India. That means it spreads where it does not naturally belong. It can crowd out local fish.",
+     "Scientists in Hyderabad read its [[cat-genome|genome]]. A genome is all the DNA instructions in a living thing. They say cleaner water helps local fish."
+    ]
+   },
+   "o": {
+    "t": "Hyderabad scientists find how a tough catfish survives dirty water",
+    "b": [
+     "The [[cat-african-catfish|African catfish]] can live in polluted lakes and rivers with little oxygen. It is an [[cat-invasive|invasive species]], a living thing that spreads in a place where it does not naturally belong and can crowd out local species.",
+     "Scientists at [[cat-ccmb|CSIR-CCMB]], a research centre in Hyderabad, read the [[cat-genome|genome]], all the DNA instructions in a living thing, of this fish and of a native Indian catfish. Most animals with backbones have one copy of a gene called myoglobin. Air-breathing catfishes have 8 to 16. Extra genes like these help the fish live in low-oxygen, polluted water.",
+     "Native Indian catfishes share these genes without being invasive. So the scientists say people drive the spread, through illegal farming and escapes from ponds. In findings reported on 22 December, they recommend enforcing the ban on breeding and import, detecting the fish early and reducing water pollution."
+    ]
+   },
+   "think": "If a plant or animal is spreading where it does not belong, what could people do to help the local ones?",
+   "quiz": {
+    "q": "How many copies of the myoglobin gene do air-breathing catfishes have?",
+    "a": [
+     "Just one",
+     "2 to 4",
+     "8 to 16",
+     "More than 100"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Deccan Chronicle, 22 Dec",
+     "https://www.deccanchronicle.com/southern-states/telangana/african-catfishs-genetic-edge-revealed-2016515"
+    ],
+    [
+     "Telangana Today, 23 Dec",
+     "https://telanganatoday.com/ccmb-maps-african-catfish-survival-genes"
+    ],
+    [
+     "United News of India, 22 Dec",
+     "https://www.uniindia.com/south-india/science-telangana-genome-african-catfish/285993"
+    ]
+   ],
+   "where": {
+    "n": "Hyderabad, Telangana",
+    "lat": 17.4,
+    "lon": 78.5
+   }
+  },
+  {
+   "id": "g-huanjiang-wren-babbler",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🐦",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "A bird in southern China is named a new species",
+    "b": [
+     "Scientists have named a new kind of bird. It is called the [[wb-huanjiang|Huanjiang wren-babbler]]. It lives in forests in [[wb-guangxi|Guangxi]], in southern China.",
+     "The first one was collected in 1994. People thought it was a local type of another bird.",
+     "Scientists looked at its feathers, its bill and its [[wb-dna|DNA]]. A bill is a beak. They say it is its own [[wb-species|species]], or kind, of bird."
+    ]
+   },
+   "o": {
+    "t": "Bird first collected in 1994 is named a new species in China",
+    "b": [
+     "Scientists have named a new [[wb-species|species]], or kind, of bird: the [[wb-huanjiang|Huanjiang wren-babbler]]. It lives in forest on limestone, a kind of rock, in the Huanjiang area of [[wb-guangxi|Guangxi]], in southern China. The first one was collected in 1994.",
+     "Until now, it was treated as a [[wb-subspecies|subspecies]], a local type, of the streaked wren-babbler. Scientists compared looks and [[wb-dna|DNA]], the instructions inside living things. This bird has no white spots on its wing feathers. Its lower bill, or beak, is yellow, where its relatives have a dark one.",
+     "The DNA shows its line split from its relatives about 8.16 million years ago. It also shows a small population, meaning few birds. The study, reported on 23 December, is in the journal Avian Research. Its authors propose that the bird be listed as \"Vulnerable\", meaning at risk. That is the scientists' proposal, not an official listing."
+    ]
+   },
+   "think": "How would you tell two birds apart if they looked almost the same?",
+   "quiz": {
+    "q": "What colour is the lower bill of the Huanjiang wren-babbler?",
+    "a": [
+     "Yellow",
+     "Dark",
+     "White",
+     "Red"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "EurekAlert, 23 Dec",
+     "https://www.eurekalert.org/news-releases/1157126"
+    ],
+    [
+     "Sci.News, 23 Dec",
+     "https://www.sci.news/biology/gypsophila-huanjiangensis-15288.html"
+    ]
+   ],
+   "where": {
+    "n": "Guangxi, China",
+    "lat": 23.6,
+    "lon": 108.3
+   }
+  },
+  {
+   "id": "g-us-holiday-shopping",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🛍️",
+   "date": "2026-12-22",
+   "kind": "news",
+   "x": {
+    "t": "Holiday shopping grows in the United States",
+    "b": [
+     "People in the United States spent more on holiday shopping this year. A payments company called Mastercard counted it.",
+     "Mastercard says [[shop-retail|sales]] grew by [[shop-percent|5.7%]]. Electronics grew fastest. Shopping [[shop-online|online]] grew much more than shopping in shops.",
+     "But these are early numbers. Part of the rise can come from higher prices. Spending more does not always mean buying more things."
+    ]
+   },
+   "o": {
+    "t": "US holiday shopping grew 5.7%, early Mastercard figures say",
+    "b": [
+     "Holiday shopping in the United States grew this year, according to early figures from the payments company Mastercard. Its measure, called Mastercard SpendingPulse, says [[shop-retail|retail sales]], meaning what shops and websites sell to shoppers, rose [[shop-percent|5.7%]] from a year earlier between 1 November and 20 December. Cars and fuel are not counted.",
+     "Mastercard says [[shop-online|online]] sales rose 13.7%, far ahead of sales in shops, which rose 2.9%. Electronics and software was the fastest-growing group, up 18.4%. Clothing rose 3%, jewellery 1% and restaurants 6%.",
+     "But take care. Mastercard says the figures are preliminary, meaning early, and are not adjusted for [[shop-inflation|inflation]], which is when prices go up over time. So part of the rise can come from higher prices, not from people buying more things. When you read a sales number, it helps to ask whether prices changed too."
+    ]
+   },
+   "think": "If your family spent more at the shops this year than last year, how could you tell whether you bought more things or the same things cost more?",
+   "quiz": {
+    "q": "According to Mastercard, which group grew fastest?",
+    "a": [
+     "Electronics and software",
+     "Clothing",
+     "Jewellery",
+     "Restaurants"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Mastercard, 22 Dec",
+     "https://www.mastercard.com/global/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+    ],
+    [
+     "investingLive, 22 Dec",
+     "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/"
+    ]
+   ],
+   "where": {
+    "n": "United States",
+    "lat": 39.8,
+    "lon": -98.6
    }
   }
  ],
@@ -323,376 +796,829 @@
    "To call off a rocket launch and try again another time.",
    "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
   ],
-  "fossil": [
-   "Fossil",
-   "science",
-   "What is left of a plant or animal from very long ago, often kept in rock.",
-   "The remains or traces of a plant or animal that lived very long ago, usually preserved in rock."
-  ],
   "rocket": [
    "Rocket",
    "tech",
    "A machine that shoots up into the sky by pushing hot gas out behind it.",
    "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
   ],
-  "iss-station": [
-   "International Space Station",
-   "places",
-   "A big spacecraft where astronauts live and work.",
-   "A spacecraft where astronauts live and work. Astronauts go outside on spacewalks to build and maintain it."
+  "un-un": [
+   "United Nations",
+   "civics",
+   "A group of 193 member countries. It is called the UN for short.",
+   "An organisation of countries, called the UN for short. Its General Assembly has 193 member countries and its leader is the Secretary-General."
   ],
-  "iss-spacewalk": [
+  "un-assembly": [
+   "General Assembly",
+   "civics",
+   "The part of the UN that has 193 member countries.",
+   "The part of the United Nations with 193 member countries. It appoints the Secretary-General after the Security Council recommends a person."
+  ],
+  "un-council": [
+   "Security Council",
+   "civics",
+   "A part of the UN that suggests who should be the leader.",
+   "A United Nations body that recommends who should be Secretary-General. The General Assembly then makes the appointment."
+  ],
+  "un-sg": [
+   "Secretary-General",
+   "civics",
+   "The leader of the United Nations.",
+   "The title of the leader of the United Nations. António Guterres holds the job until 31 December 2026."
+  ],
+  "un-caretaker": [
+   "Caretaker",
+   "words",
+   "Someone who does a job for a short time until a new person is chosen.",
+   "A person who does a job for a short time until a permanent person is chosen. Another word for this is interim."
+  ],
+  "sw-spacewalk": [
    "Spacewalk",
    "words",
    "When astronauts go outside their spacecraft to work.",
-   "When astronauts work outside their spacecraft in space suits."
+   "When astronauts work outside their spacecraft in spacesuits."
   ],
-  "iss-loop": [
+  "sw-connector": [
+   "Connector",
+   "tech",
+   "A part that joins a pipe or a wire to a machine.",
+   "A part that joins a fluid line or an electrical cable to a machine. One fluid-line connector on the failed pump was stuck."
+  ],
+  "sw-loop": [
    "Cooling loop",
    "science",
-   "Part of the station that keeps it cool. A pump moves a chemical called ammonia around it.",
-   "One of two systems outside the space station that carry ammonia to keep it cool. A pump moves the ammonia around the loop."
+   "A part of the space station that helps keep it cool.",
+   "A system outside the space station that uses ammonia for cooling. The pump in the loop called Loop B stopped on 21 December."
   ],
-  "iss-csa": [
-   "Canadian Space Agency",
-   "civics",
-   "Canada's space agency. Astronaut Joshua Kutryk works for it.",
-   "Canada's space agency. Astronaut Joshua Kutryk works for it."
-  ],
-  "cur-curiosity": [
-   "Curiosity",
-   "tech",
-   "A NASA robot that explores Mars. It landed in 2012.",
-   "A NASA rover that landed in Gale Crater on Mars in August 2012. It is now the longest-operating mission on the surface of Mars."
-  ],
-  "cur-sol": [
-   "Sol",
-   "science",
-   "A day on Mars.",
-   "A Martian day. On 23 December 2026, Curiosity reached its 5,112th sol."
-  ],
-  "cur-opportunity": [
-   "Opportunity",
-   "tech",
-   "An earlier NASA rover on Mars. It worked for 5,111 sols.",
-   "An earlier NASA rover on Mars. It worked for 5,111 sols, the record until Curiosity passed it."
-  ],
-  "cur-sharp": [
-   "Mount Sharp",
-   "places",
-   "A mountain on Mars. Curiosity has climbed 1 kilometre up it.",
-   "A mountain on Mars. Curiosity has climbed 1 kilometre (3,281 feet) up it."
-  ],
-  "cur-gale": [
-   "Gale Crater",
-   "places",
-   "The place on Mars where Curiosity landed.",
-   "The crater on Mars where Curiosity landed in August 2012."
-  ],
-  "hz-strait": [
-   "Strait of Hormuz",
-   "places",
-   "A narrow strip of sea between Iran and Oman. Many ships sail through it.",
-   "A narrow waterway, about 33 km wide at its narrowest, between Iran and Oman. It links the Persian Gulf to the Gulf of Oman."
-  ],
-  "hz-iran": [
-   "Iran",
-   "places",
-   "A country on one side of the Strait of Hormuz.",
-   "A country on the north side of the Strait of Hormuz. It is one of the countries that export oil through the strait."
-  ],
-  "hz-lng": [
-   "LNG",
-   "science",
-   "A kind of gas fuel carried on ships.",
-   "Short for liquefied natural gas, a fuel carried on ships. Before the war, about a fifth of the world's LNG passed through the Strait of Hormuz."
-  ],
-  "hz-unops": [
-   "UNOPS",
-   "civics",
-   "A team at the United Nations, or UN.",
-   "The UN Office for Project Services, part of the United Nations. Its head is Jorge Moreira da Silva."
-  ],
-  "hz-fertiliser": [
-   "Fertiliser",
-   "science",
-   "Something farmers use to help crops grow.",
-   "Something farmers use to help crops grow. The UN plan is for ships carrying fertiliser to pass the strait safely."
-  ],
-  "beth-bethlehem": [
-   "Bethlehem",
-   "places",
-   "A town. Christians believe Jesus was born there.",
-   "A town where, Christians believe, Jesus was born. Manger Square and the Church of the Nativity are there."
-  ],
-  "beth-jerusalem": [
-   "Jerusalem",
-   "places",
-   "A city. Each Christmas Eve, a parade goes from there to Bethlehem.",
-   "The city where the traditional Christmas Eve procession to Bethlehem begins."
-  ],
-  "beth-pizzaballa": [
-   "Pierbattista Pizzaballa",
+  "sw-mission-control": [
+   "Mission control",
    "people",
-   "A church leader. He leads the Christmas Eve parade to Bethlehem.",
-   "A cardinal and the most senior Catholic leader in the Holy Land. He leads the Christmas Eve procession from Jerusalem to Bethlehem."
+   "The team on Earth that guides astronauts in space.",
+   "The team on the ground that guides a space mission and tells the crew what to do next."
   ],
-  "beth-manger": [
-   "Manger Square",
+  "cri-international": [
+   "International match",
+   "words",
+   "A match between teams from two countries.",
+   "A match played between the national teams of two countries, such as India and Sri Lanka."
+  ],
+  "cri-cuttack": [
+   "Cuttack",
    "places",
-   "The big square in Bethlehem where people celebrate Christmas.",
-   "The square at the centre of Bethlehem's Christmas celebrations."
+   "A city in Odisha, India.",
+   "A city in the Indian state of Odisha. India played Sri Lanka at the Barabati Stadium there on 24 December."
   ],
-  "beth-nativity": [
-   "Church of the Nativity",
-   "places",
-   "A church in Bethlehem.",
-   "A church in Bethlehem. St Catherine's Church, where Midnight Mass is held, is next to it."
-  ],
-  "jai-jaiswal": [
-   "Yashasvi Jaiswal",
+  "cri-kishan": [
+   "Ishan Kishan",
    "people",
-   "A cricket player who plays for Mumbai.",
-   "A batter who plays for Mumbai in India's national one-day competition."
+   "A cricket player who bats for India.",
+   "An India batter who scored 82 off 54 balls against Sri Lanka in Cuttack."
   ],
-  "jai-century": [
-   "Century",
+  "cri-t20": [
+   "T20",
    "words",
-   "When one batter scores 100 runs or more.",
-   "In cricket, a score of 100 runs or more by one batter in one innings. It is also called a hundred."
+   "A short kind of cricket match.",
+   "A short form of cricket in which each side bats for 20 overs."
   ],
-  "jai-notout": [
-   "Not out",
+  "cri-series": [
+   "Series",
    "words",
-   "When a batter is still batting at the end.",
-   "A batter is not out when they are still batting at the end of their team's innings."
+   "A set of matches between the same two teams.",
+   "A set of matches between the same two teams. India's series against Sri Lanka has three matches."
   ],
-  "jai-vht": [
-   "Vijay Hazare Trophy",
+  "gag-gaganyaan": [
+   "Gaganyaan",
+   "tech",
+   "India's plan to send astronauts to space.",
+   "India's human spaceflight programme. Its first mission with astronauts, H1, is targeted for 2028."
+  ],
+  "gag-uncrewed": [
+   "Uncrewed",
+   "words",
+   "With no people on board.",
+   "Flying with no people on board. Gaganyaan has three uncrewed missions, G1, G2 and G3, before its first crewed one."
+  ],
+  "gag-escape": [
+   "Crew Escape System",
+   "tech",
+   "A part of the rocket made to help the crew get away.",
+   "A system on the rocket for the crew's escape. It is ready for the G1 mission."
+  ],
+  "gag-parachute": [
+   "Parachute",
+   "tech",
+   "A big cloth that opens in the air to slow a fall.",
+   "A large cloth canopy that opens in the air to slow something down. Two air-drop tests checked the parachute system that slows the Crew Module."
+  ],
+  "ken-outbreak": [
+   "Outbreak",
+   "science",
+   "When an illness starts to spread among people.",
+   "When a disease spreads among people. Kenya's Ebola outbreak was declared over after 42 days in a row with no new confirmed case."
+  ],
+  "ken-ebola": [
+   "Ebola",
+   "science",
+   "A serious illness.",
+   "A serious illness. The type in Kenya's outbreak was called Bundibugyo."
+  ],
+  "ken-contact": [
+   "Contact",
+   "science",
+   "Someone who has been near a person who is ill.",
+   "A person who has been near someone who is ill. Health workers in Kenya identified and followed 135 contacts."
+  ],
+  "ken-who": [
+   "World Health Organization",
    "civics",
-   "A cricket competition in India.",
-   "India's national one-day cricket competition. Mumbai and Hyderabad play in it."
+   "A world health body, called the WHO for short.",
+   "A world health body, known as the WHO. It commended Kenya when the outbreak was declared over."
   ],
-  "jai-bengaluru": [
-   "Bengaluru",
+  "mis-mistletoe": [
+   "Mistletoe",
+   "science",
+   "A plant many people hang up at Christmas.",
+   "European mistletoe is a plant many people hang up at Christmas. It holds the record for the largest genome ever read and pieced together."
+  ],
+  "mis-dna": [
+   "DNA",
+   "science",
+   "The instructions inside every living thing.",
+   "The instructions inside living things, written in a code of letters. One mistletoe cell holds about 60 metres of it."
+  ],
+  "mis-genome": [
+   "Genome",
+   "science",
+   "All the DNA instructions in a living thing.",
+   "All the DNA instructions in a living thing. The mistletoe genome has 94 billion letters."
+  ],
+  "mis-kew": [
+   "Royal Botanic Gardens, Kew",
    "places",
-   "A big city in south India.",
-   "A city in southern India where Mumbai played Hyderabad on 24 December."
+   "A garden in the UK that took part in the mistletoe work.",
+   "A botanic garden in the UK. It took part in the mistletoe genome work with the Wellcome Sanger Institute."
+  ],
+  "hip-pygmy-hippo": [
+   "Pygmy hippo",
+   "science",
+   "An endangered kind of hippo. Few are left in the wild.",
+   "An endangered kind of hippo. The zoo says fewer than 2,500 are left in the wild."
+  ],
+  "hip-zoo": [
+   "Metro Richmond Zoo",
+   "places",
+   "A zoo in Virginia, USA. The baby hippo was born there.",
+   "A zoo in Virginia, USA. A male pygmy hippo calf was born there on 21 December 2026."
+  ],
+  "hip-endangered": [
+   "Endangered",
+   "words",
+   "When few of a kind of animal are left in the wild.",
+   "A word for a kind of animal or plant with few left in the wild, so it is at risk of disappearing."
+  ],
+  "hip-calf": [
+   "Calf",
+   "words",
+   "A baby hippo.",
+   "The word for a baby hippo. This calf is the fourth for his parents, Iris and Corwin."
+  ],
+  "sc-space-city": [
+   "Space City",
+   "places",
+   "A big area planned for private space companies in Andhra Pradesh.",
+   "A park for private space companies planned at Routhusuramala in Tirupati district, Andhra Pradesh. It covers about 4,918 acres."
+  ],
+  "sc-foundation-stone": [
+   "Foundation stone",
+   "words",
+   "The first stone laid to mark the start of building.",
+   "The first stone laid to mark the start of building. Foundation stones for two Space City projects are due to be laid on 25 December."
+  ],
+  "sc-spaceport": [
+   "Spaceport",
+   "places",
+   "A place where rockets launch.",
+   "A place where rockets are launched. India's spaceport is the Satish Dhawan Space Centre at Sriharikota."
+  ],
+  "sc-acre": [
+   "Acre",
+   "words",
+   "A measure of land.",
+   "A unit for measuring areas of land. Space City covers about 4,918 acres."
+  ],
+  "sc-crore": [
+   "Crore",
+   "words",
+   "A number word used in India. One crore is ten million.",
+   "A number word used in India: one crore is ten million."
+  ],
+  "ukr-ceasefire": [
+   "Ceasefire",
+   "words",
+   "When two sides agree to stop fighting for a time.",
+   "An agreement between two sides to stop fighting, for a set time or for longer."
+  ],
+  "ukr-truce": [
+   "Truce",
+   "words",
+   "An agreed stop in fighting.",
+   "An agreed stop in fighting between two sides. It means much the same as a ceasefire."
+  ],
+  "ukr-ministry": [
+   "Defence ministry",
+   "civics",
+   "The part of a government that looks after its armed forces.",
+   "The part of a country's government in charge of its armed forces. Russia's defence ministry said it was \"strictly observing\" the pause."
+  ],
+  "ukr-fragile": [
+   "Fragile",
+   "words",
+   "Easily broken.",
+   "Easily broken. A fragile agreement can fail if one side stops keeping to it."
+  ],
+  "chs-chennai": [
+   "Chennai",
+   "places",
+   "A city in Tamil Nadu, India.",
+   "A city in the Indian state of Tamil Nadu. It will host the first round of a new world chess tour in March 2027."
+  ],
+  "chs-tour": [
+   "Total Chess World Championship Tour",
+   "civics",
+   "A new chess contest with four rounds.",
+   "A new world chess competition. Its first season, in 2027, has four rounds and three formats: Fast Classic, Rapid and Blitz."
+  ],
+  "chs-anand": [
+   "Viswanathan Anand",
+   "people",
+   "A chess star from Chennai.",
+   "A former world chess champion from Chennai."
+  ],
+  "chs-format": [
+   "Format",
+   "words",
+   "A way of playing a game.",
+   "A way of playing a game. The new chess tour has three formats: Fast Classic, Rapid and Blitz."
+  ],
+  "ski-rassat": [
+   "Paco Rassat",
+   "people",
+   "A ski racer from France.",
+   "A French ski racer. His win at Madonna di Campiglio was his third in the World Cup."
+  ],
+  "ski-slalom": [
+   "Slalom",
+   "words",
+   "A ski race with two runs.",
+   "A ski race in which each skier makes two runs and the two times are added."
+  ],
+  "ski-worldcup": [
+   "World Cup",
+   "civics",
+   "A set of big ski races.",
+   "A series of ski races with overall standings that add up how each skier does."
+  ],
+  "ski-campiglio": [
+   "Madonna di Campiglio",
+   "places",
+   "A place in Italy where ski races are held.",
+   "A place in Italy that hosts a World Cup slalom known as the 3Tre. This year's race was the 73rd."
+  ],
+  "ski-podium": [
+   "Podium",
+   "words",
+   "The top three places in a race.",
+   "The first three places in a race. The top three finishers are said to be on the podium."
+  ],
+  "cat-african-catfish": [
+   "African catfish",
+   "science",
+   "A tough fish that can live in dirty water with little oxygen.",
+   "An invasive fish, scientific name Clarias gariepinus, that can live in low-oxygen, polluted water."
+  ],
+  "cat-invasive": [
+   "Invasive species",
+   "science",
+   "A living thing that spreads where it does not naturally belong.",
+   "A living thing that spreads in a place where it does not naturally belong and can crowd out local species."
+  ],
+  "cat-genome": [
+   "Genome",
+   "science",
+   "All the DNA instructions in a living thing.",
+   "All the DNA instructions in a living thing. The Hyderabad scientists read the full genomes of two catfish species."
+  ],
+  "cat-ccmb": [
+   "CSIR-CCMB",
+   "places",
+   "A science centre in Hyderabad. Its scientists studied the catfish.",
+   "The Centre for Cellular and Molecular Biology in Hyderabad. Its team, led by Dr G. Umapathy, did the catfish study."
+  ],
+  "wb-huanjiang": [
+   "Huanjiang wren-babbler",
+   "science",
+   "A bird from southern China. It has been named a new species.",
+   "A newly named bird species, scientific name Gypsophila huanjiangensis, from limestone forest in Guangxi, southern China."
+  ],
+  "wb-guangxi": [
+   "Guangxi",
+   "places",
+   "A place in southern China where the bird lives.",
+   "A part of southern China. The Huanjiang wren-babbler lives in limestone forest in its Huanjiang area."
+  ],
+  "wb-species": [
+   "Species",
+   "science",
+   "One kind of living thing.",
+   "One kind of living thing, such as one kind of bird. Here, scientists used looks and DNA to decide the bird is a species of its own."
+  ],
+  "wb-subspecies": [
+   "Subspecies",
+   "science",
+   "A local type of a kind of animal.",
+   "A local type of a species. The Huanjiang wren-babbler was treated as a subspecies of the streaked wren-babbler until now."
+  ],
+  "wb-dna": [
+   "DNA",
+   "science",
+   "The instructions inside living things.",
+   "The instructions inside living things. Scientists compared DNA to see when this bird's line split from its relatives."
+  ],
+  "shop-retail": [
+   "Retail sales",
+   "words",
+   "What shops and websites sell to shoppers.",
+   "The total of what shops and websites sell to shoppers. Mastercard's figure does not count cars and fuel."
+  ],
+  "shop-percent": [
+   "Per cent",
+   "words",
+   "Out of every hundred. The sign for it is %.",
+   "Out of every hundred, written %. A rise of 5.7% means that every 100 spent a year earlier became 105.7."
+  ],
+  "shop-online": [
+   "Online shopping",
+   "tech",
+   "Buying things on the internet.",
+   "Buying things over the internet. Mastercard says online sales rose 13.7%, while sales in shops rose 2.9%."
+  ],
+  "shop-inflation": [
+   "Inflation",
+   "words",
+   "When prices go up over time.",
+   "When prices go up over time. Figures that are not adjusted for inflation can rise partly because things cost more."
+  ],
+  "astronaut": [
+   "Astronaut",
+   "words",
+   "A person trained to travel and work in space.",
+   "A person who is trained to travel and work in space."
+  ],
+  "champion": [
+   "Champion",
+   "words",
+   "The winner of a competition.",
+   "A person or team that has won a competition."
   ]
  },
  "deep": {
-  "g-iss-christmas-eve-spacewalk": {
-   "ctx": "The International Space Station has two outside cooling loops, and one of them shut down on 21 December with a failed pump. A spare pump was already on board, so NASA planned spacewalks to swap it in, with the second set for 26 December. Astronauts also fixed a cooling pump on a Christmas Eve spacewalk in 2013.",
-   "ask": "Spacewalks let astronauts fix things by hand, but they take careful planning and many hours outside. Should future space stations be built so that machines do more of the repairs, or are people working outside still the best way? What are the strongest reasons on each side?",
-   "jobs": [
-    "Astronaut",
-    "Spacecraft engineer",
-    "Flight controller"
-   ]
-  },
-  "g-hormuz-safe-passage": {
-   "ctx": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and, from there, to the world's oceans. Most of the oil and gas that passes through it goes to buyers in Asia. The UN's safe-passage plan for fertiliser ships still needs approval from both Iran and the United States.",
-   "ask": "Should a safe-passage plan start small, with only a few fertiliser ships a day, or should diplomats wait until they can agree a plan that covers all ships? What are the strongest reasons on each side?",
+  "g-un-first-woman-leader": {
+   "ctx": "The term of the current Secretary-General, António Guterres, ends on 31 December 2026, and the process of choosing the next one is not finished. It is the first time since 1961 that an interim, or temporary, leader has been chosen. Guterres said the \"highest glass ceiling in global diplomacy\" has shattered, using a phrase for an unseen barrier that keeps some people out of top jobs.",
+   "ask": "Catherine Pollard will lead for two months and will not be considered for the permanent job. Should a caretaker leader keep things steady and leave big decisions to the next leader, or use the full power of the job while holding it? What are the strongest reasons on each side?",
    "jobs": [
     "Diplomat",
-    "Merchant navy officer",
-    "Energy analyst"
+    "International civil servant",
+    "Interpreter"
    ]
   },
-  "in-jaiswal-third-vht-century": {
-   "ctx": "Jaiswal plays for Mumbai. His run of centuries began on 19 December, when PTI reported his unbeaten 106 off 100 balls as Mumbai beat Jharkhand by seven wickets. He then made 166 not out against Saurashtra before his third century in a row against Hyderabad.",
-   "ask": "When a player scores lots of runs in matches at home in India, should selectors pick them for the national team straight away, or should they also weigh other things, such as how the player does against the strongest teams?",
+  "g-iss-spacewalk-stuck-connector": {
+   "ctx": "The pump in the outside cooling loop called Loop B stopped on Monday 21 December, while the other loop, Loop A, is working normally. Before this spacewalk the plan had been a second spacewalk on Saturday 26 December; NASA now plans one or more additional spacewalks and says the dates are being re-evaluated. The failed pump will be swapped for the spare once the two remaining fluid lines are removed.",
+   "ask": "When a repair in space hits a problem, the crew can stop and wait for a new plan from the ground, or try to solve it on the spot while they are already outside. Which is the better way, and what are the strongest reasons on each side?",
    "jobs": [
-    "Cricket coach",
+    "Astronaut",
+    "Flight controller",
+    "Spacecraft engineer"
+   ]
+  },
+  "in-india-2000th-international": {
+   "ctx": "The match in Cuttack was the India men's team's 2,000th international, and only England and Australia had reached that number before. India's 191 for 8 was the highest T20 international total at the Cuttack ground. Ishan Kishan now has 1,343 T20 international runs in 2026.",
+   "ask": "Is a milestone like 2,000 matches mostly a sign of how good a team is, or mostly a sign of how long and how often it has played?",
+   "jobs": [
+    "Cricket statistician",
     "Sports journalist",
-    "Cricket statistician"
+    "Team physiotherapist"
    ]
   },
-  "g-curiosity-longest-mars-mission": {
-   "ctx": "Curiosity landed in Gale Crater on Mars in August 2012. On 23 December 2026, its 5,112th sol, it passed Opportunity's record by one sol to become the longest-operating mission on the surface of Mars. It has climbed 1 kilometre up Mount Sharp, a height it reached on 26 August 2026.",
-   "ask": "Curiosity is an older rover that still works well. Should space agencies keep spending money to run older machines that still work, or put more of that money into new missions with newer tools? What are good reasons on each side?",
+  "in-gaganyaan-g1-2027": {
+   "ctx": "Gaganyaan is India's human spaceflight programme, and its launch campaign activities began in October 2026. The astronauts, called Gaganyatris, trained in Russia and have finished two of three training semesters in India. Work is also going on for BAS-01, the first module of the Bharatiya Antariksh Station, India's planned space station, with two design reviews complete.",
+   "ask": "Every extra test flight without a crew gives engineers more to check, but it also means astronauts fly later. How should a space programme decide when it has tested enough to put people on board?",
    "jobs": [
-    "Robotics engineer",
-    "Planetary geologist",
-    "Mission operations engineer"
+    "Astronaut",
+    "Aerospace engineer",
+    "Test engineer"
    ]
   },
-  "g-bethlehem-christmas-eve": {
-   "ctx": "The procession from Jerusalem to Bethlehem is a Christmas Eve tradition, and scouts march in it playing bagpipes. Midnight Mass is held at St Catherine's Church, next to the Church of the Nativity.",
-   "ask": "Bethlehem's tourism is slowly recovering. What are the good sides, and the harder sides, of a town depending on visitors at special times of year?",
+  "g-kenya-ebola-outbreak-over": {
+   "ctx": "Kenya's outbreak was of a type of Ebola called Bundibugyo, and the first patient had travelled from the Democratic Republic of the Congo to Nairobi. Health workers identified and followed 135 contacts, and all the cases were in one linked group. An outbreak is declared over only after 42 days in a row with no new confirmed case, and the World Health Organization commended Kenya.",
+   "ask": "Following contacts means asking people who they have been near. During an outbreak, how should health workers balance one person's privacy with the need to protect everyone else?",
    "jobs": [
-    "Tour guide",
-    "Musician",
-    "Events manager"
+    "Epidemiologist",
+    "Public health nurse",
+    "Laboratory scientist"
+   ]
+  },
+  "g-mistletoe-genome-record": {
+   "ctx": "The mistletoe genome has 94 billion letters of DNA, more than 30 times the size of the human genome, and one mistletoe cell holds about 60 metres of DNA. The previous record holder was the South American lungfish. The work was part of the Darwin Tree of Life project, involving the Wellcome Sanger Institute and the Royal Botanic Gardens, Kew, in the UK.",
+   "ask": "Reading a whole genome takes scientists a great deal of time and effort. Should they try to read the genomes of as many living things as possible, or focus on the ones most useful to people, such as food crops? What are the best reasons on each side?",
+   "jobs": [
+    "Geneticist",
+    "Botanist",
+    "Bioinformatician"
+   ]
+  },
+  "g-pygmy-hippo-calf-richmond": {
+   "ctx": "The calf, born on 21 December 2026 at Metro Richmond Zoo, is the fourth for parents Iris and Corwin and their first son. Pygmy hippos are endangered, and the zoo says fewer than 2,500 are left in the wild. Mother and calf are bonding away from visitors, and the zoo will say when people can see them.",
+   "ask": "This calf was born in a zoo, while the zoo says fewer than 2,500 pygmy hippos are left in the wild. Is raising animals in zoos a good way to help an endangered species, or should more effort go to protecting the animals that still live in the wild? What are good reasons on each side?",
+   "jobs": [
+    "Zookeeper",
+    "Wildlife veterinarian",
+    "Conservation biologist"
+   ]
+  },
+  "in-space-city-tirupati": {
+   "ctx": "Space City covers about 4,918 acres at Routhusuramala in Tirupati district and is being developed by APIIC, a state government industry body. The site was chosen because it is near the Satish Dhawan Space Centre at Sriharikota, India's spaceport, and a 45 km, four-lane cargo road to the spaceport is proposed. Estimates for the whole park are possible investment of Rs 11,065 crore and about 8,300 jobs.",
+   "ask": "Both governments and private companies now work on rockets and space projects. Which space jobs are best done by private companies, and which by government space agencies? What are the strongest reasons on each side?",
+   "jobs": [
+    "Rocket engineer",
+    "Civil engineer",
+    "Town planner"
+   ]
+  },
+  "g-ukraine-pause-first-day": {
+   "ctx": "The 48-hour pause is the first of three planned for Christmas, New Year and Orthodox Christmas, arranged with the help of the United States. Russia's President Vladimir Putin said the pause was being observed by both sides, while each side accused the other of breaking it. Ukraine's president proposed one unbroken truce for the whole holiday period, Russia said only the three agreed pauses exist, and European leaders called for a \"full and continuous ceasefire\" from 24 December to 8 January.",
+   "ask": "Is a series of short pauses a useful step towards peace because each one that works can build a little trust, or is one long unbroken ceasefire the better place to start? What are the strongest reasons on each side?",
+   "jobs": [
+    "Diplomat",
+    "Mediator",
+    "Foreign correspondent"
+   ]
+  },
+  "in-chennai-total-chess-tour": {
+   "ctx": "The 2027 season is the first for the Total Chess World Championship Tour, and Chennai's hosting deal with the Tamil Nadu government and the Sports Development Authority of Tamil Nadu runs for three years. A pilot event in Budapest in November 2026 had 24 players, including Magnus Carlsen. Alireza Firouzja won it, with Anish Giri second and Fabiano Caruana third.",
+   "ask": "Should one champion be crowned across faster and slower forms of chess together, or is it fairer to keep a separate champion for each form?",
+   "jobs": [
+    "Chess coach",
+    "Chess arbiter",
+    "Sports event manager"
+   ]
+  },
+  "g-rassat-campiglio-slalom": {
+   "ctx": "The men's slalom at Madonna di Campiglio, known as the 3Tre, was held for the 73rd time. Rassat's winning time over two runs was 1 minute 40.47 seconds, with Pinheiro Braathen 0.43 seconds behind and Tanguy Nef 1.05 seconds behind. Pinheiro Braathen leads the overall World Cup standings, and the next men's races are in Bormio, Italy, on 28 and 29 December.",
+   "ask": "When fourth place misses the podium by four hundredths of a second, is the clock alone the fairest way to decide a race, or do such tiny gaps come down partly to luck?",
+   "jobs": [
+    "Ski coach",
+    "Sports timekeeper",
+    "Ski technician"
+   ]
+  },
+  "in-catfish-genome-ccmb": {
+   "ctx": "The team at CSIR-CCMB, led by Dr G. Umapathy, compared the two catfish genomes with 17 other catfish species and eight other fishes, including mudskippers and snakeheads. They estimate that the increase in myoglobin genes happened about 29 million years ago, and the fish also have extra genes that help break down toxins. The study is published in the journal Genome Research, and both genomes are publicly available.",
+   "ask": "The scientists recommend both enforcing the ban on breeding and import and reducing water pollution. If money and time are limited, which should come first: stopping people from farming the fish, or cleaning lakes and rivers so native fish can do well? What are good reasons on each side?",
+   "jobs": [
+    "Geneticist",
+    "Fisheries scientist",
+    "Conservation biologist"
+   ]
+  },
+  "g-huanjiang-wren-babbler": {
+   "ctx": "The Huanjiang wren-babbler, scientific name Gypsophila huanjiangensis, was first collected in 1994 and was treated as a subspecies of the streaked wren-babbler until now. DNA shows its line split from its relatives about 8.16 million years ago. The researchers include Tianlong Zhou of Yunnan University and Fang Zhou and Aiwu Jiang of Guangxi University, and they propose that the bird be listed as \"Vulnerable\".",
+   "ask": "The scientists propose that this bird be listed as \"Vulnerable\" in the same study that names it. When a newly named species seems to have a small population, should it be protected straight away, or should more study come first so that limited help goes where it is needed most?",
+   "jobs": [
+    "Ornithologist",
+    "Taxonomist",
+    "Conservation geneticist"
+   ]
+  },
+  "g-us-holiday-shopping": {
+   "ctx": "Mastercard SpendingPulse says US retail sales, not counting cars and fuel, rose 5.7% from a year earlier between 1 November and 20 December. Online sales rose 13.7% while sales in shops rose 2.9%. The figures are preliminary and are not adjusted for inflation, so part of the rise can come from higher prices.",
+   "ask": "Is a rise in shopping a good sign that families are doing well, or can it simply show that things cost more? What would you want to know before deciding?",
+   "jobs": [
+    "Economist",
+    "Retail buyer",
+    "Data analyst"
    ]
   }
  },
  "keys": {
-  "g-iss-christmas-eve-spacewalk": {
+  "g-un-first-woman-leader": {
    "type": "number",
-   "v": "780 pounds",
-   "l": "How much the spare cooling pump weighs (354 kg)"
+   "v": "193",
+   "l": "Member countries in the UN General Assembly, which appointed the caretaker leader"
   },
-  "g-hormuz-safe-passage": {
+  "g-iss-spacewalk-stuck-connector": {
    "type": "number",
-   "v": "33 km",
-   "l": "About how wide the Strait of Hormuz is at its narrowest point"
+   "v": "6 hours 20 minutes",
+   "l": "How long the Christmas Eve spacewalk lasted"
   },
-  "in-jaiswal-third-vht-century": {
+  "in-india-2000th-international": {
+   "type": "number",
+   "v": "2,000",
+   "l": "International matches played by India's men's cricket team"
+  },
+  "in-gaganyaan-g1-2027": {
+   "type": "number",
+   "v": "8,000+",
+   "l": "Qualification tests completed for Gaganyaan"
+  },
+  "g-kenya-ebola-outbreak-over": {
+   "type": "number",
+   "v": "42 days",
+   "l": "Days in a row with no new confirmed case before the outbreak was declared over"
+  },
+  "g-mistletoe-genome-record": {
+   "type": "number",
+   "v": "94 billion",
+   "l": "Letters of DNA in the mistletoe genome"
+  },
+  "g-pygmy-hippo-calf-richmond": {
+   "type": "number",
+   "v": "2,500",
+   "l": "Pygmy hippos left in the wild: fewer than this, the zoo says"
+  },
+  "in-space-city-tirupati": {
+   "type": "number",
+   "v": "4,918 acres",
+   "l": "About how much land Space City covers"
+  },
+  "g-ukraine-pause-first-day": {
+   "type": "number",
+   "v": "48 hours",
+   "l": "How long the holiday pause in fighting was planned to last"
+  },
+  "in-chennai-total-chess-tour": {
    "type": "number",
    "v": "3",
-   "l": "Centuries in a row for Yashasvi Jaiswal in the Vijay Hazare Trophy"
+   "l": "Formats in the new chess tour: Fast Classic, Rapid and Blitz"
   },
-  "g-curiosity-longest-mars-mission": {
+  "g-rassat-campiglio-slalom": {
    "type": "number",
-   "v": "5,112",
-   "l": "Sols (Martian days) Curiosity had worked on Mars by 23 December 2026"
+   "v": "0.43 seconds",
+   "l": "Gap between winner Paco Rassat and second-placed Lucas Pinheiro Braathen"
   },
-  "g-bethlehem-christmas-eve": {
+  "in-catfish-genome-ccmb": {
    "type": "number",
-   "v": "2nd",
-   "l": "Year of public Christmas celebrations in Bethlehem since they returned"
+   "v": "8 to 16",
+   "l": "Copies of the myoglobin gene in air-breathing catfishes (most animals with backbones have one)"
+  },
+  "g-huanjiang-wren-babbler": {
+   "type": "number",
+   "v": "8.16 million",
+   "l": "Years since the bird's line split from its relatives, its DNA shows"
+  },
+  "g-us-holiday-shopping": {
+   "type": "number",
+   "v": "5.7%",
+   "l": "Rise in US holiday retail sales from a year earlier, according to early Mastercard figures"
   }
  },
  "xkeys": {
-  "g-iss-christmas-eve-spacewalk": {
+  "g-un-first-woman-leader": {
    "type": "check",
-   "q": "When will the spare pump be fitted?",
+   "q": "Where does Catherine Pollard come from?",
    "a": [
-    "On Saturday",
-    "Next year"
+    "Guyana",
+    "New York"
    ],
    "c": 0,
-   "right": "Right! Astronauts plan to fit it on Saturday.",
-   "wrong": "Not quite. Astronauts plan to fit it on Saturday."
+   "right": "Right! She comes from Guyana, a country in South America.",
+   "wrong": "Not quite. She comes from Guyana, a country in South America."
   },
-  "g-hormuz-safe-passage": {
+  "g-iss-spacewalk-stuck-connector": {
    "type": "check",
-   "q": "What would ships in the UN plan carry?",
+   "q": "What got stuck during the spacewalk?",
    "a": [
-    "Fertiliser",
-    "Toys"
+    "A connector on a pipe",
+    "The astronauts' boots"
    ],
    "c": 0,
-   "right": "Right! The plan is for ships carrying fertiliser, which helps farmers grow crops.",
-   "wrong": "Not quite. The plan is for ships carrying fertiliser, which helps farmers grow crops."
+   "right": "Right! One connector on a pipe was stuck.",
+   "wrong": "Not quite. One connector on a pipe was stuck."
   },
-  "in-jaiswal-third-vht-century": {
+  "in-india-2000th-international": {
    "type": "check",
-   "q": "How many centuries in a row has Jaiswal scored?",
+   "q": "Which team did India beat in their 2,000th match?",
    "a": [
-    "Three",
+    "Sri Lanka",
+    "England"
+   ],
+   "c": 0,
+   "right": "Right! India beat Sri Lanka by 30 runs.",
+   "wrong": "Not quite. India beat Sri Lanka by 30 runs."
+  },
+  "in-gaganyaan-g1-2027": {
+   "type": "check",
+   "q": "Will the first test flight have people inside?",
+   "a": [
+    "Yes, a full crew",
+    "No, it has no people inside"
+   ],
+   "c": 1,
+   "right": "Right! The test flights go up with no people inside.",
+   "wrong": "Not quite. The test flights go up with no people inside."
+  },
+  "g-kenya-ebola-outbreak-over": {
+   "type": "check",
+   "q": "How many days in a row had no new case?",
+   "a": [
+    "42 days",
+    "4 days"
+   ],
+   "c": 0,
+   "right": "Right! Kenya counted 42 days in a row with no new case.",
+   "wrong": "Not quite. Kenya counted 42 days in a row with no new case."
+  },
+  "g-mistletoe-genome-record": {
+   "type": "check",
+   "q": "What is a genome?",
+   "a": [
+    "A kind of Christmas tree",
+    "A living thing's whole book of DNA instructions"
+   ],
+   "c": 1,
+   "right": "Right! A genome is the whole book of DNA instructions.",
+   "wrong": "Not quite. A genome is the whole book of DNA instructions."
+  },
+  "g-pygmy-hippo-calf-richmond": {
+   "type": "check",
+   "q": "What is the baby hippo's big sister called?",
+   "a": [
+    "Poppy",
+    "Iris"
+   ],
+   "c": 0,
+   "right": "Right! His big sister is called Poppy. Iris is his mother.",
+   "wrong": "Not quite. His big sister is called Poppy. Iris is his mother."
+  },
+  "in-space-city-tirupati": {
+   "type": "check",
+   "q": "What is a foundation stone?",
+   "a": [
+    "The first stone, marking the start of building",
+    "The last stone, put on the roof"
+   ],
+   "c": 0,
+   "right": "Right! It is the first stone and marks the start of building.",
+   "wrong": "Not quite. It is the first stone and marks the start of building."
+  },
+  "g-ukraine-pause-first-day": {
+   "type": "check",
+   "q": "How long does the pause last?",
+   "a": [
+    "48 hours",
+    "48 days"
+   ],
+   "c": 0,
+   "right": "Right! The pause lasts 48 hours.",
+   "wrong": "Not quite. The pause lasts 48 hours."
+  },
+  "in-chennai-total-chess-tour": {
+   "type": "check",
+   "q": "Which city will host the start of the new chess contest?",
+   "a": [
+    "Mumbai",
+    "Chennai"
+   ],
+   "c": 1,
+   "right": "Right! The contest will start in Chennai in March 2027.",
+   "wrong": "Not quite. The contest will start in Chennai in March 2027."
+  },
+  "g-rassat-campiglio-slalom": {
+   "type": "check",
+   "q": "How many times does each skier go down the course in a slalom?",
+   "a": [
+    "Two",
     "One"
    ],
    "c": 0,
-   "right": "Right! He scored three centuries in a row.",
-   "wrong": "Not quite. He scored three centuries in a row."
+   "right": "Right! Each skier goes down two times, and the times are added.",
+   "wrong": "Not quite. Each skier goes down two times, and the times are added."
   },
-  "g-curiosity-longest-mars-mission": {
+  "in-catfish-genome-ccmb": {
    "type": "check",
-   "q": "Which rover has now worked longest on Mars?",
+   "q": "What kind of water can the African catfish live in?",
    "a": [
-    "Opportunity",
-    "Curiosity"
-   ],
-   "c": 1,
-   "right": "Right! Curiosity has now worked on the surface of Mars longer than any other mission.",
-   "wrong": "Not quite. Curiosity has now worked on the surface of Mars longer than any other mission."
-  },
-  "g-bethlehem-christmas-eve": {
-   "type": "check",
-   "q": "What did the scouts play in the parade?",
-   "a": [
-    "Bagpipes",
-    "Pianos"
+    "Dirty water with little oxygen",
+    "Only very clean water"
    ],
    "c": 0,
-   "right": "Right! The scouts played bagpipes.",
-   "wrong": "Not quite. The scouts played bagpipes."
+   "right": "Right! The African catfish can live in dirty water with little oxygen.",
+   "wrong": "Not quite. The African catfish can live in dirty water with little oxygen."
+  },
+  "g-huanjiang-wren-babbler": {
+   "type": "check",
+   "q": "When was the first of these birds collected?",
+   "a": [
+    "In 1994",
+    "This year"
+   ],
+   "c": 0,
+   "right": "Right! The first one was collected in 1994.",
+   "wrong": "Not quite. The first one was collected in 1994."
+  },
+  "g-us-holiday-shopping": {
+   "type": "check",
+   "q": "Which grew more, according to Mastercard?",
+   "a": [
+    "Shopping online",
+    "Shopping in shops"
+   ],
+   "c": 0,
+   "right": "Right! Shopping online grew much more than shopping in shops.",
+   "wrong": "Not quite. Shopping online grew much more than shopping in shops."
   }
  },
  "today": {
   "days": [
    {
-    "name": "National Consumer Day",
-    "what": "India marks National Consumer Day on 24 December each year. It is the date on which a law, the Consumer Protection Act, 1986, received the President's assent. Assent means approval. A consumer is a person who buys or uses things.",
+    "name": "Christmas Day",
+    "what": "Christmas is a festival Christians celebrate to mark the birth of Jesus. It is on 25 December each year. It is celebrated in many countries and is a public holiday in India."
+   },
+   {
+    "name": "Good Governance Day",
+    "what": "India marks Good Governance Day on 25 December each year. Governance means how a country is run. The day began in 2014. It honours Atal Bihari Vajpayee, a former Prime Minister of India, who was born on this date.",
     "where": [
      "IN"
     ]
-   },
-   {
-    "name": "Christmas Eve",
-    "what": "Christmas Eve is 24 December, the day before Christmas Day. It is marked in many countries around the world."
    }
   ],
   "born": [
    {
-    "name": "Neeraj Chopra",
-    "year": 1997,
-    "what": "An Indian javelin thrower, born on 24 December 1997, from Khandra in Haryana. He won gold at the Tokyo Olympics and was the first Indian athlete to win Olympic gold in track and field. He became world champion in 2023.",
+    "name": "Atal Bihari Vajpayee",
+    "year": 1924,
+    "what": "A former Prime Minister of India, born on 25 December 1924 in Gwalior, now in Madhya Pradesh. He was Prime Minister three times and was also a poet who wrote in Hindi. In 2015 he received the Bharat Ratna, India's highest civilian award. A civilian award is an honour that is not a military one.",
     "where": [
      "IN"
     ]
    },
    {
-    "name": "James Prescott Joule",
-    "year": 1818,
-    "what": "A physicist, born in Salford, England. He showed that heat is a form of energy. The unit of energy, the joule, is named after him."
+    "name": "Isaac Newton",
+    "year": 1642,
+    "what": "Isaac Newton was born on 25 December 1642 by the calendar England used then (the Julian calendar). In today's calendar that date is 4 January 1643. His 1687 book set out the laws of motion and of gravity, the force that pulls objects towards each other. He also used a prism, a shaped piece of glass, to show that white light splits into colours."
    }
   ]
  },
  "learn": {
-  "subject": "Geography",
-  "cat": "planet",
-  "link": "From today's El Niño story: the UN weather agency says a very strong El Niño will peak around January",
+  "subject": "Science",
+  "cat": "science",
+  "link": "From today's mistletoe story: the Christmas plant has the largest genome ever read in full",
   "x": {
-   "t": "What is El Niño?",
+   "t": "What is a genome?",
    "b": [
-    "El Niño is a time when part of the Pacific Ocean gets unusually warm. It happens every two to seven years.",
-    "The name means little boy in Spanish. Fishers off South America noticed the warm water around Christmas.",
-    "El Niño can change weather in many places. Some places often get more rain. Others often turn drier. In India, it generally weakens the monsoon, the season of rains."
+    "Every living thing has instructions inside it. They are made of DNA. DNA is shaped like a twisted ladder.",
+    "DNA uses a code of four letters: A, T, C and G. All the DNA in a living thing is called its genome.",
+    "The human genome has about 3 billion letters. Scientists can read the letters in order. This is called sequencing. European mistletoe has 94 billion letters."
    ],
-   "remember": "El Niño is unusually warm water in part of the Pacific Ocean. It can change weather far away.",
-   "q": "What does the name El Niño mean in Spanish?",
+   "remember": "A genome is all the DNA in a living thing. Its code uses four letters.",
+   "q": "How many letters does the DNA code use?",
    "a": [
-    "Big wind",
-    "Warm sea",
-    "Little boy"
-   ],
-   "c": 2
-  },
-  "o": {
-   "t": "El Niño: when part of the Pacific Ocean warms up",
-   "b": [
-    "El Niño is the name for unusually warm water at the surface of the central and eastern Pacific Ocean, near the equator. It returns every two to seven years. It usually lasts about nine months to a year, sometimes up to 18 months. Its cooler opposite is called La Niña.",
-    "During El Niño, the trade winds become weaker. These winds blow from east to west along the equator. The name El Niño means little boy in Spanish. It comes from fishers off South America, who noticed the warm water around Christmas.",
-    "El Niño can affect weather around the world. It often brings more rain to parts of South America, and tends to bring drier weather to Australia, Indonesia and parts of South Asia. India's weather office says it generally weakens the summer monsoon, the season of rains. Scientists watch the Pacific with buoys (floating instruments), satellites and ships."
-   ],
-   "remember": "El Niño: unusually warm water in the central and eastern Pacific, every two to seven years. It can shift rain and dry weather far away.",
-   "q": "What happens to the trade winds during El Niño?",
-   "a": [
-    "They become stronger",
-    "They become weaker",
-    "They stop for 18 months"
+    "Two",
+    "Four",
+    "Ten"
    ],
    "c": 1
+  },
+  "o": {
+   "t": "The genome: a living thing's full set of instructions",
+   "b": [
+    "DNA is the molecule that carries the instructions for building and running a living thing. Its code is written with four chemical bases, known by the letters A, T, C and G. DNA has two strands that twist around each other, a little like a twisted ladder. This shape is called a double helix.",
+    "A gene is a stretch of DNA. A genome is the complete set of DNA in a living thing. The human genome has about 3 billion letters. Nearly every cell in the body, such as a skin cell, carries a copy.",
+    "Working out the exact order of the letters is called sequencing. The Human Genome Project, an international effort to sequence the human genome, was completed in 2003. European mistletoe now has the largest genome ever sequenced and assembled. It has 94 billion letters, more than 30 times the human genome."
+   ],
+   "remember": "A genome is the complete set of DNA in a living thing. Sequencing means working out the order of its letters.",
+   "q": "What does sequencing a genome mean?",
+   "a": [
+    "Counting the cells in a body",
+    "Making a copy of one gene",
+    "Working out the order of the letters in DNA"
+   ],
+   "c": 2
   }
  },
  "backThen": {
-  "y": 1968,
-  "t": "Apollo 8 enters orbit around the Moon",
-  "o": "On 24 December 1968, the Apollo 8 spacecraft entered orbit around the Moon. An orbit is the path one object follows around another. Apollo 8 had launched three days earlier, on 21 December, with three astronauts on board: Frank Borman, James Lovell and William Anders. During the mission, Anders took the photograph known as Earthrise. That evening, the crew made a live broadcast from lunar orbit, showing pictures of the Earth and the Moon as seen from their spacecraft.",
-  "x": "On this day in 1968, a spacecraft called Apollo 8 began to circle the Moon. Going around the Moon like this is called an orbit. Three astronauts were on board. Their names were Frank Borman, James Lovell and William Anders. William Anders took a photograph that is known as Earthrise. That evening, the crew showed pictures of the Earth and the Moon in a live broadcast.",
-  "why": "The Earthrise photograph is still remembered: the US National Archives calls it the most lasting image of the mission. The Archives also says the crew looked for possible landing sites for later missions."
+  "y": 2021,
+  "t": "The James Webb Space Telescope is launched",
+  "o": "On 25 December 2021, the James Webb Space Telescope was launched on an Ariane 5 rocket from Europe's Spaceport in French Guiana, South America. Three space agencies are partners in it: NASA, the European Space Agency and the Canadian Space Agency. Its main mirror is 6.5 metres across and made of 18 six-sided segments, or pieces. The mirror was folded to fit inside the rocket and unfolded in space. Webb travelled to a point called L2, about 1.5 million km from Earth, and arrived on 24 January 2022. It orbits the Sun, not Earth. It observes infrared light, a kind of light our eyes cannot see.",
+  "x": "On this day in 2021, a rocket lifted off from French Guiana in South America. It carried the James Webb Space Telescope. A telescope helps us see things that are far away. Its main mirror was folded to fit inside the rocket. It unfolded in space. The telescope travelled about 1.5 million km from Earth. It sees a kind of light our eyes cannot see.",
+  "why": "NASA says that over five years Webb has revealed some of the earliest stars and galaxies, looked into the birthplaces of stars and explored the atmospheres of distant worlds. The launch was so precise that fuel was saved: ESA said in December 2022 that Webb has fuel for about 20 years of work, about double the 10 years first planned."
  },
  "hiddenWords": [
   {
-   "k": "fossil",
-   "o": "Fossil comes from the Latin word fossilis, which means dug up or obtained by digging. It comes from fodere, a Latin word that means to dig."
+   "k": "astronaut",
+   "o": "Astronaut is built from two Greek parts: astron, which means star, and nautes, which means sailor. So an astronaut is a \"star sailor\"."
   },
   {
-   "k": "jai-century",
-   "o": "Century comes from the Latin word centuria, a group of one hundred. It comes from centum, the Latin word for hundred."
+   "k": "champion",
+   "o": "Champion comes from the Old French word champion. That word came from the Latin word campio, which means a fighter."
   }
  ],
  "puzzles": {
@@ -1131,12 +2057,12 @@
   "story": "g-starship-double-catch",
   "cat": "space",
   "t": "Catching a rocket: Starship Flight 16",
-  "sub": "SpaceX set out to catch both parts of its giant Starship rocket; on Monday the launch tower caught the booster, and on Tuesday it caught the ship",
+  "sub": "SpaceX set out to catch both parts of its giant Starship rocket; on Monday the launch tower caught the booster, on Tuesday it caught the ship, and on Friday we look at what happens next",
   "x": {
-   "why": "A company called SpaceX has a very tall rocket called Starship. It wanted to catch both parts of the rocket when they came back. On Monday the rocket lifted off, and the tower caught the booster. On Tuesday the tower caught the ship too."
+   "why": "A company called SpaceX has a very tall rocket called Starship. It wanted to catch both parts of the rocket when they came back. On Monday the rocket lifted off, and the tower caught the booster. On Tuesday the tower caught the ship too. Our week ends with a look at what happens next."
   },
   "o": {
-   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped. On Monday 21 December the rocket lifted off and the tower caught the booster. On Tuesday 22 December the tower caught the ship as well. This week we follow the flight, step by step."
+   "why": "SpaceX, a United States rocket company, wants to catch both parts of its Starship rocket with giant arms on the launch tower, so that the parts can come back to the launch site. On Sunday 20 December the countdown for Flight 16 was stopped. On Monday 21 December the rocket lifted off and the tower caught the booster. On Tuesday 22 December the tower caught the ship as well. This week we follow the flight, step by step. The week ends on Friday 25 December with a look at what happens next."
   },
   "facts": [
    [
@@ -1184,7 +2110,8 @@
    {
     "d": "2026-12-25",
     "h": "What happens next?",
-    "lock": "Friday: what happens next for Starship, and why waiting is a normal part of spaceflight."
+    "o": "The tower caught the ship about 22 and a half hours after liftoff, the moment a rocket leaves the ground. Afterwards SpaceX's chief, Elon Musk, said: \"Both ship and booster are in good shape and will be reflown.\" Reflown means flown again. But SpaceX has not said when either part will fly again. There is no official date for the next flight, Flight 17. The AP news agency reports that the next Starship may launch from Florida, where the first booster arrived at NASA's Kennedy Space Center in mid-December. It also reports that SpaceX is aiming for around the end of January. That is an aim, not a set date. Starship also has a job in Artemis, NASA's Moon programme. Artemis III is planned as a test in Earth orbit, a path around Earth, lasting about two weeks and expected in summer 2027. Four astronauts in NASA's Orion capsule are to practise docking, which means joining up in space, with Starship and with another lander, or landing craft, Blue Origin's Blue Moon. A Moon landing could follow as soon as 2028. Waiting is a normal part of spaceflight. Flight 16 itself waited a day: Sunday's countdown was stopped after a leak in ground equipment, and the rocket flew on Monday. This week on the International Space Station, a stuck connector stopped a repair spacewalk, work outside the station, after 6 hours 20 minutes. NASA is planning the next steps before sending astronauts out again. India's Gaganyaan programme plans three flights without people, called G1, G2 and G3, before astronauts fly. It has completed more than 8,000 qualification tests, which check that equipment is ready. That ends our week with Starship: a stopped countdown, a liftoff, two catches and now a careful wait.",
+    "x": "The tower caught the ship about 22 and a half hours after liftoff. SpaceX's chief, Elon Musk, says both parts are in good shape and will fly again. But SpaceX has not said when. There is no date yet for the next flight, Flight 17. The AP news agency reports it may launch from Florida. SpaceX is aiming for around the end of January. That is an aim, not a set date. Starship also has a job in NASA's Moon programme. A Moon landing could come as soon as 2028. Waiting and checking is normal in space travel. This flight waited a day after a leak in ground equipment. India's Gaganyaan programme plans three flights without people before astronauts fly. That is the end of our Starship week!"
    }
   ],
   "words": [

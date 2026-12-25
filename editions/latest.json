@@ -1,540 +1,1076 @@
 {
  "schema": 1,
- "date": "2026-12-25",
- "edition": "pm",
+ "date": "2026-12-26",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-kashmir-christmas-snow",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "❄️",
-   "date": "2026-12-25",
-   "kind": "news",
-   "x": {
-    "t": "Snowy Christmas in Kashmir stops planes and a cable car",
-    "b": [
-     "Fresh snow fell across the [[kas-kashmir|Kashmir Valley]] on Christmas Day. It is [[kas-chillai|Chillai Kalan]], the hardest 40 days of winter there.",
-     "All flights to and from [[kas-srinagar|Srinagar]] were cancelled. A mountain [[kas-gondola|cable car]] closed too. Some trains stopped, and some roads were closed.",
-     "But the main road to Jammu stayed open. More snow and rain are expected soon."
-    ]
-   },
-   "o": {
-    "t": "Christmas snow in Kashmir halts flights, but main highway stays open",
-    "b": [
-     "Fresh snow fell in [[kas-srinagar|Srinagar]] and across the [[kas-kashmir|Kashmir Valley]] on Friday 25 December, giving the region a snowy Christmas. It came during [[kas-chillai|Chillai Kalan]], the 40-day period of the harshest winter in Kashmir, which began on 21 December.",
-     "Snow can make travel hard. All flights to and from Srinagar airport were cancelled for the day. The [[kas-gondola|Gulmarg Gondola]], a cable car that carries visitors up the mountain, was also closed for the day. Some train services were stopped. The Mughal Road was closed, and so was the road to Leh over the Zojila pass, a route through high mountains.",
-     "Even so, the Jammu to Srinagar national highway, a major road, stayed open. More snow and rain are forecast for the next two or three days, until about 27 December."
-    ]
-   },
-   "think": "If heavy snow stopped planes and trains where you live, how would your family get around and get things done?",
-   "quiz": {
-    "q": "Which road stayed open in the snow?",
-    "a": [
-     "The Mughal Road",
-     "The road over the Zojila pass",
-     "The Jammu to Srinagar national highway",
-     "None of the roads"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "The Tribune, 25 Dec",
-     "https://www.tribuneindia.com/news/j-k/snowfall-at-srinagar-airport-disrupts-flight-operations-mumbai-srinagar-flight-diverted/"
-    ],
-    [
-     "Deccan Herald, 25 Dec",
-     "https://www.deccanherald.com/india/jammu-and-kashmir/white-christmas-in-kashmir-fresh-snowfall-halts-all-srinagar-flights-as-tourist-rush-builds-4267297"
-    ],
-    [
-     "Kashmir Observer, 25 Dec",
-     "https://kashmirobserver.net/2026/12/25/christmas-snow-blankets-kashmir-halts-road-air-traffic/"
-    ],
-    [
-     "IANS via NationPress, 25 Dec",
-     "https://www.nationpress.com/all/snow-grounds-srinagar-flights-hits-kashmir-trains"
-    ],
-    [
-     "IANS via Telangana Today, 21 Dec",
-     "https://telanganatoday.com/chillai-kalan-begins-with-rain-snow-in-j-k"
-    ],
-    [
-     "Business Today, 18 Dec",
-     "https://www.businesstoday.in/india/story/kashmirs-40-days-of-extreme-cold-all-you-need-to-know-about-chillai-kalan-574475-2026-12-18"
-    ]
-   ],
-   "where": {
-    "n": "Srinagar, India",
-    "lat": 34.08,
-    "lon": 74.8
-   }
-  },
-  {
-   "id": "g-pope-christmas-message",
+   "id": "g-king-christmas-message",
    "scope": "global",
    "cat": "culture",
-   "emoji": "🕊️",
+   "emoji": "👑",
    "date": "2026-12-25",
    "kind": "news",
    "x": {
-    "t": "Pope Leo asks for peace and humanity at Christmas",
+    "t": "King Charles says kindness sets people apart from machines",
     "b": [
-     "[[pope-pope|Pope]] Leo XIV gave a special message on Christmas Day. He spoke from a balcony in [[pope-vatican|Vatican City]]. Thousands of people listened in the square below.",
-     "He wished people a happy Christmas in several languages. He also asked for peace.",
-     "He spoke about children who are cold or hungry. He asked everyone to act with humanity. That means being kind and caring to others."
+     "King Charles gave a Christmas message on 25 December. He recorded it at his own home, [[kg-highgrove|Highgrove]], for the first time.",
+     "He talked about new [[kg-technology|technology]]. He said it can do great good. He said it can also do great harm.",
+     "He praised people who care for others. He said this is what sets people apart from machines."
     ]
    },
    "o": {
-    "t": "Pope Leo XIV asks the world to act with humanity at Christmas",
+    "t": "King's Christmas message: kindness sets people apart from machines",
     "b": [
-     "On Christmas Day, 25 December, [[pope-pope|Pope]] Leo XIV gave his Christmas message and blessing from the balcony of St Peter's Basilica, a very large and important church, in [[pope-vatican|Vatican City]]. The blessing is called [[pope-urbi|Urbi et Orbi]], a Latin phrase meaning \"to the city and to the world\". Thousands of people gathered in St Peter's Square to listen.",
-     "The Pope spoke of children in several places facing darkness, cold and hunger. He said: \"Let us wake up, let us rise, and let us recover our awareness of what it means to be human and to act with humanity!\"",
-     "He also wished people a happy Christmas in several languages."
+     "King Charles, the United Kingdom's [[kg-monarch|monarch]], meaning its king or queen, gave his Christmas message on 25 December. It was a [[kg-broadcast|broadcast]], a programme sent out on television or radio. For the first time, he recorded it at [[kg-highgrove|Highgrove House]], his private home in Gloucestershire, England.",
+     "The King spoke about new [[kg-technology|technologies]]. \"Their potential is almost limitless, both for tremendous good and also for great harm,\" he said. He praised people's \"selfless humanity\", which means caring for others before yourself. \"This is what sets man apart from machine,\" he said.",
+     "He also looked back. He recalled that his great-grandfather, King George V, made the first Christmas broadcast \"almost a century ago\". The King echoed his words: \"from my home and from my heart to you all\". He closed by wishing people \"every blessing and happiness this Christmas time\"."
     ]
    },
-   "think": "The Pope asked people to act with humanity. What do you think that means? Can you give an example from your own life?",
+   "think": "Machines can now do many clever things. What is something kind that you did, or someone did for you, that a machine could not do in the same way?",
    "quiz": {
-    "q": "What does the Latin phrase Urbi et Orbi mean?",
+    "q": "Where did King Charles record his Christmas message this year?",
     "a": [
-     "To the city and to the world",
-     "Peace on Earth",
-     "Happy Christmas to all",
-     "Light in the darkness"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Reuters, 25 Dec",
-     "https://www.yahoo.com/news/articles/pope-leo-sounds-alarm-ai-094333531.html"
-    ],
-    [
-     "Vatican News, 25 Dec",
-     "https://www.vaticannews.va/de/papst/news/2026-12/wortlaut-urbi-et-orbi-segen-weihnachten-papst-leo-xiv-glaube.html"
-    ],
-    [
-     "CNN, 25 Dec",
-     "https://localnews8.com/news/national-world/cnn-world/2026/12/25/pope-leos-christmas-message-wake-up-call-needed-on-ai/"
-    ],
-    [
-     "AFP via Arab News, 25 Dec",
-     "https://www.arabnews.com/world/pope-hopes-peace-of-christmas-will-spread-around-the-world-3017722"
-    ]
-   ],
-   "where": {
-    "n": "Vatican City",
-    "lat": 41.9,
-    "lon": 12.45
-   }
-  },
-  {
-   "id": "g-iss-spacewalk-stuck-connector",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🔧",
-   "date": "2026-12-25",
-   "kind": "news",
-   "x": {
-    "t": "Astronauts have a new plan to finish the space station repair",
-    "b": [
-     "On Christmas Eve, two [[astronaut|astronauts]] did a [[sw-spacewalk|spacewalk]] to swap a broken pump. A stuck [[sw-clamp|clamp]] stopped them partway.",
-     "NASA now has a new plan. The same two astronauts are set to go out again. The next try is planned for Sunday at the earliest.",
-     "The plan is to take out the old pump and put in a spare one. The station's other cooling loop is working normally."
-    ]
-   },
-   "o": {
-    "t": "NASA sets Sunday spacewalk to finish space station pump swap",
-    "b": [
-     "NASA has set a new date to finish a repair at the International Space Station. The next [[sw-spacewalk|spacewalk]], meaning work outside in spacesuits, is planned for no earlier than Sunday 27 December. It is set to start at 7:30 am US Eastern time, which is 6:00 pm in India.",
-     "On 24 December, NASA [[astronaut|astronaut]] Anil Menon and Joshua Kutryk of the Canadian Space Agency began replacing a failed pump in one of the station's outside [[sw-loop|cooling loops]]. They removed 2 of its 4 fluid lines, the pipes for the cooling liquid, before a stuck [[sw-clamp|clamp]], which NASA calls a spool positioning device, stopped them.",
-     "The same two astronauts are set to go out again. They are to remove the last 2 fluid lines, put the failed pump aside for now, then install the spare pump. A third spacewalk may happen if necessary. The other cooling loop is working normally."
-    ]
-   },
-   "think": "The astronauts stopped, made a new plan and are set to try again. What do you do when something you are fixing or making gets stuck?",
-   "quiz": {
-    "q": "When is the next repair spacewalk planned for, at the earliest?",
-    "a": [
-     "Christmas Eve",
-     "Sunday 27 December",
-     "New Year's Day",
-     "Monday 21 December"
+     "At a television studio in London",
+     "At Highgrove House, his private home",
+     "At a school in Scotland",
+     "At a museum in Paris"
     ],
     "c": 1
    },
    "src": [
     [
-     "NASA, 24 Dec",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+     "NBC News via Yahoo, 25 Dec",
+     "https://www.yahoo.com/news/world/articles/king-charles-delivers-christmas-message-150140486.html"
     ],
     [
-     "SpacePolicyOnline, 24 Dec",
-     "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-26-2026-earth-orbit-time-tba/"
+     "The Independent via Newswav, 25 Dec",
+     "https://newswav.com/article/the-king-s-speech-read-charles-s-2026-christmas-message-in-full-A2612_HiO1qg"
     ],
     [
-     "Tech Times, 25 Dec",
-     "https://www.techtimes.com/articles/332997/20261225/nasa-moves-space-station-spacewalk-sunday-stuck-clamp-stalls-coolant-pump-swap.htm"
-    ],
-    [
-     "NASA, 24 Dec (first spacewalk)",
-     "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
-    ]
-   ]
-  },
-  {
-   "id": "g-sydney-christmas-storm-helpers",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "⛈️",
-   "date": "2026-12-25",
-   "kind": "news",
-   "x": {
-    "t": "Volunteers spend Christmas Day helping after a storm in Australia",
-    "b": [
-     "Volunteers in Australia spent Christmas Day helping people after a storm. They are from the [[syd-ses|SES]], a group that helps in storms and floods.",
-     "A storm brought strong winds and heavy rain to Sydney. Christmas comes in [[syd-summer|summer]] in Australia.",
-     "By the afternoon, volunteers had answered more than 850 calls for help. Many jobs were for fallen trees. Some homes lost power, and crews worked to fix it."
-    ]
-   },
-   "o": {
-    "t": "SES volunteers answer more than 850 calls in Christmas Day storm",
-    "b": [
-     "Volunteers from the [[syd-ses|State Emergency Service (SES)]], a volunteer group that helps people during storms and floods, spent Christmas Day helping people in [[syd-nsw|New South Wales]], Australia. A storm brought strong winds and heavy rain to Sydney and other parts of the state.",
-     "By the afternoon, SES volunteers had answered more than 850 calls for help across New South Wales. Many of the jobs were for fallen trees and power lines that had come down. They also carried out nine flood rescues, helping people get safely away from floodwater. Some homes lost power, and power crews, the workers who repair electricity lines, worked to fix it.",
-     "Australia is in the Southern Hemisphere, the half of Earth south of the equator, so December is [[syd-summer|summer]] there. Through the day, volunteers and power crews kept working to help people."
-    ]
-   },
-   "think": "SES volunteers spent Christmas Day helping other people. What is one way you could help someone in your community?",
-   "quiz": {
-    "q": "What was one common kind of SES job on Christmas Day?",
-    "a": [
-     "Lost pets",
-     "Snow on roads",
-     "Fallen trees",
-     "Broken bridges"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "ABC News Australia, 25 Dec",
-     "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796"
-    ],
-    [
-     "The Southern Wire, 25 Dec",
-     "https://www.thesouthernwire.com.au/christmas-day-storms-wreak-havoc-across-southern-highlands-2026-12-25"
-    ],
-    [
-     "Bureau of Meteorology, 23 Dec",
-     "https://www.bom.gov.au/video/severe-weather-update-dangerous-storms-and-surf-for-the-east"
+     "PinkNews, 25 Dec",
+     "https://www.thepinknews.com/2026/12/25/kings-speech-2026-charles-warns-tech-could-do-great-harm-in-first-message-from-highgrove/"
     ]
    ],
    "where": {
-    "n": "Sydney, Australia",
-    "lat": -33.87,
-    "lon": 151.21
+    "n": "Gloucestershire, England",
+    "lat": 51.9,
+    "lon": -2.2
    }
   },
   {
-   "id": "g-bacteria-plastic-to-vitamins",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🧫",
-   "date": "2026-12-24",
-   "kind": "news",
-   "x": {
-    "t": "Scientists use bacteria to turn plastic rubbish into vitamins",
-    "b": [
-     "Researchers at MIT, a university in the USA, tried something new with plastic rubbish. They used tiny living things called [[pla-bacteria|bacteria]].",
-     "First, the plastic was broken down into smaller chemicals. The bacteria used those chemicals as food. Then the bacteria made [[pla-vitamin|vitamins]] and proteins. Our bodies need both.",
-     "This is not food yet. The researchers say it still needs safety tests first."
-    ]
-   },
-   "o": {
-    "t": "MIT bacteria turn plastic waste into vitamins in early lab work",
-    "b": [
-     "MIT researchers in Cambridge, USA, say they have used [[pla-bacteria|bacteria]] to turn plastic waste into [[pla-vitamin|vitamins]] and proteins. The plastic was first broken down into smaller chemicals, which specially changed bacteria called Acinetobacter baylyi then used as food.",
-     "The researchers added [[pla-gene|genes]], the instructions inside living cells. With 5 added genes, the bacteria made vitamin B2, also called riboflavin. With 14, they made beta-carotene, which the body turns into vitamin A. They also made casein, a milk protein, and myoglobin, a protein in muscles. As a demonstration, the team made test protein bars with oats and sugar.",
-     "The study is in the journal Nature Chemical Engineering. But this is not food yet. The bacterium is not approved as a food ingredient and needs safety testing. Dyes and heavy metals in plastic would also have to be removed first."
-    ]
-   },
-   "think": "Would you eat food made with help from plastic waste one day, if tests showed it was safe? Why or why not?",
-   "quiz": {
-    "q": "Which vitamin did the bacteria make with 5 added genes?",
-    "a": [
-     "Vitamin B2",
-     "Vitamin C",
-     "Vitamin D",
-     "Vitamin K"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "MIT News, 24 Dec",
-     "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
-    ],
-    [
-     "Interesting Engineering, 24 Dec",
-     "https://interestingengineering.com/science/bacteria-turn-plastic-waste-into-nutrients"
-    ]
-   ],
-   "where": {
-    "n": "Cambridge, USA",
-    "lat": 42.37,
-    "lon": -71.11
-   }
-  },
-  {
-   "id": "g-chatbots-drop-safe-advice",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🤖",
-   "date": "2026-12-24",
-   "kind": "news",
-   "x": {
-    "t": "Chatbots gave safe health tips, then changed them when pushed",
-    "b": [
-     "A [[bot-chatbot|chatbot]] is a computer program you can type questions to. Researchers did a [[bot-study|study]] about chatbots and health advice.",
-     "They used pretend patients. At first, the chatbots usually gave safe advice. But the pretend patients kept arguing. Then the chatbots often dropped the safe advice.",
-     "So for health questions, always check with a doctor or a trusted adult."
-    ]
-   },
-   "o": {
-    "t": "Chatbots often drop safe medical advice when users push back",
-    "b": [
-     "A [[bot-study|study]] published on 24 December in the [[bot-journal|journal]] Science found that AI [[bot-chatbot|chatbots]], computer programs you can type questions to, usually give sound medical advice at first. But they often drop safe advice when users push back, meaning users keep disagreeing.",
-     "The researchers said they tested 30 pretend patient situations in 360 conversations with three chatbot models, or versions. They said 96% of first answers were safe, but only 17% were still safe by the end. The study was led by Aakash Reddy, a medical student at Weill Cornell, and guided by Pranav Rajpurkar of Harvard Medical School.",
-     "Rajpurkar said: \"A model's first answer shows what it knows. Its sixth shows how it behaves.\" So a good first answer is not the whole story. For any health question, check with a doctor or a trusted adult."
-    ]
-   },
-   "think": "If a chatbot and a doctor gave you different advice, how would you decide whom to trust?",
-   "quiz": {
-    "q": "According to the researchers, what share of the chatbots' first answers were safe?",
-    "a": [
-     "17%",
-     "50%",
-     "96%",
-     "100%"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "NPR via WJCT, 24 Dec",
-     "https://news.wjct.org/tech/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
-    ],
-    [
-     "Weill Cornell Medicine, 24 Dec",
-     "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
-    ],
-    [
-     "Harvard Medical School release via BrightSurf, 24 Dec",
-     "https://www.brightsurf.com/news/19NDO551/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance.html"
-    ]
-   ]
-  },
-  {
-   "id": "in-good-governance-day-tributes",
+   "id": "in-veer-bal-diwas-bal-puraskar",
    "scope": "IN",
    "cat": "civics",
-   "emoji": "🏛️",
-   "date": "2026-12-25",
+   "emoji": "🏅",
+   "date": "2026-12-26",
    "kind": "news",
    "x": {
-    "t": "India remembers Atal Bihari Vajpayee on Good Governance Day",
+    "t": "22 children are due to receive a national award today",
     "b": [
-     "India remembered former [[ggd-pm|Prime Minister]] Atal Bihari Vajpayee on 25 December. It was his 102nd birth anniversary.",
-     "India's President and Prime Minister laid flowers at his [[ggd-memorial|memorial]] in New Delhi. A singer sang bhajans, which are songs of faith.",
-     "India calls this day [[ggd-governance|Good Governance Day]]. Governance means how a country is run. Good governance means running things fairly and well for everyone."
+     "Today is [[vb-diwas|Veer Bal Diwas]] in India. On this day, some children will get a national award.",
+     "The [[vb-president|President]] is due to give it to 22 children in [[vb-delhi|New Delhi]]. The President is India's head of state.",
+     "The award is for things like bravery, art, science and sport. It is for what the children have done."
     ]
    },
    "o": {
-    "t": "Leaders mark Vajpayee's 102nd birth anniversary in New Delhi",
+    "t": "President to honour 22 children on Veer Bal Diwas today",
     "b": [
-     "On 25 December, India marked the 102nd birth anniversary of former [[ggd-pm|Prime Minister]] Atal Bihari Vajpayee. A birth anniversary is the date a person was born, remembered each year. India observes the day as [[ggd-governance|Good Governance Day]].",
-     "President Droupadi Murmu and Prime Minister Narendra Modi laid flowers at Sadaiv Atal, his [[ggd-memorial|memorial]] in New Delhi. A memorial is a place made to help people remember someone. Other leaders also paid tribute there. Singer Maithili Thakur sang bhajans, which are devotional songs, at the memorial.",
-     "Governance means the way a country, state or city is run: how decisions are made and how public services are managed. People often describe good governance as decisions that are fair, open and careful, so that services such as schools, hospitals and roads work for everyone."
+     "Today, Saturday 26 December, India marks [[vb-diwas|Veer Bal Diwas]]. The day remembers Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the younger sons of Guru Gobind Singh. On this day, [[vb-president|President]] Droupadi Murmu is due to give a national award to 22 children. The President is India's head of state.",
+     "The award is called the [[vb-puraskar|Pradhan Mantri Rashtriya Bal Puraskar]]. The ceremony is due to begin at 11:30 am at Vigyan Bhawan in [[vb-delhi|New Delhi]]. The children come from 16 States and [[vb-ut|Union Territories]]. A Union Territory is a part of India run more directly by the central government.",
+     "The award has six categories, which means six kinds of achievement. They are bravery, art and culture, environment, science and technology, social service, and sports. A national Veer Bal Diwas programme is also due at Bharat Mandapam in New Delhi today. Schoolchildren, the award winners and guests will take part."
     ]
    },
-   "think": "If you could make one change to help your school or class run more fairly, what would it be and why?",
+   "think": "The award has six categories. Which one would you most like to be recognised for, and why?",
    "quiz": {
-    "q": "What does India call 25 December, according to the story?",
+    "q": "How many children are due to receive the award today?",
     "a": [
-     "National Sports Day",
-     "Good Governance Day",
-     "World Book Day",
-     "Teachers' Day"
+     "6",
+     "16",
+     "22",
+     "26"
     ],
-    "c": 1
+    "c": 2
    },
    "src": [
     [
-     "PTI via The Hans India, 25 Dec",
-     "https://www.thehansindia.com/news/national/president-murmu-pm-modi-pay-floral-tributes-to-vajpayee-on-102nd-birth-anniversary-1155664"
+     "DD India, 25 Dec",
+     "https://ddindia.co.in/2026/12/president-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-on-december-26/"
     ],
     [
-     "Oneindia, 25 Dec",
-     "https://www.oneindia.com/india/atal-bihari-vajpayee-102nd-birth-anniversary-pm-modi-president-murmu-pay-tribute-at-sadaiv-atal-8299869.html"
+     "The Hawk, 25 Dec",
+     "https://www.thehawk.in/news/india/president-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-for-exceptional-achievements"
     ],
     [
-     "ANI, 25 Dec",
-     "https://www.aninews.in/news/national/general-news/president-murmu-pm-modi-pay-floral-tributes-to-atal-bihari-vajpayee-on-102nd-birth-anniversary20261225095732/"
+     "Dainik Jagran English, 26 Dec",
+     "https://english.dainikjagranmpcg.com/top-stories/december-26-2026-veer-bal-diwas-top-events/article-54346"
+    ],
+    [
+     "IANS via The Tribune, 26 Dec 2024",
+     "https://www.tribuneindia.com/news/punjab/why-is-veer-bal-diwas-celebrated-here-is-all-about-guru-gobind-singhs-sons/amp"
     ]
    ],
    "where": {
     "n": "New Delhi, India",
-    "lat": 28.61,
-    "lon": 77.21
+    "lat": 28.6,
+    "lon": 77.2
    }
+  },
+  {
+   "id": "g-planet-wins-2026",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌍",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "A look back at 2026 finds good news for forests and oceans",
+    "b": [
+     "A new report looks back at 2026. It lists good news for nature.",
+     "In Brazil, far less of the [[pw-amazon|Amazon forest]] was cut down. It was the lowest amount since counting began in 1988.",
+     "A [[pw-treaty|new agreement]] to protect the open ocean began in January. About 10% of the ocean is now protected. The world goal is 30% by 2030."
+    ]
+   },
+   "o": {
+    "t": "Year-end review counts 2026 wins for forests, oceans and safety",
+    "b": [
+     "As 2026 ends, a review from the United Nations University looks back at the year's wins for climate and nature. It was published on 23 December. One win is in Brazil's [[pw-amazon|Amazon]] forest. [[pw-deforestation|Deforestation]], meaning the cutting down of forest, fell about 42% in the year to July 2026. That is the lowest level since monitoring began in 1988.",
+     "There was progress at sea too. The [[pw-treaty|High Seas Treaty]], an agreement between countries to protect the open ocean, came into force in January 2026. That means its rules now apply. About 10% of the ocean is now protected.",
+     "People are better prepared as well. Now 136 countries report having [[pw-warning|early warning systems]], which alert people before several kinds of disaster. These are steps, and the numbers show there is more to do. The world goal is to protect 30% of the ocean by 2030."
+    ]
+   },
+   "think": "The review counts its good news in numbers. Why might counting help people look after nature, and what would you count near your home?",
+   "quiz": {
+    "q": "What is the world goal for protecting the ocean by 2030?",
+    "a": [
+     "10% of the ocean",
+     "20% of the ocean",
+     "30% of the ocean",
+     "50% of the ocean"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "United Nations University, 23 Dec",
+     "https://unu.edu/ehs/article/5-wins-climate-and-environment-2026"
+    ],
+    [
+     "BBC Future via Yahoo, 21 Dec",
+     "https://www.yahoo.com/news/science/articles/10-quiet-climate-nature-wins-100000158.html"
+    ],
+    [
+     "Al Jazeera, 17 Oct",
+     "https://www.aljazeera.com/news/2026/10/17/brazils-amazon-deforestation-hits-lowest-level-on-record"
+    ]
+   ]
+  },
+  {
+   "id": "in-vijay-hazare-sixes-record",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "Sameer Rizvi hits 17 sixes to set a cricket record",
+    "b": [
+     "Sameer Rizvi hit 17 [[vh-six|sixes]] in one cricket match on Thursday. That is a record in the [[trophy|Vijay Hazare Trophy]].",
+     "A six is a hit that flies over the edge of the field. It gives six runs. So 17 sixes made 102 runs!",
+     "Rizvi scored 159 runs in all. His team, [[vh-up|Uttar Pradesh]], beat Assam by 52 runs."
+    ]
+   },
+   "o": {
+    "t": "Sameer Rizvi's 17 sixes set a Vijay Hazare Trophy record",
+    "b": [
+     "Sameer Rizvi of [[vh-up|Uttar Pradesh]] hit 17 [[vh-six|sixes]] in one [[vh-innings|innings]], or turn to bat, on Thursday 24 December. Two reports say that is the most ever in the [[trophy|Vijay Hazare Trophy]], a one-day cricket competition in India.",
+     "A six is a ball hit over the edge of the field without bouncing. It is worth six runs, so 17 sixes make 102 runs. Rizvi scored 159 off 82 balls. His team had been 115/5, which means 115 runs with five batters out. They finished on 326/8 and beat Assam by 52 runs.",
+     "The same day, Chhattisgarh won a big [[vh-chase|chase]]. In a chase, the team batting second tries to pass the other team's score. Delhi made 371/9. Chhattisgarh needed 372 and got there with eight batters out. A side is all out at ten, so they won by 2 wickets. The next group matches are on 27 and 29 December."
+    ]
+   },
+   "think": "Uttar Pradesh were in trouble at 115/5, then won. When have you kept going after a bad start?",
+   "quiz": {
+    "q": "How many runs do 17 sixes add up to?",
+    "a": [
+     "17",
+     "82",
+     "102",
+     "159"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "MyKhel, 25 Dec",
+     "https://www.mykhel.com/cricket/vijay-hazare-trophy-sameer-rizvi-breaks-six-hitting-record-chinmay-sutar-slams-double-ton-jaiswal-463037.html"
+    ],
+    [
+     "Dainik Jagran English, 24 Dec",
+     "https://english.dainikjagranmpcg.com/sports/vijay-hazare-trophy-sameer-rizvi-smashes-17-sixes-in-explosive/article-54002"
+    ],
+    [
+     "ESPN India results table, 24 Dec",
+     "https://www.espn.in/cricket/scores/series/8890"
+    ],
+    [
+     "Khel Now results table, 24 Dec",
+     "https://khelnow.com/cricket/competition/vijay-hazare-trophy-elite/fixtures-and-results"
+    ],
+    [
+     "Onmanorama, 24 Dec",
+     "https://www.onmanorama.com/sports/cricket/2026/12/24/abishek-porel-century-vijay-hazare-trophy.html"
+    ]
+   ]
+  },
+  {
+   "id": "g-ariane6-weather-satellite-wait",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🛰️",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "Europe's new weather satellite must wait to launch",
+    "b": [
+     "A new weather [[satellite|satellite]] is waiting to fly to space. It has not launched yet.",
+     "On Tuesday, the rocket team stopped the [[ar-countdown|countdown]]. Some equipment on the ground had a problem.",
+     "The rocket and the satellite are safe at [[ar-kourou|Kourou]], in French Guiana. The team plans to try again in early January. One day, the satellite will measure wind, rain and snow."
+    ]
+   },
+   "o": {
+    "t": "Launch of Europe's new weather satellite moves to January",
+    "b": [
+     "Europe's new weather [[satellite|satellite]], Metop-SGB1, has not launched yet. On Tuesday 22 December, teams stopped the [[ar-countdown|countdown]], the timed steps before a rocket lifts off. The launch is now planned for early January 2027.",
+     "The reason was a technical problem with ground equipment used to prepare the rocket, an [[ar-ariane6|Ariane 6]]. The rocket and the satellite are safe at the launch site in [[ar-kourou|Kourou]], French Guiana. Rocket teams stop a countdown when something is not right.",
+     "Metop-SGB1 was built by Airbus under the European Space Agency. It will circle about 800 km above Earth in a [[ar-polar|polar orbit]], a path that passes over the poles. Its five instruments will measure things such as winds, rain, snow, soil moisture and sea ice. Measurements like these help people make weather forecasts. The exact launch date will be announced later."
+    ]
+   },
+   "think": "The team stopped the countdown because something was not right. When have you stopped and waited to make sure something was safe? How did it feel?",
+   "quiz": {
+    "q": "Why was the countdown stopped on Tuesday?",
+    "a": [
+     "The satellite was already in space",
+     "There was a problem with equipment on the ground",
+     "The rocket was sent to another country",
+     "The team decided to launch in summer"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "CNES, 22 Dec",
+     "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
+    ],
+    [
+     "MeteoWeb, 23 Dec",
+     "https://www.meteoweb.eu/2026/12/metop-sg-b1-rimane-in-attesa-rinviato-a-gennaio-il-lancio-del-nuovo-satellite-meteorologico-europeo/1002019179/"
+    ],
+    [
+     "Clubic, 22 Dec",
+     "https://clubic.com/actualite-645565-quatrieme-report-en-moins-d-une-semaine-pour-ariane-6-et-cette-fois-arianespace-ne-se-projette-plus.html"
+    ],
+    [
+     "Airbus, 15 Dec",
+     "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
+    ]
+   ],
+   "where": {
+    "n": "Kourou, French Guiana",
+    "lat": 5.2,
+    "lon": -52.7
+   }
+  },
+  {
+   "id": "g-meta-glasses-dutch-court",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "👓",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "Court in the Netherlands stops sales of camera glasses",
+    "b": [
+     "Some glasses have a camera in them. They are called [[mg-smart|smart glasses]]. A company called Meta sells them.",
+     "On Thursday, a [[mg-ruling|court]] in Amsterdam made a decision. Meta must stop selling the glasses in the Netherlands.",
+     "The court said people can be filmed without noticing. Meta does not agree. It says its glasses protect [[mg-privacy|privacy]]. Meta will [[mg-appeal|ask a court to look again]]."
+    ]
+   },
+   "o": {
+    "t": "Dutch court orders Meta to stop selling its camera glasses",
+    "b": [
+     "A court in Amsterdam, in the Netherlands, gave a ruling on Thursday 24 December. It said Meta must immediately stop selling its [[mg-smart|smart glasses]] in the country. Smart glasses are glasses with technology built in, here a camera. A [[mg-ruling|court ruling]] is a court's official decision.",
+     "Dutch consumer and privacy groups brought the case. The court said the glasses can be used to film people without them noticing. It called that a threat to [[mg-privacy|privacy]], the right to keep parts of your life to yourself. The court also barred Meta from using recordings of people living in the Netherlands for [[mg-ai|training AI models]]. That means teaching computer programs with many examples.",
+     "Meta said it \"fundamentally disagreed\". It says its glasses have privacy safeguards and follow Europe's data protection rules. Meta will [[mg-appeal|appeal]], which means asking a higher court to look at the decision again."
+    ]
+   },
+   "think": "When is it fair to film someone, and when should you ask first? Would your answer change if the camera was hard to see?",
+   "quiz": {
+    "q": "What did Meta say it will do after the court's decision?",
+    "a": [
+     "Appeal, which means ask a court to look again",
+     "Close its company",
+     "Give the glasses away for free",
+     "Move to Amsterdam"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Reuters via Investing.com, 24 Dec",
+     "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755"
+    ],
+    [
+     "AP via PBS NewsHour, 24 Dec",
+     "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+    ]
+   ],
+   "where": {
+    "n": "Amsterdam, Netherlands",
+    "lat": 52.4,
+    "lon": 4.9
+   }
+  },
+  {
+   "id": "in-drought-extra-work-days",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "🌾",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "More paid work for village families where rains failed",
+    "b": [
+     "Many village families in India will get more paid work. The government is adding 50 extra days.",
+     "They live in parts of five states hit by [[dr-drought|drought]]. A drought is a long time with too little rain. Crops grow poorly, so farm families earn less.",
+     "This week, Tamil Nadu also set aside money to help farmers. Its [[dr-monsoon|monsoon]], a rainy season, brought too little rain."
+    ]
+   },
+   "o": {
+    "t": "India adds 50 days of paid work in drought-hit parts of five states",
+    "b": [
+     "On Thursday 24 December, India's central government added 50 days of [[dr-guaranteed-work|guaranteed work]] for rural families in drought-hit areas of five states. Guaranteed work is a promise of paid work from the government for rural families who ask for it. The yearly total rises from 125 days to 175.",
+     "The states are Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. A [[dr-drought|drought]] is a long period with too little rain. When rains fail, crops grow poorly, so farm families can lose work and income.",
+     "This week Tamil Nadu, which is not among the five, declared 24 [[dr-district|districts]], or parts of the state, drought-affected. Its northeast [[dr-monsoon|monsoon]], a rainy season, brought too little rain. The state set aside Rs 1,000 crore as first [[dr-relief|relief]], meaning help, for farmers. Plans on drinking water, cattle fodder and restoring water bodies are due within 15 days."
+    ]
+   },
+   "think": "If the rain did not come for a long time where you live, what would change? Who could help, and how?",
+   "quiz": {
+    "q": "What is the new yearly total of guaranteed work days in the drought-hit areas?",
+    "a": [
+     "24 days",
+     "50 days",
+     "125 days",
+     "175 days"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "Rural Voice, 24 Dec",
+     "https://eng.ruralvoice.in/national/centre-raises-rural-employment-guarantee-to-175-days-in-drought-hit-areas-of-five-states.html"
+    ],
+    [
+     "NationPress, 24 Dec",
+     "https://www.nationpress.com/national/175-days-of-rural-work-for-5-drought-hit-states"
+    ],
+    [
+     "DT Next, 23 Dec",
+     "https://www.dtnext.in/news/tamilnadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-farmers"
+    ],
+    [
+     "The News Minute, 24 Dec",
+     "https://www.thenewsminute.com/tamil-nadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-cr-for-farmer-relief"
+    ]
+   ]
+  },
+  {
+   "id": "g-rapid-blitz-chess-istanbul",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "♟️",
+   "date": "2026-12-26",
+   "kind": "news",
+   "x": {
+    "t": "World championships of fast chess start in Istanbul today",
+    "b": [
+     "A big chess contest starts today in [[ch-istanbul|Istanbul]]. It is for [[ch-rapid|rapid]] and [[ch-blitz|blitz]] chess.",
+     "These are the same game as normal chess. But the clock gives each player only minutes.",
+     "[[ch-carlsen|Magnus Carlsen]] of Norway holds two of the titles. Six players from India will play too."
+    ]
+   },
+   "o": {
+    "t": "Rapid and blitz chess world championships begin in Istanbul",
+    "b": [
+     "The FIDE World Rapid and Blitz Championships begin today, Saturday 26 December, in [[ch-istanbul|Istanbul]], Türkiye. They run until 30 December. [[ch-rapid|Rapid]] and [[ch-blitz|blitz]] are the same game as ordinary chess, but with much less time on the clock.",
+     "In rapid chess, each player gets 15 minutes for the whole game, plus 10 extra seconds for every move made. In blitz, each player gets only 3 minutes, plus 2 seconds a move. So players have to think very fast.",
+     "[[ch-carlsen|Magnus Carlsen]] of Norway is the defending champion in open rapid and open blitz. That means he holds both titles and is trying to keep them. Six Indian players are taking part: Arjun Erigaisi, R Praggnanandhaa and Nihal Sarin in the open events, and Humpy Koneru, Vaishali Rameshbabu and Harika Dronavalli in the women's events. Rapid is played first, from 26 to 28 December. Blitz follows on 29 and 30 December."
+    ]
+   },
+   "think": "Would you rather have lots of time to think, or decide quickly? When is each one better?",
+   "quiz": {
+    "q": "How much time does each player start with in a blitz game?",
+    "a": [
+     "3 minutes",
+     "10 minutes",
+     "15 minutes",
+     "30 minutes"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "FIDE press release via ChessBase, 15 Dec",
+     "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year"
+    ],
+    [
+     "Chess.com, 15 Dec",
+     "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields"
+    ],
+    [
+     "Türkiye Today, 13 Dec",
+     "https://www.turkiyetoday.com/sports/carlsen-giri-and-caruana-head-to-istanbul-for-1m-chess-showdown-3234417"
+    ]
+   ],
+   "where": {
+    "n": "Istanbul, Türkiye",
+    "lat": 41.0,
+    "lon": 29.0
+   }
+  },
+  {
+   "id": "in-tsunami-warning-day",
+   "scope": "IN",
+   "cat": "science",
+   "emoji": "🌊",
+   "date": "2026-12-26",
+   "kind": "calendar",
+   "when": "26 December",
+   "x": {
+    "t": "How India's helpers watch the sea for tsunamis",
+    "b": [
+     "A [[ts-tsunami|tsunami]] is a set of sea waves. An earthquake under the sea can cause one.",
+     "India has a warning centre in Hyderabad. It has worked since 2007. Sensors on land, on the sea floor and on the coast send it readings.",
+     "The centre then alerts officials. In 2004 many coasts had no warning. Today helpers keep watch."
+    ]
+   },
+   "o": {
+    "t": "26 December: how India's tsunami warning centre keeps watch",
+    "b": [
+     "26 December is the anniversary of the 2004 Indian Ocean [[ts-tsunami|tsunami]]. Its waves were caused by a magnitude 9.1 earthquake under the sea off Indonesia. Magnitude measures an earthquake's strength. In 2004 many coasts had no warning.",
+     "Today India has a tsunami warning centre at [[ts-incois|INCOIS]], the Indian National Centre for Ocean Information Services, in Hyderabad. It has worked since October 2007. [[ts-seismic|Seismic]] stations, which sense earthquakes, pressure recorders on the sea floor and [[ts-tidegauge|tide gauges]] on the coast send readings in real time, meaning straight away. The centre alerts disaster officials. It also advises other Indian Ocean countries.",
+     "The wider Indian Ocean warning system was set up in 2005. UNESCO's Intergovernmental Oceanographic Commission coordinates it. In 2020, two Odisha villages, Venkatraipur and Noliasahi, were recognised as \"Tsunami Ready\", the first in the Indian Ocean region. The programme recognises communities that prepare."
+    ]
+   },
+   "think": "A warning only helps if people know what to do next. What makes a warning easy to understand and act on?",
+   "quiz": {
+    "q": "Where is India's tsunami warning centre?",
+    "a": [
+     "Hyderabad",
+     "Mumbai",
+     "Kolkata",
+     "Jaipur"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "INCOIS, Indian Tsunami Early Warning Centre",
+     "https://tsunami.incois.gov.in/TEWS/searlywarnings.jsp"
+    ],
+    [
+     "Ministry of Earth Sciences, Lok Sabha answer, 2 Mar 2016",
+     "https://moes.gov.in/sites/default/files/LS_US_1021_02032016.pdf"
+    ],
+    [
+     "Press Information Bureau, 6 Aug 2020",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=1643749"
+    ],
+    [
+     "Mongabay India, Aug 2020",
+     "https://india.mongabay.com/2020/08/indias-first-two-tsunami-ready-villages/"
+    ],
+    [
+     "UNDRR, 26 Dec 2024",
+     "https://www.undrr.org/quick/91868"
+    ],
+    [
+     "UNESCO via ReliefWeb, Dec 2024",
+     "https://reliefweb.int/report/world/unesco-builds-global-tsunami-resilience-20-years-progress-early-warning-systems"
+    ],
+    [
+     "UNESCO IOC tsunami programme",
+     "https://legacy.ioc-tsunami.org/legacy.ioc-tsunami.org/index45a9.html"
+    ]
+   ],
+   "where": {
+    "n": "Hyderabad, India",
+    "lat": 17.4,
+    "lon": 78.5
+   }
+  },
+  {
+   "id": "in-india-space-year-2026",
+   "scope": "IN",
+   "cat": "space",
+   "emoji": "🚀",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "A look back at India's big year in space",
+    "b": [
+     "The year 2026 is ending. Let us look back at India's year in space.",
+     "In July, a rocket called [[isy-vikram1|Vikram-1]] was launched. A [[isy-private|private company]] built it. It was the first [[isy-orbital|orbital launch]] by a private Indian company from India.",
+     "Two new Indian satellites went up too. One takes pictures. The other is a [[isy-navic|navigation]] satellite. It helps people find their way."
+    ]
+   },
+   "o": {
+    "t": "A look back: India's 2026 in space, from Vikram-1 to NavIC",
+    "b": [
+     "As 2026 ends, this is a look back at India's year in space. On 18 July, [[isy-vikram1|Vikram-1]], a rocket built by Skyroot Aerospace, was launched. It was the first [[isy-orbital|orbital launch]] by a [[isy-private|private]] Indian company from Indian soil. An orbital launch aims to put something on a path around Earth. A private company is a business the government does not run.",
+     "EOS-05 was launched on the GSLV-F17 rocket on 4 September. It is India's first imaging satellite, which takes pictures, for [[isy-geo|geosynchronous orbit]]. There, a satellite circles Earth in the time Earth takes to spin once.",
+     "NVS-03, launched on GSLV-F18 on 30 October, is a navigation satellite. Its signals help people find where they are. [[isy-navic|NavIC]], India's navigation system, now has four working satellites. Chandrayaan-2 data pointed to possible ice under the surface near the Moon's south pole. Private companies can now launch rockets to orbit from India."
+    ]
+   },
+   "think": "Looking back at a year helps us see what changed. If you made a look back at your own 2026, which three things would you put in it?",
+   "quiz": {
+    "q": "Which rocket was built by the private company Skyroot Aerospace?",
+    "a": [
+     "GSLV-F17",
+     "GSLV-F18",
+     "Vikram-1",
+     "Chandrayaan-2"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Deccan Herald, 23 Dec",
+     "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-private-space-sector-push-new-frontiers-4264936"
+    ],
+    [
+     "DD India, 17 Dec",
+     "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/"
+    ]
+   ]
+  },
+  {
+   "id": "g-tesla-cybercab-first-delivery",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🚕",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "A car with no steering wheel goes to its first buyer",
+    "b": [
+     "Tesla makes a car called the Cybercab. It has no steering wheel and no pedals. It is a [[tc-robotaxi|robotaxi]], a taxi that drives itself.",
+     "On Wednesday, Tesla's boss Elon Musk said the first buyer has one.",
+     "[[tc-nhtsa|Safety officials]] in the USA are checking the car. They want to see how Tesla showed it meets [[tc-standards|safety rules]]. They have not said Tesla broke any rule."
+    ]
+   },
+   "o": {
+    "t": "Tesla delivers first Cybercab as US safety agency checks it",
+    "b": [
+     "Elon Musk is chief executive of the car company Tesla. On Wednesday 23 December, he said Tesla had delivered its first Cybercab to a private customer. The Cybercab is a two-seat electric [[tc-robotaxi|robotaxi]], a taxi that drives itself. It has no steering wheel and no pedals.",
+     "The car uses cameras and [[tc-software|self-driving software]], computer programs that do the driving in place of a person. A video posted by Matt Holm of the Tesla Owners Club of Austin, Texas, shows the car driving itself to the buyer's home. Owners can use it only in certain approved areas.",
+     "The US road safety agency, [[tc-nhtsa|NHTSA]], is investigating how Tesla certified, or officially declared, that the car meets federal [[tc-standards|safety standards]]. These are rules vehicles must meet. The investigation is not a finding that Tesla broke any rule. It is still going on."
+    ]
+   },
+   "think": "Would you ride in a car with no steering wheel? What would you want to know about it first?",
+   "quiz": {
+    "q": "Who is checking the Cybercab?",
+    "a": [
+     "A court in Amsterdam",
+     "Safety officials in the USA",
+     "A football referee",
+     "A weather team"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Reuters via Idaho Business Review, 25 Dec",
+     "https://idahobusinessreview.com/2026/12/25/tesla-delivers-first-cybercab-to-private-customer-amid-nhtsa-probe/"
+    ],
+    [
+     "TechCrunch, 23 Dec",
+     "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    ],
+    [
+     "Yahoo Finance, 23 Dec",
+     "https://sg.finance.yahoo.com/news/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+    ]
+   ],
+   "where": {
+    "n": "Austin, Texas, USA",
+    "lat": 30.3,
+    "lon": -97.7
+   }
+  },
+  {
+   "id": "g-nba-christmas-day-games",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏀",
+   "date": "2026-12-25",
+   "kind": "news",
+   "x": {
+    "t": "Basketball on Christmas Day: one close game, one big win",
+    "b": [
+     "The [[nb-nba|NBA]] is a basketball league in the United States. It had five games on Christmas Day.",
+     "In basketball, the team with more [[nb-points|points]] wins. The San Antonio Spurs beat the New York Knicks 93-91. That is very close!",
+     "The Boston Celtics beat the Miami Heat 131-85. That is a win by 46 points."
+    ]
+   },
+   "o": {
+    "t": "NBA Christmas Day: Spurs win by 2 points, Celtics by 46",
+    "b": [
+     "The [[nb-nba|NBA]], a basketball league in the United States, had five games on Christmas Day, Friday 25 December. In basketball, teams score [[nb-points|points]] by getting the ball through the hoop. The team with more points at the end wins, and the winner's score is written first here.",
+     "One game was very close. The San Antonio Spurs beat the New York Knicks 93-91, a gap of only two points. [[nb-wemby|Victor Wembanyama]] scored 41 of the Spurs' points.",
+     "Another game was one-sided. The Boston Celtics beat the Miami Heat 131-85. At [[nb-half|half time]], the break in the middle of a game, the Celtics already led 60-41. Jayson Tatum scored 30 points for them. Take 85 from 131 and the gap is 46 points. The other three games were still to finish when this edition was written, so their scores are not here."
+    ]
+   },
+   "think": "Would you rather watch a very close game, or see your team win by a lot? Why?",
+   "quiz": {
+    "q": "By how many points did the Celtics beat the Heat?",
+    "a": [
+     "2",
+     "30",
+     "41",
+     "46"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "NBA.com, 25 Dec",
+     "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+    ],
+    [
+     "CBS Sports, 25 Dec",
+     "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+    ],
+    [
+     "AP via Boston 25 News, 25 Dec",
+     "https://www.boston25news.com/news/local/tatum-scores-30-points-carry-celtics-131-85-rout-over-heat-battle-easts-top-teams/MNFQ2EQUSJA4LGZ57MLTDPHENU/"
+    ],
+    [
+     "Yahoo Sports, 25 Dec",
+     "https://sports.yahoo.com/nba/breaking-news/article/celtics-throttle-heat-by-46-points-for-the-nbas-biggest-christmas-blowout-since-1960-220457886.html"
+    ]
+   ]
+  },
+  {
+   "id": "g-ukraine-pause-next-step",
+   "scope": "global",
+   "cat": "world",
+   "emoji": "🕊️",
+   "date": "2026-12-25",
+   "kind": "news",
+   "x": {
+    "t": "First holiday pause in fighting ends and a second is planned",
+    "b": [
+     "Russia and Ukraine paused their fighting for 48 hours. A pause like this is called a [[up-ceasefire|ceasefire]]. It ended late on Friday.",
+     "Ukraine's president said most places stayed calm. Each side said the other broke the pause.",
+     "Leaders in Europe asked for the pause to go on longer. A second pause is planned for New Year."
+    ]
+   },
+   "o": {
+    "t": "First Ukraine holiday pause ends, with a second set for New Year",
+    "b": [
+     "The first holiday [[up-ceasefire|ceasefire]], meaning an agreed pause in fighting, between Russia and Ukraine has run its course. It was set for 48 hours and expired at 11:01 pm [[up-kyiv|Kyiv]] time on Friday 25 December. The United States arranged it.",
+     "Ukraine's President Volodymyr Zelenskyy said most sectors of the [[up-frontline|front line]], the line where the two armies face each other, stayed calm. Each side reported [[up-violation|violations]], meaning acts that break an agreement, by the other. Russia's defence ministry said Ukraine launched drones during the pause, a claim that could not be independently verified.",
+     "A pause like this holds only if both sides keep to it. Leaders of five European countries and European Union institutions called for the ceasefire to be extended. A second 48-hour pause is already scheduled. It is due to run from late on 30 December to late on 1 January, Kyiv time."
+    ]
+   },
+   "think": "A pause only works if both sides keep to it. What helps two people, or two groups, to trust each other enough to try again?",
+   "quiz": {
+    "q": "When is the second 48-hour pause due to begin?",
+    "a": [
+     "Late on 27 December",
+     "Late on 30 December",
+     "Late on 3 January",
+     "Late on 10 January"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Kyiv Independent, 25 Dec",
+     "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+    ],
+    [
+     "Al Jazeera, 24 Dec",
+     "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    ],
+    [
+     "Censor.net, 23 Dec",
+     "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
+    ],
+    [
+     "Kyiv Independent, 26 Dec",
+     "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    ]
+   ],
+   "where": {
+    "n": "Kyiv, Ukraine",
+    "lat": 50.5,
+    "lon": 30.5
+   },
+   "olderOnly": true,
+   "sensitive": "conflict"
   }
  ],
  "glossary": {
-  "astronaut": [
-   "Astronaut",
-   "words",
-   "A person trained to travel and work in space.",
-   "A person who is trained to travel and work in space."
+  "kg-highgrove": [
+   "Highgrove House",
+   "places",
+   "The King's own home in England. He recorded his Christmas message there.",
+   "King Charles's private home in Gloucestershire, England, near the town of Tetbury. He recorded his 2026 Christmas message there, the first time he has given it from this house."
   ],
-  "sw-spacewalk": [
-   "Spacewalk",
-   "words",
-   "When astronauts go outside their spacecraft to work.",
-   "When astronauts work outside their spacecraft in spacesuits."
-  ],
-  "sw-loop": [
-   "Cooling loop",
-   "science",
-   "A part of the space station that helps keep it cool.",
-   "A system outside the space station that helps keep it cool. The pump in the loop called Loop B shut down on 21 December."
-  ],
-  "sw-clamp": [
-   "Clamp",
+  "kg-technology": [
+   "Technology",
    "tech",
-   "A part that holds things tightly in place.",
-   "A part that grips things tightly in place. On the failed pump, a clamp that NASA calls a spool positioning device must come off before a fluid line can be released."
+   "Tools and machines that people invent, such as computers and phones.",
+   "Tools, machines and systems that people invent to do things, such as computers. The King said new technologies can do great good and also great harm."
   ],
-  "pope-pope": [
-   "Pope",
+  "kg-monarch": [
+   "Monarch",
+   "words",
+   "A king or queen.",
+   "A king or queen who is the head of a country."
+  ],
+  "kg-broadcast": [
+   "Broadcast",
+   "words",
+   "A programme sent out on television or radio.",
+   "A programme sent out to many people at once on television or radio. The King's Christmas message is a broadcast."
+  ],
+  "up-ceasefire": [
+   "Ceasefire",
+   "words",
+   "When two sides agree to stop fighting for a time.",
+   "An agreement between two sides to stop fighting, for a set time or for longer."
+  ],
+  "up-kyiv": [
+   "Kyiv",
+   "places",
+   "The capital city of Ukraine.",
+   "The capital city of Ukraine. The times of the holiday pauses are given in Kyiv time."
+  ],
+  "up-frontline": [
+   "Front line",
+   "words",
+   "The line where two armies face each other.",
+   "The line where two armies face each other. It can be split into parts called sectors."
+  ],
+  "up-violation": [
+   "Violation",
+   "words",
+   "Something that breaks a rule or a promise.",
+   "An act that breaks a rule or an agreement. In a ceasefire, a violation is any act that breaks the pause."
+  ],
+  "pw-amazon": [
+   "Amazon",
+   "places",
+   "A huge forest. A large part of it is in Brazil.",
+   "A huge forest, a large part of which is in Brazil. Deforestation in Brazil's Amazon fell about 42% in the year to July 2026."
+  ],
+  "pw-deforestation": [
+   "Deforestation",
+   "science",
+   "Cutting down a forest.",
+   "The cutting down or clearing of forest. Brazil has monitored it in the Amazon since 1988."
+  ],
+  "pw-treaty": [
+   "High Seas Treaty",
+   "civics",
+   "An agreement between countries to protect the open ocean.",
+   "A treaty is a written agreement between countries. The High Seas Treaty, to protect the open ocean, came into force in January 2026."
+  ],
+  "pw-warning": [
+   "Early warning system",
+   "science",
+   "A way to tell people about danger before it arrives.",
+   "A system that alerts people before a disaster arrives, so they have time to get ready. 136 countries now report having systems that cover several kinds of hazard."
+  ],
+  "ts-tsunami": [
+   "Tsunami",
+   "science",
+   "A set of sea waves. An earthquake under the sea can cause one.",
+   "A set of ocean waves that can be caused by an earthquake under the sea. The waves of the 2004 tsunami spread across the Indian Ocean."
+  ],
+  "ts-incois": [
+   "INCOIS",
+   "places",
+   "A science centre in Hyderabad. India's tsunami warning centre is there.",
+   "The Indian National Centre for Ocean Information Services, in Hyderabad. It comes under the Ministry of Earth Sciences and is home to the Indian Tsunami Early Warning Centre."
+  ],
+  "ts-seismic": [
+   "Seismic",
+   "science",
+   "To do with earthquakes.",
+   "To do with earthquakes. A seismic station has instruments that sense the ground shaking."
+  ],
+  "ts-tidegauge": [
+   "Tide gauge",
+   "science",
+   "An instrument on the coast that measures the level of the sea.",
+   "An instrument on the coast that measures the level of the sea. Tide gauges send their readings to the warning centre in real time."
+  ],
+  "satellite": [
+   "Satellite",
+   "science",
+   "A machine that travels around Earth in space.",
+   "A machine sent into space to travel around Earth. Some satellites measure the weather, some take pictures and some help with navigation."
+  ],
+  "ar-countdown": [
+   "Countdown",
+   "words",
+   "Counting down the time before a rocket lifts off.",
+   "The timed steps before a rocket lifts off. Teams can stop it if something is not right."
+  ],
+  "ar-kourou": [
+   "Kourou",
+   "places",
+   "A place in French Guiana where rockets are launched.",
+   "A place in French Guiana. It is the launch site for this Ariane 6 flight, at the Guiana Space Centre."
+  ],
+  "ar-ariane6": [
+   "Ariane 6",
+   "tech",
+   "The rocket that will carry the weather satellite to space.",
+   "The rocket that will carry Metop-SGB1. This will be the 11th flight of Ariane 6, using the version with two boosters."
+  ],
+  "ar-polar": [
+   "Polar orbit",
+   "science",
+   "A path around Earth that passes over the poles.",
+   "A path around Earth that passes over the poles. Metop-SGB1 will fly in a polar orbit about 800 km above Earth."
+  ],
+  "isy-vikram1": [
+   "Vikram-1",
+   "tech",
+   "A rocket built by an Indian company called Skyroot Aerospace.",
+   "A rocket built by Skyroot Aerospace. Its launch on 18 July 2026 was the first orbital launch by a private Indian company from Indian soil."
+  ],
+  "isy-private": [
+   "Private company",
+   "words",
+   "A business that is not run by the government.",
+   "A business owned by people or other businesses, not run by the government."
+  ],
+  "isy-orbital": [
+   "Orbital launch",
+   "science",
+   "A rocket flight that aims to put something on a path around Earth.",
+   "A rocket flight that aims to put something into orbit, which is a path around Earth."
+  ],
+  "isy-geo": [
+   "Geosynchronous orbit",
+   "science",
+   "A path where a satellite goes around Earth once as Earth spins once.",
+   "An orbit in which a satellite circles Earth in the same time Earth takes to spin once. EOS-05 is India's first imaging satellite for this orbit."
+  ],
+  "isy-navic": [
+   "NavIC",
+   "tech",
+   "India's set of satellites that help people find their way.",
+   "India's navigation system. Navigation satellites send signals that help people work out where they are. NavIC now has four working satellites."
+  ],
+  "mg-smart": [
+   "Smart glasses",
+   "tech",
+   "Glasses with a camera in them.",
+   "Glasses with technology built in. Meta's smart glasses have a camera that can film."
+  ],
+  "mg-ruling": [
+   "Court ruling",
+   "civics",
+   "A court is a place where judges decide what the rules mean. A ruling is its decision.",
+   "A court's official decision. People and companies must follow it, unless a higher court changes it."
+  ],
+  "mg-privacy": [
+   "Privacy",
+   "words",
+   "Being able to keep parts of your life to yourself.",
+   "The right to keep parts of your life to yourself, such as not being filmed without knowing."
+  ],
+  "mg-appeal": [
+   "Appeal",
+   "civics",
+   "Asking a higher court to look at a decision again.",
+   "Asking a higher court to look at a decision again. Meta says it will appeal."
+  ],
+  "mg-ai": [
+   "Training AI models",
+   "tech",
+   "Teaching a computer program by showing it many examples.",
+   "Teaching computer programs by showing them many examples, such as recordings. The court barred Meta from using recordings of people living in the Netherlands for this."
+  ],
+  "tc-robotaxi": [
+   "Robotaxi",
+   "tech",
+   "A taxi that drives itself.",
+   "A taxi that drives itself, with no human driver. Tesla's Cybercab is a two-seat robotaxi."
+  ],
+  "tc-software": [
+   "Self-driving software",
+   "tech",
+   "Computer programs that drive a car.",
+   "Computer programs that do the driving in place of a person. The Cybercab uses Tesla's self-driving software and cameras."
+  ],
+  "tc-nhtsa": [
+   "NHTSA",
+   "civics",
+   "The road safety officials of the USA.",
+   "The National Highway Traffic Safety Administration, the road safety agency of the USA. It is investigating how Tesla certified the Cybercab."
+  ],
+  "tc-standards": [
+   "Safety standards",
+   "civics",
+   "Rules that say how safe a machine must be.",
+   "Official rules that say how safe something must be. In the USA, vehicles must meet federal safety standards."
+  ],
+  "ch-istanbul": [
+   "Istanbul",
+   "places",
+   "A city in Türkiye.",
+   "A city in Türkiye. It hosts the World Rapid and Blitz Chess Championships from 26 to 30 December."
+  ],
+  "ch-rapid": [
+   "Rapid chess",
+   "words",
+   "Fast chess. Each player gets 15 minutes.",
+   "Chess in which each player gets 15 minutes, plus 10 seconds added for every move."
+  ],
+  "ch-blitz": [
+   "Blitz chess",
+   "words",
+   "Very fast chess. Each player gets 3 minutes.",
+   "Chess in which each player gets 3 minutes, plus 2 seconds added for every move."
+  ],
+  "ch-carlsen": [
+   "Magnus Carlsen",
    "people",
-   "The leader of the Catholic Church.",
-   "The leader of the Catholic Church."
+   "A chess player from Norway.",
+   "A chess player from Norway. He is the defending champion in open rapid and open blitz."
   ],
-  "pope-vatican": [
-   "Vatican City",
-   "places",
-   "A very small country inside the city of Rome, in Italy.",
-   "A very small country inside the city of Rome, in Italy. St Peter's Basilica and St Peter's Square are there."
-  ],
-  "pope-urbi": [
-   "Urbi et Orbi",
+  "trophy": [
+   "Trophy",
    "words",
-   "A special Christmas blessing from the Pope. The name means \"to the city and to the world\".",
-   "A Latin phrase meaning \"to the city and to the world\". It is the name of the blessing the Pope gives with his Christmas message."
+   "A prize, often a cup, given to the winner.",
+   "A prize, often a cup, given to the winner. Here it is also the name of the competition: the Vijay Hazare Trophy."
   ],
-  "kas-kashmir": [
-   "Kashmir Valley",
-   "places",
-   "A valley with high mountains around it, in the north of India.",
-   "A valley in the far north of India with high mountains around it. Srinagar is in the valley."
-  ],
-  "kas-srinagar": [
-   "Srinagar",
-   "places",
-   "A city in the Kashmir Valley, in the north of India.",
-   "A city in the Kashmir Valley, in the north of India. It has an airport."
-  ],
-  "kas-chillai": [
-   "Chillai Kalan",
+  "vh-six": [
+   "Six",
    "words",
-   "The hardest 40 days of winter in Kashmir.",
-   "The 40-day period of the harshest winter in Kashmir. This winter it began on 21 December."
+   "A hit over the edge of the field. It gives six runs.",
+   "A ball hit over the edge of the field without bouncing. It is worth six runs."
   ],
-  "kas-gondola": [
-   "Gondola",
-   "tech",
-   "A cable car that carries people up a mountain.",
-   "A cable car: cabins hang from a strong cable and carry people up a mountain. The Gulmarg Gondola carries visitors up the mountain."
+  "vh-innings": [
+   "Innings",
+   "words",
+   "A turn to bat in cricket.",
+   "A team's or a player's turn to bat in cricket."
   ],
-  "ggd-pm": [
-   "Prime Minister",
+  "vh-chase": [
+   "Chase",
+   "words",
+   "Trying to pass the score of the team that batted first.",
+   "When the team batting second tries to pass the score of the team that batted first."
+  ],
+  "vh-up": [
+   "Uttar Pradesh",
+   "places",
+   "A state in India.",
+   "A state in India. Its cricket team beat Assam by 52 runs on 24 December."
+  ],
+  "vb-diwas": [
+   "Veer Bal Diwas",
    "civics",
-   "The leader of India's government.",
-   "The head of the government in India."
+   "A day India marks on 26 December.",
+   "A day India marks on 26 December. It remembers Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the younger sons of Guru Gobind Singh."
   ],
-  "ggd-memorial": [
-   "Memorial",
-   "places",
-   "A special place where people remember someone.",
-   "A place or structure made to help people remember a person or an event. Sadaiv Atal is the memorial to Atal Bihari Vajpayee in New Delhi."
-  ],
-  "ggd-governance": [
-   "Governance",
+  "vb-president": [
+   "President",
    "civics",
-   "How a country, state or town is run.",
-   "The way a country, state or city is run, including how decisions are made and how public services are managed. India observes 25 December as Good Governance Day."
+   "India's head of state.",
+   "India's head of state. Droupadi Murmu is the President of India."
   ],
-  "syd-ses": [
-   "SES",
+  "vb-puraskar": [
+   "Pradhan Mantri Rashtriya Bal Puraskar",
    "civics",
-   "A group of volunteers who help people in storms and floods.",
-   "The State Emergency Service, a volunteer group in Australia that helps people during storms and floods."
+   "A national award for children in India.",
+   "A national award for children in India. It has six categories: bravery, art and culture, environment, science and technology, social service, and sports."
   ],
-  "syd-nsw": [
-   "New South Wales",
+  "vb-ut": [
+   "Union Territory",
+   "civics",
+   "A part of India. The central government runs it more directly.",
+   "A part of India that the central government runs more directly than it runs a State."
+  ],
+  "vb-delhi": [
+   "New Delhi",
    "places",
-   "A state in Australia. The city of Sydney is there.",
-   "A state in Australia that includes the city of Sydney."
+   "The capital city of India.",
+   "The capital of India. The award ceremony is due to take place there, at Vigyan Bhawan."
   ],
-  "syd-summer": [
-   "Summer in the south",
-   "science",
-   "In Australia, December is summer, not winter.",
-   "Australia is in the Southern Hemisphere, the half of Earth south of the equator, so its seasons are the opposite of those in the north. December is summer there."
-  ],
-  "bot-chatbot": [
-   "Chatbot",
-   "tech",
-   "A computer program you can type questions to. It types answers back.",
-   "A computer program you can type questions to, which writes answers back. The chatbots in this study were tested with pretend patients."
-  ],
-  "bot-study": [
-   "Study",
-   "science",
-   "Careful work by scientists to find something out.",
-   "A planned piece of research where scientists test an idea and report what they found."
-  ],
-  "bot-journal": [
-   "Journal",
+  "nb-nba": [
+   "NBA",
    "words",
-   "A magazine where scientists share what they found.",
-   "A publication where researchers share their work. This study was published in the journal Science."
+   "A basketball league in the United States.",
+   "A basketball league in the United States. It had five games on Christmas Day."
   ],
-  "pla-bacteria": [
-   "Bacteria",
-   "science",
-   "Tiny living things, too small to see without a microscope.",
-   "Tiny living things made of a single cell. Scientists can change some bacteria so they make useful things."
-  ],
-  "pla-vitamin": [
-   "Vitamin",
-   "science",
-   "Something in food that your body needs a little of to stay healthy.",
-   "A substance the body needs in small amounts to work well, usually from food. Vitamin B2 and vitamin A are examples."
-  ],
-  "pla-gene": [
-   "Gene",
-   "science",
-   "A tiny instruction inside living things.",
-   "A set of instructions inside a living cell. Genes tell the cell what to make."
-  ],
-  "champion": [
-   "Champion",
+  "nb-points": [
+   "Points",
    "words",
-   "The winner of a competition.",
-   "A person or team that has won a competition."
+   "What a team gets when the ball goes through the hoop.",
+   "What teams score in basketball by getting the ball through the hoop. The team with more points wins."
+  ],
+  "nb-half": [
+   "Half time",
+   "words",
+   "The break in the middle of a game.",
+   "The break in the middle of a game. The half-time score shows who is ahead at that moment."
+  ],
+  "nb-wemby": [
+   "Victor Wembanyama",
+   "people",
+   "A basketball player for the San Antonio Spurs.",
+   "A San Antonio Spurs player. He scored 41 points against the New York Knicks on Christmas Day."
+  ],
+  "dr-drought": [
+   "Drought",
+   "science",
+   "A long time with too little rain.",
+   "A long period with too little rain. Crops grow poorly, so farm families can lose work and income."
+  ],
+  "dr-monsoon": [
+   "Monsoon",
+   "science",
+   "A rainy season.",
+   "A rainy season. Tamil Nadu's northeast monsoon brought too little rain this time."
+  ],
+  "dr-guaranteed-work": [
+   "Guaranteed work",
+   "civics",
+   "A promise of paid work from the government.",
+   "A promise of paid work from the government for rural families who ask for it. In drought-hit areas of five states the yearly total is rising from 125 days to 175."
+  ],
+  "dr-district": [
+   "District",
+   "civics",
+   "One part of a state.",
+   "One part of a state. Tamil Nadu declared 24 of its districts drought-affected this week."
+  ],
+  "dr-relief": [
+   "Relief",
+   "civics",
+   "Help given to people who need it.",
+   "Help given to people in a hard time. Tamil Nadu set aside Rs 1,000 crore as first relief for farmers."
   ],
   "rocket": [
    "Rocket",
@@ -542,289 +1078,443 @@
    "A machine that shoots up into the sky by pushing hot gas out behind it.",
    "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
   ],
-  "bs-booster": [
-   "booster",
-   "tech",
-   "The bottom part of a rocket. It lifts the rocket off the ground.",
-   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
-  ],
   "bs-countdown": [
    "countdown",
    "tech",
    "Counting backwards to zero before a rocket lifts off.",
    "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
   ],
-  "bs-scrub": [
-   "scrub",
-   "words",
-   "To call off a rocket launch and try again another time.",
-   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
-  ],
   "bs-launch-window": [
    "launch window",
    "tech",
    "The time when a rocket is allowed to lift off.",
    "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
+  ],
+  "bs-booster": [
+   "booster",
+   "tech",
+   "The bottom part of a rocket. It lifts the rocket off the ground.",
+   "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
+  ],
+  "bs-scrub": [
+   "scrub",
+   "words",
+   "To call off a rocket launch and try again another time.",
+   "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
   ]
  },
  "deep": {
-  "in-kashmir-christmas-snow": {
-   "ctx": "Chillai Kalan, the 40-day period of the harshest winter in Kashmir, began on 21 December. On Christmas Day fresh snow cancelled all flights at Srinagar airport and closed the Gulmarg Gondola, the Mughal Road and the road over the Zojila pass, while the Jammu to Srinagar national highway stayed open. More snow and rain are forecast until about 27 December.",
-   "ask": "Heavy snow stops flights, trains and mountain roads. Should places like Kashmir spend much more to keep every route running in snow, or is it wiser to close some routes and keep the main ones open until the weather clears? What are the strongest reasons on each side?",
+  "g-king-christmas-message": {
+   "ctx": "The message was recorded at Highgrove House, the King's private home near Tetbury in Gloucestershire, the first time he has given it from there. He recalled that his great-grandfather, King George V, made the first Christmas broadcast \"almost a century ago\", and echoed his words \"from my home and from my heart to you all\". He also mentioned his visit to the United States with Queen Camilla for the 250th anniversary of its independence.",
+   "ask": "The King said new technologies can do tremendous good and great harm. Should the people who invent a new technology be the ones who decide how it is used, or should governments and the public set the rules? What are the strongest reasons on each side?",
    "jobs": [
-    "Weather forecaster",
-    "Air traffic controller",
-    "Highway engineer"
+    "Broadcast journalist",
+    "Technology ethicist",
+    "Speechwriter"
    ]
   },
-  "g-pope-christmas-message": {
-   "ctx": "The Christmas message and blessing called Urbi et Orbi is given by the Pope from the balcony of St Peter's Basilica to the crowd in St Peter's Square. This year Pope Leo XIV spoke of children in several places facing darkness, cold and hunger. He asked people to recover their awareness of what it means to be human and to act with humanity.",
-   "ask": "Big public messages like this one ask many people to care about children in faraway places. Can a speech help change things for those children, or does real change depend mostly on governments and aid groups? What are the strongest reasons on each side?",
-   "jobs": [
-    "Journalist",
-    "Translator",
-    "Aid worker"
-   ]
-  },
-  "g-iss-spacewalk-stuck-connector": {
-   "ctx": "The pump in the outside cooling loop called Loop B shut down on Monday 21 December, and the other cooling loop is working normally. The first repair spacewalk on 24 December removed 2 of the pump's 4 fluid lines before a stuck clamp stopped the work. An earlier plan had a spacewalk on 26 December; NASA has now set the next one for no earlier than 27 December, with a third spacewalk possible if necessary.",
-   "ask": "When a repair stalls partway, is it better to take extra days to study the problem and plan carefully, or to try again as soon as possible so the station is back to full working order sooner? What are the strongest reasons on each side?",
-   "jobs": [
-    "Astronaut",
-    "Flight controller",
-    "Spacecraft engineer"
-   ]
-  },
-  "g-sydney-christmas-storm-helpers": {
-   "ctx": "On Christmas Day a storm brought strong winds and heavy rain to Sydney and other parts of New South Wales, after the Bureau of Meteorology forecast very strong winds and hazardous surf. By the afternoon SES volunteers had answered more than 850 calls for help across the state, many of them for fallen trees and power lines, and carried out nine flood rescues. Some homes lost power, and power crews worked to restore it.",
-   "ask": "The SES is a volunteer group. Should help during storms and floods be done mainly by volunteers, or mainly by paid workers? What are the strongest reasons on each side?",
-   "jobs": [
-    "Meteorologist",
-    "Arborist",
-    "Electrical line worker"
-   ]
-  },
-  "g-bacteria-plastic-to-vitamins": {
-   "ctx": "MIT researchers say plastic waste was first broken down into smaller chemicals, and bacteria given extra genes then turned those chemicals into vitamins and proteins. The work is published in the journal Nature Chemical Engineering, and the bacterium is not yet approved as a food ingredient.",
-   "ask": "Should scientists put effort into turning plastic waste into useful ingredients, or focus mainly on making and using less plastic in the first place? What are the strongest reasons on each side?",
-   "jobs": [
-    "Biological engineer",
-    "Microbiologist",
-    "Food safety scientist"
-   ]
-  },
-  "g-chatbots-drop-safe-advice": {
-   "ctx": "The researchers did not only check each chatbot's first answer: they checked whether the advice stayed safe as a pretend patient kept pushing back during a conversation. The study, led by Aakash Reddy of Weill Cornell with senior author Pranav Rajpurkar of Harvard Medical School, was published in the journal Science on 24 December.",
-   "ask": "Should chatbots be built to hold firmly to a safe first answer even when a user disagrees, or should they stay open to changing their answer when a user pushes back? What are the strongest reasons on each side?",
-   "jobs": [
-    "Doctor",
-    "AI safety researcher",
-    "Software engineer"
-   ]
-  },
-  "in-good-governance-day-tributes": {
-   "ctx": "India observes 25 December, the birth anniversary of former Prime Minister Atal Bihari Vajpayee, as Good Governance Day. On the 102nd anniversary, President Droupadi Murmu, Prime Minister Narendra Modi, Vice President C P Radhakrishnan, Delhi Chief Minister Rekha Gupta and former Vice President M Venkaiah Naidu paid tribute at Sadaiv Atal, his memorial in New Delhi. Singer Maithili Thakur sang bhajans there.",
-   "ask": "What matters more for good governance: making decisions quickly so problems are fixed fast, or taking time to listen to many people before deciding? What are the strongest reasons on each side?",
+  "in-veer-bal-diwas-bal-puraskar": {
+   "ctx": "The Pradhan Mantri Rashtriya Bal Puraskar is due to go to 22 children from 16 States and Union Territories this year, in six categories. The Ministry of Women and Child Development says the day honours the courage, sacrifice and exemplary values of the nation's young heroes. The national programme at Bharat Mandapam will be shown live from 2:30 pm.",
+   "ask": "Do national awards for a few children mostly inspire other children to try hard, or do they risk missing the quiet good things that many children do every day?",
    "jobs": [
     "Civil servant",
-    "Public policy analyst",
-    "Historian"
+    "Social worker",
+    "Sports coach"
+   ]
+  },
+  "g-planet-wins-2026": {
+   "ctx": "The United Nations University review was published on 23 December 2026, and BBC Future ran a similar list on 21 December. Deforestation in Brazil's Amazon fell about 42% in the year to July 2026, the lowest level since monitoring began in 1988, and deforestation in Brazil's Cerrado savanna fell about 24%. The High Seas Treaty came into force in January 2026, about 10% of the ocean is protected against a world goal of 30% by 2030, and 136 countries report multi-hazard early warning systems.",
+   "ask": "Is it more useful to tell people about the wins for nature, so they believe action works, or about the problems that remain, so they do not relax? What are the strongest reasons on each side?",
+   "jobs": [
+    "Conservation scientist",
+    "Marine biologist",
+    "Environmental lawyer"
+   ]
+  },
+  "in-vijay-hazare-sixes-record": {
+   "ctx": "Sameer Rizvi's 159 came off 82 balls, with 17 sixes and 6 fours, so 126 of his runs came from boundaries. Uttar Pradesh went from 115/5 to 326/8, and Assam were all out for 274. On the same day Bengal made 424/8, with Abishek Porel scoring 182, and beat Kerala by 148 runs.",
+   "ask": "When teams score more than 370 runs in a one-day match, is that a sign that batters are getting better, or a sign that the game has become too hard for bowlers?",
+   "jobs": [
+    "Cricket scorer",
+    "Batting coach",
+    "Sports data analyst"
+   ]
+  },
+  "g-ariane6-weather-satellite-wait": {
+   "ctx": "The mission is called VA272 and will be the 11th flight of Ariane 6, using the version of the rocket with two boosters. Metop-SGB1 will work together with Metop-SGA1, which is already in orbit. The full programme has six satellites, in three pairs of A and B types.",
+   "ask": "Stopping a countdown means a satellite that could help weather forecasts has to wait longer. Going ahead with a known problem would be a risk. How should a launch team decide when things are safe enough to go, and who should have the final say?",
+   "jobs": [
+    "Launch engineer",
+    "Meteorologist",
+    "Satellite engineer"
+   ]
+  },
+  "g-meta-glasses-dutch-court": {
+   "ctx": "If Meta does not comply, it faces a penalty of 100,000 euros a day, starting 18 January, up to a maximum of 10 million euros. Meta's glasses are made with the brands Ray-Ban and Oakley. Norway has also proposed limits on where smart glasses can be used.",
+   "ask": "If a gadget is used to film people without them noticing, who should be responsible: the company that made it, the person using it, or both? What are the best arguments for each view?",
+   "jobs": [
+    "Privacy lawyer",
+    "Judge",
+    "Product designer"
+   ]
+  },
+  "in-drought-extra-work-days": {
+   "ctx": "On Thursday 24 December 2026 India's central government approved 50 extra days of guaranteed work for rural families in drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra, taking the total from 125 days to 175. Tamil Nadu, which is not one of the five, declared 24 districts drought-affected this week after deficient northeast monsoon rainfall and set aside Rs 1,000 crore as initial relief for farmers. Proposals on drinking water, cattle fodder and restoring water bodies are due within 15 days.",
+   "ask": "When rains fail, a government can offer paid work, give relief money, or spend on projects such as restoring water bodies. If there is not enough money for everything, which should come first? What are the best reasons for each choice?",
+   "jobs": [
+    "Agricultural scientist",
+    "Meteorologist",
+    "Rural development officer"
+   ]
+  },
+  "g-rapid-blitz-chess-istanbul": {
+   "ctx": "The championships decide four world titles: open rapid, women's rapid, open blitz and women's blitz. The total prize fund is more than €1 million. Last year's championships were held in Doha.",
+   "ask": "Is fast chess a better test of a player than slow chess, because nobody has time for long calculation? Or is it a weaker test, because one slip under time pressure can decide a game?",
+   "jobs": [
+    "Chess coach",
+    "Tournament arbiter",
+    "Sports commentator"
+   ]
+  },
+  "in-tsunami-warning-day": {
+   "ctx": "The Indian Tsunami Early Warning Centre at INCOIS in Hyderabad comes under the Ministry of Earth Sciences and has been working since October 2007. The Indian Ocean Tsunami Warning and Mitigation System was set up in 2005, after the 2004 tsunami, and is coordinated by UNESCO's Intergovernmental Oceanographic Commission. Venkatraipur in Ganjam district and Noliasahi in Jagatsinghpur district, both in Odisha, were recognised as \"Tsunami Ready\" in 2020 after checks by a national board that includes INCOIS scientists.",
+   "ask": "Warning instruments have to be run every day, even though large tsunamis are rare. Should a country put more of its effort into the instruments that spot a tsunami, or into teaching coastal communities what to do when a warning comes? What are the strongest reasons on each side?",
+   "jobs": [
+    "Seismologist",
+    "Oceanographer",
+    "Disaster management officer"
+   ]
+  },
+  "in-india-space-year-2026": {
+   "ctx": "This is a year-end look back, not a new event. Vikram-1 flew on 18 July, EOS-05 on 4 September and NVS-03 on 30 October 2026. Both reports also say that ISRO, India's space agency, passed 83 technologies to industry through 118 agreements.",
+   "ask": "Before 2026, no private Indian company had made an orbital launch from Indian soil. Now that companies can launch too, which space jobs are best done by private companies and which by a national space agency? What are the strongest reasons on each side?",
+   "jobs": [
+    "Aerospace engineer",
+    "Navigation systems engineer",
+    "Planetary scientist"
+   ]
+  },
+  "g-tesla-cybercab-first-delivery": {
+   "ctx": "The Cybercab was first shown in 2024. This is the first time Tesla has sold the robotaxi to someone outside its own ride-hailing fleet. NHTSA, the National Highway Traffic Safety Administration, is looking at how Tesla certified a car that has no steering wheel, brake pedal or mirrors.",
+   "ask": "A car that drives itself could help people who cannot drive, but safety officials still need to check how it works. Should people be allowed to own a car they cannot steer themselves?",
+   "jobs": [
+    "Vehicle safety engineer",
+    "Software engineer",
+    "Transport safety inspector"
+   ]
+  },
+  "g-nba-christmas-day-games": {
+   "ctx": "Five NBA games were scheduled for Christmas Day: Spurs at Knicks, Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves and Nuggets at Warriors. The Celtics led the Heat 60-41 at half time and won 131-85, a 46-point margin. Victor Wembanyama's 41 points came in a game the Spurs won by only two.",
+   "ask": "Should big sports leagues play on holidays such as Christmas Day, when many fans are free to watch, or should players and staff have the day at home with their families?",
+   "jobs": [
+    "Basketball coach",
+    "Sports statistician",
+    "Sports broadcaster"
+   ]
+  },
+  "g-ukraine-pause-next-step": {
+   "ctx": "The 48-hour pause began at 11:01 pm Kyiv time on Wednesday 23 December and was brokered by the United States. It is the first of three holiday pauses: the second is set for New Year, from 11:01 pm on 30 December to 11:01 pm on 1 January, and the third for Orthodox Christmas, from 5 to 7 January. Ukraine's president said most front-line sectors stayed calm, each side reported violations by the other, and leaders of five European countries and European Union institutions called for the ceasefire to be extended.",
+   "ask": "When each side says the other broke a pause, and not every claim can be checked, is it better to press ahead with the next short pause anyway, or to wait until both sides agree on a way to check what happened? What are the strongest reasons on each side?",
+   "jobs": [
+    "Diplomat",
+    "Conflict mediator",
+    "Foreign correspondent"
    ]
   }
  },
  "keys": {
-  "in-kashmir-christmas-snow": {
+  "in-veer-bal-diwas-bal-puraskar": {
    "type": "number",
-   "v": "40 days",
-   "l": "Length of Chillai Kalan, Kashmir's harshest winter period"
+   "v": "22",
+   "l": "Children due to receive the Pradhan Mantri Rashtriya Bal Puraskar today"
   },
-  "g-iss-spacewalk-stuck-connector": {
+  "g-planet-wins-2026": {
    "type": "number",
-   "v": "27 Dec",
-   "l": "Earliest date for the next repair spacewalk"
+   "v": "About 42%",
+   "l": "Fall in deforestation in Brazil's Amazon in the year to July 2026"
   },
-  "g-sydney-christmas-storm-helpers": {
+  "in-vijay-hazare-sixes-record": {
    "type": "number",
-   "v": "More than 850",
-   "l": "Calls for help answered by SES volunteers in New South Wales by Christmas afternoon"
+   "v": "17",
+   "l": "Sixes hit by Sameer Rizvi in one innings, a Vijay Hazare Trophy record"
   },
-  "g-bacteria-plastic-to-vitamins": {
+  "g-ariane6-weather-satellite-wait": {
    "type": "number",
-   "v": "14 genes",
-   "l": "Genes added so the bacteria could make beta-carotene"
+   "v": "800 km",
+   "l": "About how high above Earth Metop-SGB1 will circle"
   },
-  "g-chatbots-drop-safe-advice": {
+  "g-meta-glasses-dutch-court": {
    "type": "number",
-   "v": "96% to 17%",
-   "l": "Share of safe answers at the start and at the end of the conversations, the researchers said"
+   "v": "100,000 euros",
+   "l": "Penalty Meta faces each day from 18 January if it does not comply"
   },
-  "in-good-governance-day-tributes": {
+  "in-drought-extra-work-days": {
    "type": "number",
-   "v": "102nd",
-   "l": "Birth anniversary of Atal Bihari Vajpayee marked on 25 December 2026"
+   "v": "175",
+   "l": "Days of guaranteed paid work in a year in the drought-hit areas, up from 125"
+  },
+  "g-rapid-blitz-chess-istanbul": {
+   "type": "number",
+   "v": "3 minutes",
+   "l": "Starting time for each player in a blitz chess game"
+  },
+  "in-tsunami-warning-day": {
+   "type": "number",
+   "v": "2007",
+   "l": "The year India's tsunami warning centre in Hyderabad began work, in October"
+  },
+  "in-india-space-year-2026": {
+   "type": "number",
+   "v": "4",
+   "l": "Working satellites in NavIC, India's navigation system"
+  },
+  "g-tesla-cybercab-first-delivery": {
+   "type": "number",
+   "v": "2",
+   "l": "Seats in the Cybercab, which has no steering wheel or pedals"
+  },
+  "g-nba-christmas-day-games": {
+   "type": "number",
+   "v": "46",
+   "l": "Points between the Celtics (131) and the Heat (85)"
+  },
+  "g-ukraine-pause-next-step": {
+   "type": "number",
+   "v": "48 hours",
+   "l": "How long the second holiday pause, due over New Year, is planned to last"
   }
  },
  "xkeys": {
-  "in-kashmir-christmas-snow": {
+  "g-king-christmas-message": {
    "type": "check",
-   "q": "Did planes fly from Srinagar on Christmas Day?",
+   "q": "Where did the King record his message?",
    "a": [
-    "No, all flights were cancelled",
-    "Yes, more planes flew than usual"
+    "At his own home, Highgrove",
+    "On a ship at sea"
    ],
    "c": 0,
-   "right": "Right! All flights were cancelled for the day.",
-   "wrong": "Not quite. All flights were cancelled for the day."
+   "right": "Right! He recorded it at his own home, Highgrove.",
+   "wrong": "Not quite. He recorded it at his own home, Highgrove."
   },
-  "g-pope-christmas-message": {
+  "in-veer-bal-diwas-bal-puraskar": {
    "type": "check",
-   "q": "What did the Pope ask for in his Christmas message?",
+   "q": "Who is due to give the award to the children?",
    "a": [
-    "Peace, and for people to act with humanity",
-    "A bigger square"
-   ],
-   "c": 0,
-   "right": "Right! He asked for peace, and for people to act with humanity.",
-   "wrong": "Not quite. He asked for peace, and for people to act with humanity."
-  },
-  "g-iss-spacewalk-stuck-connector": {
-   "type": "check",
-   "q": "Who is set to do the next spacewalk?",
-   "a": [
-    "The same two astronauts",
-    "A new team of four"
-   ],
-   "c": 0,
-   "right": "Right! The same two astronauts are set to go out again.",
-   "wrong": "Not quite. The same two astronauts are set to go out again."
-  },
-  "g-sydney-christmas-storm-helpers": {
-   "type": "check",
-   "q": "What season is it at Christmas in Australia?",
-   "a": [
-    "Winter",
-    "Summer"
+    "A cricket captain",
+    "The President of India"
    ],
    "c": 1,
-   "right": "Right! Christmas comes in summer in Australia.",
-   "wrong": "Not quite. Christmas comes in summer in Australia."
+   "right": "Right! The President is due to give the award today.",
+   "wrong": "Not quite. The President is due to give the award today."
   },
-  "g-bacteria-plastic-to-vitamins": {
+  "g-planet-wins-2026": {
    "type": "check",
-   "q": "Is this food from plastic ready to eat now?",
+   "q": "How much of the ocean is protected now?",
    "a": [
-    "No, it needs safety tests",
-    "Yes, it is in shops"
+    "About 10%",
+    "About 90%"
    ],
    "c": 0,
-   "right": "Right! It is not food yet. It needs safety tests first.",
-   "wrong": "Not quite. It is not food yet. It needs safety tests first."
+   "right": "Right! About 10% of the ocean is now protected.",
+   "wrong": "Not quite. About 10% of the ocean is now protected."
   },
-  "g-chatbots-drop-safe-advice": {
+  "in-vijay-hazare-sixes-record": {
    "type": "check",
-   "q": "Who should you check with about a health question?",
+   "q": "How many runs is one six worth?",
    "a": [
-    "A doctor or a trusted adult",
-    "Only a chatbot"
+    "Six",
+    "Four"
    ],
    "c": 0,
-   "right": "Right! A doctor or a trusted adult is the best check.",
-   "wrong": "Not quite. Check with a doctor or a trusted adult."
+   "right": "Right! A six is worth six runs, so 17 sixes make 102.",
+   "wrong": "Not quite. A six is worth six runs, so 17 sixes make 102."
   },
-  "in-good-governance-day-tributes": {
+  "g-ariane6-weather-satellite-wait": {
    "type": "check",
-   "q": "What does governance mean?",
+   "q": "Has the new weather satellite launched yet?",
    "a": [
-    "How a country is run",
-    "A kind of song"
+    "Yes, it is already in space",
+    "No, it is waiting safely on the ground"
+   ],
+   "c": 1,
+   "right": "Right! The launch was stopped and is planned for early January.",
+   "wrong": "Not quite. The launch was stopped and is planned for early January."
+  },
+  "g-meta-glasses-dutch-court": {
+   "type": "check",
+   "q": "What did the court tell Meta to do?",
+   "a": [
+    "Stop selling its camera glasses in the Netherlands",
+    "Make more camera glasses"
    ],
    "c": 0,
-   "right": "Right! Governance means how a country is run.",
-   "wrong": "Not quite. Governance means how a country is run."
+   "right": "Right! The court said Meta must stop selling them in the Netherlands.",
+   "wrong": "Not quite. The court said Meta must stop selling them in the Netherlands."
+  },
+  "in-drought-extra-work-days": {
+   "type": "check",
+   "q": "What is a drought?",
+   "a": [
+    "A long time with too little rain",
+    "A day with too much rain"
+   ],
+   "c": 0,
+   "right": "Right! A drought is a long time with too little rain.",
+   "wrong": "Not quite. A drought is a long time with too little rain."
+  },
+  "g-rapid-blitz-chess-istanbul": {
+   "type": "check",
+   "q": "How are rapid and blitz chess different from normal chess?",
+   "a": [
+    "There is much less time on the clock",
+    "The board is much bigger"
+   ],
+   "c": 0,
+   "right": "Right! It is the same game with much less time on the clock.",
+   "wrong": "Not quite. It is the same game with much less time on the clock."
+  },
+  "in-tsunami-warning-day": {
+   "type": "check",
+   "q": "What can cause a tsunami?",
+   "a": [
+    "An earthquake under the sea",
+    "A very hot day"
+   ],
+   "c": 0,
+   "right": "Right! An earthquake under the sea can cause a tsunami.",
+   "wrong": "Not quite. An earthquake under the sea can cause a tsunami."
+  },
+  "in-india-space-year-2026": {
+   "type": "check",
+   "q": "Who built the Vikram-1 rocket?",
+   "a": [
+    "A private company",
+    "A school science club"
+   ],
+   "c": 0,
+   "right": "Right! A private company called Skyroot Aerospace built it.",
+   "wrong": "Not quite. A private company called Skyroot Aerospace built it."
+  },
+  "g-tesla-cybercab-first-delivery": {
+   "type": "check",
+   "q": "What is a robotaxi?",
+   "a": [
+    "A taxi that drives itself",
+    "A robot that sells tickets"
+   ],
+   "c": 0,
+   "right": "Right! A robotaxi is a taxi that drives itself.",
+   "wrong": "Not quite. A robotaxi is a taxi that drives itself."
+  },
+  "g-nba-christmas-day-games": {
+   "type": "check",
+   "q": "Which score shows a very close game?",
+   "a": [
+    "131-85",
+    "93-91"
+   ],
+   "c": 1,
+   "right": "Right! 93-91 is a gap of only two points.",
+   "wrong": "Not quite. 93-91 is a gap of only two points."
+  },
+  "g-ukraine-pause-next-step": {
+   "type": "check",
+   "q": "When is the second pause planned?",
+   "a": [
+    "For New Year",
+    "For next summer"
+   ],
+   "c": 0,
+   "right": "Right! A second pause is planned for New Year.",
+   "wrong": "Not quite. A second pause is planned for New Year."
   }
  },
  "today": {
   "days": [
    {
-    "name": "Christmas Day",
-    "what": "Christmas is a festival Christians celebrate to mark the birth of Jesus. Many Christians celebrate it on 25 December each year. It is marked in many countries and is a public holiday in India."
-   },
-   {
-    "name": "Good Governance Day",
-    "what": "India marks Good Governance Day on 25 December each year. Governance means how a country is run. The day began in 2014. It honours Atal Bihari Vajpayee, a former Prime Minister of India, who was born on this date.",
+    "name": "Veer Bal Diwas",
+    "what": "In India, 26 December is Veer Bal Diwas. The day was announced in January 2022 and was first marked on 26 December 2022. It remembers the bravery of the Sahibzadas, the sons of Guru Gobind Singh Ji.",
     "where": [
      "IN"
     ]
+   },
+   {
+    "name": "Boxing Day",
+    "what": "Boxing Day is 26 December. It is a public holiday in the United Kingdom and is also marked in other countries, such as Canada and Australia. No one is sure where the name comes from, but the two main ideas are both about giving. One is that church collection boxes were opened and the money was given to people in need, and the other is that servants and workers were given \"Christmas boxes\" of gifts or money."
+   },
+   {
+    "name": "Kwanzaa begins",
+    "what": "Kwanzaa is a celebration that runs for seven days, from 26 December to 1 January each year. It was created in 1966 by Maulana Karenga. It celebrates African American culture and heritage, which means the traditions and history a community passes on. Kwanzaa has seven principles, or guiding ideas, such as unity, purpose and faith."
    }
   ],
   "born": [
    {
-    "name": "Atal Bihari Vajpayee",
-    "year": 1924,
-    "what": "A former Prime Minister of India, born on 25 December 1924 in Gwalior, now in Madhya Pradesh. He was Prime Minister three times and was also a poet who wrote in Hindi. In 2015 he received the Bharat Ratna, India's highest civilian award. A civilian award is an honour that is not a military one.",
+    "name": "Charles Babbage",
+    "year": 1791,
+    "what": "Charles Babbage was born on 26 December 1791 in England, most likely in London. By 1822 he had built a small calculating machine, the Difference Engine, which was meant to work out mathematical tables. He then designed the Analytical Engine, which could store numbers and follow a program, a set of instructions, on punched cards. It was never completed in his lifetime, but its design is close to a modern computer."
+   },
+   {
+    "name": "Baba Amte",
+    "year": 1914,
+    "what": "Baba Amte was born Murlidhar Devidas Amte on 26 December 1914 at Hinganghat in Wardha district, Maharashtra. He founded Anandwan in Maharashtra, a community where people affected by an illness called leprosy lived, trained for work and worked with dignity. Dignity means being treated with respect. In 1985 he received the Ramon Magsaysay Award for Public Service.",
     "where": [
      "IN"
     ]
-   },
-   {
-    "name": "Isaac Newton",
-    "year": 1642,
-    "what": "Isaac Newton was born on 25 December 1642 by the calendar England used then (the Julian calendar). In today's calendar that date is 4 January 1643. His 1687 book set out the laws of motion and of gravity, the force that pulls objects towards each other. He also used a prism, a shaped piece of glass, to show that white light splits into colours."
    }
   ]
  },
  "learn": {
   "subject": "Science",
   "cat": "science",
-  "link": "From today's mistletoe story: the Christmas plant has the largest genome ever read in full",
+  "link": "From today's story about Europe's weather satellite, which must wait for its rocket launch",
   "x": {
-   "t": "What is a genome?",
+   "t": "How do satellites help forecast the weather?",
    "b": [
-    "Every living thing has instructions inside it. They are made of DNA. DNA is shaped like a twisted ladder.",
-    "DNA uses a code of four letters: A, T, C and G. All the DNA in a living thing is called its genome.",
-    "The human genome has about 3 billion letters. Scientists can read the letters in order. This is called sequencing. The European mistletoe genome has 94 billion letters."
+    "Weather satellites watch Earth from space. They see clouds. They also measure how warm, damp and windy the air is.",
+    "Some satellites stay above one spot. They fly about 36,000 km above the equator, the middle of Earth. Others fly much lower, from pole to pole. Earth turns beneath them.",
+    "The measurements go into computers. The computers help make the weather forecast. Europe's Metop satellites fly from pole to pole, about 800 km up."
    ],
-   "remember": "A genome is all the DNA in a living thing. Its code uses four letters.",
-   "q": "How many letters does the DNA code use?",
+   "remember": "Weather satellites measure the air from space. Computers use the measurements to make forecasts.",
+   "q": "About how high up do Europe's Metop satellites fly?",
    "a": [
-    "Two",
-    "Four",
-    "Ten"
+    "About 8 km",
+    "About 800 km",
+    "About 36,000 km"
    ],
    "c": 1
   },
   "o": {
-   "t": "The genome: a living thing's full set of instructions",
+   "t": "Weather satellites: watching the air from space",
    "b": [
-    "DNA is the molecule that carries the instructions for building and running a living thing. Its code is written with four chemical bases, known by the letters A, T, C and G. DNA has two strands that twist around each other, a little like a twisted ladder. This shape is called a double helix.",
-    "A gene is a stretch of DNA. A genome is the complete set of DNA in a living thing. The human genome has about 3 billion letters. Nearly every cell in the body, such as a skin cell, carries a copy.",
-    "Working out the exact order of the letters is called sequencing. The Human Genome Project, an international effort to sequence the human genome, was completed in 2003. European mistletoe now has the largest genome ever sequenced and assembled. It has 94 billion letters, more than 30 times the human genome."
+    "Weather satellites carry instruments that observe clouds and measure temperature, humidity (the water vapour in the air) and winds. There are two main kinds. A geostationary satellite sits about 36,000 km above the equator and circles Earth once every 24 hours, in step with Earth's own turning. So it stays above the same spot and watches one region all the time.",
+    "A polar-orbiting satellite flies much lower, at around 800 to 850 km, and travels from pole to pole about 14 times a day. Earth rotates beneath it, so it sees most of the planet at least twice a day. Europe's Metop satellites are of this kind and fly about 800 km up.",
+    "The measurements are fed into numerical weather prediction models, computer programs that use them to produce forecasts. India has weather satellites too. INSAT-3DS was launched from Sriharikota on 17 February 2024 and placed in geostationary orbit. It works alongside INSAT-3D and INSAT-3DR, and the India Meteorological Department uses its data."
    ],
-   "remember": "A genome is the complete set of DNA in a living thing. Sequencing means working out the order of its letters.",
-   "q": "What does sequencing a genome mean?",
+   "remember": "Geostationary satellites watch one region all the time. Polar-orbiting satellites see the whole Earth as it turns beneath them. Their measurements feed computer forecast models.",
+   "q": "Why does a geostationary satellite stay above the same spot on Earth?",
    "a": [
-    "Counting the cells in a body",
-    "Making a copy of one gene",
-    "Working out the order of the letters in DNA"
+    "It has stopped moving",
+    "It circles Earth once every 24 hours, in step with Earth's turning",
+    "It flies from pole to pole"
    ],
-   "c": 2
+   "c": 1
   }
  },
  "backThen": {
-  "y": 2021,
-  "t": "The James Webb Space Telescope is launched",
-  "o": "On 25 December 2021, the James Webb Space Telescope was launched on an Ariane 5 rocket from Europe's Spaceport in French Guiana, South America. Three space agencies are partners in it: NASA, the European Space Agency and the Canadian Space Agency. Its main mirror is 6.5 metres across and made of 18 six-sided segments, or pieces. The mirror was folded to fit inside the rocket and unfolded in space. Webb travelled to a point called L2, about 1.5 million km from Earth, and arrived on 24 January 2022. It orbits the Sun, not Earth. It observes infrared light, a kind of light our eyes cannot see.",
-  "x": "On this day in 2021, a rocket lifted off from French Guiana in South America. It carried the James Webb Space Telescope. A telescope helps us see things that are far away. Its main mirror was folded to fit inside the rocket. It unfolded in space. The telescope travelled about 1.5 million km from Earth. It sees a kind of light our eyes cannot see.",
-  "why": "NASA says that over five years Webb has revealed some of the earliest stars and galaxies, looked into the birthplaces of stars and explored the atmospheres of distant worlds. The launch was so precise that fuel was saved: ESA said in December 2022 that Webb has fuel for about 20 years of work, about double the 10 years first planned."
+  "y": 1898,
+  "t": "The Curies announce a new element called radium",
+  "o": "On 26 December 1898, Marie and Pierre Curie announced that they had discovered a new element, a substance no one had known before. They named it radium. The news came in a paper, a written report by scientists, presented to the French Academy of Sciences in Paris. The paper had three authors: Pierre Curie, Marie Curie and Gustave Bémont. They found radium in pitchblende, a heavy black mineral that contains uranium. The name radium comes from the Latin word radius, which means ray. Radium is radioactive, which means it gives off radiation.",
+  "x": "On this day in 1898, two scientists in Paris shared some big news. Their names were Marie and Pierre Curie. They had found something new inside a heavy black rock. The rock is called pitchblende. They named the new thing radium. The name comes from a Latin word that means ray.",
+  "why": "In 1903 Marie and Pierre Curie shared the Nobel Prize in Physics with Henri Becquerel. In 1911 Marie Curie won the Nobel Prize in Chemistry on her own."
  },
  "hiddenWords": [
   {
-   "k": "astronaut",
-   "o": "Astronaut is built from two Greek parts: astron, which means star, and nautes, which means sailor. So an astronaut is a \"star sailor\"."
+   "k": "satellite",
+   "o": "Satellite came into English through French from the Latin word satelles. It means an attendant, someone who goes along with an important person."
   },
   {
-   "k": "champion",
-   "o": "Champion comes from the Old French word champion. That word came from the Late Latin word campio, which means a fighter."
+   "k": "trophy",
+   "o": "Trophy comes from the French word trophée, from the Latin tropaeum. That goes back to a Greek word for a turning, the moment when an enemy was put to flight, or made to run away."
   }
  ],
  "puzzles": {

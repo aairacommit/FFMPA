@@ -194,14 +194,14 @@
     "t": "Volunteers spend Christmas Day helping after a storm in Australia",
     "b": [
      "Volunteers in Australia spent Christmas Day helping people after a storm. They are from the [[syd-ses|SES]], a group that helps in storms and floods.",
-     "A storm brought strong winds, heavy rain and big waves to Sydney. Christmas comes in [[syd-summer|summer]] in Australia.",
+     "A storm brought strong winds and heavy rain to Sydney. Christmas comes in [[syd-summer|summer]] in Australia.",
      "By the afternoon, volunteers had answered more than 850 calls for help. Many jobs were for fallen trees. Some homes lost power, and crews worked to fix it."
     ]
    },
    "o": {
     "t": "SES volunteers answer more than 850 calls in Christmas Day storm",
     "b": [
-     "Volunteers from the [[syd-ses|State Emergency Service (SES)]], a volunteer group that helps people during storms and floods, spent Christmas Day helping people in [[syd-nsw|New South Wales]], Australia. A storm brought strong winds, heavy rain and big waves to Sydney and other parts of the state.",
+     "Volunteers from the [[syd-ses|State Emergency Service (SES)]], a volunteer group that helps people during storms and floods, spent Christmas Day helping people in [[syd-nsw|New South Wales]], Australia. A storm brought strong winds and heavy rain to Sydney and other parts of the state.",
      "By the afternoon, SES volunteers had answered more than 850 calls for help across New South Wales. Many of the jobs were for fallen trees and power lines that had come down. They also carried out nine flood rescues, helping people get safely away from floodwater. Some homes lost power, and power crews, the workers who repair electricity lines, worked to fix it.",
      "Australia is in the Southern Hemisphere, the half of Earth south of the equator, so December is [[syd-summer|summer]] there. Through the day, volunteers and power crews kept working to help people."
     ]
@@ -255,7 +255,7 @@
    "o": {
     "t": "MIT bacteria turn plastic waste into vitamins in early lab work",
     "b": [
-     "MIT researchers in Cambridge, USA, say they have used [[pla-bacteria|bacteria]] to turn plastic waste into [[pla-vitamin|vitamins]] and proteins. They started with polyethylene, a plastic used in many bottles and other packaging. It was first broken down into smaller chemicals, which specially changed bacteria called Acinetobacter baylyi then used as food.",
+     "MIT researchers in Cambridge, USA, say they have used [[pla-bacteria|bacteria]] to turn plastic waste into [[pla-vitamin|vitamins]] and proteins. The plastic was first broken down into smaller chemicals, which specially changed bacteria called Acinetobacter baylyi then used as food.",
      "The researchers added [[pla-gene|genes]], the instructions inside living cells. With 5 added genes, the bacteria made vitamin B2, also called riboflavin. With 14, they made beta-carotene, which the body turns into vitamin A. They also made casein, a milk protein, and myoglobin, a protein in muscles. As a demonstration, the team made test protein bars with oats and sugar.",
      "The study is in the journal Nature Chemical Engineering. But this is not food yet. The bacterium is not approved as a food ingredient and needs safety testing. Dyes and heavy metals in plastic would also have to be removed first."
     ]
@@ -596,7 +596,7 @@
    ]
   },
   "g-sydney-christmas-storm-helpers": {
-   "ctx": "On Christmas Day a storm brought strong winds, heavy rain and big waves to Sydney and other parts of New South Wales, after the Bureau of Meteorology forecast very strong winds and hazardous surf. By the afternoon SES volunteers had answered more than 850 calls for help across the state, many of them for fallen trees and power lines, and carried out nine flood rescues. Some homes lost power, and power crews worked to restore it.",
+   "ctx": "On Christmas Day a storm brought strong winds and heavy rain to Sydney and other parts of New South Wales, after the Bureau of Meteorology forecast very strong winds and hazardous surf. By the afternoon SES volunteers had answered more than 850 calls for help across the state, many of them for fallen trees and power lines, and carried out nine flood rescues. Some homes lost power, and power crews worked to restore it.",
    "ask": "The SES is a volunteer group. Should help during storms and floods be done mainly by volunteers, or mainly by paid workers? What are the strongest reasons on each side?",
    "jobs": [
     "Meteorologist",
@@ -605,7 +605,7 @@
    ]
   },
   "g-bacteria-plastic-to-vitamins": {
-   "ctx": "Polyethylene is a plastic used in many bottles and other packaging. MIT researchers say the plastic was first broken down into smaller chemicals, and bacteria given extra genes then turned those chemicals into vitamins and proteins. The work is published in the journal Nature Chemical Engineering, and the bacterium is not yet approved as a food ingredient.",
+   "ctx": "MIT researchers say plastic waste was first broken down into smaller chemicals, and bacteria given extra genes then turned those chemicals into vitamins and proteins. The work is published in the journal Nature Chemical Engineering, and the bacterium is not yet approved as a food ingredient.",
    "ask": "Should scientists put effort into turning plastic waste into useful ingredients, or focus mainly on making and using less plastic in the first place? What are the strongest reasons on each side?",
    "jobs": [
     "Biological engineer",

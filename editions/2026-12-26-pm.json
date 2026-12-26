@@ -64,6 +64,14 @@
     [
      "IANS via The Tribune, 26 Dec 2024",
      "https://www.tribuneindia.com/news/punjab/why-is-veer-bal-diwas-celebrated-here-is-all-about-guru-gobind-singhs-sons/amp"
+    ],
+    [
+     "Rashtrapati Bhavan, About us",
+     "https://rashtrapatibhavan.gov.in/about-us"
+    ],
+    [
+     "EBSCO Research Starters, Union territory",
+     "https://ebsco.com/research-starters/politics-and-government/union-territory"
     ]
    ],
    "where": {
@@ -114,6 +122,14 @@
     [
      "AAP via Canberra CityNews, 26 Dec",
      "https://citynews.com.au/2026/dangerous-weather-to-greet-bargain-hunters-travellers"
+    ],
+    [
+     "Bureau of Meteorology, cyclone categories",
+     "https://www.bom.gov.au/resources/learn-and-explore/tropical-cyclone-knowledge-centre/tropical-cyclone-categories"
+    ],
+    [
+     "Bureau of Meteorology, cyclone warning services",
+     "https://www.bom.gov.au/resources/learn-and-explore/tropical-cyclone-knowledge-centre/tropical-cyclone-warning-services"
     ]
    ],
    "where": {
@@ -240,7 +256,7 @@
     "b": [
      "The [[kc-kcs|Korea Customs Service]] (KCS) says the [[kc-data|personal data]] of about 860,000 people may have been exposed. The data was on its [[kc-declaration|customs declaration]] website, where travellers list goods they bring into a country.",
      "KCS detected unusual access on Tuesday 22 December and blocked it straight away, and announced it on Friday 25 December. The attack is suspected to have involved [[kc-ai|artificial intelligence]] (AI), computer systems that do tasks that usually need human thinking, but KCS has not said how. The data may include names, dates of birth and the first three characters of passport numbers, with the rest hidden.",
-     "KCS is contacting people who may be affected. It is still investigating how big the breach was and how it happened. Cases like this show why organisations that hold personal data need to protect it carefully."
+     "KCS is contacting people who may be affected. It is still investigating how much data was exposed and how it happened. Cases like this show why organisations that hold personal data need to protect it carefully."
     ]
    },
    "think": "What information about you should be kept private, and who do you think should look after it?",
@@ -713,14 +729,14 @@
   },
   "g-queensland-cyclone-watch": {
    "type": "check",
-   "q": "Is the storm a cyclone yet?",
+   "q": "On Saturday, was the storm a cyclone yet?",
    "a": [
-    "Yes, it is",
-    "Not yet, but it could be soon"
+    "Yes, it was",
+    "Not yet, but it could become one soon"
    ],
    "c": 1,
-   "right": "Right! It could become a cyclone by Sunday.",
-   "wrong": "Not quite. It is not a cyclone yet, but it could become one by Sunday."
+   "right": "Right! On Saturday it was not a cyclone yet, but it could become one by Sunday.",
+   "wrong": "Not quite. On Saturday it was not a cyclone yet, but it could become one by Sunday."
   },
   "g-lebron-bronny-christmas-game": {
    "type": "check",
@@ -852,8 +868,8 @@
  "backThen": {
   "y": 1898,
   "t": "The Curies announce a new element called radium",
-  "o": "On 26 December 1898, Marie and Pierre Curie announced that they had discovered a new element, a substance no one had known before. They named it radium. The news came in a paper, a written report by scientists, presented to the French Academy of Sciences in Paris. The paper had three authors: Pierre Curie, Marie Curie and Gustave Bémont. They found radium in pitchblende, a heavy black mineral that contains uranium. The name radium comes from the Latin word radius, which means ray. Radium is radioactive, which means it gives off radiation.",
-  "x": "On this day in 1898, two scientists in Paris shared some big news. Their names were Marie and Pierre Curie. They had found something new inside a heavy black rock. The rock is called pitchblende. They named the new thing radium. The name comes from a Latin word that means ray.",
+  "o": "On 26 December 1898, Marie and Pierre Curie announced that they had discovered a new element, a substance no one had known before. They named it radium. The news came in a paper, a written report by scientists, presented to the French Academy of Sciences in Paris. The paper had three authors: Pierre Curie, Marie Curie and Gustave Bémont. They found radium in pitchblende, a black mineral that contains uranium. The name radium comes from the Latin word radius, which means ray. Radium is radioactive, which means it gives off radiation.",
+  "x": "On this day in 1898, two scientists in Paris shared some big news. Their names were Marie and Pierre Curie. They had found something new inside a black rock. The rock is called pitchblende. They named the new thing radium. The name comes from a Latin word that means ray.",
   "why": "In 1903 Marie and Pierre Curie shared the Nobel Prize in Physics with Henri Becquerel. In 1911 Marie Curie won the Nobel Prize in Chemistry."
  },
  "hiddenWords": [

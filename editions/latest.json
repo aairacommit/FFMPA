@@ -1,65 +1,11 @@
 {
  "schema": 1,
  "date": "2026-12-26",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
-  {
-   "id": "g-king-christmas-message",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "👑",
-   "date": "2026-12-25",
-   "kind": "news",
-   "x": {
-    "t": "King Charles says kindness sets people apart from machines",
-    "b": [
-     "King Charles is the King of the United Kingdom. He gave a Christmas message on 25 December. He recorded it at his own home, [[kg-highgrove|Highgrove]], for the first time.",
-     "He talked about new [[kg-technology|technology]]. He said it can do great good. He said it can also do great harm.",
-     "He praised people who care for others. He said this is what sets people apart from machines."
-    ]
-   },
-   "o": {
-    "t": "King's Christmas message: kindness sets people apart from machines",
-    "b": [
-     "King Charles, the United Kingdom's [[kg-monarch|monarch]], meaning its king or queen, gave his Christmas message on 25 December. It was a [[kg-broadcast|broadcast]], a programme sent out on television or radio. For the first time, he recorded it at [[kg-highgrove|Highgrove House]], his private home in Gloucestershire, England.",
-     "The King spoke about new [[kg-technology|technologies]]. \"Their potential is almost limitless, both for tremendous good and also for great harm,\" he said. He praised people's \"selfless humanity\", which means caring for others before yourself. \"This is what sets man apart from machine,\" he said.",
-     "He also looked back. He recalled that his great-grandfather, King George V, made the first Christmas broadcast \"almost a century ago\". The King echoed his words: \"from my home and from my heart to you all\". He closed by wishing people \"every blessing and happiness this Christmas time\"."
-    ]
-   },
-   "think": "Machines can now do many clever things. What is something kind that you did, or someone did for you, that a machine could not do in the same way?",
-   "quiz": {
-    "q": "Where did King Charles record his Christmas message this year?",
-    "a": [
-     "At a television studio in London",
-     "At Highgrove House, his private home",
-     "At a school in Scotland",
-     "At a museum in Paris"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "NBC News via Yahoo, 25 Dec",
-     "https://www.yahoo.com/news/world/articles/king-charles-delivers-christmas-message-150140486.html"
-    ],
-    [
-     "The Independent via Newswav, 25 Dec",
-     "https://newswav.com/article/the-king-s-speech-read-charles-s-2026-christmas-message-in-full-A2612_HiO1qg"
-    ],
-    [
-     "PinkNews, 25 Dec",
-     "https://www.thepinknews.com/2026/12/25/kings-speech-2026-charles-warns-tech-could-do-great-harm-in-first-message-from-highgrove/"
-    ]
-   ],
-   "where": {
-    "n": "Gloucestershire, England",
-    "lat": 51.9,
-    "lon": -2.2
-   }
-  },
   {
    "id": "in-veer-bal-diwas-bal-puraskar",
    "scope": "IN",
@@ -68,24 +14,24 @@
    "date": "2026-12-26",
    "kind": "news",
    "x": {
-    "t": "22 children are due to receive a national award today",
+    "t": "22 children got a national award today",
     "b": [
-     "Today is [[vb-diwas|Veer Bal Diwas]] in India. On this day, some children will get a national award.",
-     "The [[vb-president|President]] is due to give it to 22 children in [[vb-delhi|New Delhi]]. The President is India's head of state.",
-     "The award is for things like bravery, art, science and sport. It is for what the children have done."
+     "Today was [[vb-diwas|Veer Bal Diwas]] in India. On this day, 22 children got a national award.",
+     "The [[vb-president|President]] gave them the award in [[vb-delhi|New Delhi]]. The President is India's head of state.",
+     "The children were honoured for things like bravery, art, science and sport. The President said every child should get a good education. Later, there was a national Veer Bal Diwas event in New Delhi."
     ]
    },
    "o": {
-    "t": "President to honour 22 children on Veer Bal Diwas today",
+    "t": "President honours 22 children on Veer Bal Diwas",
     "b": [
-     "Today, Saturday 26 December, India marks [[vb-diwas|Veer Bal Diwas]]. The day remembers Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the younger sons of Guru Gobind Singh Ji. On this day, [[vb-president|President]] Droupadi Murmu is due to give a national award to 22 children. The President is India's head of state.",
-     "The award is called the [[vb-puraskar|Pradhan Mantri Rashtriya Bal Puraskar]]. The ceremony is due to begin at 11:30 am at Vigyan Bhawan in [[vb-delhi|New Delhi]]. The children come from 16 States and [[vb-ut|Union Territories]]. A Union Territory is a part of India run more directly by the central government.",
-     "The award has six categories, which means six kinds of achievement. They are bravery, art and culture, environment, science and technology, social service, and sports. A national Veer Bal Diwas programme is also due at Bharat Mandapam in New Delhi today. Schoolchildren, the award winners and guests will take part."
+     "On Saturday 26 December, India marked [[vb-diwas|Veer Bal Diwas]]. The day remembers Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the younger sons of Guru Gobind Singh Ji. [[vb-president|President]] Droupadi Murmu, India's head of state, gave the [[vb-puraskar|Pradhan Mantri Rashtriya Bal Puraskar]] to 22 children at Vigyan Bhawan in [[vb-delhi|New Delhi]].",
+     "This national award has six categories: bravery, art and culture, environment, science and technology, social service, and sports. The children came from 16 States and [[vb-ut|Union Territories]], parts of India run more directly by the central government. Three children were honoured after their deaths, for trying to save others.",
+     "The President noted that some winners had set world records, some had excelled as speakers and some had risked their lives for others. The President also called for equal access to quality education for all children. A national Veer Bal Diwas programme followed later, at Bharat Mandapam, New Delhi."
     ]
    },
-   "think": "The award has six categories. Which one would you most like to be recognised for, and why?",
+   "think": "The President said every child should have a fair chance at a good education. What helps you learn and grow?",
    "quiz": {
-    "q": "How many children are due to receive the award today?",
+    "q": "How many children received the award?",
     "a": [
      "6",
      "16",
@@ -96,20 +42,24 @@
    },
    "src": [
     [
-     "DD India, 25 Dec",
-     "https://ddindia.co.in/2026/12/president-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-on-december-26/"
+     "DD News, 26 Dec",
+     "https://ddnews.gov.in/en/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-2026-on-22-children-praising-their-bravery-talent/"
     ],
     [
-     "The Hawk, 25 Dec",
-     "https://www.thehawk.in/news/india/president-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-for-exceptional-achievements"
+     "Business Upturn, 26 Dec",
+     "https://businessupturn.com/nation/look-beyond-textbooks-president-murmu-honours-22-young-achievers-three-posthumously-on-veer-baal-diwas/"
     ],
     [
      "Dainik Jagran English, 26 Dec",
-     "https://english.dainikjagranmpcg.com/top-stories/december-26-2026-veer-bal-diwas-top-events/article-54346"
+     "https://english.dainikjagranmpcg.com/states/delhi/22-children-get-national-bal-awards-3-honoured-posthumously/article-54622"
     ],
     [
-     "IANS via The Tribune, 26 Dec 2024",
-     "https://www.tribuneindia.com/news/punjab/why-is-veer-bal-diwas-celebrated-here-is-all-about-guru-gobind-singhs-sons/amp"
+     "NationPress (IANS), 26 Dec",
+     "https://www.nationpress.com/national/president-murmu-honours-22-young-achievers"
+    ],
+    [
+     "DD India, 25 Dec",
+     "https://ddindia.co.in/2026/12/president-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-on-december-26/"
     ]
    ],
    "where": {
@@ -119,592 +69,142 @@
    }
   },
   {
-   "id": "g-planet-wins-2026",
+   "id": "g-queensland-cyclone-watch",
    "scope": "global",
    "cat": "planet",
-   "emoji": "🌍",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "A look back at 2026 finds good news for forests and oceans",
-    "b": [
-     "A new report looks back at 2026. It lists good news for nature.",
-     "In Brazil, far less of the [[pw-amazon|Amazon forest]] was cut down. It was the lowest amount since counting began in 1988.",
-     "A [[pw-treaty|new agreement]] to protect the open ocean began in January. About 10% of the ocean is now protected. The world goal is 30% by 2030."
-    ]
-   },
-   "o": {
-    "t": "Year-end review counts 2026 wins for forests, oceans and safety",
-    "b": [
-     "As 2026 ends, a review from the United Nations University looks back at the year's wins for climate and nature. It was published on 23 December. One win is in Brazil's [[pw-amazon|Amazon]] forest. [[pw-deforestation|Deforestation]], meaning the cutting down of forest, fell about 42% in the 12 months to July 2026. That is the lowest level since monitoring began in 1988.",
-     "There was progress at sea too. The [[pw-treaty|High Seas Treaty]], an agreement between countries to protect the open ocean, came into force in January 2026. That means its rules now apply. About 10% of the ocean is now protected.",
-     "People are better prepared as well. Now 136 countries report having [[pw-warning|early warning systems]], which alert people before several kinds of disaster. These are steps, and the numbers show there is more to do. The world goal is to protect 30% of the ocean by 2030."
-    ]
-   },
-   "think": "The review counts its good news in numbers. Why might counting help people look after nature, and what would you count near your home?",
-   "quiz": {
-    "q": "What is the world goal for protecting the ocean by 2030?",
-    "a": [
-     "10% of the ocean",
-     "20% of the ocean",
-     "30% of the ocean",
-     "50% of the ocean"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "United Nations University, 23 Dec",
-     "https://unu.edu/ehs/article/5-wins-climate-and-environment-2026"
-    ],
-    [
-     "BBC Future via Yahoo, 21 Dec",
-     "https://www.yahoo.com/news/science/articles/10-quiet-climate-nature-wins-100000158.html"
-    ],
-    [
-     "Al Jazeera, 17 Oct",
-     "https://www.aljazeera.com/news/2026/10/17/brazils-amazon-deforestation-hits-lowest-level-on-record"
-    ],
-    [
-     "World Meteorological Organization, 11 Nov",
-     "https://wmo.int/media/news/early-warning-protection-expands-worldwide"
-    ]
-   ]
-  },
-  {
-   "id": "in-vijay-hazare-sixes-record",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-24",
-   "kind": "news",
-   "x": {
-    "t": "Sameer Rizvi hits 17 sixes to set a cricket record",
-    "b": [
-     "Sameer Rizvi hit 17 [[vh-six|sixes]] in one cricket match on Thursday. That is a record in the [[trophy|Vijay Hazare Trophy]].",
-     "A six is a hit that flies over the edge of the field. It gives six runs. So 17 sixes made 102 runs!",
-     "Rizvi scored 159 runs in all. His team, [[vh-up|Uttar Pradesh]], beat Assam by 52 runs."
-    ]
-   },
-   "o": {
-    "t": "Sameer Rizvi's 17 sixes set a Vijay Hazare Trophy record",
-    "b": [
-     "Sameer Rizvi of [[vh-up|Uttar Pradesh]] hit 17 [[vh-six|sixes]] in one [[vh-innings|innings]], or turn to bat, on Thursday 24 December. Two reports say that is the most ever in the [[trophy|Vijay Hazare Trophy]], a one-day cricket competition in India.",
-     "A six is a ball hit over the edge of the field without bouncing. It is worth six runs, so 17 sixes make 102 runs. Rizvi scored 159 off 82 balls. His team had been 115/5, which means 115 runs with five batters out. They finished on 326/8 and beat Assam by 52 runs.",
-     "That day, Chhattisgarh won a [[vh-chase|chase]]. In a chase, the team batting second tries to pass the other team's score. Delhi made 371/9. Chhattisgarh passed it with eight batters out. A side is all out at ten, so they won by 2 wickets, meaning with two batters left. The next group matches are on 27 and 29 December."
-    ]
-   },
-   "think": "Uttar Pradesh were in trouble at 115/5, then won. When have you kept going after a bad start?",
-   "quiz": {
-    "q": "How many runs do 17 sixes add up to?",
-    "a": [
-     "17",
-     "82",
-     "102",
-     "159"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "MyKhel, 25 Dec",
-     "https://www.mykhel.com/cricket/vijay-hazare-trophy-sameer-rizvi-breaks-six-hitting-record-chinmay-sutar-slams-double-ton-jaiswal-463037.html"
-    ],
-    [
-     "Dainik Jagran English, 24 Dec",
-     "https://english.dainikjagranmpcg.com/sports/vijay-hazare-trophy-sameer-rizvi-smashes-17-sixes-in-explosive/article-54002"
-    ],
-    [
-     "ESPN India results table, 24 Dec",
-     "https://www.espn.in/cricket/scores/series/8890"
-    ],
-    [
-     "Khel Now results table, 24 Dec",
-     "https://khelnow.com/cricket/competition/vijay-hazare-trophy-elite/fixtures-and-results"
-    ],
-    [
-     "Onmanorama, 24 Dec",
-     "https://www.onmanorama.com/sports/cricket/2026/12/24/abishek-porel-century-vijay-hazare-trophy.html"
-    ]
-   ]
-  },
-  {
-   "id": "g-ariane6-weather-satellite-wait",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🛰️",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "Europe's new weather satellite must wait to launch",
-    "b": [
-     "A new weather [[satellite|satellite]] is waiting to fly to space. It has not launched yet.",
-     "On Tuesday, the rocket team stopped the [[ar-countdown|countdown]]. Some equipment on the ground had a problem.",
-     "The rocket and the satellite are safe at [[ar-kourou|Kourou]], in French Guiana. The team plans to try again in early January. One day, the satellite will measure wind, rain and sea ice."
-    ]
-   },
-   "o": {
-    "t": "Launch of Europe's new weather satellite moves to January",
-    "b": [
-     "Europe's new weather [[satellite|satellite]], Metop-SGB1, has not launched yet. On Tuesday 22 December, teams stopped the [[ar-countdown|countdown]], the timed steps before a rocket lifts off. The launch is now planned for early January 2027.",
-     "The reason was a technical problem with ground equipment used to prepare the rocket, an [[ar-ariane6|Ariane 6]]. The rocket and the satellite are safe at the launch site in [[ar-kourou|Kourou]], French Guiana. Rocket teams stop a countdown when something is not right.",
-     "Metop-SGB1 was built by Airbus under the European Space Agency. It will circle about 800 km above Earth in a [[ar-polar|polar orbit]], a path that passes over the poles. Its five instruments will measure things such as winds, rain, soil moisture and sea ice. Measurements like these help people make weather forecasts. The exact launch date will be announced later."
-    ]
-   },
-   "think": "The team stopped the countdown because something was not right. When have you stopped and waited to make sure something was safe? How did it feel?",
-   "quiz": {
-    "q": "Why was the countdown stopped on Tuesday?",
-    "a": [
-     "The satellite was already in space",
-     "There was a problem with equipment on the ground",
-     "The rocket was sent to another country",
-     "The team decided to launch in summer"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "CNES, 22 Dec",
-     "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
-    ],
-    [
-     "MeteoWeb, 23 Dec",
-     "https://www.meteoweb.eu/2026/12/metop-sg-b1-rimane-in-attesa-rinviato-a-gennaio-il-lancio-del-nuovo-satellite-meteorologico-europeo/1002019179/"
-    ],
-    [
-     "Clubic, 22 Dec",
-     "https://clubic.com/actualite-645565-quatrieme-report-en-moins-d-une-semaine-pour-ariane-6-et-cette-fois-arianespace-ne-se-projette-plus.html"
-    ],
-    [
-     "Airbus, 15 Dec",
-     "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
-    ]
-   ],
-   "where": {
-    "n": "Kourou, French Guiana",
-    "lat": 5.2,
-    "lon": -52.7
-   }
-  },
-  {
-   "id": "g-meta-glasses-dutch-court",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "👓",
-   "date": "2026-12-24",
-   "kind": "news",
-   "x": {
-    "t": "Court in the Netherlands stops sales of camera glasses",
-    "b": [
-     "Some glasses have a camera in them. They are called [[mg-smart|smart glasses]]. A company called Meta sells them.",
-     "On Thursday, a [[mg-ruling|court]] in Amsterdam made a decision. Meta must stop selling the glasses in the Netherlands.",
-     "The court said people can be filmed without noticing. Meta does not agree. It says its glasses protect [[mg-privacy|privacy]]. Meta will [[mg-appeal|ask a court to look again]]."
-    ]
-   },
-   "o": {
-    "t": "Dutch court orders Meta to stop selling its camera glasses",
-    "b": [
-     "A court in Amsterdam, in the Netherlands, gave a ruling on Thursday 24 December. It said Meta must immediately stop selling its [[mg-smart|smart glasses]] in the country. Smart glasses are glasses with technology built in, here a camera. A [[mg-ruling|court ruling]] is a court's official decision.",
-     "Dutch consumer and privacy groups brought the case. The court said the glasses can be used to film people without them noticing. The court said this is a problem for [[mg-privacy|privacy]], the right to keep parts of your life to yourself. The court also said Meta must not use recordings of people living in the Netherlands for [[mg-ai|training AI models]]. That means teaching computer programs with many examples.",
-     "Meta said it fundamentally disagreed with the decision. It says its glasses have privacy protections and follow Europe's data protection rules. Meta will [[mg-appeal|appeal]], which means asking a higher court to look at the decision again."
-    ]
-   },
-   "think": "When is it fair to film someone, and when should you ask first? Would your answer change if the camera was hard to see?",
-   "quiz": {
-    "q": "What did Meta say it will do after the court's decision?",
-    "a": [
-     "Appeal, which means ask a court to look again",
-     "Close its company",
-     "Give the glasses away for free",
-     "Move to Amsterdam"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Reuters via Investing.com, 24 Dec",
-     "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755"
-    ],
-    [
-     "AP via PBS NewsHour, 24 Dec",
-     "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
-    ]
-   ],
-   "where": {
-    "n": "Amsterdam, Netherlands",
-    "lat": 52.4,
-    "lon": 4.9
-   }
-  },
-  {
-   "id": "in-drought-extra-work-days",
-   "scope": "IN",
-   "cat": "civics",
-   "emoji": "🌾",
-   "date": "2026-12-24",
-   "kind": "news",
-   "x": {
-    "t": "More paid work for village families where rains failed",
-    "b": [
-     "Many village families in India will get more paid work. The government is adding 50 days, making 175.",
-     "They live in parts of five states hit by [[dr-drought|drought]]. A drought is a long time with too little rain. Crops grow poorly, so farm families earn less.",
-     "In Tamil Nadu, the [[dr-monsoon|monsoon]], a rainy season, brought too little rain. This week, the state set aside money to help farmers."
-    ]
-   },
-   "o": {
-    "t": "India adds 50 days of paid work in drought-hit parts of five states",
-    "b": [
-     "On Thursday 24 December, India's central government added 50 days of [[dr-guaranteed-work|guaranteed work]] for rural families, meaning families in the countryside, in drought-hit areas of five states. Guaranteed work is a promise of paid work from the government for rural families who ask for it. The total rises from 125 days to 175.",
-     "The states are Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. A [[dr-drought|drought]] is a long period with too little rain. When rains fail, crops grow poorly, so farm families can lose work and income.",
-     "This week Tamil Nadu, which is not among the five, declared 24 [[dr-district|districts]], or parts of the state, drought-affected. Its northeast [[dr-monsoon|monsoon]], a rainy season, brought too little rain. The state set aside Rs 1,000 crore as first [[dr-relief|relief]], meaning help, for farmers. Plans on drinking water, cattle fodder and restoring water bodies are due within 15 days."
-    ]
-   },
-   "think": "If the rain did not come for a long time where you live, what would change? Who could help, and how?",
-   "quiz": {
-    "q": "What is the new total of guaranteed work days in the drought-hit areas?",
-    "a": [
-     "24 days",
-     "50 days",
-     "125 days",
-     "175 days"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "Rural Voice, 24 Dec",
-     "https://eng.ruralvoice.in/national/centre-raises-rural-employment-guarantee-to-175-days-in-drought-hit-areas-of-five-states.html"
-    ],
-    [
-     "NationPress, 24 Dec",
-     "https://www.nationpress.com/national/175-days-of-rural-work-for-5-drought-hit-states"
-    ],
-    [
-     "DT Next, 23 Dec",
-     "https://www.dtnext.in/news/tamilnadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-farmers"
-    ],
-    [
-     "The News Minute, 24 Dec",
-     "https://www.thenewsminute.com/tamil-nadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-cr-for-farmer-relief"
-    ]
-   ]
-  },
-  {
-   "id": "g-rapid-blitz-chess-istanbul",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "♟️",
+   "emoji": "🌀",
    "date": "2026-12-26",
    "kind": "news",
    "x": {
-    "t": "World championships of fast chess start in Istanbul today",
+    "t": "Weather experts spot a possible cyclone early in Australia",
     "b": [
-     "A big chess contest starts today in [[ch-istanbul|Istanbul]]. It is for [[ch-rapid|rapid]] and [[ch-blitz|blitz]] chess.",
-     "These are the same game as normal chess. But in blitz, each player starts with only 3 minutes.",
-     "[[ch-carlsen|Magnus Carlsen]] of Norway holds two of the titles. Arjun Erigaisi and Humpy Koneru will play too."
+     "On Saturday, weather experts in Australia spotted a possible [[qc-cyclone|cyclone]] early. A cyclone is a big storm with strong winds and heavy rain.",
+     "A weather system over the warm sea could become a cyclone by Sunday. It may reach land near [[qc-cooktown|Cooktown]] on Monday. If so, it will be named Owen.",
+     "Families there are being asked to get ready. They can check their cyclone plan and the latest warnings."
     ]
    },
    "o": {
-    "t": "Rapid and blitz chess world championships begin in Istanbul",
+    "t": "Cyclone watch for far north Queensland as forecasters warn early",
     "b": [
-     "The World Rapid and Blitz Chess Championships begin today, Saturday 26 December, in [[ch-istanbul|Istanbul]], Türkiye. They run until 30 December. [[ch-rapid|Rapid]] and [[ch-blitz|blitz]] are the same game as ordinary chess, but with much less time on the clock.",
-     "In rapid chess, each player gets 15 minutes for the whole game, plus 10 extra seconds for every move made. In blitz, each player gets only 3 minutes, plus 2 seconds a move. So players have to think very fast.",
-     "[[ch-carlsen|Magnus Carlsen]] of Norway is the defending champion in open rapid and open blitz. That means he holds both titles and is trying to keep them. The players include Arjun Erigaisi, R Praggnanandhaa and Nihal Sarin in the open events, and Humpy Koneru, Vaishali Rameshbabu and Harika Dronavalli in the women's events. Rapid is played first, from 26 to 28 December. Blitz follows on 29 and 30 December."
+     "As of Saturday evening in Australia, far north Queensland was under a [[qc-watch|Tropical Cyclone Watch]], an early alert that comes before a warning. The [[qc-bom|Bureau of Meteorology]], Australia's national weather agency, issued it for the area from Cape Melville to Port Douglas, which includes [[qc-cooktown|Cooktown]].",
+     "Forecasters are tracking a [[qc-low|tropical low]], an area of low air pressure over warm tropical sea. It could become the season's first tropical cyclone, named Owen, as early as Sunday. It could strengthen to category 2, on a scale from 1 (weakest) to 5 (strongest), and is expected to reach the coast near Cooktown on Monday.",
+     "Wind gusts, sudden bursts of wind, of up to 120 kilometres an hour are possible from Sunday afternoon. Heavy rain could bring flash flooding, when water rises very quickly, and river flooding. People are being asked to review their cyclone plan and check the latest official warnings."
     ]
    },
-   "think": "Would you rather have lots of time to think, or decide quickly? When is each one better?",
+   "think": "If a big storm were on its way to where you live, what would your family need to do to get ready?",
    "quiz": {
-    "q": "How much time does each player start with in a blitz game?",
+    "q": "What name would the cyclone be given?",
     "a": [
-     "3 minutes",
-     "10 minutes",
-     "15 minutes",
-     "30 minutes"
+     "Owen",
+     "Oscar",
+     "Olive",
+     "Oliver"
     ],
     "c": 0
    },
    "src": [
     [
-     "FIDE press release via ChessBase, 15 Dec",
-     "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year"
+     "Bureau of Meteorology, 26 Dec",
+     "https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland"
     ],
     [
-     "Chess.com, 15 Dec",
-     "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields"
-    ],
-    [
-     "Türkiye Today, 13 Dec",
-     "https://www.turkiyetoday.com/sports/carlsen-giri-and-caruana-head-to-istanbul-for-1m-chess-showdown-3234417"
+     "AAP via Canberra CityNews, 26 Dec",
+     "https://citynews.com.au/2026/dangerous-weather-to-greet-bargain-hunters-travellers"
     ]
    ],
    "where": {
-    "n": "Istanbul, Türkiye",
-    "lat": 41.0,
-    "lon": 29.0
+    "n": "Cooktown, Queensland, Australia",
+    "lat": -15.5,
+    "lon": 145.2
    }
   },
   {
-   "id": "in-tsunami-warning-day",
+   "id": "in-asia-youth-archery-medal-table",
    "scope": "IN",
-   "cat": "science",
-   "emoji": "🌊",
-   "date": "2026-12-26",
-   "kind": "calendar",
-   "when": "26 December",
-   "x": {
-    "t": "How India's helpers watch the sea for tsunamis",
-    "b": [
-     "[[ts-tsunami|Tsunamis]] are waves in the sea. An earthquake under the sea can cause them.",
-     "India has a warning centre in Hyderabad. It has worked since 2007. Machines on land, on the sea floor and on the coast send it measurements.",
-     "The centre then alerts officials. In 2004 many coasts had no warning. Today helpers keep watch."
-    ]
-   },
-   "o": {
-    "t": "26 December: how India's tsunami warning centre keeps watch",
-    "b": [
-     "India has a centre that watches the sea for [[ts-tsunami|tsunamis]], ocean waves that an earthquake under the sea can cause. It is at [[ts-incois|INCOIS]], the Indian National Centre for Ocean Information Services, in Hyderabad. It has worked since October 2007.",
-     "26 December is the anniversary of the 2004 Indian Ocean tsunami, when many coasts had no warning. Today [[ts-seismic|seismic]] stations, which detect earthquakes, pressure recorders on the sea floor and [[ts-tidegauge|tide gauges]] on the coast send the centre readings in real time, meaning straight away. The centre alerts disaster officials. It also advises other Indian Ocean countries.",
-     "The wider Indian Ocean warning system was set up in 2005. UNESCO's Intergovernmental Oceanographic Commission coordinates it. In 2020, two Odisha villages, Venkatraipur and Noliasahi, were recognised as \"Tsunami Ready\", the first in the Indian Ocean region. The programme recognises communities that prepare."
-    ]
-   },
-   "think": "A warning only helps if people know what to do next. What makes a warning easy to understand and act on?",
-   "quiz": {
-    "q": "Where is India's tsunami warning centre?",
-    "a": [
-     "Hyderabad",
-     "Mumbai",
-     "Kolkata",
-     "Jaipur"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "INCOIS, Indian Tsunami Early Warning Centre",
-     "https://tsunami.incois.gov.in/TEWS/searlywarnings.jsp"
-    ],
-    [
-     "Ministry of Earth Sciences, Lok Sabha answer, 2 Mar 2016",
-     "https://moes.gov.in/sites/default/files/LS_US_1021_02032016.pdf"
-    ],
-    [
-     "Press Information Bureau, 6 Aug 2020",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=1643749"
-    ],
-    [
-     "Mongabay India, Aug 2020",
-     "https://india.mongabay.com/2020/08/indias-first-two-tsunami-ready-villages/"
-    ],
-    [
-     "UNDRR, 26 Dec 2024",
-     "https://www.undrr.org/quick/91868"
-    ],
-    [
-     "UNESCO via ReliefWeb, Dec 2024",
-     "https://reliefweb.int/report/world/unesco-builds-global-tsunami-resilience-20-years-progress-early-warning-systems"
-    ],
-    [
-     "UNESCO IOC tsunami programme",
-     "https://legacy.ioc-tsunami.org/legacy.ioc-tsunami.org/index45a9.html"
-    ]
-   ],
-   "where": {
-    "n": "Hyderabad, India",
-    "lat": 17.4,
-    "lon": 78.5
-   }
-  },
-  {
-   "id": "in-india-space-year-2026",
-   "scope": "IN",
-   "cat": "space",
-   "emoji": "🚀",
+   "cat": "sports",
+   "emoji": "🏹",
    "date": "2026-12-23",
    "kind": "news",
    "x": {
-    "t": "A look back at India's big year in space",
+    "t": "Young Indian archers top Asia's medal table",
     "b": [
-     "Let us look back at India's year in space.",
-     "In July, a rocket called [[isy-vikram1|Vikram-1]] was launched. A [[isy-private|private company]], not the government, built it. It was the first [[isy-orbital|orbital launch]] by a private Indian company from India. An orbital launch tries to put something on a path around Earth.",
-     "Two new Indian satellites went up too. One takes pictures. The other [[isy-navic|helps people find their way]]."
+     "Archery is a sport where you shoot arrows at a target. India's young archers have done something new.",
+     "They finished top of the [[ar-table|medal table]] at the [[ar-champs|Asian Youth Archery Championships]]. It was the first time India came top.",
+     "India won 19 medals, and 10 of them were gold. The event took place in [[ar-khorfakkan|Khorfakkan]], in the United Arab Emirates."
     ]
    },
    "o": {
-    "t": "A look back: India's 2026 in space, from Vikram-1 to NavIC",
+    "t": "India top Asian youth archery medal table for the first time",
     "b": [
-     "As 2026 ends, this is a look back at India's year in space. On 18 July, [[isy-vikram1|Vikram-1]], a rocket built by Skyroot Aerospace, was launched. It was the first [[isy-orbital|orbital launch]] by a [[isy-private|private]] Indian company from Indian soil. An orbital launch aims to put something on a path around Earth. A private company is a business the government does not run.",
-     "EOS-05 was launched on the GSLV-F17 rocket on 4 September. It is India's first imaging satellite, which takes pictures, for [[isy-geo|geosynchronous orbit]]. There, a satellite circles Earth in the time Earth takes to spin once.",
-     "NVS-03, launched on GSLV-F18 on 30 October, is a navigation satellite. Its signals help people find where they are. [[isy-navic|NavIC]], India's navigation system, now has four satellites. Data from Chandrayaan-2, an Indian Moon mission, pointed to possible ice under the Moon's surface."
+     "India finished top of the overall [[ar-table|medal table]] at the 2026 [[ar-champs|Asian Youth Archery Championships]]. It was the first time India had done so. The championships ended on Monday 21 December in [[ar-khorfakkan|Khorfakkan]], Sharjah, in the United Arab Emirates.",
+     "India won 19 medals in total: 10 gold, 7 silver and 2 bronze. A medal table is a list that ranks teams by the medals they win. Usually the team with the most gold medals is placed first, and silver and bronze medals count next if teams are level.",
+     "India finished ahead of Chinese Taipei. Team events, in which archers compete together as a group, helped lift India to the top. Youth championships like this one give young athletes a chance to test their skills against others of their age from across Asia."
     ]
    },
-   "think": "Looking back at a year helps us see what changed. If you made a look back at your own 2026, which three things would you put in it?",
+   "think": "Team events helped India finish top. Do you enjoy playing as part of a team or on your own more, and why?",
    "quiz": {
-    "q": "Which rocket was built by the private company Skyroot Aerospace?",
+    "q": "How many gold medals did India win?",
     "a": [
-     "GSLV-F17",
-     "GSLV-F18",
-     "Vikram-1",
-     "Chandrayaan-2"
+     "2",
+     "7",
+     "10",
+     "19"
     ],
     "c": 2
    },
    "src": [
     [
-     "Deccan Herald, 23 Dec",
-     "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-private-space-sector-push-new-frontiers-4264936"
+     "World Archery, 22 Dec",
+     "https://www.worldarchery.sport/news/202757/team-events-lift-india-past-chinese-taipei-2026-asian-youth-archery-championships"
     ],
     [
-     "DD India, 17 Dec",
-     "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/"
-    ]
-   ]
-  },
-  {
-   "id": "g-tesla-cybercab-first-delivery",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🚕",
-   "date": "2026-12-23",
-   "kind": "news",
-   "x": {
-    "t": "A car with no steering wheel goes to its first buyer",
-    "b": [
-     "Tesla makes a car called the Cybercab. It has no steering wheel and no pedals. It is a [[tc-robotaxi|robotaxi]], a taxi that drives itself.",
-     "On Wednesday, Tesla's boss Elon Musk said the first buyer has one.",
-     "[[tc-nhtsa|Safety officials]] in the USA are checking the car. They want to see how Tesla showed it meets [[tc-standards|safety rules]]. They have not said Tesla broke any rule."
-    ]
-   },
-   "o": {
-    "t": "Tesla delivers first Cybercab as US safety agency checks it",
-    "b": [
-     "Elon Musk is chief executive, or boss, of the car company Tesla. On Wednesday 23 December, he said Tesla had delivered its first Cybercab to a private customer. The Cybercab is a two-seat [[tc-robotaxi|robotaxi]], a taxi that drives itself. It has no steering wheel and no pedals.",
-     "The car uses cameras and [[tc-software|self-driving software]], computer programs that do the driving in place of a person. A video posted by Matt Holm of the Tesla Owners Club of Austin, Texas, shows the car driving to the buyer's home. Owners can use it only in certain approved areas.",
-     "The US road safety agency, [[tc-nhtsa|NHTSA]], is investigating how Tesla certified, or officially declared, that the car meets federal [[tc-standards|safety standards]]. These are rules vehicles must meet. The investigation is not a finding that Tesla broke any rule. It is still going on."
-    ]
-   },
-   "think": "Would you ride in a car with no steering wheel? What would you want to know about it first?",
-   "quiz": {
-    "q": "Who is checking the Cybercab?",
-    "a": [
-     "A court in Amsterdam",
-     "Safety officials in the USA",
-     "A football referee",
-     "A weather team"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Reuters via Idaho Business Review, 25 Dec",
-     "https://idahobusinessreview.com/2026/12/25/tesla-delivers-first-cybercab-to-private-customer-amid-nhtsa-probe/"
+     "The Bridge (PTI), 23 Dec",
+     "https://thebridge.in/archery/india-asian-youth-championships-record-19-medals-58768"
     ],
     [
-     "TechCrunch, 23 Dec",
-     "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-    ],
-    [
-     "Yahoo Finance, 23 Dec",
-     "https://sg.finance.yahoo.com/news/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
-    ]
-   ]
-  },
-  {
-   "id": "g-ukraine-pause-next-step",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🕊️",
-   "date": "2026-12-25",
-   "kind": "news",
-   "x": {
-    "t": "First holiday pause in fighting ends and a second is planned",
-    "b": [
-     "Russia and Ukraine paused their fighting for 48 hours. A pause like this is called a [[up-ceasefire|ceasefire]]. It ended late on Friday.",
-     "On Thursday, Ukraine's president said most places were calm. Each side said the other broke the pause.",
-     "Leaders in Europe asked for the pause to go on longer. Soon after it ended, new attacks on Kyiv were reported. A second pause is still planned for New Year."
-    ]
-   },
-   "o": {
-    "t": "First Ukraine holiday pause ends, with a second set for New Year",
-    "b": [
-     "The first holiday [[up-ceasefire|ceasefire]], meaning an agreed pause in fighting, between Russia and Ukraine has ended. It was set for 48 hours and expired at 11:01 pm [[up-kyiv|Kyiv]] time on Friday 25 December. The United States arranged it.",
-     "Ukraine's President Volodymyr Zelenskyy said on Thursday that most sectors, or parts, of the [[up-frontline|front line]], the line where the two armies face each other, were calm. Each side reported [[up-violation|violations]], meaning acts that break an agreement, by the other. Not every claim could be independently checked.",
-     "A pause like this holds only if both sides keep to it. Leaders of five European countries and European Union institutions called for the ceasefire to be extended. Soon after the pause ended, new attacks on Kyiv were reported. A second 48-hour pause is still scheduled. It is due to run from late on 30 December to late on 1 January, Kyiv time."
-    ]
-   },
-   "think": "A pause only works if both sides keep to it. What helps two people, or two groups, to trust each other enough to try again?",
-   "quiz": {
-    "q": "When is the second 48-hour pause due to begin?",
-    "a": [
-     "Late on 27 December",
-     "Late on 30 December",
-     "Late on 3 January",
-     "Late on 10 January"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Kyiv Independent, 25 Dec",
-     "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
-    ],
-    [
-     "Al Jazeera, 24 Dec",
-     "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-    ],
-    [
-     "Censor.net, 23 Dec",
-     "https://censor.net/en/news/4040291/holiday-ceasefire-between-ukraine-and-russia-takes-effect-first-phase-to-last-until-december-25"
-    ],
-    [
-     "Kyiv Independent, 26 Dec",
-     "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
-    ],
-    [
-     "Investing.com India, 26 Dec",
-     "https://in.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5773168"
+     "All India Radio News, 24 Dec",
+     "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/"
     ]
    ],
    "where": {
-    "n": "Kyiv, Ukraine",
-    "lat": 50.5,
-    "lon": 30.5
-   },
-   "olderOnly": true,
-   "sensitive": "conflict"
+    "n": "Khorfakkan, UAE",
+    "lat": 25.3,
+    "lon": 56.3
+   }
   },
   {
-   "id": "g-nba-christmas-day-games",
+   "id": "g-lebron-bronny-christmas-game",
    "scope": "global",
    "cat": "sports",
    "emoji": "🏀",
    "date": "2026-12-25",
    "kind": "news",
    "x": {
-    "t": "Basketball on Christmas Day: one close game, one big win",
+    "t": "LeBron James plays against his son for the first time",
     "b": [
-     "The [[nb-nba|NBA]] is a basketball league in the United States. It had five games on Christmas Day.",
-     "In basketball, the team with more [[nb-points|points]] wins. The San Antonio Spurs beat the New York Knicks 93-91. That is very close!",
-     "The Boston Celtics beat the Miami Heat 131-85. That is a win by 46 points."
+     "LeBron James and his son Bronny James both play in the [[lb-nba|NBA]]. On Christmas Day, they played against each other.",
+     "No father and son had ever done that in an NBA game. LeBron plays for the Philadelphia 76ers. Bronny plays for the Los Angeles Lakers.",
+     "The 76ers won 126-104. LeBron scored 24 [[lb-points|points]]. Bronny scored 7."
     ]
    },
    "o": {
-    "t": "NBA Christmas Day: Spurs win by 2 points, Celtics by 46",
+    "t": "LeBron and Bronny James make NBA history on Christmas Day",
     "b": [
-     "The [[nb-nba|NBA]], a basketball league in the United States, had five games on Christmas Day, Friday 25 December. In basketball, teams score [[nb-points|points]] by getting the ball through the hoop. The team with more points at the end wins, and the winner's score is written first here.",
-     "One game was very close. The San Antonio Spurs beat the New York Knicks 93-91, a gap of only two points. [[nb-wemby|Victor Wembanyama]] scored 41 of the Spurs' points.",
-     "Another game was one-sided. The Boston Celtics beat the Miami Heat 131-85. At [[nb-half|half time]], the break in the middle of a game, the Celtics already led 60-41. Jayson Tatum scored 30 points for them. Take 85 from 131 and the gap is 46 points. The other three games were still to finish when this edition was written, so their scores are not here."
+     "For the first time in the [[lb-nba|NBA]], a basketball league in the United States, a father and son played against each other. [[lb-lebron|LeBron James]] plays for the Philadelphia 76ers. His son, [[lb-bronny|Bronny James]], plays for the Los Angeles Lakers. They met on Christmas Day, Friday 25 December.",
+     "The 76ers won 126-104. LeBron scored 24 points and had 12 [[lb-rebounds|rebounds]], which means getting the ball after a missed shot. He also made 6 assists, passes that set up a teammate to score. Bronny scored 7 points. It was LeBron's 21st game on Christmas Day, which is a record.",
+     "This morning's edition said three Christmas games were still to finish. Those games have now ended. The Oklahoma City Thunder beat the Minnesota Timberwolves 114-107, and the Denver Nuggets beat the Golden State Warriors. That means all five Christmas Day games are now finished."
     ]
    },
-   "think": "Would you rather watch a very close game, or see your team win by a lot? Why?",
+   "think": "How would you feel playing a game against someone in your own family?",
    "quiz": {
-    "q": "By how many points did the Celtics beat the Heat?",
+    "q": "Which team does Bronny James play for?",
     "a": [
-     "2",
-     "30",
-     "41",
-     "46"
+     "Philadelphia 76ers",
+     "Los Angeles Lakers",
+     "Denver Nuggets",
+     "Oklahoma City Thunder"
     ],
-    "c": 3
+    "c": 1
    },
    "src": [
     [
@@ -712,285 +212,278 @@
      "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
     ],
     [
-     "CBS Sports, 25 Dec",
-     "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+     "ABC News Australia, 26 Dec",
+     "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802"
     ],
     [
-     "AP via Boston 25 News, 25 Dec",
-     "https://www.boston25news.com/news/local/tatum-scores-30-points-carry-celtics-131-85-rout-over-heat-battle-easts-top-teams/MNFQ2EQUSJA4LGZ57MLTDPHENU/"
+     "Sky Sports, 26 Dec",
+     "https://www.skysports.com/nba/news/13627458/lebron-james-plays-against-son-bronny-in-historic-nba-first-as-philadelphia-76ers-beat-los-angeles-lakers-126-104"
     ],
     [
-     "Yahoo Sports, 25 Dec",
-     "https://sports.yahoo.com/nba/breaking-news/article/celtics-throttle-heat-by-46-points-for-the-nbas-biggest-christmas-blowout-since-1960-220457886.html"
+     "Sports Illustrated, 26 Dec",
+     "https://www.si.com/nba/winners-losers-from-the-nba-2026-christmas-day-slate"
     ]
    ]
+  },
+  {
+   "id": "g-cat-pupils-dim-light",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🐈",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "Why do cats have slit pupils? Scientists checked an old idea",
+    "b": [
+     "Cats have slit-shaped [[cp-pupil|pupils]]. A pupil is the dark hole in the middle of the eye. It lets light in.",
+     "Scientists in Australia compared 721 kinds of land mammals. An old idea said slit pupils help [[cp-ambush|hunters that hide and pounce]]. The study did not back this up.",
+     "Instead, slit pupils went with being busy in dim light. They may help eyes gather light then."
+    ]
+   },
+   "o": {
+    "t": "Slit pupils linked to dim light, not ambush hunting, study finds",
+    "b": [
+     "Why do cats have slit-shaped [[cp-pupil|pupils]]? The pupil is the dark opening in the middle of the eye that lets light in. An old idea linked vertical, or slit, pupils to [[cp-ambush|ambush predators]], animals that hide and wait, then pounce. Researchers from Australia tested that idea in a study in the journal Proceedings of the Royal Society B.",
+     "The team compared 721 [[cp-species|species]] of land mammals. A species is one kind of living thing. About one in five mammals with vertical pupils are ambush predators, and many are plant-eaters. So the study did not support the ambush idea.",
+     "Instead, vertical pupils were linked to being active in dim light. Among those mammals, they went with small bodies and more upright eye sockets. Optical modelling of a cat eye, a computer model of how light passes through it, suggests vertical pupils may help gather light in dim conditions."
+    ]
+   },
+   "think": "Scientists tested an old idea and found a different answer. Can you think of something you believed until you checked it?",
+   "quiz": {
+    "q": "What were vertical pupils linked to in the study?",
+    "a": [
+     "Ambush hunting",
+     "Being active in dim light",
+     "Living in water",
+     "Having a large body"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Scimex, 23 Dec",
+     "https://www.scimex.org/newsfeed/vertical-pupils-in-a-mammal-dont-mean-theyre-a-meat-eater"
+    ],
+    [
+     "ScienceAlert, 23 Dec",
+     "https://www.sciencealert.com/scientists-may-have-debunked-a-decades-old-theory-about-why-cats-have-slit-shaped-pupils"
+    ]
+   ]
+  },
+  {
+   "id": "g-korea-customs-data-breach",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "🔐",
+   "date": "2026-12-25",
+   "kind": "news",
+   "x": {
+    "t": "South Korea checks a suspected attack on a travel website",
+    "b": [
+     "[[kc-kcs|Korea Customs]] is a government office in South Korea. It checks what travellers bring into the country.",
+     "Its website for travellers may have been attacked. The [[kc-data|personal details]] of about 860,000 people may have been seen. These include names and birthdays. The office spotted strange visits and blocked them straight away.",
+     "Now experts will check the website carefully. The office has sent messages to people who may be affected."
+    ]
+   },
+   "o": {
+    "t": "Korea customs site: data of 860,000 people may have been exposed",
+    "b": [
+     "The [[kc-kcs|Korea Customs Service]] (KCS) says the [[kc-data|personal data]] of about 860,000 people may have been exposed. The data was on its [[kc-declaration|customs declaration]] website, where travellers list goods they bring into a country.",
+     "KCS detected unusual access on Tuesday 22 December and blocked it straight away, and announced it on Friday 25 December. The attack is suspected to have involved [[kc-ai|artificial intelligence]] (AI), computer systems that do tasks that usually need human thinking, but KCS has not said how. The data may include names, dates of birth and the first three characters of passport numbers, with the rest hidden.",
+     "KCS has messaged people who may be affected and apologised, promising to do its best to stop it happening again. It will ask two government security bodies, the National Intelligence Service and the Korea Internet & Security Agency, to inspect the system together, as the scale and cause are investigated."
+    ]
+   },
+   "think": "What information about you should be kept private, and who do you think should look after it?",
+   "quiz": {
+    "q": "About how many people's data may have been exposed?",
+    "a": [
+     "8,600",
+     "86,000",
+     "860,000",
+     "8.6 million"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Korea Herald, 25 Dec",
+     "https://www.koreaherald.com/article/10980360"
+    ],
+    [
+     "Yonhap via The Korea Times, 25 Dec",
+     "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site"
+    ],
+    [
+     "Reuters via South China Morning Post, 25 Dec",
+     "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+    ]
+   ],
+   "where": {
+    "n": "South Korea",
+    "lat": 36.5,
+    "lon": 127.9
+   }
+  },
+  {
+   "id": "in-sajana-nine-maidens",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-24",
+   "kind": "news",
+   "x": {
+    "t": "Cricketer bowls nine overs without giving away a run",
+    "b": [
+     "Sajana Sajeevan plays cricket for Kerala. In one match, she bowled nine overs.",
+     "An over is six balls. An over with no runs scored is called a [[sj-maiden|maiden]]. All nine of her overs were maidens!",
+     "No bowler had done this before in this kind of match. She also took three wickets. Kerala won the match by 148 runs."
+    ]
+   },
+   "o": {
+    "t": "Sajana Sajeevan bowls a record nine maiden overs",
+    "b": [
+     "Kerala all-rounder Sajana Sajeevan, a player who both bats and bowls, has set a cricket world first. Against Uttarakhand in the Senior Women's One Day [[trophy|Trophy]] at [[sj-cuttack|Cuttack]] on Wednesday 23 December, she bowled nine overs without giving away a run. Her figures were 9-9-0-3: nine overs, nine maidens, no runs and three wickets.",
+     "A [[sj-maiden|maiden over]] is an over in which no runs are scored off the bowler. She is the first bowler in men's or women's 50-over [[sj-lista|List A]] cricket to bowl nine maidens in an innings. She bowled 54 dot balls in a row, which are balls with no run scored. She also took a [[sj-hattrick|hat-trick]] spread over two overs.",
+     "She also scored 47 runs. Kerala made 188, and Uttarakhand were all out for 40, so Kerala won by 148 runs. Her record shows how a bowler helps a team by giving batters nothing to hit."
+    ]
+   },
+   "think": "Stopping the other side from scoring can be as useful as scoring yourself. In which other games is this true?",
+   "quiz": {
+    "q": "How many dot balls in a row did Sajana Sajeevan bowl?",
+    "a": [
+     "9",
+     "40",
+     "47",
+     "54"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "ETV Bharat, 24 Dec",
+     "https://www.etvbharat.com/en/sports/keralam-all-rounder-sajana-sajeevan-becomes-bowler-with-most-maiden-overs-in-list-a-cricket-enn26122401458"
+    ],
+    [
+     "Zee News, 24 Dec",
+     "https://english.zeenews.com/sports/cricket/article-who-is-sajana-sajeevan-meet-kerala-all-rounder-who-bowled-9-maidens-and-took-hat-trick-for-world-record-3165767"
+    ],
+    [
+     "NewsBytes, 24 Dec",
+     "https://www.newsbytesapp.com/news/sports/sajana-sajeevan-creates-history-bowls-9-maiden-overs/story"
+    ]
+   ],
+   "where": {
+    "n": "Cuttack, Odisha, India",
+    "lat": 20.5,
+    "lon": 85.9
+   }
+  },
+  {
+   "id": "g-bats-amber-street-lights",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🦇",
+   "date": "2026-12-23",
+   "kind": "news",
+   "x": {
+    "t": "Bats still came out late under amber lights, study finds",
+    "b": [
+     "Some [[ba-amber|amber lights]] are called bat-friendly. Amber is a yellow-orange colour. Scientists tested this.",
+     "They watched [[ba-horseshoe|lesser horseshoe bats]] in South West England. They visited eight [[ba-roost|places where mother bats raise their babies]].",
+     "Under amber light, bats came out about 15 minutes later than in the dark. Under white light, they came out 16 minutes later. So amber light still made the bats late."
+    ]
+   },
+   "o": {
+    "t": "Amber lights may not be so bat-friendly after all, study suggests",
+    "b": [
+     "Some [[ba-amber|amber lights]], which glow yellow-orange, are called bat-friendly. A study by the University of Bath and the University of Exeter, published in the journal Biological Conservation, checked whether they help.",
+     "They studied the [[ba-horseshoe|lesser horseshoe bat]] at eight [[ba-roost|maternity roosts]], places where mother bats gather to give birth and raise their young, in South West England. Under amber light, the bats came out about 15 minutes later than in darkness. Under white light, they came out 16 minutes later.",
+     "So amber light still delayed the bats almost as much. Emma Stone of the University of Bath is the senior author, the senior scientist named on the study, and Orly Razgour of the University of Exeter is a project co-lead. A second study, in disused railway tunnels, recorded more than 13,000 bat passes, each one a bat flying by, across eight species."
+    ]
+   },
+   "think": "Street lights help people see at night, and bats come out in the dark. How could a town think about both when it chooses its lights?",
+   "quiz": {
+    "q": "How much later did the bats come out under white light than in darkness?",
+    "a": [
+     "5 minutes",
+     "10 minutes",
+     "16 minutes",
+     "60 minutes"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "University of Bath, 23 Dec",
+     "https://www.bath.ac.uk/announcements/new-study-finds-bat-friendly-amber-lighting-may-not-be-so-bat-friendly-after-all/"
+    ],
+    [
+     "Earth.com, 24 Dec",
+     "https://www.earth.com/animals/lights-designed-to-protect-bats-may-be-doing-the-opposite/"
+    ]
+   ],
+   "where": {
+    "n": "South West England, UK",
+    "lat": 50.9,
+    "lon": -3.5
+   }
+  },
+  {
+   "id": "in-tawang-springtail-jaswanti",
+   "scope": "IN",
+   "cat": "nature",
+   "emoji": "🔍",
+   "date": "2026-12-25",
+   "kind": "news",
+   "x": {
+    "t": "Tiny new springtail with blue marks found in Arunachal Pradesh",
+    "b": [
+     "Scientists have found a new kind of [[sp-springtail|springtail]]. Springtails are tiny six-legged animals. They live in soil and fallen leaves.",
+     "This one is about 2 mm long. Its body is pale yellow with blue marks. It was found in pine forests high up in [[sp-tawang|Tawang, Arunachal Pradesh]].",
+     "It is named after [[sp-rawat|Jaswant Singh Rawat]], a soldier honoured for bravery. A leader in Arunachal Pradesh shared the news online."
+    ]
+   },
+   "o": {
+    "t": "New springtail from Tawang is named after Jaswant Singh Rawat",
+    "b": [
+     "Scientists from the [[sp-zsi|Zoological Survey of India]] have found a new species of [[sp-springtail|springtail]], a tiny six-legged animal that lives in soil and leaf litter. A species is one kind of living thing. The new one, Willowsia jaswanti, was described in the journal Records of the Zoological Survey of India.",
+     "It was found in high-altitude pine forests of [[sp-tawang|Tawang]] district, Arunachal Pradesh, mainly at Kitpi village, about 2,806 metres up. More were collected at nearby Kyidphel village. It is about 2 mm long, with a pale-yellow body and blue markings around its eyes, antennae (feelers), legs and abdomen (the rear part of the body).",
+     "It is named after Rifleman [[sp-rawat|Jaswant Singh Rawat]], who was awarded the Maha Vir Chakra, an Indian award, after his death for bravery in the 1962 war. Arunachal Pradesh Deputy Chief Minister Chowna Mein shared the discovery on social media."
+    ]
+   },
+   "think": "If you found a new tiny creature, what would you name it, and why?",
+   "quiz": {
+    "q": "Who is the new springtail named after?",
+    "a": [
+     "Chowna Mein",
+     "Jaswant Singh Rawat",
+     "Kitpi village",
+     "The scientist who found it"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Research Matters, 22 Dec",
+     "https://researchmatters.in/news/researchers-discover-new-blue-spotted-springtail-from-arunachal-pradesh-named-after-war-hero-jaswant-singh-rawat"
+    ],
+    [
+     "ETV Bharat (PTI), 25 Dec",
+     "https://www.etvbharat.com/en/state/new-springtail-species-discovered-in-arunachal-named-after-war-hero-jaswant-singh-rawat-enn26122502816"
+    ],
+    [
+     "The Sentinel Assam, 26 Dec",
+     "https://www.sentinelassam.com/north-east-india-news/arunachal-news/new-springtail-species-discovered-in-arunachal-named-after-war-hero-jaswant-singh-rawat"
+    ]
+   ],
+   "where": {
+    "n": "Tawang, Arunachal Pradesh",
+    "lat": 27.6,
+    "lon": 91.9
+   }
   }
  ],
  "glossary": {
-  "kg-highgrove": [
-   "Highgrove House",
-   "places",
-   "The King's own home in England. He recorded his Christmas message there.",
-   "King Charles's private home in Gloucestershire, England, near the town of Tetbury. He recorded his 2026 Christmas message there, the first time he has given it from this house."
-  ],
-  "kg-technology": [
-   "Technology",
-   "tech",
-   "Tools and machines that people invent, such as computers and phones.",
-   "Tools, machines and systems that people invent to do things, such as computers. The King said new technologies can do great good and also great harm."
-  ],
-  "kg-monarch": [
-   "Monarch",
-   "words",
-   "A king or queen.",
-   "A king or queen who is the head of a country."
-  ],
-  "kg-broadcast": [
-   "Broadcast",
-   "words",
-   "A programme sent out on television or radio.",
-   "A programme sent out to many people at once on television or radio. The King's Christmas message is a broadcast."
-  ],
-  "up-ceasefire": [
-   "Ceasefire",
-   "words",
-   "When two sides agree to stop fighting for a time.",
-   "An agreement between two sides to stop fighting, for a set time or for longer."
-  ],
-  "up-kyiv": [
-   "Kyiv",
-   "places",
-   "The capital city of Ukraine.",
-   "The capital city of Ukraine. The times of the holiday pauses are given in Kyiv time."
-  ],
-  "up-frontline": [
-   "Front line",
-   "words",
-   "The line where two armies face each other.",
-   "The line where two armies face each other. It can be split into parts called sectors."
-  ],
-  "up-violation": [
-   "Violation",
-   "words",
-   "Something that breaks a rule or a promise.",
-   "An act that breaks a rule or an agreement. In a ceasefire, a violation is any act that breaks the pause."
-  ],
-  "pw-amazon": [
-   "Amazon",
-   "places",
-   "A huge forest. A large part of it is in Brazil.",
-   "A huge forest, a large part of which is in Brazil. Deforestation in Brazil's Amazon fell about 42% in the year to July 2026."
-  ],
-  "pw-deforestation": [
-   "Deforestation",
-   "science",
-   "Cutting down a forest.",
-   "The cutting down or clearing of forest. Brazil has monitored it in the Amazon since 1988."
-  ],
-  "pw-treaty": [
-   "High Seas Treaty",
-   "civics",
-   "An agreement between countries to protect the open ocean.",
-   "A treaty is a written agreement between countries. The High Seas Treaty, to protect the open ocean, came into force in January 2026."
-  ],
-  "pw-warning": [
-   "Early warning system",
-   "science",
-   "A way to tell people about danger before it arrives.",
-   "A system that alerts people before a disaster arrives, so they have time to get ready. 136 countries now report having systems that cover several kinds of hazard."
-  ],
-  "ts-tsunami": [
-   "Tsunami",
-   "science",
-   "Waves in the sea. An earthquake under the sea can cause them.",
-   "Ocean waves that can be caused by an earthquake under the sea. The waves of the 2004 tsunami spread across the Indian Ocean."
-  ],
-  "ts-incois": [
-   "INCOIS",
-   "places",
-   "A science centre in Hyderabad. India's tsunami warning centre is there.",
-   "The Indian National Centre for Ocean Information Services, in Hyderabad. It comes under the Ministry of Earth Sciences and is home to the Indian Tsunami Early Warning Centre."
-  ],
-  "ts-seismic": [
-   "Seismic",
-   "science",
-   "To do with earthquakes.",
-   "To do with earthquakes. Seismic stations on land detect earthquakes."
-  ],
-  "ts-tidegauge": [
-   "Tide gauge",
-   "science",
-   "An instrument on the coast that helps watch for tsunami waves.",
-   "An instrument on the coast that helps monitor tsunami waves. Tide gauges send their readings to the warning centre in real time."
-  ],
-  "satellite": [
-   "Satellite",
-   "science",
-   "A machine that travels around Earth in space.",
-   "A machine sent into space to travel around Earth. Some satellites measure the weather, some take pictures and some help with navigation."
-  ],
-  "ar-countdown": [
-   "Countdown",
-   "words",
-   "Counting down the time before a rocket lifts off.",
-   "The timed steps before a rocket lifts off. Teams can stop it if something is not right."
-  ],
-  "ar-kourou": [
-   "Kourou",
-   "places",
-   "A place in French Guiana where rockets are launched.",
-   "A place in French Guiana. It is the launch site for this Ariane 6 flight, at the Guiana Space Centre."
-  ],
-  "ar-ariane6": [
-   "Ariane 6",
-   "tech",
-   "The rocket that will carry the weather satellite to space.",
-   "The rocket that will carry Metop-SGB1. This will be the 11th flight of Ariane 6, using the version with two boosters."
-  ],
-  "ar-polar": [
-   "Polar orbit",
-   "science",
-   "A path around Earth that passes over the poles.",
-   "A path around Earth that passes over the poles. Metop-SGB1 will fly in a polar orbit about 800 km above Earth."
-  ],
-  "isy-vikram1": [
-   "Vikram-1",
-   "tech",
-   "A rocket built by an Indian company called Skyroot Aerospace.",
-   "A rocket built by Skyroot Aerospace. Its launch on 18 July 2026 was the first orbital launch by a private Indian company from Indian soil."
-  ],
-  "isy-private": [
-   "Private company",
-   "words",
-   "A business that is not run by the government.",
-   "A business owned by people or other businesses, not run by the government."
-  ],
-  "isy-orbital": [
-   "Orbital launch",
-   "science",
-   "A rocket flight that aims to put something on a path around Earth.",
-   "A rocket flight that aims to put something into orbit, which is a path around Earth."
-  ],
-  "isy-geo": [
-   "Geosynchronous orbit",
-   "science",
-   "A path where a satellite goes around Earth once as Earth spins once.",
-   "An orbit in which a satellite circles Earth in the same time Earth takes to spin once. EOS-05 is India's first imaging satellite for this orbit."
-  ],
-  "isy-navic": [
-   "NavIC",
-   "tech",
-   "India's set of satellites that help people find their way.",
-   "India's navigation system. Navigation satellites send signals that help people work out where they are. NavIC now has four satellites."
-  ],
-  "mg-smart": [
-   "Smart glasses",
-   "tech",
-   "Glasses with a camera in them.",
-   "Glasses with technology built in. Meta's smart glasses have a camera that can film."
-  ],
-  "mg-ruling": [
-   "Court ruling",
-   "civics",
-   "A court is a place where judges decide what the rules mean. A ruling is its decision.",
-   "A court's official decision. People and companies must follow it, unless a higher court changes it."
-  ],
-  "mg-privacy": [
-   "Privacy",
-   "words",
-   "Being able to keep parts of your life to yourself.",
-   "The right to keep parts of your life to yourself, such as not being filmed without knowing."
-  ],
-  "mg-appeal": [
-   "Appeal",
-   "civics",
-   "Asking a higher court to look at a decision again.",
-   "Asking a higher court to look at a decision again. Meta says it will appeal."
-  ],
-  "mg-ai": [
-   "Training AI models",
-   "tech",
-   "Teaching a computer program by showing it many examples.",
-   "Teaching computer programs by showing them many examples, such as recordings. The court barred Meta from using recordings of people living in the Netherlands for this."
-  ],
-  "tc-robotaxi": [
-   "Robotaxi",
-   "tech",
-   "A taxi that drives itself.",
-   "A taxi that drives itself, with no human driver. Tesla's Cybercab is a two-seat robotaxi."
-  ],
-  "tc-software": [
-   "Self-driving software",
-   "tech",
-   "Computer programs that drive a car.",
-   "Computer programs that do the driving in place of a person. The Cybercab uses Tesla's self-driving software and cameras."
-  ],
-  "tc-nhtsa": [
-   "NHTSA",
-   "civics",
-   "The road safety officials of the USA.",
-   "The National Highway Traffic Safety Administration, the road safety agency of the USA. It is investigating how Tesla certified the Cybercab."
-  ],
-  "tc-standards": [
-   "Safety standards",
-   "civics",
-   "Rules that say how safe a machine must be.",
-   "Official rules that say how safe something must be. In the USA, vehicles must meet federal safety standards."
-  ],
-  "ch-istanbul": [
-   "Istanbul",
-   "places",
-   "A city in Türkiye.",
-   "A city in Türkiye. It hosts the World Rapid and Blitz Chess Championships from 26 to 30 December."
-  ],
-  "ch-rapid": [
-   "Rapid chess",
-   "words",
-   "Fast chess. Each player gets 15 minutes.",
-   "Chess in which each player gets 15 minutes, plus 10 seconds added for every move."
-  ],
-  "ch-blitz": [
-   "Blitz chess",
-   "words",
-   "Very fast chess. Each player gets 3 minutes.",
-   "Chess in which each player gets 3 minutes, plus 2 seconds added for every move."
-  ],
-  "ch-carlsen": [
-   "Magnus Carlsen",
-   "people",
-   "A chess player from Norway.",
-   "A chess player from Norway. He is the defending champion in open rapid and open blitz."
-  ],
-  "trophy": [
-   "Trophy",
-   "words",
-   "A prize, often a cup, given to the winner.",
-   "A prize, often a cup, given to the winner. Here it is also the name of the competition: the Vijay Hazare Trophy."
-  ],
-  "vh-six": [
-   "Six",
-   "words",
-   "A hit over the edge of the field. It gives six runs.",
-   "A ball hit over the edge of the field without bouncing. It is worth six runs."
-  ],
-  "vh-innings": [
-   "Innings",
-   "words",
-   "A turn to bat in cricket.",
-   "A team's or a player's turn to bat in cricket."
-  ],
-  "vh-chase": [
-   "Chase",
-   "words",
-   "Trying to pass the score of the team that batted first.",
-   "When the team batting second tries to pass the score of the team that batted first."
-  ],
-  "vh-up": [
-   "Uttar Pradesh",
-   "places",
-   "A state in India.",
-   "A state in India. Its cricket team beat Assam by 52 runs on 24 December."
-  ],
   "vb-diwas": [
    "Veer Bal Diwas",
    "civics",
@@ -1019,61 +512,205 @@
    "New Delhi",
    "places",
    "The capital city of India.",
-   "The capital of India. The award ceremony is due to take place there, at Vigyan Bhawan."
+   "The capital of India. The award ceremony took place there, at Vigyan Bhawan."
   ],
-  "nb-nba": [
+  "ar-table": [
+   "Medal table",
+   "words",
+   "A list that shows how many medals each team won.",
+   "A list that ranks teams by the medals they win, usually counting gold medals first, then silver, then bronze."
+  ],
+  "ar-champs": [
+   "Asian Youth Archery Championships",
+   "words",
+   "A contest for young archers from countries in Asia.",
+   "A competition for young archers from across Asia. The 2026 event ended on 21 December in Khorfakkan."
+  ],
+  "ar-khorfakkan": [
+   "Khorfakkan",
+   "places",
+   "A town in the United Arab Emirates.",
+   "A town in Sharjah, in the United Arab Emirates. The 2026 Asian Youth Archery Championships took place there."
+  ],
+  "sj-maiden": [
+   "Maiden over",
+   "words",
+   "An over where nobody scores a run off the bowler.",
+   "An over in which no runs are scored off the bowler."
+  ],
+  "sj-lista": [
+   "List A cricket",
+   "words",
+   "Cricket matches that last one day.",
+   "One-day cricket matches of 50 overs a side, played between top domestic or international teams."
+  ],
+  "sj-hattrick": [
+   "Hat-trick",
+   "words",
+   "When a bowler takes three wickets in three balls.",
+   "When a bowler takes three wickets in three balls in a row. The balls can be spread over two overs."
+  ],
+  "sj-cuttack": [
+   "Cuttack",
+   "places",
+   "A city in Odisha, India.",
+   "A city in the state of Odisha, India. The record match was played there."
+  ],
+  "lb-nba": [
    "NBA",
    "words",
    "A basketball league in the United States.",
    "A basketball league in the United States. It had five games on Christmas Day."
   ],
-  "nb-points": [
+  "lb-points": [
    "Points",
    "words",
    "What a team gets when the ball goes through the hoop.",
-   "What teams score in basketball by getting the ball through the hoop. The team with more points wins."
+   "What teams score in basketball by getting the ball through the hoop. The team with more points at the end wins."
   ],
-  "nb-half": [
-   "Half time",
-   "words",
-   "The break in the middle of a game.",
-   "The break in the middle of a game. The half-time score shows who is ahead at that moment."
-  ],
-  "nb-wemby": [
-   "Victor Wembanyama",
+  "lb-lebron": [
+   "LeBron James",
    "people",
-   "A basketball player for the San Antonio Spurs.",
-   "A San Antonio Spurs player. He scored 41 points against the New York Knicks on Christmas Day."
+   "A basketball player for the Philadelphia 76ers. He is Bronny's dad.",
+   "A Philadelphia 76ers player. Christmas Day 2026 was his 21st Christmas Day game, a record."
   ],
-  "dr-drought": [
-   "Drought",
+  "lb-bronny": [
+   "Bronny James",
+   "people",
+   "A basketball player for the Los Angeles Lakers. He is LeBron's son.",
+   "A Los Angeles Lakers player and the son of LeBron James. He scored 7 points against the 76ers on Christmas Day."
+  ],
+  "lb-rebounds": [
+   "Rebound",
+   "words",
+   "Getting the ball after a shot misses.",
+   "Getting hold of the ball after a missed shot. LeBron had 12 rebounds against the Lakers."
+  ],
+  "qc-cyclone": [
+   "Cyclone",
    "science",
-   "A long time with too little rain.",
-   "A long period with too little rain. Crops grow poorly, so farm families can lose work and income."
+   "A big storm with strong winds and heavy rain that starts over warm sea.",
+   "A large spinning storm that forms over warm tropical sea, with strong winds and heavy rain. Australia ranks cyclones from category 1 (weakest) to 5 (strongest)."
   ],
-  "dr-monsoon": [
-   "Monsoon",
+  "qc-cooktown": [
+   "Cooktown",
+   "places",
+   "A town in far north Queensland, Australia.",
+   "A town in far north Queensland, Australia. It is inside the cyclone watch area."
+  ],
+  "qc-bom": [
+   "Bureau of Meteorology",
+   "civics",
+   "Australia's weather experts.",
+   "Australia's national weather agency. It issues forecasts, watches and warnings."
+  ],
+  "qc-watch": [
+   "Cyclone watch",
    "science",
-   "A rainy season.",
-   "A rainy season. Tamil Nadu's northeast monsoon brought too little rain this time."
+   "An early alert that a cyclone could come.",
+   "An early alert that a cyclone could affect an area. It comes before a warning, giving people time to prepare."
   ],
-  "dr-guaranteed-work": [
-   "Guaranteed work",
-   "civics",
-   "A promise of paid work from the government.",
-   "A promise of paid work from the government for rural families who ask for it. In drought-hit areas of five states the total is rising from 125 days to 175."
+  "qc-low": [
+   "Tropical low",
+   "science",
+   "A patch of low air pressure over warm sea.",
+   "An area of low air pressure over warm tropical sea. A tropical low can grow into a tropical cyclone."
   ],
-  "dr-district": [
-   "District",
+  "kc-kcs": [
+   "Korea Customs Service",
    "civics",
-   "One part of a state.",
-   "One part of a state. Tamil Nadu declared 24 of its districts drought-affected this week."
+   "A government office in South Korea that checks what travellers bring in.",
+   "South Korea's customs agency, which checks goods coming into the country. It runs an online declaration site for travellers."
   ],
-  "dr-relief": [
-   "Relief",
-   "civics",
-   "Help given to people who need it.",
-   "Help given to people in a hard time. Tamil Nadu set aside Rs 1,000 crore as first relief for farmers."
+  "kc-data": [
+   "Personal data",
+   "tech",
+   "Facts about a person, like their name and birthday.",
+   "Information about a particular person, such as their name, date of birth or passport number."
+  ],
+  "kc-declaration": [
+   "Customs declaration",
+   "words",
+   "A form where travellers list things they bring into a country.",
+   "A form where travellers list the goods they bring into a country, so customs officers can check them."
+  ],
+  "kc-ai": [
+   "Artificial intelligence",
+   "tech",
+   "Computers that can do tasks that usually need people to think.",
+   "Computer systems that can do tasks that usually need human thinking. Often shortened to AI."
+  ],
+  "cp-pupil": [
+   "Pupil",
+   "science",
+   "The dark hole in the middle of the eye. It lets light in.",
+   "The dark opening in the middle of the eye that lets light in. Cats have vertical, or slit-shaped, pupils."
+  ],
+  "cp-ambush": [
+   "Ambush predator",
+   "science",
+   "An animal that hides and waits, then pounces.",
+   "An animal that hunts by hiding and waiting, then pouncing. About one in five mammals with vertical pupils are ambush predators."
+  ],
+  "cp-species": [
+   "Species",
+   "science",
+   "One kind of living thing.",
+   "One kind of living thing. The researchers compared 721 species of land mammals."
+  ],
+  "ba-amber": [
+   "Amber light",
+   "tech",
+   "A light with a yellow-orange glow.",
+   "Light with a yellow-orange colour. Some amber lights are called bat-friendly, but in the study bats still came out about 15 minutes later under amber light than in darkness."
+  ],
+  "ba-horseshoe": [
+   "Lesser horseshoe bat",
+   "science",
+   "The kind of bat the scientists watched.",
+   "The bat species studied at eight maternity roosts in South West England."
+  ],
+  "ba-roost": [
+   "Maternity roost",
+   "science",
+   "A place where mother bats raise their babies.",
+   "A place where mother bats gather to give birth and raise their young."
+  ],
+  "sp-springtail": [
+   "Springtail",
+   "science",
+   "A tiny animal with six legs. It lives in soil and fallen leaves.",
+   "A tiny six-legged animal that lives in soil and leaf litter. Willowsia jaswanti is a new springtail species about 2 mm long."
+  ],
+  "sp-tawang": [
+   "Tawang",
+   "places",
+   "A district in Arunachal Pradesh, India.",
+   "A district of Arunachal Pradesh. The new springtail was found in its high-altitude pine forests, mainly at Kitpi village."
+  ],
+  "sp-zsi": [
+   "Zoological Survey of India",
+   "science",
+   "A group of scientists in India who study animals.",
+   "An organisation of scientists that studies animals in India. Its scientists found Willowsia jaswanti."
+  ],
+  "sp-rawat": [
+   "Jaswant Singh Rawat",
+   "people",
+   "A soldier honoured for his bravery.",
+   "A rifleman who was awarded the Maha Vir Chakra after his death for bravery in the 1962 war. The new springtail is named after him."
+  ],
+  "satellite": [
+   "Satellite",
+   "science",
+   "A machine that travels around Earth in space.",
+   "A machine sent into space to travel around Earth. Some satellites measure the weather, some take pictures and some help with navigation."
+  ],
+  "trophy": [
+   "Trophy",
+   "words",
+   "A prize, often a cup, given to the winner.",
+   "A prize, often a cup, given to the winner. Here it is also part of the competition's name: the Senior Women's One Day Trophy."
   ],
   "rocket": [
    "Rocket",
@@ -1081,147 +718,111 @@
    "A machine that shoots up into the sky by pushing hot gas out behind it.",
    "A vehicle that burns fuel and pushes hot gas out behind it, which drives it forward. Rockets can carry satellites and spacecraft into space."
   ],
-  "bs-countdown": [
-   "countdown",
-   "tech",
-   "Counting backwards to zero before a rocket lifts off.",
-   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
-  ],
-  "bs-launch-window": [
-   "launch window",
-   "tech",
-   "The time when a rocket is allowed to lift off.",
-   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
-  ],
   "bs-booster": [
    "booster",
    "tech",
    "The bottom part of a rocket. It lifts the rocket off the ground.",
    "The lower part, or first stage, of a rocket, which lifts the whole rocket off the ground at the start of a flight."
   ],
+  "bs-countdown": [
+   "countdown",
+   "tech",
+   "Counting backwards to zero before a rocket lifts off.",
+   "The timed list of steps before a launch, counted backwards to zero, the moment of liftoff."
+  ],
   "bs-scrub": [
    "scrub",
    "words",
    "To call off a rocket launch and try again another time.",
    "To call off a launch attempt before liftoff. The launch is put off to a later time, not cancelled for good."
+  ],
+  "bs-launch-window": [
+   "launch window",
+   "tech",
+   "The time when a rocket is allowed to lift off.",
+   "The period of time during which a rocket is allowed to lift off. If it cannot go in that time, the launch waits for the next window."
   ]
  },
  "deep": {
-  "g-king-christmas-message": {
-   "ctx": "The message was recorded at Highgrove House, the King's private home near Tetbury in Gloucestershire, the first time he has given it from there. He recalled that his great-grandfather, King George V, made the first Christmas broadcast \"almost a century ago\", and echoed his words \"from my home and from my heart to you all\". He also mentioned his visit to the United States with Queen Camilla for the 250th anniversary of its independence.",
-   "ask": "The King said new technologies can do tremendous good and great harm. Should the people who invent a new technology be the ones who decide how it is used, or should governments and the public set the rules? What are the strongest reasons on each side?",
-   "jobs": [
-    "Broadcast journalist",
-    "Technology ethicist",
-    "Speechwriter"
-   ]
-  },
   "in-veer-bal-diwas-bal-puraskar": {
-   "ctx": "The Pradhan Mantri Rashtriya Bal Puraskar is due to go to 22 children from 16 States and Union Territories this year, in six categories. The Ministry of Women and Child Development says the day honours the courage, sacrifice and exemplary values of the nation's young heroes. The national programme at Bharat Mandapam is due from 2:30 pm.",
+   "ctx": "The Pradhan Mantri Rashtriya Bal Puraskar went to 22 children from 16 States and Union Territories this year, in six categories. The ceremony at Vigyan Bhawan began at 11:30 am, and a national Veer Bal Diwas programme followed in the afternoon at Bharat Mandapam in New Delhi.",
    "ask": "Do national awards for a few children mostly inspire other children to try hard, or do they risk missing the quiet good things that many children do every day?",
    "jobs": [
     "Civil servant",
-    "Social worker",
-    "Sports coach"
+    "Teacher",
+    "Social worker"
    ]
   },
-  "g-planet-wins-2026": {
-   "ctx": "The United Nations University review was published on 23 December 2026, and BBC Future ran a similar list on 21 December. Deforestation in Brazil's Amazon fell about 42% in the year to July 2026, the lowest level since monitoring began in 1988, and deforestation in Brazil's Cerrado savanna fell about 24%. The High Seas Treaty came into force in January 2026, about 10% of the ocean is protected against a world goal of 30% by 2030, and 136 countries report multi-hazard early warning systems.",
-   "ask": "Is it more useful to tell people about the wins for nature, so they believe action works, or about the problems that remain, so they do not relax? What are the strongest reasons on each side?",
+  "g-queensland-cyclone-watch": {
+   "ctx": "As of Saturday 26 December, the Bureau of Meteorology had a Tropical Cyclone Watch in place from Cape Melville to Port Douglas, with severe weather expected over the next 24 to 36 hours. If the tropical low becomes a cyclone it will be named Owen, the first of the season, and it could reach category 2 before reaching the coast near Cooktown on Monday. Heavy rain and wild weather are expected to continue through the rest of the week after it crosses the coast.",
+   "ask": "Should weather agencies give alerts early, even when a storm might change course or stay weaker, or wait until they are more certain so that people do not get used to alerts that turn out milder than expected?",
    "jobs": [
-    "Conservation scientist",
-    "Marine biologist",
-    "Environmental lawyer"
-   ]
-  },
-  "in-vijay-hazare-sixes-record": {
-   "ctx": "Sameer Rizvi's 159 came off 82 balls, with 17 sixes and 6 fours, so 126 of his runs came from boundaries. Uttar Pradesh went from 115/5 to 326/8, and Assam were all out for 274. On the same day Bengal made 424/8, with Abishek Porel scoring 182, and beat Kerala by 148 runs.",
-   "ask": "When teams score more than 370 runs in a one-day match, is that a sign that batters are getting better, or a sign that the game has become too hard for bowlers?",
-   "jobs": [
-    "Cricket scorer",
-    "Batting coach",
-    "Sports data analyst"
-   ]
-  },
-  "g-ariane6-weather-satellite-wait": {
-   "ctx": "The mission is called VA272 and will be the 11th flight of Ariane 6, using the version of the rocket with two boosters. Metop-SGB1 will work together with Metop-SGA1, which is already in orbit. The full programme has six satellites, in three pairs of A and B types.",
-   "ask": "Stopping a countdown means a satellite that could help weather forecasts has to wait longer. Going ahead with a known problem would be a risk. How should a launch team decide when things are safe enough to go, and who should have the final say?",
-   "jobs": [
-    "Launch engineer",
     "Meteorologist",
-    "Satellite engineer"
+    "Emergency management officer",
+    "Weather presenter"
    ]
   },
-  "g-meta-glasses-dutch-court": {
-   "ctx": "If Meta does not comply, it faces a penalty of 100,000 euros a day, starting 18 January, up to a maximum of 10 million euros. Meta's glasses are made with the brands Ray-Ban and Oakley. Norway has also proposed limits on where smart glasses can be used.",
-   "ask": "If a gadget is used to film people without them noticing, who should be responsible: the company that made it, the person using it, or both? What are the best arguments for each view?",
+  "in-asia-youth-archery-medal-table": {
+   "ctx": "India won 19 medals at the 2026 Asian Youth Archery Championships in Khorfakkan: 10 gold, 7 silver and 2 bronze. It was the first time India finished top of the overall medal table, and team events helped lift India past Chinese Taipei.",
+   "ask": "Should medal tables rank teams by gold medals first, or by the total number of medals won?",
    "jobs": [
-    "Privacy lawyer",
-    "Judge",
-    "Product designer"
+    "Archery coach",
+    "Sports physiotherapist",
+    "Sports journalist"
    ]
   },
-  "in-drought-extra-work-days": {
-   "ctx": "On Thursday 24 December 2026 India's central government approved 50 extra days of guaranteed work for rural families in drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra, taking the total from 125 days to 175. Tamil Nadu, which is not one of the five, declared 24 districts drought-affected this week after deficient northeast monsoon rainfall and set aside Rs 1,000 crore as initial relief for farmers. Proposals on drinking water, cattle fodder and restoring water bodies are due within 15 days.",
-   "ask": "When rains fail, a government can offer paid work, give relief money, or spend on projects such as restoring water bodies. If there is not enough money for everything, which should come first? What are the best reasons for each choice?",
-   "jobs": [
-    "Agricultural scientist",
-    "Meteorologist",
-    "Rural development officer"
-   ]
-  },
-  "g-rapid-blitz-chess-istanbul": {
-   "ctx": "The championships decide four world titles: open rapid, women's rapid, open blitz and women's blitz. The total prize fund is more than €1 million. Last year's championships were held in Doha.",
-   "ask": "Is fast chess a better test of a player than slow chess, because nobody has time for long calculation? Or is it a weaker test, because one slip under time pressure can decide a game?",
-   "jobs": [
-    "Chess coach",
-    "Tournament arbiter",
-    "Sports commentator"
-   ]
-  },
-  "in-tsunami-warning-day": {
-   "ctx": "The Indian Tsunami Early Warning Centre at INCOIS in Hyderabad comes under the Ministry of Earth Sciences and has been working since October 2007. The Indian Ocean Tsunami Warning and Mitigation System was set up in 2005, after the 2004 tsunami, and is coordinated by UNESCO's Intergovernmental Oceanographic Commission. Venkatraipur in Ganjam district and Noliasahi in Jagatsinghpur district, both in Odisha, were recognised as \"Tsunami Ready\" in 2020 after checks by a national board chaired by the director of INCOIS.",
-   "ask": "Warning instruments have to be run every day, even though large tsunamis are rare. Should a country put more of its effort into the instruments that spot a tsunami, or into teaching coastal communities what to do when a warning comes? What are the strongest reasons on each side?",
-   "jobs": [
-    "Seismologist",
-    "Oceanographer",
-    "Disaster management officer"
-   ]
-  },
-  "in-india-space-year-2026": {
-   "ctx": "This is a year-end look back, not a new event. Vikram-1 flew on 18 July, EOS-05 on 4 September and NVS-03 on 30 October 2026. Both reports also say that ISRO, India's space agency, passed 83 technologies to industry through 118 agreements.",
-   "ask": "Before 2026, no private Indian company had made an orbital launch from Indian soil. Now that companies can launch too, which space jobs are best done by private companies and which by a national space agency? What are the strongest reasons on each side?",
-   "jobs": [
-    "Aerospace engineer",
-    "Navigation systems engineer",
-    "Planetary scientist"
-   ]
-  },
-  "g-tesla-cybercab-first-delivery": {
-   "ctx": "The Cybercab was first shown in 2024. This is the first time Tesla has sold the robotaxi to someone outside its own ride-hailing fleet. NHTSA, the National Highway Traffic Safety Administration, is looking at how Tesla certified a car that has no steering wheel or pedals.",
-   "ask": "A car that drives itself could help people who cannot drive, but safety officials still need to check how it works. Should people be allowed to own a car they cannot steer themselves? What are the strongest reasons on each side?",
-   "jobs": [
-    "Vehicle safety engineer",
-    "Software engineer",
-    "Transport safety inspector"
-   ]
-  },
-  "g-ukraine-pause-next-step": {
-   "ctx": "The 48-hour pause began at 11:01 pm Kyiv time on Wednesday 23 December and was brokered by the United States. It is the first of three holiday pauses: the second is set for New Year, from 11:01 pm on 30 December to 11:01 pm on 1 January, and the third for Orthodox Christmas, from 5 to 7 January. Ukraine's president said on Thursday that most front-line sectors were calm, each side reported violations by the other, and leaders of five European countries and European Union institutions called for the ceasefire to be extended.",
-   "ask": "When each side says the other broke a pause, and not every claim can be checked, is it better to press ahead with the next short pause anyway, or to wait until both sides agree on a way to check what happened? What are the strongest reasons on each side?",
-   "jobs": [
-    "Diplomat",
-    "Conflict mediator",
-    "Foreign correspondent"
-   ]
-  },
-  "g-nba-christmas-day-games": {
-   "ctx": "Five NBA games were scheduled for Christmas Day: Spurs at Knicks, Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves and Nuggets at Warriors. The Celtics led the Heat 60-41 at half time and won 131-85, a 46-point margin. Victor Wembanyama's 41 points came in a game the Spurs won by only two.",
-   "ask": "Should big sports leagues play on holidays such as Christmas Day, when many fans are free to watch, or should players and staff have the day at home with their families?",
+  "g-lebron-bronny-christmas-game": {
+   "ctx": "LeBron James of the 76ers and his son Bronny James of the Lakers became the first father and son to face each other in an NBA game, which the 76ers won 126-104. LeBron had 24 points, 12 rebounds and 6 assists in his record 21st Christmas Day game, and Bronny scored 7. In the other late Christmas games, the Thunder beat the Timberwolves 114-107 and the Nuggets beat the Warriors.",
+   "ask": "When a parent and child play on rival teams, should fans and reporters focus on the family story, or treat it like any other game and judge each player only on how they played?",
    "jobs": [
     "Basketball coach",
+    "Sports journalist",
+    "Sports photographer"
+   ]
+  },
+  "g-cat-pupils-dim-light": {
+   "ctx": "Researchers from Australia compared 721 land mammal species in a study published in Proceedings of the Royal Society B. About one in five mammals with vertical pupils are ambush predators and many are plant-eaters, so the results did not support a link between vertical pupils and ambush hunting. Among mammals active in dim light, vertical pupils were linked to small body size and more upright eye sockets.",
+   "ask": "When a new study does not support an old idea, should teachers and books change what they say straight away, or wait for more studies to check it? What are the strongest reasons on each side?",
+   "jobs": [
+    "Zoologist",
+    "Vision scientist",
+    "Veterinary eye specialist"
+   ]
+  },
+  "g-korea-customs-data-breach": {
+   "ctx": "The Korea Customs Service said on Friday 25 December that the personal data of about 860,000 people, covering about five years, may have been exposed through its online customs declaration site for travellers. It detected unusual access on Tuesday 22 December and blocked it straight away; the attack is suspected to have involved AI, though KCS has not said how. KCS will ask the National Intelligence Service and the Korea Internet & Security Agency to inspect the system together.",
+   "ask": "Should organisations tell the public about a suspected data breach as soon as they spot it, even before they know the full scale and cause, or wait until they understand what happened?",
+   "jobs": [
+    "Cybersecurity analyst",
+    "Data protection officer",
+    "Customs officer"
+   ]
+  },
+  "in-sajana-nine-maidens": {
+   "ctx": "Sajana Sajeevan's figures of 9-9-0-3 came for Kerala against Uttarakhand in the Senior Women's One Day Trophy at Cuttack. She is the first bowler in men's or women's 50-over List A cricket to bowl nine maiden overs in an innings, and she bowled 54 dot balls in a row.",
+   "ask": "Is a bowler who gives away almost no runs more useful to a team than one who takes the most wickets?",
+   "jobs": [
+    "Cricket coach",
     "Sports statistician",
-    "Sports broadcaster"
+    "Sports physiotherapist"
+   ]
+  },
+  "g-bats-amber-street-lights": {
+   "ctx": "The study, by the University of Bath and the University of Exeter, was published in Biological Conservation. At eight lesser horseshoe bat maternity roosts in South West England, bats came out about 15 minutes later under amber LED light, and 16 minutes later under white light, than in darkness. A second study in disused railway tunnels recorded more than 13,000 bat passes across eight species.",
+   "ask": "Should towns keep some places fully dark for wildlife, even where people would like light at night? What are the strongest reasons on each side?",
+   "jobs": [
+    "Bat ecologist",
+    "Lighting engineer",
+    "Wildlife conservation officer"
+   ]
+  },
+  "in-tawang-springtail-jaswanti": {
+   "ctx": "Willowsia jaswanti was found by Zoological Survey of India scientists in high-altitude pine forests of Tawang district, mainly at Kitpi village at about 2,806 metres, with more specimens from nearby Kyidphel village. It was described in the journal Records of the Zoological Survey of India. Its name honours Rifleman Jaswant Singh Rawat, who was awarded the Maha Vir Chakra after his death for bravery in the 1962 war.",
+   "ask": "Should new species be named after people, such as heroes or scientists, or after where they live or how they look? What are the strongest reasons on each side?",
+   "jobs": [
+    "Taxonomist",
+    "Soil biologist",
+    "Natural history museum curator"
    ]
   }
  },
@@ -1229,207 +830,148 @@
   "in-veer-bal-diwas-bal-puraskar": {
    "type": "number",
    "v": "22",
-   "l": "Children due to receive the Pradhan Mantri Rashtriya Bal Puraskar today"
+   "l": "Children who received the Pradhan Mantri Rashtriya Bal Puraskar"
   },
-  "g-planet-wins-2026": {
+  "g-queensland-cyclone-watch": {
    "type": "number",
-   "v": "About 42%",
-   "l": "Fall in deforestation in Brazil's Amazon in the year to July 2026"
+   "v": "120",
+   "l": "Km/h wind gusts possible from Sunday afternoon"
   },
-  "in-vijay-hazare-sixes-record": {
+  "in-asia-youth-archery-medal-table": {
    "type": "number",
-   "v": "17",
-   "l": "Sixes hit by Sameer Rizvi in one innings, a Vijay Hazare Trophy record"
+   "v": "19",
+   "l": "Medals India won at the 2026 Asian Youth Archery Championships"
   },
-  "g-ariane6-weather-satellite-wait": {
+  "g-lebron-bronny-christmas-game": {
    "type": "number",
-   "v": "800 km",
-   "l": "About how high above Earth Metop-SGB1 will circle"
+   "v": "21",
+   "l": "LeBron's Christmas Day games, a record"
   },
-  "g-meta-glasses-dutch-court": {
+  "g-cat-pupils-dim-light": {
    "type": "number",
-   "v": "100,000 euros",
-   "l": "Penalty Meta faces each day from 18 January if it does not comply"
+   "v": "721",
+   "l": "Land mammal species the researchers compared"
   },
-  "in-drought-extra-work-days": {
+  "g-korea-customs-data-breach": {
    "type": "number",
-   "v": "175",
-   "l": "Days of guaranteed paid work in the drought-hit areas, up from 125"
+   "v": "860,000",
+   "l": "People whose data may have been exposed"
   },
-  "g-rapid-blitz-chess-istanbul": {
+  "in-sajana-nine-maidens": {
    "type": "number",
-   "v": "3 minutes",
-   "l": "Starting time for each player in a blitz chess game"
+   "v": "0",
+   "l": "Runs Sajana Sajeevan gave away in her nine overs"
   },
-  "in-tsunami-warning-day": {
+  "g-bats-amber-street-lights": {
    "type": "number",
-   "v": "2007",
-   "l": "The year India's tsunami warning centre in Hyderabad began work, in October"
+   "v": "About 15 minutes",
+   "l": "How much later bats came out under amber light than in darkness"
   },
-  "in-india-space-year-2026": {
+  "in-tawang-springtail-jaswanti": {
    "type": "number",
-   "v": "4",
-   "l": "Satellites now in NavIC, India's navigation system"
-  },
-  "g-tesla-cybercab-first-delivery": {
-   "type": "number",
-   "v": "2",
-   "l": "Seats in the Cybercab, which has no steering wheel or pedals"
-  },
-  "g-ukraine-pause-next-step": {
-   "type": "number",
-   "v": "48 hours",
-   "l": "How long the second holiday pause, due over New Year, is planned to last"
-  },
-  "g-nba-christmas-day-games": {
-   "type": "number",
-   "v": "46",
-   "l": "Points between the Celtics (131) and the Heat (85)"
+   "v": "About 2 mm",
+   "l": "Length of the new springtail, Willowsia jaswanti"
   }
  },
  "xkeys": {
-  "g-king-christmas-message": {
-   "type": "check",
-   "q": "Where did the King record his message?",
-   "a": [
-    "At his own home, Highgrove",
-    "On a ship at sea"
-   ],
-   "c": 0,
-   "right": "Right! He recorded it at his own home, Highgrove.",
-   "wrong": "Not quite. He recorded it at his own home, Highgrove."
-  },
   "in-veer-bal-diwas-bal-puraskar": {
    "type": "check",
-   "q": "Who is due to give the award to the children?",
+   "q": "Who gave the award to the children?",
    "a": [
     "A cricket captain",
     "The President of India"
    ],
    "c": 1,
-   "right": "Right! The President is due to give the award today.",
-   "wrong": "Not quite. The President is due to give the award today."
+   "right": "Right! The President gave the award today.",
+   "wrong": "Not quite. The President gave the award today."
   },
-  "g-planet-wins-2026": {
+  "g-queensland-cyclone-watch": {
    "type": "check",
-   "q": "How much of the ocean is protected now?",
+   "q": "Is the storm a cyclone yet?",
    "a": [
-    "About 10%",
-    "About 90%"
-   ],
-   "c": 0,
-   "right": "Right! About 10% of the ocean is now protected.",
-   "wrong": "Not quite. About 10% of the ocean is now protected."
-  },
-  "in-vijay-hazare-sixes-record": {
-   "type": "check",
-   "q": "How many runs is one six worth?",
-   "a": [
-    "Six",
-    "Four"
-   ],
-   "c": 0,
-   "right": "Right! A six is worth six runs, so 17 sixes make 102.",
-   "wrong": "Not quite. A six is worth six runs, so 17 sixes make 102."
-  },
-  "g-ariane6-weather-satellite-wait": {
-   "type": "check",
-   "q": "Has the new weather satellite launched yet?",
-   "a": [
-    "Yes, it is already in space",
-    "No, it is waiting safely on the ground"
+    "Yes, it is",
+    "Not yet, but it could be soon"
    ],
    "c": 1,
-   "right": "Right! The launch was stopped and is planned for early January.",
-   "wrong": "Not quite. The launch was stopped and is planned for early January."
+   "right": "Right! It could become a cyclone by Sunday.",
+   "wrong": "Not quite. It is not a cyclone yet, but it could become one by Sunday."
   },
-  "g-meta-glasses-dutch-court": {
+  "in-asia-youth-archery-medal-table": {
    "type": "check",
-   "q": "What did the court tell Meta to do?",
+   "q": "How many medals did India win?",
    "a": [
-    "Stop selling its camera glasses in the Netherlands",
-    "Make more camera glasses"
+    "19",
+    "9"
    ],
    "c": 0,
-   "right": "Right! The court said Meta must stop selling them in the Netherlands.",
-   "wrong": "Not quite. The court said Meta must stop selling them in the Netherlands."
+   "right": "Right! India won 19 medals.",
+   "wrong": "Not quite. India won 19 medals."
   },
-  "in-drought-extra-work-days": {
+  "g-lebron-bronny-christmas-game": {
    "type": "check",
-   "q": "What is a drought?",
+   "q": "Who won the game?",
    "a": [
-    "A long time with too little rain",
-    "A day with too much rain"
+    "The 76ers",
+    "The Lakers"
    ],
    "c": 0,
-   "right": "Right! A drought is a long time with too little rain.",
-   "wrong": "Not quite. A drought is a long time with too little rain."
+   "right": "Right! The 76ers won 126-104.",
+   "wrong": "Not quite. The 76ers won 126-104."
   },
-  "g-rapid-blitz-chess-istanbul": {
+  "g-cat-pupils-dim-light": {
    "type": "check",
-   "q": "How are rapid and blitz chess different from normal chess?",
+   "q": "What did slit pupils go with in the study?",
    "a": [
-    "There is much less time on the clock",
-    "The board is much bigger"
+    "Being busy in dim light",
+    "Eating only meat"
    ],
    "c": 0,
-   "right": "Right! It is the same game with much less time on the clock.",
-   "wrong": "Not quite. It is the same game with much less time on the clock."
+   "right": "Right! Slit pupils went with being busy in dim light.",
+   "wrong": "Not quite. Slit pupils went with being busy in dim light."
   },
-  "in-tsunami-warning-day": {
+  "g-korea-customs-data-breach": {
    "type": "check",
-   "q": "What can cause a tsunami?",
+   "q": "What did the office do when it spotted the strange visits?",
    "a": [
-    "An earthquake under the sea",
-    "A very hot day"
+    "Blocked them straight away",
+    "Waited a week"
    ],
    "c": 0,
-   "right": "Right! An earthquake under the sea can cause a tsunami.",
-   "wrong": "Not quite. An earthquake under the sea can cause a tsunami."
+   "right": "Right! It blocked them straight away.",
+   "wrong": "Not quite. It blocked them straight away."
   },
-  "in-india-space-year-2026": {
+  "in-sajana-nine-maidens": {
    "type": "check",
-   "q": "Who built the Vikram-1 rocket?",
+   "q": "How many runs were scored off her nine overs?",
    "a": [
-    "A private company",
-    "A school science club"
+    "None",
+    "Nine"
    ],
    "c": 0,
-   "right": "Right! A private company called Skyroot Aerospace built it.",
-   "wrong": "Not quite. A private company called Skyroot Aerospace built it."
+   "right": "Right! Nobody scored a run off her overs.",
+   "wrong": "Not quite. Nobody scored a single run off her overs."
   },
-  "g-tesla-cybercab-first-delivery": {
+  "g-bats-amber-street-lights": {
    "type": "check",
-   "q": "What is a robotaxi?",
+   "q": "Did bats still come out later under amber light?",
    "a": [
-    "A taxi that drives itself",
-    "A robot that sells tickets"
+    "Yes, about 15 minutes later",
+    "No, not at all"
    ],
    "c": 0,
-   "right": "Right! A robotaxi is a taxi that drives itself.",
-   "wrong": "Not quite. A robotaxi is a taxi that drives itself."
+   "right": "Right! They came out about 15 minutes later than in the dark.",
+   "wrong": "Not quite. They came out about 15 minutes later than in the dark."
   },
-  "g-ukraine-pause-next-step": {
+  "in-tawang-springtail-jaswanti": {
    "type": "check",
-   "q": "When is the second pause planned?",
+   "q": "How long is the new springtail?",
    "a": [
-    "For New Year",
-    "For next summer"
+    "About 2 mm",
+    "About 2 metres"
    ],
    "c": 0,
-   "right": "Right! A second pause is planned for New Year.",
-   "wrong": "Not quite. A second pause is planned for New Year."
-  },
-  "g-nba-christmas-day-games": {
-   "type": "check",
-   "q": "Which score shows a very close game?",
-   "a": [
-    "131-85",
-    "93-91"
-   ],
-   "c": 1,
-   "right": "Right! 93-91 is a gap of only two points.",
-   "wrong": "Not quite. 93-91 is a gap of only two points."
+   "right": "Right! It is about 2 mm long.",
+   "wrong": "Not quite. It is about 2 mm long."
   }
  },
  "today": {

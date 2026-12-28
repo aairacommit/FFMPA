@@ -26,7 +26,7 @@
     "b": [
      "Flights returned to [[pm-srinagar|Srinagar]] in Jammu and Kashmir on Monday 28 December. The first plane, an IndiGo flight from New Delhi, landed at 2:55 pm. Heavy snow and rain had shut the airport since Friday.",
      "While planes could not fly, the railway was the only working link between the [[pm-kashmir-valley|Kashmir Valley]] and the rest of India. A valley is low land between hills or mountains. As well as three regular daily Vande Bharat trains, special trains ran between Srinagar and Katra to carry [[pm-stranded|stranded]] travellers, meaning people stuck and unable to leave.",
-     "The Jammu-Srinagar [[pm-highway|National Highway]] was still closed on Monday. Officials are sending extra snow-cutting machines to reopen roads. The airport said it looks forward to \"smooth and safe operations ahead\"."
+     "The Jammu-Srinagar [[pm-highway|National Highway]] was still closed on Monday. Officials are sending extra snow-cutting machines to reopen roads. The airport said the first flight had \"landed safely\"."
     ]
    },
    "think": "When snow or rain blocks the usual way to travel, what other ways could people use to reach home?",
@@ -94,9 +94,9 @@
    "o": {
     "t": "US strikes military sites in Havana, Cuba",
     "b": [
-     "On Monday, US President Donald Trump said on Truth Social, a social media site, that the US military had carried out a precision strike, meaning one aimed at particular targets. The targets were a military facility and a naval shipyard, where navy ships are built or repaired, in the port of Havana, [[pm-cuba|Cuba]]. He said the aim was to end Cuba's [[pm-drone|drone]] and missile programme.",
-     "Cuba's leaders condemned, or strongly criticised, the strike. Russia and Iran also condemned it. In the US, Democratic lawmaker Pramila Jayapal called it an \"illegal, dangerous escalation\", meaning a step that makes a conflict bigger. Several Republicans in [[pm-congress|Congress]] also raised concerns.",
-     "US officials told CBS News the operation was limited and no further strikes were planned for now, Al Jazeera and ABC News Australia reported. The [[pm-faa|Federal Aviation Administration]] barred US airlines from Cuban airspace for a time."
+     "On Monday, US President Donald Trump said online that the US military had carried out a precision strike, meaning one aimed at particular targets. The targets were a military facility and a naval shipyard, where navy ships are built or repaired, in the port of Havana, [[pm-cuba|Cuba]]. He said the aim was to end Cuba's [[pm-drone|drone]] and missile programme.",
+     "Cuba's leaders condemned, or strongly criticised, the strike. In the US, Democratic lawmaker Pramila Jayapal called it an \"illegal, dangerous escalation\", meaning a step that makes a conflict bigger. Some Republicans in [[pm-congress|Congress]] also raised concerns, while others, such as Representative Maria Elvira Salazar, supported the strike.",
+     "Officials told US news channels that the operation was limited and no further strikes were planned, at least for now. The [[pm-faa|Federal Aviation Administration]] barred US airlines from Cuban airspace for a time."
     ]
    },
    "think": "Why do you think people in the same country can disagree about whether their government did the right thing?",
@@ -126,6 +126,10 @@
     [
      "Euronews, 28 Dec",
      "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba"
+    ],
+    [
+     "Axios, 28 Dec",
+     "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
     ]
    ],
    "where": {
@@ -212,7 +216,7 @@
    "o": {
     "t": "President links India's old water traditions with new technology",
     "b": [
-     "President [[pm-droupadi-murmu|Droupadi Murmu]] presented the 7th National Water Awards in New Delhi on Monday 28 December. The awards are for the year 2025. They honour people and organisations for their work to save and manage water.",
+     "President [[pm-droupadi-murmu|Droupadi Murmu]] presented the 7th National Water Awards in New Delhi on Monday 28 December. They honour people and organisations for their work to save and manage water.",
      "She named traditional water structures, which are old ways of saving water. Her examples included [[pm-johad|johads]] in Rajasthan and [[pm-stepwell|vavs]], also called stepwells, in Gujarat. A johad is a mud wall built across a slope to catch and hold rainwater. A stepwell is a well with steps leading down to the water.",
      "She urged people to use these traditions alongside modern technology. She mentioned satellite-based monitoring, which means watching water from space, and digital water accounting, which means keeping careful computer records of water. She also named [[pm-ai|artificial intelligence]], computer programs that can learn and spot patterns. The news agency IANS reported her call to \"integrate these rich traditions with modern technology\"."
     ]
@@ -572,7 +576,7 @@
    ]
   },
   "g-us-strike-cuba-havana": {
-   "ctx": "Al Jazeera and ABC News Australia both described the strike as the most direct clash between the US and Cuba since the Bay of Pigs invasion, decades ago. The US government said the strike was aimed at Cuba's drone and missile programme. It was criticised abroad by Cuba, Russia and Iran, and at home by lawmakers from both main US parties.",
+   "ctx": "Al Jazeera and ABC News Australia both described the strike as the most direct clash between the US and Cuba since the Bay of Pigs invasion, decades ago. The US government said the strike was aimed at Cuba's drone and missile programme. It was criticised abroad by Cuba, Russia and Iran, and at home by some lawmakers from both main US parties, while other lawmakers supported it.",
    "ask": "Some people argue that a leader must be able to act quickly when they see a threat from another country, while others argue that using military force is so serious that elected lawmakers should agree first. Who should decide when a country uses military force against another country: its leader alone, or its lawmakers too?",
    "jobs": [
     "Diplomat",
@@ -590,7 +594,7 @@
    ]
   },
   "in-national-water-awards": {
-   "ctx": "This was the seventh round of the National Water Awards, and the prizes given on 28 December were for the year 2025. In her speech, the President placed traditional structures such as johads in Rajasthan and vavs in Gujarat side by side with satellite-based monitoring, digital water accounting and artificial intelligence.",
+   "ctx": "This was the seventh round of the National Water Awards. In her speech, the President placed traditional structures such as johads in Rajasthan and vavs in Gujarat side by side with satellite-based monitoring, digital water accounting and artificial intelligence.",
    "ask": "Should communities spend more on looking after traditional water structures like johads and stepwells, or on new technology such as satellites and AI?",
    "jobs": [
     "Hydrologist",

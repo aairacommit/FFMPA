@@ -7,6 +7,56 @@
  ],
  "stories": [
   {
+   "id": "g-crosspelta-dinosaur",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🦕",
+   "date": "2026-12-28",
+   "kind": "news",
+   "x": {
+    "t": "A spiky armoured dinosaur gets a name",
+    "b": [
+     "Scientists have named a new [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi. It had bony armour with spikes.",
+     "Its [[cp-fossil|fossils]] were found in eastern Utah, in the USA. They came from at least three animals. The animals were different sizes.",
+     "Crosspelta lived very long ago, early in a time called the [[cp-cretaceous|Cretaceous]]. Two scientists from Utah shared their findings on 25 December."
+    ]
+   },
+   "o": {
+    "t": "New spiky armoured dinosaur named from fossils found in Utah",
+    "b": [
+     "Scientists have named a new [[cp-ankylosaur|ankylosaur]], a kind of armoured [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi, and its [[cp-fossil|fossils]] were found in eastern Utah, USA.",
+     "The fossils were found in rock layers called the Cedar Mountain Formation. They date from the very start of the [[cp-cretaceous|Cretaceous period]], a time in Earth's history when dinosaurs lived. The bones come from at least three animals of different sizes. They include bones from the hips, the backbone and an upper arm, and bony armour plates with spines.",
+     "Two scientists at the Utah Geological Survey, James Kirkland and Ethan Warner-Cowgill, described the new dinosaur. Their paper was published on 25 December in Geology of the Intermountain West, a science journal."
+    ]
+   },
+   "think": "If you could study one dinosaur fossil, what would you most want to find out about the animal?",
+   "quiz": {
+    "q": "The fossils of Crosspelta came from at least how many animals?",
+    "a": [
+     "One",
+     "Two",
+     "Three",
+     "Twenty"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Geology of the Intermountain West, 25 Dec",
+     "https://www.giw.utahgeology.org/index.php/GIW/article/view/173"
+    ],
+    [
+     "Sci.News, 28 Dec",
+     "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html"
+    ]
+   ],
+   "where": {
+    "n": "Eastern Utah, USA",
+    "lat": 38.8,
+    "lon": -109.6
+   }
+  },
+  {
    "id": "in-sonamarg-tourists-rescued",
    "scope": "IN",
    "cat": "planet",
@@ -16,20 +66,20 @@
    "x": {
     "t": "Helpers work all night to move tourists out of snowy Sonamarg",
     "b": [
-     "Helpers worked all through the night in snowy [[sm-sonamarg|Sonamarg]], in north India. They moved hundreds of [[sm-stranded|stranded]], or stuck, tourists out safely.",
+     "Helpers worked all through the night in snowy [[sm-sonamarg|Sonamarg]], in Kashmir. They moved hundreds of [[sm-stranded|stranded]], or stuck, tourists out safely.",
      "The snow there is more than 10 feet deep. That is about 3 metres. Road teams cleared the way.",
-     "It was a very cold night too. In Gulmarg, also in Kashmir, it was minus 12.5°C. More tourists were due to leave on Tuesday."
+     "It was a very cold night too. In Gulmarg, another place in Kashmir, it was 12.5 degrees below zero. More tourists were due to leave on Tuesday."
     ]
    },
    "o": {
     "t": "Hundreds of tourists moved out of Sonamarg on a freezing night",
     "b": [
      "Rescue teams worked through the night, from Monday into Tuesday 29 December, to move hundreds of [[sm-stranded|stranded]] tourists out of [[sm-sonamarg|Sonamarg]] in Jammu and Kashmir, police said. Stranded means stuck and unable to leave. Sonamarg has more than 10 feet (about 3 metres) of snow.",
-     "Road teams from the Border Roads Organisation cleared the snow from the roads. They were helped by personnel of the Central Reserve Police Force (CRPF), a national police force. Personnel means the people who work for an organisation.",
+     "Road teams from the Border Roads Organisation cleared the snow from the roads. They were helped by members of the Central Reserve Police Force (CRPF), a national police force.",
      "It was also the coldest night of the season so far in Srinagar, where the [[sm-minimum|minimum temperature]], the lowest reading, was minus 4.5°C on Tuesday. In Gulmarg it was minus 12.5°C, and in Pahalgam minus 4.4°C. Rescue work went on, and more tourists were due to be moved out on Tuesday."
     ]
    },
-   "think": "Why do you think the rescue teams kept working all through a freezing night instead of waiting for morning?",
+   "think": "Road teams had to clear more than 3 metres of snow. How do you think they clear roads when the snow is that deep?",
    "quiz": {
     "q": "How cold did it get in Gulmarg?",
     "a": [
@@ -65,51 +115,6 @@
    }
   },
   {
-   "id": "g-wwa-climate-2026",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🌦️",
-   "date": "2026-12-29",
-   "kind": "news",
-   "x": {
-    "t": "Scientists check if climate change made big weather events worse",
-    "b": [
-     "Some scientists study big weather events, like heatwaves and floods. They ask one question. Did [[ww-climate-change|climate change]] make it worse?",
-     "Across the world, November was more than 2 degrees Celsius warmer than before modern industry. No month on record had been that much warmer.",
-     "This year, the [[ww-wwa|scientists]] listed 142 big weather events. They studied 24 of them closely. Climate change played a part in 19 of them."
-    ]
-   },
-   "o": {
-    "t": "Scientists link climate change to 19 of 24 extreme weather events",
-    "b": [
-     "Scientists can test whether [[ww-climate-change|climate change]] made a heatwave or a flood worse. This is called [[ww-attribution|attribution science]]. One group that does it is [[ww-wwa|World Weather Attribution]] (WWA), a network of researchers. It has published a look back at extreme weather in 2026.",
-     "The report comes after a record month. November 2026 was the first month on record when the world's average temperature was more than 2°C above [[ww-preindustrial|pre-industrial]] levels, meaning the time before modern industry.",
-     "WWA listed 142 extreme weather events worth considering in 2026 and studied 24 of them in depth. For each one, researchers checked whether climate change had made it more severe or more likely. They found that it played a role in 19 of the 24. In the other five, they did not find a clear link."
-    ]
-   },
-   "think": "Why do you think scientists also report the weather events where they found no clear link to climate change?",
-   "quiz": {
-    "q": "In how many of the 24 events studied in depth did climate change play a role?",
-    "a": [
-     "5",
-     "19",
-     "24",
-     "142"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Al Jazeera, 29 Dec",
-     "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
-    ],
-    [
-     "Mongabay, 29 Dec",
-     "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
-    ]
-   ]
-  },
-  {
    "id": "in-jaiswal-vht",
    "scope": "IN",
    "cat": "sports",
@@ -120,7 +125,7 @@
     "t": "Yashasvi Jaiswal scores his fourth hundred of the tournament",
     "b": [
      "Yashasvi Jaiswal plays cricket for Mumbai. On Tuesday, Mumbai played Haryana in [[jv-alur|Alur]].",
-     "Jaiswal scored 137 runs and was not out at the end. It was his fourth [[century|century]] in this year's [[jv-vht|Vijay Hazare Trophy]]. A century is 100 runs or more.",
+     "Jaiswal scored 137 runs and was not out at the end. It was his fourth [[century|century]] in this year's [[jv-vht|Vijay Hazare Trophy]], a cricket competition. A century is 100 runs or more.",
      "That equals a Mumbai [[jv-record|record]]. Jaiswal now shares it with Prithvi Shaw. Next, Haryana batted to try to beat Mumbai's score."
     ]
    },
@@ -128,11 +133,11 @@
     "t": "Jaiswal hits fourth century to equal a Mumbai record",
     "b": [
      "Yashasvi Jaiswal scored 137 not out for Mumbai against Haryana on Tuesday 29 December. Not out means he was still batting when Mumbai's innings ended. The match was in the [[jv-vht|Vijay Hazare Trophy]], a competition where each team bats for up to 50 overs. It was played at the Alur Cricket Ground in [[jv-alur|Alur]].",
-     "Jaiswal reached his [[century|century]], a score of 100 runs, in 114 balls. On 134, he had to retire hurt, which means leaving the field because he was hurt, without being out. He came back to bat and faced 136 balls in all.",
+     "Jaiswal reached his [[century|century]], a score of 100 runs, in 114 balls. Later in his innings, he had to retire hurt, which means leaving the field because he was hurt, without being out. He came back to bat and faced 136 balls in all.",
      "It was his fourth century of the 2026-27 tournament. That equals Prithvi Shaw's Mumbai [[jv-record|record]] for the most centuries in one edition. Mumbai finished with just over 300 runs, and Haryana then batted to try to beat that total."
     ]
    },
-   "think": "Jaiswal got hurt but came back to keep batting. When is it a good idea to keep going, and when is it better to rest?",
+   "think": "Jaiswal scored four centuries in one tournament. What do you think helps a player do well again and again?",
    "quiz": {
     "q": "How many centuries has Yashasvi Jaiswal scored in this year's Vijay Hazare Trophy?",
     "a": [
@@ -164,54 +169,49 @@
    }
   },
   {
-   "id": "g-crosspelta-dinosaur",
+   "id": "g-wwa-climate-2026",
    "scope": "global",
-   "cat": "science",
-   "emoji": "🦕",
-   "date": "2026-12-28",
+   "cat": "planet",
+   "emoji": "🌦️",
+   "date": "2026-12-29",
    "kind": "news",
    "x": {
-    "t": "A spiky armoured dinosaur gets a name",
+    "t": "Scientists check if climate change made big weather events worse",
     "b": [
-     "Scientists have named a new [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi. It had bony armour with spikes.",
-     "Its [[cp-fossil|fossils]] were found in eastern Utah, in the USA. They came from at least three animals. The animals were different sizes.",
-     "Crosspelta lived very long ago, early in a time called the [[cp-cretaceous|Cretaceous]]. Two scientists from Utah shared their findings on 25 December."
+     "Some scientists study big weather events, like heatwaves and floods. They ask one question. Did [[ww-climate-change|climate change]] make them worse?",
+     "Across the world, November was more than 2 degrees Celsius warmer than before big factories. No month on record had been that much warmer.",
+     "This year, the [[ww-wwa|scientists]] listed 142 big weather events. They studied 24 of them closely. Climate change played a part in 19 of them."
     ]
    },
    "o": {
-    "t": "New spiky armoured dinosaur named from fossils found in Utah",
+    "t": "Scientists link climate change to 19 of 24 extreme weather events",
     "b": [
-     "Scientists have named a new [[cp-ankylosaur|ankylosaur]], a kind of armoured [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi, and its [[cp-fossil|fossils]] were found in eastern Utah, USA. It is a polacanthid, which is one group of ankylosaurs.",
-     "The fossils come from the Cedar Mountain Formation, a set of rock layers, in a part called the Yellow Cat Member. They date from the Berriasian, the earliest stage of the [[cp-cretaceous|Cretaceous period]]. The bones come from at least three animals of different sizes. They include hip bones, backbone bones, an upper arm bone and bony armour plates with spines.",
-     "Two scientists at the Utah Geological Survey, James Kirkland and Ethan Warner-Cowgill, described the new dinosaur. Their paper was published on 25 December in Geology of the Intermountain West, a science journal."
+     "Scientists can test whether [[ww-climate-change|climate change]] made a heatwave or a flood worse. This is called [[ww-attribution|attribution science]]. One group that does it is [[ww-wwa|World Weather Attribution]] (WWA), a network of researchers. It has published a look back at extreme weather in 2026.",
+     "The report comes after a record month. November 2026 was the first month on record when the world's average temperature was more than 2°C above [[ww-preindustrial|pre-industrial]] levels, meaning the average temperature before modern industry began.",
+     "WWA listed 142 extreme weather events worth considering in 2026 and studied 24 of them in depth. For each one, researchers checked whether climate change had played a role. They found that it played a role in 19 of the 24. In the other five, they did not find a clear link."
     ]
    },
-   "think": "If you could study one dinosaur fossil, what would you most want to find out about the animal?",
+   "think": "Why do you think scientists also report the weather events where they found no clear link to climate change?",
    "quiz": {
-    "q": "The fossils of Crosspelta came from at least how many animals?",
+    "q": "In how many of the 24 events studied in depth did climate change play a role?",
     "a": [
-     "One",
-     "Two",
-     "Three",
-     "Twenty"
+     "5",
+     "19",
+     "24",
+     "142"
     ],
-    "c": 2
+    "c": 1
    },
    "src": [
     [
-     "Geology of the Intermountain West, 25 Dec",
-     "https://www.giw.utahgeology.org/index.php/GIW/article/view/173"
+     "Al Jazeera, 29 Dec",
+     "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
     ],
     [
-     "Sci.News, 28 Dec",
-     "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html"
+     "Mongabay, 29 Dec",
+     "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
     ]
-   ],
-   "where": {
-    "n": "Eastern Utah, USA",
-    "lat": 38.8,
-    "lon": -109.6
-   }
+   ]
   },
   {
    "id": "in-anti-doping-bill",
@@ -224,14 +224,14 @@
     "t": "India's lawmakers look at a new law to keep sport fair",
     "b": [
      "Using banned drugs to do better in sport is called [[ad-doping|doping]]. It breaks the rules.",
-     "India's lawmakers are looking at a new law. It could send people who give athletes banned drugs to prison. If the athlete is under 18, it could be up to 10 years.",
+     "India's lawmakers are looking at a new law. It would bring tougher punishments for people who give athletes banned drugs. Punishments would be even tougher if the athlete is under 18.",
      "One part of [[ad-parliament|Parliament]] has said yes. The other part took it up on Tuesday. Both must agree before it becomes law."
     ]
    },
    "o": {
     "t": "Lok Sabha takes up tougher rules on giving athletes banned drugs",
     "b": [
-     "Sports Minister Mansukh Mandaviya moved the National Anti-Doping (Amendment) [[ad-bill|Bill]], 2026 in the [[ad-lok-sabha|Lok Sabha]], one of Parliament's two houses, on Tuesday 29 December. A bill is a proposed law; this one would change India's 2022 anti-doping law. [[ad-doping|Doping]] means using banned drugs or methods to do better in sport.",
+     "Sports Minister Mansukh Mandaviya presented the National Anti-Doping (Amendment) [[ad-bill|Bill]], 2026 in the [[ad-lok-sabha|Lok Sabha]], one of Parliament's two houses, on Tuesday 29 December. A bill is a proposed law; this one would change India's 2022 anti-doping law. [[ad-doping|Doping]] means using banned drugs or methods to do better in sport.",
      "People who sell or supply banned substances to athletes could face up to five years in prison, a fine of up to Rs 2 lakh, or both. For an athlete under 18, it is up to 10 years, a fine of up to Rs 5 lakh, or both.",
      "It would bring India's rules in line with a new version of the world anti-doping rules, set by the [[ad-wada|World Anti-Doping Agency]], that starts in 2027. The Rajya Sabha, Parliament's other house, passed the bill last week. A bill becomes a law only after both houses pass it."
     ]
@@ -278,16 +278,16 @@
     "t": "South Africa set England 409 runs to win in Centurion",
     "b": [
      "South Africa and England are playing a [[ct-test|Test match]] in [[ct-centurion|Centurion]], South Africa. A Test match is the longest kind of cricket match.",
-     "On Tuesday, South Africa finished batting. England now need 409 runs to win. That is their [[ct-target|target]].",
-     "Fast bowler Kagiso Rabada took three [[ct-wicket|wickets]]. By lunch, England had 81 runs, with five batters out. They need 328 more. The match goes on."
+     "On Tuesday, South Africa finished batting. England needed 409 runs to win. That was their [[ct-target|target]].",
+     "South Africa's Kagiso Rabada then took three [[ct-wicket|wickets]]. By lunch, England had 81 runs, with five batters out. The match was still going on."
     ]
    },
    "o": {
     "t": "Rabada strikes as England chase 409 to win in Centurion",
     "b": [
-     "South Africa were all out for 428 on Tuesday 29 December, day four of the second [[ct-test|Test]] against England at [[ct-centurion|Centurion]], South Africa. Rain delayed the start by 30 minutes. Marco Jansen finished on 70 not out, meaning he was still batting when the [[ct-innings|innings]] ended. On Monday, David Bedingham had made 182.",
+     "South Africa were all out for 428 on Tuesday 29 December, day four of the second [[ct-test|Test]] against England at [[ct-centurion|Centurion]], South Africa. Marco Jansen finished on 70 not out, meaning he was still batting when the [[ct-innings|innings]] ended.",
      "That set England a [[ct-target|target]] of 409, the runs they must score to win. Fast bowler Kagiso Rabada then took three [[ct-wicket|wickets]], getting three batters out. Two fell to consecutive balls, one straight after the other. At lunch, England were 81 for 5, meaning 81 runs with five batters out. They needed 328 more.",
-     "England won the first Test, so they lead the three-match series 1-0. If South Africa win here, the series will be 1-1 with one Test left. Play continues after lunch, with England's last five wickets still to fall."
+     "England won the first Test, so they lead the three-match series 1-0. If South Africa win here, the series will be 1-1 with one Test left. The match was still going on at lunch on day four."
     ]
    },
    "think": "Two England batters were out on back-to-back balls. How can you stay calm when things go wrong quickly?",
@@ -336,16 +336,16 @@
     "t": "A Hyderabad company shows a quantum computer that uses light",
     "b": [
      "A company in [[qc-hyderabad|Hyderabad]] has shown a new [[qc-quantum-computer|quantum computer]]. It is called Planck 2. It uses light to do its work.",
-     "Some quantum computers must be kept very, very cold. The company says Planck 2 works at room temperature. It has 336 [[qc-qubit|qubits]], its working parts.",
-     "The company says people outside can use it [[qc-cloud|online]]. They can try it from far away."
+     "Some quantum computers must be kept very, very cold. The company says Planck 2 works at room temperature. It says Planck 2 has 336 [[qc-qubit|qubits]], its working parts.",
+     "The company says other people can use it [[qc-cloud|online]], even from far away."
     ]
    },
    "o": {
-    "t": "Hyderabad firm puts a light-based quantum computer online",
+    "t": "Hyderabad firm says its light-based quantum computer is online",
     "b": [
-     "Ojanvu Quantum Labs, a company based in [[qc-hyderabad|Hyderabad]], announced Planck 2 on Tuesday 29 December. It calls the machine a second-generation photonic hybrid [[qc-quantum-computer|quantum computer]]. Photonic means it uses light: its computing is carried by forms of light called qumodes.",
-     "The company says Planck 2 has 336 programmable [[qc-qubit|qubits]], the units it computes with, made from 1,008 qumodes. Several existing quantum computers need deep cooling. The company says Planck 2 works at room temperature, with no liquid helium, no dilution refrigerator, which is a super-cold fridge, and no vacuum chamber, a sealed space with no air. It says the machine fits ordinary data-centre racks.",
-     "Outside users can reach Planck 2 online through the company's quantum [[qc-cloud|cloud]]. It supports programming tools called OpenQASM and Qiskit. Founder and CEO Siddhu Chelluru said: \"For quantum computing to become useful beyond research laboratories, access to the technology has to become simpler.\""
+     "Ojanvu Quantum Labs, a company based in [[qc-hyderabad|Hyderabad]], announced Planck 2 on Tuesday 29 December. It calls the machine a photonic [[qc-quantum-computer|quantum computer]]. Photonic means it uses light to do its computing.",
+     "The company says Planck 2 has 336 programmable [[qc-qubit|qubits]], the units it computes with. Several existing quantum computers need deep cooling, such as liquid helium or a super-cold fridge called a dilution refrigerator. The company says Planck 2 works at room temperature and needs neither.",
+     "Outside users can reach Planck 2 online through the company's quantum [[qc-cloud|cloud]]. Founder and CEO Siddhu Chelluru said: \"For quantum computing to become useful beyond research laboratories, access to the technology has to become simpler.\""
     ]
    },
    "think": "If you could use a quantum computer online, what puzzle or question would you want to try on it?",
@@ -419,7 +419,7 @@
    "Attribution science",
    "science",
    "Science that checks if climate change made weather worse.",
-   "Science that works out whether climate change made a particular extreme weather event more severe or more likely."
+   "Science that works out whether, and how much, climate change played a role in a particular extreme weather event."
   ],
   "ww-preindustrial": [
    "Pre-industrial",
@@ -538,13 +538,13 @@
   "qc-quantum-computer": [
    "Quantum computer",
    "tech",
-   "A new kind of computer. Some must be kept very cold.",
+   "A new kind of computer that works in a very different way from the computers at home. Some must be kept very cold.",
    "A new kind of computer. Several existing quantum computers need deep cooling, such as liquid helium, but Ojanvu says its light-based Planck 2 works at room temperature."
   ],
   "qc-qubit": [
    "Qubit",
    "tech",
-   "A working part of a quantum computer. Planck 2 has 336.",
+   "A working part of a quantum computer. The company says Planck 2 has 336.",
    "A unit that a quantum computer computes with. Ojanvu says Planck 2 has 336 programmable qubits, made from 1,008 qumodes, forms of light that carry the computation."
   ],
   "qc-cloud": [
@@ -598,7 +598,7 @@
  },
  "deep": {
   "in-sonamarg-tourists-rescued": {
-   "ctx": "More than 10 feet of snow in Sonamarg blocked the roads and left tourists stuck there. On Monday 28 December, 157 tourists were moved out in 24 vehicles, and rescue teams kept working through Monday night into Tuesday. Teams from the Border Roads Organisation cleared the roads, helped by the Central Reserve Police Force.",
+   "ctx": "More than 10 feet of snow in Sonamarg blocked the roads and left tourists stuck there. On Monday evening, 28 December, the first tourists began leaving in vehicles, and rescue teams kept working through Monday night into Tuesday. Teams from the Border Roads Organisation cleared the roads, helped by the Central Reserve Police Force.",
    "ask": "When a rescue has to happen on a freezing night, is it better to keep working in the dark so people get out sooner, or to pause until daylight when conditions may be safer for the rescuers?",
    "jobs": [
     "Road engineer",
@@ -616,7 +616,7 @@
    ]
   },
   "in-jaiswal-vht": {
-   "ctx": "The Vijay Hazare Trophy is played in the 50-over format, and this match between Mumbai and Haryana was in Elite Group B. Jaiswal reached his hundred in 114 balls, retired hurt on 134 after 133 balls, then returned to finish on 137 not out off 136 balls. His four centuries in the 2026-27 edition equal Prithvi Shaw's record for the most by a Mumbai batter in one edition.",
+   "ctx": "The Vijay Hazare Trophy is played in the 50-over format, and this match between Mumbai and Haryana was in Elite Group B. Jaiswal reached his hundred in 114 balls, retired hurt during his innings, then returned to finish on 137 not out off 136 balls. His four centuries in the 2026-27 edition equal Prithvi Shaw's record for the most by a Mumbai batter in one edition.",
    "ask": "When a batter is hurt but scoring well, should they come back to help the team, or rest so the injury does not get worse?",
    "jobs": [
     "Professional cricketer",
@@ -625,7 +625,7 @@
    ]
   },
   "g-crosspelta-dinosaur": {
-   "ctx": "Ankylosaurs are often called the armoured dinosaurs, and Crosspelta belongs to one group of them, the polacanthids. The researchers say it shares features with two other dinosaurs, Mymoorapelta and Gastonia. Its remains include a probable adult and two young animals.",
+   "ctx": "Ankylosaurs are often called the armoured dinosaurs, and Crosspelta belongs to one group of them, the polacanthids. The researchers say it shares features with two other dinosaurs, Mymoorapelta and Gastonia. Its remains come from at least three animals of different sizes.",
    "ask": "Should important fossils like these be shown in museums where many people can see them, or kept mainly in research collections where scientists can study them closely?",
    "jobs": [
     "Palaeontologist (a scientist who studies fossils)",
@@ -804,7 +804,7 @@
    "b": [
     "Chess is a game for two players. The board has 64 squares. Each player starts with 16 pieces.",
     "The player with the white pieces moves first. Each player has one king. When a king is attacked, it is called check.",
-    "If the king is in check and cannot get out, that is checkmate. Chess grew out of an old Indian game called chaturanga. That game was invented at least 1,500 years ago."
+    "If the king is in check and cannot get out, that is checkmate. Chess grew out of an old Indian game called chaturanga. That game was played in India more than 1,300 years ago."
    ],
    "remember": "Chess is played on 64 squares, with 16 pieces for each player. Checkmate means the king is in check and cannot get out.",
    "q": "How many squares does a chess board have?",
@@ -822,7 +822,7 @@
     "A king that is attacked by one of the other player's pieces is said to be in check. If the king is in check and cannot get out of check, that is checkmate.",
     "Chess grew out of chaturanga, an old Indian board game for two players. One chess reference site says it was invented at least 1,500 years ago and calls it the earliest predecessor of chess, which means the earliest game that came before it. The name means \"four limbs\" in Sanskrit. From India the game spread westwards. The word checkmate goes back to the Persian words shah mat."
    ],
-   "remember": "Chess is played on 64 squares, with 16 pieces for each player. It grew out of chaturanga, a game invented in India at least 1,500 years ago.",
+   "remember": "Chess is played on 64 squares, with 16 pieces for each player. It grew out of chaturanga, a game played in India more than 1,300 years ago.",
    "q": "What is the name of the old Indian game that chess grew out of?",
    "a": [
     "Chaturanga",
@@ -842,7 +842,7 @@
  "hiddenWords": [
   {
    "k": "checkmate",
-   "o": "Checkmate goes back to the Persian words shah mat. The website Etymonline says the Persian words would mean \"the king is left helpless\", and that the meaning \"the king died\" comes from a misunderstanding. The word came into English through Old French in the 1300s."
+   "o": "Checkmate goes back to the Persian words shah mat. One dictionary says they mean \"the king is helpless\". The word came into English from French in the 1300s."
   },
   {
    "k": "cal-leap-year",

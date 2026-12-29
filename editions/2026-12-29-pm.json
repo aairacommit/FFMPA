@@ -1,0 +1,1371 @@
+{
+ "schema": 1,
+ "date": "2026-12-29",
+ "edition": "pm",
+ "countries": [
+  "IN"
+ ],
+ "stories": [
+  {
+   "id": "g-crosspelta-dinosaur",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🦕",
+   "date": "2026-12-28",
+   "kind": "news",
+   "x": {
+    "t": "A spiky armoured dinosaur gets a name",
+    "b": [
+     "Scientists have named a new [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi. It had bony armour with spikes.",
+     "Its [[cp-fossil|fossils]] were found in eastern Utah, in the USA. They came from at least three animals. The animals were different sizes.",
+     "Crosspelta lived very long ago, early in a time called the [[cp-cretaceous|Cretaceous]]. Two scientists from Utah shared their findings on 25 December."
+    ]
+   },
+   "o": {
+    "t": "New spiky armoured dinosaur named from fossils found in Utah",
+    "b": [
+     "Scientists have named a new [[cp-ankylosaur|ankylosaur]], a kind of armoured [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi, and its [[cp-fossil|fossils]] were found in eastern Utah, USA.",
+     "The fossils were found in rock layers called the Cedar Mountain Formation. They date from the very start of the [[cp-cretaceous|Cretaceous period]], a time in Earth's history when dinosaurs lived. The bones come from at least three animals of different sizes. They include bones from the hips, the backbone and an upper arm, and bony armour plates with spines.",
+     "Two scientists at the Utah Geological Survey, James Kirkland and Ethan Warner-Cowgill, described the new dinosaur. Their paper was published on 25 December in Geology of the Intermountain West, a science journal."
+    ]
+   },
+   "think": "If you could study one dinosaur fossil, what would you most want to find out about the animal?",
+   "quiz": {
+    "q": "The fossils of Crosspelta came from at least how many animals?",
+    "a": [
+     "One",
+     "Two",
+     "Three",
+     "Twenty"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Geology of the Intermountain West, 25 Dec",
+     "https://www.giw.utahgeology.org/index.php/GIW/article/view/173"
+    ],
+    [
+     "Sci.News, 28 Dec",
+     "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html"
+    ]
+   ],
+   "where": {
+    "n": "Eastern Utah, USA",
+    "lat": 38.8,
+    "lon": -109.6
+   }
+  },
+  {
+   "id": "in-sonamarg-tourists-rescued",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "❄️",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Helpers move hundreds of tourists out of snowy Sonamarg",
+    "b": [
+     "Helpers have moved hundreds of [[sm-stranded|stranded]], or stuck, tourists out of snowy [[sm-sonamarg|Sonamarg]], in Kashmir.",
+     "The snow there is more than 10 feet deep. That is about 3 metres. Road teams cleared the way.",
+     "It was a very cold night too. In Gulmarg, another place in Kashmir, it was 12.5 degrees below zero."
+    ]
+   },
+   "o": {
+    "t": "Hundreds of tourists moved out of snowbound Sonamarg",
+    "b": [
+     "Since Monday evening, 28 December, rescue teams have moved hundreds of [[sm-stranded|stranded]] tourists out of [[sm-sonamarg|Sonamarg]] in Jammu and Kashmir, police said. Stranded means stuck and unable to leave. Sonamarg has more than 10 feet (about 3 metres) of snow.",
+     "Road teams from the Border Roads Organisation cleared the snow from the roads. They were helped by members of the Central Reserve Police Force (CRPF), a national police force.",
+     "It was also the coldest night of the season so far in Srinagar, where the [[sm-minimum|minimum temperature]], the lowest reading, was minus 4.5°C on Tuesday. In Gulmarg it was minus 12.5°C, and in Pahalgam minus 4.4°C. Rescue work continued on Tuesday."
+    ]
+   },
+   "think": "Road teams had to clear more than 3 metres of snow. How do you think they clear roads when the snow is that deep?",
+   "quiz": {
+    "q": "How cold did it get in Gulmarg?",
+    "a": [
+     "0°C",
+     "Minus 4.5°C",
+     "Minus 12.5°C",
+     "Minus 30°C"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "PTI via Greater Kashmir, 29 Dec",
+     "https://www.greaterkashmir.com/kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated-12959313"
+    ],
+    [
+     "Deccan Herald, 29 Dec",
+     "https://www.deccanherald.com/india/jammu-and-kashmir/after-snowfall-kashmir-battles-freezing-nights-highway-disruptions-and-flight-curbs-4271052"
+    ],
+    [
+     "NationPress, 29 Dec",
+     "https://www.nationpress.com/national/sonamarg-snow-stranded-tourists-evacuated"
+    ],
+    [
+     "The Hawk, 29 Dec",
+     "https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/parts-of-dal-lake-freeze-as-srinagar-logs-coldest-night-black-ice-disrupts-airport-road-and-city-traffic"
+    ]
+   ],
+   "where": {
+    "n": "Sonamarg, Jammu and Kashmir",
+    "lat": 34.3,
+    "lon": 75.3
+   }
+  },
+  {
+   "id": "in-jaiswal-vht",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Yashasvi Jaiswal scores his fourth hundred of the tournament",
+    "b": [
+     "Yashasvi Jaiswal plays cricket for Mumbai. On Tuesday, Mumbai played Haryana in [[jv-alur|Alur]].",
+     "Jaiswal scored 137 runs and was not out at the end. It was his fourth [[century|century]] in this year's [[jv-vht|Vijay Hazare Trophy]], a cricket competition. A century is 100 runs or more.",
+     "That equals a Mumbai [[jv-record|record]]. Jaiswal now shares it with Prithvi Shaw. Next, Haryana batted to try to beat Mumbai's score."
+    ]
+   },
+   "o": {
+    "t": "Jaiswal hits fourth century to equal a Mumbai record",
+    "b": [
+     "Yashasvi Jaiswal scored 137 not out for Mumbai against Haryana on Tuesday 29 December. Not out means he was still batting when Mumbai's innings ended. The match was in the [[jv-vht|Vijay Hazare Trophy]], a competition where each team bats for up to 50 overs. It was played at the Alur Cricket Ground in [[jv-alur|Alur]].",
+     "Jaiswal reached his [[century|century]], a score of 100 runs, in 114 balls. Later in his innings, he had to retire hurt, which means leaving the field because he was hurt, without being out. He came back to bat and faced 136 balls in all.",
+     "It was his fourth century of the 2026-27 tournament. That equals Prithvi Shaw's Mumbai [[jv-record|record]] for the most centuries in one edition. Mumbai finished with just over 300 runs, and Haryana then batted to try to beat that total."
+    ]
+   },
+   "think": "Jaiswal scored four centuries in one tournament. What do you think helps a player do well again and again?",
+   "quiz": {
+    "q": "How many centuries has Yashasvi Jaiswal scored in this year's Vijay Hazare Trophy?",
+    "a": [
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "IANS, 29 Dec",
+     "https://ianslive.in/vht-jaiswal-hits-fourth-century-equals-shaws-mumbai-record-of-most-tons-in-single-editon--20261229131950"
+    ],
+    [
+     "NewsBytes, 29 Dec",
+     "https://www.newsbytesapp.com/news/sports/yashasvi-jaiswal-slams-his-fourth-ton-of-vht-2026-27/story"
+    ],
+    [
+     "Daily Jagran, 29 Dec",
+     "https://www.thedailyjagran.com/cricket/news/yashasvi-jaiswal-answers-odi-snub-with-fourth-century-in-vijay-hazare-trophy-2026-27-10341714"
+    ]
+   ],
+   "where": {
+    "n": "Alur",
+    "lat": 13.06,
+    "lon": 77.47
+   }
+  },
+  {
+   "id": "g-wwa-climate-2026",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌦️",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Scientists check if climate change made big weather events worse",
+    "b": [
+     "Some scientists study big weather events, like heatwaves and floods. They ask one question. Did [[ww-climate-change|climate change]] make them worse?",
+     "Across the world, November was more than 2 degrees Celsius warmer than before big factories. No month on record had been that much warmer.",
+     "This year, the [[ww-wwa|scientists]] listed 142 big weather events. They studied 24 of them closely. Climate change played a part in 19 of them."
+    ]
+   },
+   "o": {
+    "t": "Scientists link climate change to 19 of 24 extreme weather events",
+    "b": [
+     "Scientists can test whether [[ww-climate-change|climate change]] made a heatwave or a flood worse. This is called [[ww-attribution|attribution science]]. One group that does it is [[ww-wwa|World Weather Attribution]] (WWA), a network of researchers. It has published a look back at extreme weather in 2026.",
+     "The report comes after a record month. November 2026 was the first month on record when the world's average temperature was more than 2°C above [[ww-preindustrial|pre-industrial]] levels, meaning the average temperature before modern industry began.",
+     "WWA listed 142 extreme weather events worth considering in 2026 and studied 24 of them in depth. For each one, researchers checked whether climate change had played a role. They found that it played a role in 19 of the 24. In the other five, they did not find a clear link."
+    ]
+   },
+   "think": "Why do you think scientists also report the weather events where they found no clear link to climate change?",
+   "quiz": {
+    "q": "In how many of the 24 events studied in depth did climate change play a role?",
+    "a": [
+     "5",
+     "19",
+     "24",
+     "142"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Al Jazeera, 29 Dec",
+     "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+    ],
+    [
+     "Mongabay, 29 Dec",
+     "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "in-anti-doping-bill",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "🏅",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "India's lawmakers look at a new law to keep sport fair",
+    "b": [
+     "Using banned drugs to do better in sport is called [[ad-doping|doping]]. It breaks the rules.",
+     "India's lawmakers are looking at a new law. It would bring tougher punishments for people who give athletes banned drugs. Punishments would be even tougher if the athlete is under 18.",
+     "One part of [[ad-parliament|Parliament]] has said yes. The other part took it up on Tuesday. Both must agree before it becomes law."
+    ]
+   },
+   "o": {
+    "t": "Lok Sabha takes up tougher rules on giving athletes banned drugs",
+    "b": [
+     "Sports Minister Mansukh Mandaviya presented the National Anti-Doping (Amendment) [[ad-bill|Bill]], 2026 in the [[ad-lok-sabha|Lok Sabha]], one of Parliament's two houses, on Tuesday 29 December. A bill is a proposed law; this one would change India's 2022 anti-doping law. [[ad-doping|Doping]] means using banned drugs or methods to do better in sport.",
+     "People who sell or supply banned substances to athletes could face up to five years in prison, a fine of up to Rs 2 lakh, or both. For an athlete under 18, it is up to 10 years, a fine of up to Rs 5 lakh, or both.",
+     "It would bring India's rules in line with a new version of the world anti-doping rules, set by the [[ad-wada|World Anti-Doping Agency]], that starts in 2027. The Rajya Sabha, Parliament's other house, passed the bill last week. A bill becomes a law only after both houses pass it."
+    ]
+   },
+   "think": "Why do you think the bill gives a tougher punishment when the athlete is under 18?",
+   "quiz": {
+    "q": "Under the bill, what is the longest prison time for giving banned drugs to an athlete under 18?",
+    "a": [
+     "1 year",
+     "5 years",
+     "10 years",
+     "20 years"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Outlook India, 29 Dec",
+     "https://www.outlookindia.com/national/anti-doping-railways-and-tobacco-board-amendment-bills-on-lok-sabha-agenda-today-what-the-three-legislations-propose"
+    ],
+    [
+     "ANI via The Tribune, 29 Dec",
+     "https://www.tribuneindia.com/news/sports/mansukh-mandaviya-moves-national-anti-doping-amendment-bill-2026-in-lok-sabha"
+    ],
+    [
+     "NationPress, 29 Dec",
+     "https://www.nationpress.com/national/anti-doping-bill-targets-drug-supply-chains"
+    ]
+   ],
+   "where": {
+    "n": "New Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   }
+  },
+  {
+   "id": "g-bedingham-182-centurion",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "South Africa set England 409 runs to win in Centurion",
+    "b": [
+     "South Africa and England are playing a [[ct-test|Test match]] in [[ct-centurion|Centurion]], South Africa. A Test match is the longest kind of cricket match.",
+     "On Tuesday, South Africa finished batting. England needed 409 runs to win. That was their [[ct-target|target]].",
+     "South Africa's Kagiso Rabada then took three [[ct-wicket|wickets]]. By lunch, England had 81 runs, with five batters out. The match was still going on."
+    ]
+   },
+   "o": {
+    "t": "Rabada strikes as England chase 409 to win in Centurion",
+    "b": [
+     "South Africa were all out for 428 on Tuesday 29 December, day four of the second [[ct-test|Test]] against England at [[ct-centurion|Centurion]], South Africa. Marco Jansen finished on 70 not out, meaning he was still batting when the [[ct-innings|innings]] ended.",
+     "That set England a [[ct-target|target]] of 409, the runs they must score to win. Fast bowler Kagiso Rabada then took three [[ct-wicket|wickets]], getting three batters out. Two fell to consecutive balls, one straight after the other. At lunch, England were 81 for 5, meaning 81 runs with five batters out. They needed 328 more.",
+     "England won the first Test, so they lead the three-match series 1-0. If South Africa win here, the series will be 1-1 with one Test left. The match was still going on at lunch on day four."
+    ]
+   },
+   "think": "Two England batters were out on back-to-back balls. How can you stay calm when things go wrong quickly?",
+   "quiz": {
+    "q": "What target did South Africa set England to win the match?",
+    "a": [
+     "81",
+     "182",
+     "409",
+     "428"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "AP via Yahoo Sports, 29 Dec",
+     "https://sports.yahoo.com/cricket/articles/paceman-rabada-wrecks-england-top-112839216.html"
+    ],
+    [
+     "Reuters via Cyprus Mail, 29 Dec",
+     "https://cyprus-mail.com/2026/12/29/rabada-takes-three-wickets-as-south-africa-close-in-on-victory-over-england"
+    ],
+    [
+     "SA Cricket Mag, 29 Dec",
+     "https://www.sacricketmag.com/rabada-rocks-england-before-lunch/"
+    ],
+    [
+     "IOL, 29 Dec",
+     "https://iol.co.za/sport/cricket/proteas/2026-12-29-kagiso-rabada-breathes-fire-as-proteas-close-in-on-centurion-series-levelling-victory/"
+    ]
+   ],
+   "where": {
+    "n": "Centurion, South Africa",
+    "lat": -25.86,
+    "lon": 28.18
+   }
+  },
+  {
+   "id": "in-ojanvu-quantum-computer",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "💡",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "A Hyderabad company shows a quantum computer that uses light",
+    "b": [
+     "A company in [[qc-hyderabad|Hyderabad]] has shown a new [[qc-quantum-computer|quantum computer]]. It is called Planck 2. It uses light to do its work.",
+     "Some quantum computers must be kept very, very cold. The company says Planck 2 works at room temperature. It says Planck 2 has 336 [[qc-qubit|qubits]], its working parts.",
+     "The company says other people can use it [[qc-cloud|online]], even from far away."
+    ]
+   },
+   "o": {
+    "t": "Hyderabad firm says its light-based quantum computer is online",
+    "b": [
+     "Ojanvu Quantum Labs, a company based in [[qc-hyderabad|Hyderabad]], announced Planck 2 on Tuesday 29 December. It calls the machine a photonic [[qc-quantum-computer|quantum computer]]. Photonic means it uses light to do its computing.",
+     "The company says Planck 2 has 336 programmable [[qc-qubit|qubits]], the units it computes with. Several existing quantum computers need deep cooling, such as liquid helium or a super-cold fridge called a dilution refrigerator. The company says Planck 2 works at room temperature and needs neither.",
+     "Outside users can reach Planck 2 online through the company's quantum [[qc-cloud|cloud]]. Founder and CEO Siddhu Chelluru said: \"For quantum computing to become useful beyond research laboratories, access to the technology has to become simpler.\""
+    ]
+   },
+   "think": "If you could use a quantum computer online, what puzzle or question would you want to try on it?",
+   "quiz": {
+    "q": "What does Planck 2 use to do its computing?",
+    "a": [
+     "Sound",
+     "Light",
+     "Steam",
+     "Wind"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "CIOL, 29 Dec",
+     "https://www.ciol.com/news/ojanvu-brings-336-qubit-quantum-computing-to-the-public-cloud-12959555"
+    ],
+    [
+     "Analytics India Magazine, 29 Dec",
+     "https://analyticsindiamag.com/ai-news/hyderabads-ojanvu-quantum-labs-puts-336-qubit-quantum-computer-on-public-cloud"
+    ],
+    [
+     "NewsBytes, 29 Dec",
+     "https://www.newsbytesapp.com/news/science/ojanvu-unveils-planck-2-a-room-temperature-quantum-computer/story"
+    ],
+    [
+     "Business Upturn, 29 Dec",
+     "https://businessupturn.com/technology/hyderabad-startup-launches-a-336-qubit-quantum-computer-that-needs-no-deep-cooling/"
+    ]
+   ],
+   "where": {
+    "n": "Hyderabad, India",
+    "lat": 17.4,
+    "lon": 78.5
+   }
+  }
+ ],
+ "glossary": {
+  "sm-sonamarg": [
+   "Sonamarg",
+   "places",
+   "A place in Jammu and Kashmir, in the north of India. Tourists visit it.",
+   "A place in Jammu and Kashmir, in the north of India, that tourists visit. Heavy snow blocked its roads in December 2026."
+  ],
+  "sm-stranded": [
+   "Stranded",
+   "words",
+   "Stuck somewhere and not able to leave.",
+   "Stuck in a place and unable to leave, for example because snow has blocked the roads."
+  ],
+  "sm-minimum": [
+   "Minimum temperature",
+   "science",
+   "The lowest temperature in a day.",
+   "The lowest temperature measured over a day, usually during the night or early morning."
+  ],
+  "ww-wwa": [
+   "World Weather Attribution",
+   "science",
+   "A group of scientists who study big weather events.",
+   "A network of researchers, known as WWA, who study how climate change affects extreme weather events such as heatwaves and floods."
+  ],
+  "ww-climate-change": [
+   "Climate change",
+   "science",
+   "Changes in Earth's weather over a long time. The world is getting warmer.",
+   "Long-term change in Earth's climate. Global temperatures are rising: November 2026 was more than 2°C above pre-industrial levels."
+  ],
+  "ww-attribution": [
+   "Attribution science",
+   "science",
+   "Science that checks if climate change made weather worse.",
+   "Science that works out whether, and how much, climate change played a role in a particular extreme weather event."
+  ],
+  "ww-preindustrial": [
+   "Pre-industrial",
+   "words",
+   "The time long ago, before modern industry.",
+   "Describes the time before modern industry. Scientists compare today's temperatures with pre-industrial levels to measure warming."
+  ],
+  "jv-vht": [
+   "Vijay Hazare Trophy",
+   "words",
+   "A cricket competition in India. Teams like Mumbai and Haryana play in it.",
+   "A cricket competition in India played in the 50-over format, so each team bats for up to 50 overs of six balls. Teams such as Mumbai and Haryana take part."
+  ],
+  "jv-record": [
+   "Record",
+   "words",
+   "The most anyone has done before.",
+   "The best result anyone has reached. Here, the most centuries by a Mumbai batter in one edition of the Vijay Hazare Trophy."
+  ],
+  "jv-alur": [
+   "Alur",
+   "places",
+   "The place where Mumbai played Haryana.",
+   "The place where Mumbai played Haryana, at the Alur Cricket Ground."
+  ],
+  "dinosaur": [
+   "Dinosaur",
+   "science",
+   "An animal that lived long, long ago. We learn about dinosaurs from fossils.",
+   "A member of a large group of reptiles that lived on Earth for millions of years. Scientists learn about them by studying fossils."
+  ],
+  "cp-ankylosaur": [
+   "Ankylosaur",
+   "science",
+   "A plant-eating dinosaur covered in bony armour.",
+   "A kind of plant-eating dinosaur with bony armour plates in its skin. Crosspelta deblieuxi is a newly named ankylosaur."
+  ],
+  "cp-fossil": [
+   "Fossil",
+   "science",
+   "What is left of a plant or animal from long ago, kept in rock.",
+   "The remains or traces of a living thing from long ago, preserved in rock."
+  ],
+  "cp-cretaceous": [
+   "Cretaceous",
+   "science",
+   "A time long ago when dinosaurs lived.",
+   "A period in Earth's history when dinosaurs lived. Crosspelta deblieuxi lived early in it, in a stage called the Berriasian."
+  ],
+  "ad-doping": [
+   "Doping",
+   "words",
+   "Using banned drugs to try to do better in sport. It is against the rules.",
+   "Using banned drugs or methods to do better in sport. It breaks the rules of sport."
+  ],
+  "ad-parliament": [
+   "Parliament",
+   "civics",
+   "The group that makes India's laws. It has two parts, called houses.",
+   "India's law-making body. It has two houses, the Lok Sabha and the Rajya Sabha."
+  ],
+  "ad-bill": [
+   "Bill",
+   "civics",
+   "An idea for a new law, written down for lawmakers to talk about.",
+   "A written proposal for a new law, or for a change to a law. It becomes a law only after both houses of Parliament pass it."
+  ],
+  "ad-lok-sabha": [
+   "Lok Sabha",
+   "civics",
+   "One of the two parts of India's Parliament.",
+   "One of the two houses of India's Parliament. The other is the Rajya Sabha."
+  ],
+  "ad-wada": [
+   "World Anti-Doping Agency",
+   "civics",
+   "A world group that makes rules to keep sport free of banned drugs.",
+   "An international organisation that sets shared rules against doping in sport, called the World Anti-Doping Code."
+  ],
+  "ct-test": [
+   "Test cricket",
+   "words",
+   "The longest kind of cricket match. Two countries play over several days.",
+   "The longest form of cricket, played between national teams over several days. Each team can bat twice."
+  ],
+  "ct-centurion": [
+   "Centurion",
+   "places",
+   "A place in South Africa with a cricket ground.",
+   "A place in South Africa. Its cricket ground is hosting the second Test between South Africa and England."
+  ],
+  "ct-innings": [
+   "Innings",
+   "words",
+   "One team's turn to bat.",
+   "One team's turn to bat. In a Test match each team can have two innings."
+  ],
+  "ct-target": [
+   "Target",
+   "words",
+   "The number of runs a team needs to win.",
+   "The number of runs the team batting last must reach to win the match."
+  ],
+  "ct-wicket": [
+   "Wicket",
+   "words",
+   "When a batter is out, the other team takes a wicket.",
+   "When the bowling team gets a batter out, it takes a wicket. A team is all out when ten wickets fall."
+  ],
+  "qc-hyderabad": [
+   "Hyderabad",
+   "places",
+   "A big city in India. The company that made Planck 2 is there.",
+   "A large city in India. Ojanvu Quantum Labs, the company that made Planck 2, is based there."
+  ],
+  "qc-quantum-computer": [
+   "Quantum computer",
+   "tech",
+   "A new kind of computer that works in a very different way from the computers at home. Some must be kept very cold.",
+   "A new kind of computer. Several existing quantum computers need deep cooling, such as liquid helium, but Ojanvu says its light-based Planck 2 works at room temperature."
+  ],
+  "qc-qubit": [
+   "Qubit",
+   "tech",
+   "A working part of a quantum computer. The company says Planck 2 has 336.",
+   "A unit that a quantum computer computes with. Ojanvu says Planck 2 has 336 programmable qubits, made from 1,008 qumodes, forms of light that carry the computation."
+  ],
+  "qc-cloud": [
+   "Cloud",
+   "tech",
+   "Computers you use over the internet, from far away.",
+   "Computers that people use over the internet from somewhere else. Ojanvu's quantum cloud lets outside users run programs on Planck 2."
+  ],
+  "century": [
+   "Century",
+   "words",
+   "When one batter scores 100 runs or more.",
+   "In cricket, a score of 100 or more runs by one batter in one innings. It is also called a hundred."
+  ],
+  "checkmate": [
+   "Checkmate",
+   "words",
+   "The end of a chess game. One king is attacked and cannot escape, so that player loses.",
+   "The position that wins a chess game. A king is under attack, called check, and cannot get out of it. The player who gives checkmate wins."
+  ],
+  "cal-leap-year": [
+   "Leap year",
+   "science",
+   "A year with one extra day in February.",
+   "A year with 366 days instead of 365. February has 29 days in a leap year."
+  ],
+  "cal-gregorian": [
+   "Gregorian calendar",
+   "words",
+   "The name of the calendar with 12 months that is used today.",
+   "The calendar used today. It has 12 months and was introduced in 1582 by Pope Gregory XIII. The website timeanddate.com calls it the most widely used calendar in the world."
+  ],
+  "cal-sun": [
+   "The Sun",
+   "science",
+   "The star that Earth travels around.",
+   "The star that Earth travels around. One trip takes about 365 and a quarter days."
+  ],
+  "cal-leap-day": [
+   "Leap day",
+   "science",
+   "The extra day in a leap year. It is 29 February.",
+   "The extra day added to February in a leap year, about every four years. It is 29 February."
+  ],
+  "calendar": [
+   "Calendar",
+   "words",
+   "A chart that shows the days and months of a year.",
+   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
+  ]
+ },
+ "deep": {
+  "in-sonamarg-tourists-rescued": {
+   "ctx": "More than 10 feet of snow in Sonamarg blocked the roads and left tourists stuck there. On Monday evening, 28 December, the first tourists began leaving in vehicles, and rescue work continued on Tuesday 29 December. Teams from the Border Roads Organisation cleared the roads, helped by the Central Reserve Police Force.",
+   "ask": "When deep snow blocks the roads, should tourists be moved out as soon as possible, or wait until the roads are fully cleared and safer?",
+   "jobs": [
+    "Road engineer",
+    "Meteorologist",
+    "Disaster management officer"
+   ]
+  },
+  "g-wwa-climate-2026": {
+   "ctx": "World Weather Attribution is a network of researchers who study how climate change affects extreme weather events. It does not study every event: in 2026 it listed 142 extreme events worth considering and chose 24 to study in depth. In five of those 24, the researchers did not find a clear link to climate change.",
+   "ask": "Scientists can study only a few events closely each year. Should they choose the events that affected the most people, or spread their studies across different kinds of weather and different parts of the world?",
+   "jobs": [
+    "Climate scientist",
+    "Meteorologist (a scientist who studies and forecasts weather)",
+    "Statistician (an expert in working with numbers and data)"
+   ]
+  },
+  "in-jaiswal-vht": {
+   "ctx": "The Vijay Hazare Trophy is played in the 50-over format, and this match between Mumbai and Haryana was in Elite Group B. Jaiswal reached his hundred in 114 balls, retired hurt during his innings, then returned to finish on 137 not out off 136 balls. His four centuries in the 2026-27 edition equal Prithvi Shaw's record for the most by a Mumbai batter in one edition.",
+   "ask": "When a batter is hurt but scoring well, should they come back to help the team, or rest so the injury does not get worse?",
+   "jobs": [
+    "Professional cricketer",
+    "Sports physiotherapist",
+    "Cricket statistician"
+   ]
+  },
+  "g-crosspelta-dinosaur": {
+   "ctx": "Ankylosaurs are often called the armoured dinosaurs, and Crosspelta belongs to one group of them, the polacanthids. The researchers say it shares features with two other dinosaurs, Mymoorapelta and Gastonia. Its remains come from at least three animals of different sizes.",
+   "ask": "Should important fossils like these be shown in museums where many people can see them, or kept mainly in research collections where scientists can study them closely?",
+   "jobs": [
+    "Palaeontologist (a scientist who studies fossils)",
+    "Geologist (a scientist who studies rocks)",
+    "Fossil preparator (someone who carefully frees fossils from rock)"
+   ]
+  },
+  "in-anti-doping-bill": {
+   "ctx": "The bill amends the National Anti-Doping Act, 2022, and targets the people who traffic, sell or supply banned substances to athletes. It would bring India's rules in line with a revised World Anti-Doping Agency Code that takes effect in 2027. The Rajya Sabha passed it last week, and the Lok Sabha took it up on Tuesday 29 December for discussion and passage.",
+   "ask": "Which would do more to keep sport free of banned drugs: tougher punishments for the people who supply them, or more teaching for young athletes and coaches about the rules?",
+   "jobs": [
+    "Sports doctor",
+    "Lawyer",
+    "Doping control officer"
+   ]
+  },
+  "g-bedingham-182-centurion": {
+   "ctx": "England won the first Test, so they lead the three-match series 1-0. In this second Test, South Africa reached 428 in their second innings, with Marco Jansen 70 not out. Kagiso Rabada then took 3 for 36 in six overs, leaving England 81 for 5 at lunch on day four, needing 328 more.",
+   "ask": "When a team needs a very big score to win, should it attack and try to win, or bat carefully and try not to lose?",
+   "jobs": [
+    "Professional cricketer",
+    "Cricket umpire",
+    "Cricket groundskeeper"
+   ]
+  },
+  "in-ojanvu-quantum-computer": {
+   "ctx": "The news reports about Planck 2 are based on Ojanvu's own announcement, so its performance claims come from the company. Several existing quantum computers need liquid helium, super-cold fridges called dilution refrigerators, or vacuum chambers, and Ojanvu says Planck 2 needs none of these. The company says its next machine, Planck 3, is planned for the fourth quarter of 2027.",
+   "ask": "Should brand-new technology like this be open for anyone to try online straight away, or kept for experts until it has been fully tested?",
+   "jobs": [
+    "Quantum engineer",
+    "Optical physicist",
+    "Software developer"
+   ]
+  }
+ },
+ "keys": {
+  "in-sonamarg-tourists-rescued": {
+   "type": "number",
+   "v": "Minus 12.5°C",
+   "l": "Minimum temperature in Gulmarg, Kashmir, on Tuesday 29 December"
+  },
+  "g-wwa-climate-2026": {
+   "type": "number",
+   "v": "19 of 24",
+   "l": "Extreme weather events studied in depth in 2026 where climate change played a role"
+  },
+  "in-jaiswal-vht": {
+   "type": "number",
+   "v": "4",
+   "l": "Centuries Yashasvi Jaiswal has scored in this year's Vijay Hazare Trophy"
+  },
+  "g-crosspelta-dinosaur": {
+   "type": "number",
+   "v": "3",
+   "l": "Minimum number of Crosspelta animals the fossils came from"
+  },
+  "in-anti-doping-bill": {
+   "type": "number",
+   "v": "10",
+   "l": "Years in prison, at most, under the bill for supplying banned drugs to an athlete under 18"
+  },
+  "g-bedingham-182-centurion": {
+   "type": "number",
+   "v": "409",
+   "l": "Runs England need to win the second Test, their target"
+  },
+  "in-ojanvu-quantum-computer": {
+   "type": "number",
+   "v": "336",
+   "l": "Programmable qubits in Planck 2, the company says"
+  }
+ },
+ "xkeys": {
+  "in-sonamarg-tourists-rescued": {
+   "type": "check",
+   "q": "Did helpers move tourists out of snowy Sonamarg?",
+   "a": [
+    "Yes, hundreds of them",
+    "No, nobody left"
+   ],
+   "c": 0,
+   "right": "Right! Helpers moved hundreds of tourists out.",
+   "wrong": "Not quite. Helpers moved hundreds of tourists out."
+  },
+  "g-wwa-climate-2026": {
+   "type": "check",
+   "q": "Did climate change play a part in most of the 24 events?",
+   "a": [
+    "Yes, in 19 of them",
+    "No, in none of them"
+   ],
+   "c": 0,
+   "right": "Right! Climate change played a part in 19 of the 24 events the scientists studied closely.",
+   "wrong": "Not quite. Climate change played a part in 19 of the 24 events the scientists studied closely."
+  },
+  "in-jaiswal-vht": {
+   "type": "check",
+   "q": "Is this Yashasvi Jaiswal's fourth century in this year's Vijay Hazare Trophy?",
+   "a": [
+    "Yes, it is his fourth",
+    "No, it is his first"
+   ],
+   "c": 0,
+   "right": "Right! It is his fourth century this year.",
+   "wrong": "Not quite. It is his fourth century this year."
+  },
+  "g-crosspelta-dinosaur": {
+   "type": "check",
+   "q": "Did all the Crosspelta fossils come from one animal?",
+   "a": [
+    "Yes, just one",
+    "No, at least three"
+   ],
+   "c": 1,
+   "right": "Right! The fossils came from at least three animals of different sizes.",
+   "wrong": "Not quite. The fossils came from at least three animals of different sizes."
+  },
+  "in-anti-doping-bill": {
+   "type": "check",
+   "q": "Who would the new law punish?",
+   "a": [
+    "People who give athletes banned drugs",
+    "Children who play sport"
+   ],
+   "c": 0,
+   "right": "Right! It is about people who give athletes banned drugs.",
+   "wrong": "Not quite. It is about people who give athletes banned drugs."
+  },
+  "g-bedingham-182-centurion": {
+   "type": "check",
+   "q": "Do England need 409 runs to win this Test match?",
+   "a": [
+    "Yes, 409 runs",
+    "No, only 81 runs"
+   ],
+   "c": 0,
+   "right": "Right! England need 409 runs to win.",
+   "wrong": "Not quite. England need 409 runs to win. They had 81 at lunch."
+  },
+  "in-ojanvu-quantum-computer": {
+   "type": "check",
+   "q": "Does the company say Planck 2 must be kept very cold?",
+   "a": [
+    "Yes, very cold",
+    "No, it works at room temperature"
+   ],
+   "c": 1,
+   "right": "Right! The company says Planck 2 works at room temperature.",
+   "wrong": "Not quite. The company says Planck 2 works at room temperature."
+  }
+ },
+ "today": {
+  "days": [],
+  "born": [
+   {
+    "name": "Kuvempu",
+    "year": 1904,
+    "what": "Kuppali Venkatappa Puttappa, known as Kuvempu, was born on 29 December 1904. He was a writer in the Kannada language. He won the Jnanpith Award for his writing, and in 1988 the Government of India gave him the Padma Vibhushan, a national honour.",
+    "where": [
+     "IN"
+    ]
+   }
+  ]
+ },
+ "learn": {
+  "subject": "History",
+  "cat": "history",
+  "link": "From this morning's story about Pranav Venkatesh winning the World Rapid chess title in Istanbul",
+  "x": {
+   "t": "How does chess work?",
+   "b": [
+    "Chess is a game for two players. The board has 64 squares. Each player starts with 16 pieces.",
+    "The player with the white pieces moves first. Each player has one king. When a king is attacked, it is called check.",
+    "If the king is in check and cannot get out, that is checkmate. Chess grew out of an old Indian game called chaturanga. That game was played in India more than 1,300 years ago."
+   ],
+   "remember": "Chess is played on 64 squares, with 16 pieces for each player. Checkmate means the king is in check and cannot get out.",
+   "q": "How many squares does a chess board have?",
+   "a": [
+    "16",
+    "64",
+    "100"
+   ],
+   "c": 1
+  },
+  "o": {
+   "t": "Chess: 64 squares and a very old Indian game",
+   "b": [
+    "Chess is a board game for two players. The board is a grid of 8 squares by 8, which makes 64 squares. Each player starts with 16 pieces: one king, one queen, two rooks, two bishops, two knights and eight pawns. The player with the white pieces moves first.",
+    "A king that is attacked by one of the other player's pieces is said to be in check. If the king is in check and cannot get out of check, that is checkmate.",
+    "Chess grew out of chaturanga, an old Indian board game for two players. It was played in India more than 1,300 years ago, and it is seen as the earliest game that chess grew from. The name means \"four limbs\" in Sanskrit. From India the game spread westwards. The word checkmate goes back to the Persian words shah mat."
+   ],
+   "remember": "Chess is played on 64 squares, with 16 pieces for each player. It grew out of chaturanga, a game played in India more than 1,300 years ago.",
+   "q": "What is the name of the old Indian game that chess grew out of?",
+   "a": [
+    "Chaturanga",
+    "Sudoku",
+    "Kabaddi"
+   ],
+   "c": 0
+  }
+ },
+ "backThen": {
+  "y": 1993,
+  "t": "A world agreement on the variety of living things begins",
+  "o": "On 29 December 1993, the Convention on Biological Diversity entered into force, which means it began to apply. A convention is an agreement between countries. Biological diversity means the variety of living things. Countries could first sign the agreement on 5 June 1992, at a meeting known as the Rio Earth Summit, and it received 168 signatures. UNESCO, a United Nations body, lists its three aims: the conservation of biological diversity, which means looking after it; using its parts in a way that can last; and sharing fairly the benefits that come from using genetic resources.",
+  "x": "On this day in 1993, a big agreement between countries began. It is called the Convention on Biological Diversity. Biological diversity means all the different living things. One aim of the agreement is to look after them.",
+  "why": "One aim of the agreement is the conservation of biological diversity, which means looking after the many kinds of living things."
+ },
+ "hiddenWords": [
+  {
+   "k": "checkmate",
+   "o": "Checkmate goes back to the Persian words shah mat. One dictionary says they mean \"the king is helpless\". The word came into English from French in the 1300s."
+  },
+  {
+   "k": "cal-leap-year",
+   "o": "The Merriam-Webster dictionary dates the first known use of leap year to the 14th century. The website Etymonline says the name probably comes from what happens to dates. A date usually falls one day of the week later each year, but after a leap day it leaps ahead by an extra day."
+  },
+  {
+   "k": "century",
+   "o": "Century comes from the Latin word centuria, a group of one hundred. It comes from centum, the Latin word for hundred."
+  }
+ ],
+ "puzzles": {
+  "week": "2026-12-28",
+  "sudoku": {
+   "x": {
+    "n": 4,
+    "br": 2,
+    "bc": 2,
+    "p": [
+     [
+      0,
+      4,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      4,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      3,
+      2,
+      4
+     ]
+    ],
+    "s": [
+     [
+      2,
+      4,
+      3,
+      1
+     ],
+     [
+      3,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      1,
+      3
+     ],
+     [
+      1,
+      3,
+      2,
+      4
+     ]
+    ]
+   },
+   "o": {
+    "n": 6,
+    "br": 2,
+    "bc": 3,
+    "p": [
+     [
+      0,
+      3,
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      2,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      6,
+      0,
+      1
+     ],
+     [
+      3,
+      5,
+      6,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      4,
+      5,
+      0,
+      0
+     ]
+    ],
+    "s": [
+     [
+      4,
+      3,
+      2,
+      1,
+      6,
+      5
+     ],
+     [
+      1,
+      6,
+      5,
+      3,
+      2,
+      4
+     ],
+     [
+      6,
+      4,
+      1,
+      2,
+      5,
+      3
+     ],
+     [
+      5,
+      2,
+      3,
+      6,
+      4,
+      1
+     ],
+     [
+      3,
+      5,
+      6,
+      4,
+      1,
+      2
+     ],
+     [
+      2,
+      1,
+      4,
+      5,
+      3,
+      6
+     ]
+    ]
+   },
+   "n": {
+    "n": 9,
+    "br": 3,
+    "bc": 3,
+    "p": [
+     [
+      6,
+      7,
+      4,
+      0,
+      9,
+      0,
+      0,
+      2,
+      3
+     ],
+     [
+      0,
+      0,
+      8,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      8,
+      7,
+      5
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      5,
+      0,
+      0,
+      6,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      5,
+      0,
+      4
+     ],
+     [
+      0,
+      9,
+      3,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      3,
+      0
+     ],
+     [
+      8,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      5,
+      2
+     ],
+     [
+      1,
+      0,
+      0,
+      5,
+      7,
+      0,
+      6,
+      8,
+      9
+     ]
+    ],
+    "s": [
+     [
+      6,
+      7,
+      4,
+      8,
+      9,
+      5,
+      1,
+      2,
+      3
+     ],
+     [
+      3,
+      5,
+      8,
+      7,
+      2,
+      1,
+      9,
+      4,
+      6
+     ],
+     [
+      9,
+      2,
+      1,
+      6,
+      4,
+      3,
+      8,
+      7,
+      5
+     ],
+     [
+      4,
+      1,
+      7,
+      2,
+      5,
+      9,
+      3,
+      6,
+      8
+     ],
+     [
+      2,
+      8,
+      6,
+      1,
+      3,
+      7,
+      5,
+      9,
+      4
+     ],
+     [
+      5,
+      9,
+      3,
+      4,
+      6,
+      8,
+      2,
+      1,
+      7
+     ],
+     [
+      7,
+      6,
+      5,
+      9,
+      8,
+      2,
+      4,
+      3,
+      1
+     ],
+     [
+      8,
+      4,
+      9,
+      3,
+      1,
+      6,
+      7,
+      5,
+      2
+     ],
+     [
+      1,
+      3,
+      2,
+      5,
+      7,
+      4,
+      6,
+      8,
+      9
+     ]
+    ]
+   }
+  },
+  "words": {
+   "x": [
+    [
+     "CHESS",
+     "Pranav Venkatesh of India won a world title in this game in Istanbul"
+    ],
+    [
+     "HOCKEY",
+     "Punjab won the women's national final in this sport"
+    ],
+    [
+     "PUMP",
+     "Astronauts fitted a spare one outside the space station"
+    ],
+    [
+     "YEAR",
+     "One trip by Earth around the Sun"
+    ],
+    [
+     "FILM",
+     "People paid to watch this in Paris on 28 December 1895"
+    ]
+   ],
+   "o": [
+    [
+     "ASTRONAUT",
+     "A person trained to travel and work in space"
+    ],
+    [
+     "CALENDAR",
+     "A system for counting days, months and years"
+    ],
+    [
+     "CHATBOT",
+     "A computer program that answers people's questions"
+    ],
+    [
+     "FEBRUARY",
+     "The month that gets an extra day in a leap year"
+    ],
+    [
+     "TIEBREAK",
+     "A way to decide the places when players finish level"
+    ]
+   ]
+  }
+ },
+ "reporters": {
+  "week": "2026-12-28",
+  "t": "Calendar reporters",
+  "why": "This week 2026 ends and 2027 begins. People count their days and years with calendars, and every family marks its own special dates. Asking people about the dates that matter to them, and writing down what they say, is real reporting.",
+  "tips": [
+   "Interview a grown-up at home. Ask which three dates in the coming year matter most to your family, and why. Write down their exact words.",
+   "Make a calendar page for January 2027. The first day, 1 January, is a Friday. Mark the days you are looking forward to.",
+   "Ask before you write about someone, and leave full names, addresses and phone numbers out of your report."
+  ],
+  "sample": []
+ },
+ "bigStory": {
+  "week": "2026-12-28",
+  "story": "g-calendar-countdown-2027",
+  "cat": "science",
+  "t": "Counting down to 2027: how the calendar works",
+  "sub": "2026 ends on Thursday and 2027 begins on Friday; this week we ask why a year has 365 days, why leap years exist, who made our calendar and who sees the New Year first",
+  "x": {
+   "why": "This week one year ends and a new one begins. 2026 ends on Thursday. 2027 begins on Friday. So it is a good week to ask how the calendar works. Each day we answer one question."
+  },
+  "o": {
+   "why": "The year 2026 ends on Thursday 31 December and 2027 begins on Friday 1 January. A calendar looks ordinary, but it does a clever job: it keeps our days and months in step with Earth's trip around the Sun. This week we take one question a day, from why a year has 365 days to why the year starts on 1 January."
+  },
+  "facts": [
+   [
+    "365",
+    "days in a normal calendar year"
+   ],
+   [
+    "366",
+    "days in a leap year"
+   ],
+   [
+    "365.2422",
+    "days Earth takes to go once around the Sun"
+   ],
+   [
+    "1582",
+    "the year the Gregorian calendar was introduced"
+   ]
+  ],
+  "days": [
+   {
+    "d": "2026-12-28",
+    "h": "Why does a year have 365 days?",
+    "o": "A calendar is a system for counting days, months and years. It follows two movements of Earth. NASA says Earth spins once on its axis in about 24 hours: that is a day. Earth also travels around the Sun, and one full trip is a year. The trip takes about 365 and a quarter days. Astronomers measure it as 365.2422 days. We usually round a calendar year to 365 days, which is about six hours shorter than Earth's trip. To make up for this, an extra day is added to February about every four years. A year with that extra day is called a leap year and has 366 days. The calendar used today is called the Gregorian calendar, and it has 12 months. The year 2026 ends on Thursday 31 December. 2027 will be a normal year of 365 days, and the next leap year is 2028. This week we look at how the calendar works, one question a day.",
+    "x": "A day is one spin of Earth. NASA says it takes about 24 hours. A year is one trip by Earth around the Sun. The trip takes about 365 and a quarter days. A normal year on the calendar has 365 days. So about every four years, February gets one extra day. That year is called a leap year. The year 2026 ends on Thursday. 2027 will have 365 days. This week we find out how the calendar works."
+   },
+   {
+    "d": "2026-12-29",
+    "h": "Why do we have leap years?",
+    "o": "Earth takes about 365.2422 days to travel once around the Sun, a little more than the 365 days of a normal calendar year. The United States Naval Observatory says that if every year had 365 days, the calendar would fall short by about 0.2422 days each year. That sounds tiny, but it adds up: over 100 years the calendar and the seasons would move about 24 days apart. A leap year fixes this by adding one extra day, 29 February. The rule has two steps. A year that can be divided exactly by 4 is a leap year. But a year that ends a century is a leap year only if it can also be divided exactly by 400. So 1900 was not a leap year, 2000 was, and 2100 will not be. An older calendar, the Julian calendar, added a leap day every fourth year. That made its average year 365.25 days, which is slightly too long. The Gregorian calendar, introduced in 1582, corrected this with the century rule. Royal Museums Greenwich lists 2028 as a leap year. It is the next one, because 2027 cannot be divided exactly by 4.",
+    "x": "Earth's trip around the Sun takes a bit more than 365 days. A normal year on the calendar has 365 days. So each year the calendar ends a little too soon. To fix this, we add one extra day about every four years. That day is 29 February. A year with that day is called a leap year. Leap years help the months match the seasons. The next leap year is 2028."
+   },
+   {
+    "d": "2026-12-30",
+    "h": "Who made our calendar?",
+    "lock": "Wednesday: who made our calendar? The story behind the calendar introduced in 1582."
+   },
+   {
+    "d": "2026-12-31",
+    "h": "Who sees the New Year first?",
+    "lock": "Thursday: who sees the New Year first? Why midnight arrives at different times around the world."
+   },
+   {
+    "d": "2027-01-01",
+    "h": "Why does the year start on 1 January?",
+    "lock": "Friday: why does the year start on 1 January? And why some calendars begin the year on other days."
+   }
+  ],
+  "words": [
+   "calendar",
+   "cal-leap-year",
+   "cal-leap-day",
+   "cal-gregorian",
+   "cal-sun"
+  ],
+  "poll": {
+   "q": "Which calendar question would you most like answered this week?",
+   "a": [
+    [
+     "Leap years",
+     "Why February sometimes gets an extra day."
+    ],
+    [
+     "Who made it",
+     "Where the calendar we use came from."
+    ],
+    [
+     "New Year first",
+     "Which places reach midnight before others."
+    ],
+    [
+     "Why 1 January",
+     "Why the year starts on that day."
+    ]
+   ]
+  },
+  "talk": "Look at a calendar for 2027 with someone at home. Which dates matter most to your family, and how do you count down to them?"
+ }
+}

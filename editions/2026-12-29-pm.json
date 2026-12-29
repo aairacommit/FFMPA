@@ -64,17 +64,17 @@
    "date": "2026-12-29",
    "kind": "news",
    "x": {
-    "t": "Helpers work all night to move tourists out of snowy Sonamarg",
+    "t": "Helpers move hundreds of tourists out of snowy Sonamarg",
     "b": [
-     "Helpers worked all through the night in snowy [[sm-sonamarg|Sonamarg]], in Kashmir. They moved hundreds of [[sm-stranded|stranded]], or stuck, tourists out safely.",
+     "Helpers have moved hundreds of [[sm-stranded|stranded]], or stuck, tourists out of snowy [[sm-sonamarg|Sonamarg]], in Kashmir.",
      "The snow there is more than 10 feet deep. That is about 3 metres. Road teams cleared the way.",
      "It was a very cold night too. In Gulmarg, another place in Kashmir, it was 12.5 degrees below zero. More tourists were due to leave on Tuesday."
     ]
    },
    "o": {
-    "t": "Hundreds of tourists moved out of Sonamarg on a freezing night",
+    "t": "Hundreds of tourists moved out of snowbound Sonamarg",
     "b": [
-     "Rescue teams worked through the night, from Monday into Tuesday 29 December, to move hundreds of [[sm-stranded|stranded]] tourists out of [[sm-sonamarg|Sonamarg]] in Jammu and Kashmir, police said. Stranded means stuck and unable to leave. Sonamarg has more than 10 feet (about 3 metres) of snow.",
+     "Since Monday evening, 28 December, rescue teams have moved hundreds of [[sm-stranded|stranded]] tourists out of [[sm-sonamarg|Sonamarg]] in Jammu and Kashmir, police said. Stranded means stuck and unable to leave. Sonamarg has more than 10 feet (about 3 metres) of snow.",
      "Road teams from the Border Roads Organisation cleared the snow from the roads. They were helped by members of the Central Reserve Police Force (CRPF), a national police force.",
      "It was also the coldest night of the season so far in Srinagar, where the [[sm-minimum|minimum temperature]], the lowest reading, was minus 4.5°C on Tuesday. In Gulmarg it was minus 12.5°C, and in Pahalgam minus 4.4°C. Rescue work went on, and more tourists were due to be moved out on Tuesday."
     ]
@@ -598,8 +598,8 @@
  },
  "deep": {
   "in-sonamarg-tourists-rescued": {
-   "ctx": "More than 10 feet of snow in Sonamarg blocked the roads and left tourists stuck there. On Monday evening, 28 December, the first tourists began leaving in vehicles, and rescue teams kept working through Monday night into Tuesday. Teams from the Border Roads Organisation cleared the roads, helped by the Central Reserve Police Force.",
-   "ask": "When a rescue has to happen on a freezing night, is it better to keep working in the dark so people get out sooner, or to pause until daylight when conditions may be safer for the rescuers?",
+   "ctx": "More than 10 feet of snow in Sonamarg blocked the roads and left tourists stuck there. On Monday evening, 28 December, the first tourists began leaving in vehicles, and rescue work continued on Tuesday 29 December. Teams from the Border Roads Organisation cleared the roads, helped by the Central Reserve Police Force.",
+   "ask": "When deep snow blocks the roads, should tourists be moved out as soon as possible, or wait until the roads are fully cleared and safer?",
    "jobs": [
     "Road engineer",
     "Meteorologist",
@@ -701,14 +701,14 @@
  "xkeys": {
   "in-sonamarg-tourists-rescued": {
    "type": "check",
-   "q": "Did the helpers stop working when it got dark?",
+   "q": "Did helpers move tourists out of snowy Sonamarg?",
    "a": [
-    "No, they worked all night",
-    "Yes, they stopped"
+    "Yes, hundreds of them",
+    "No, nobody left"
    ],
    "c": 0,
-   "right": "Right! The helpers worked all through the night.",
-   "wrong": "Not quite. The helpers worked all through the night."
+   "right": "Right! Helpers moved hundreds of tourists out.",
+   "wrong": "Not quite. Helpers moved hundreds of tourists out."
   },
   "g-wwa-climate-2026": {
    "type": "check",
@@ -820,7 +820,7 @@
    "b": [
     "Chess is a board game for two players. The board is a grid of 8 squares by 8, which makes 64 squares. Each player starts with 16 pieces: one king, one queen, two rooks, two bishops, two knights and eight pawns. The player with the white pieces moves first.",
     "A king that is attacked by one of the other player's pieces is said to be in check. If the king is in check and cannot get out of check, that is checkmate.",
-    "Chess grew out of chaturanga, an old Indian board game for two players. One chess reference site says it was invented at least 1,500 years ago and calls it the earliest predecessor of chess, which means the earliest game that came before it. The name means \"four limbs\" in Sanskrit. From India the game spread westwards. The word checkmate goes back to the Persian words shah mat."
+    "Chess grew out of chaturanga, an old Indian board game for two players. It was played in India more than 1,300 years ago, and it is seen as the earliest game that chess grew from. The name means \"four limbs\" in Sanskrit. From India the game spread westwards. The word checkmate goes back to the Persian words shah mat."
    ],
    "remember": "Chess is played on 64 squares, with 16 pieces for each player. It grew out of chaturanga, a game played in India more than 1,300 years ago.",
    "q": "What is the name of the old Indian game that chess grew out of?",

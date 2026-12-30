@@ -131,72 +131,6 @@
    }
   },
   {
-   "id": "g-vega-c-iride-radar",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🛰️",
-   "date": "2026-12-28",
-   "kind": "news",
-   "x": {
-    "t": "Rocket carries six radar satellites into space",
-    "b": [
-     "A [[iride-vega-c|Vega-C]] rocket took off on 28 December. It flew from [[iride-kourou|Kourou]], in French Guiana. It carried six new satellites for Italy.",
-     "The satellites use [[iride-radar|radar]]. Radar sends out signals and measures what bounces back. So it can see the ground through clouds and in the dark.",
-     "The satellites can help map floods. They can also help emergency teams."
-    ]
-   },
-   "o": {
-    "t": "Europe's Vega-C rocket launches six radar satellites for Italy",
-    "b": [
-     "Europe's [[iride-vega-c|Vega-C]] rocket launched six Nimbus satellites on 28 December 2026. The flight, called VV31, left from Europe's Spaceport in [[iride-kourou|Kourou]], French Guiana, and was run by the Italian company Avio. The satellites are part of [[iride-iride|IRIDE]], an Earth-watching system that belongs to the Italian Space Agency and is developed with the European Space Agency.",
-     "The satellites carry a kind of [[iride-radar|radar]] called synthetic aperture radar, or SAR. A radar sends out its own signals and measures the echoes that bounce back from the ground. So it does not need sunlight, and it can see through clouds and in the dark.",
-     "Their pictures can help map floods, show where the ground is moving and spot areas at risk of landslides. This helps emergency teams. The satellites were built by Thales Alenia Space. The full Nimbus group will have 12 satellites, so six more are still to come."
-    ]
-   },
-   "think": "Radar satellites can see through clouds and in the dark. What other jobs do you think a satellite like this could help with?",
-   "quiz": {
-    "q": "How many satellites will the full Nimbus group have?",
-    "a": [
-     "12",
-     "6",
-     "24",
-     "100"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "CNES, 28 Dec",
-     "https://cnes.fr/en/node/3008"
-    ],
-    [
-     "Milano Finanza, 28 Dec",
-     "https://www.milanofinanza.it/news/avio-porta-in-orbita-sei-satelliti-della-costellazione-nimbus-sar-nuovo-successo-per-vega-c-202612281339556692"
-    ],
-    [
-     "Quotidiano Nazionale, 28 Dec",
-     "https://www.quotidiano.net/economia/iride-in-orbita-sei-nuovi-satelliti-radar-italiani-s6414haw"
-    ],
-    [
-     "Aviation News, 28 Dec",
-     "https://aviationnews.eu/news/2026/12/europes-vega-c-rocket-successfully-launches-six-iride-radar-satellites-from-kourou/"
-    ],
-    [
-     "ESA explainer: Introduction to a SAR system",
-     "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Onboard_Data_Processing/Introduction_to_a_SAR_System"
-    ],
-    [
-     "NASA Earthdata explainer: What is SAR?",
-     "https://www.earthdata.nasa.gov/learn/what-is-sar"
-    ]
-   ],
-   "where": {
-    "n": "Kourou, French Guiana",
-    "lat": 5.2,
-    "lon": -52.8
-   }
-  },
-  {
    "id": "in-sport-2026-review",
    "scope": "IN",
    "cat": "sports",
@@ -448,48 +382,6 @@
   }
  ],
  "glossary": {
-  "calendar": [
-   "Calendar",
-   "words",
-   "A chart that shows the days and months of a year.",
-   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
-  ],
-  "cal-saka": [
-   "National Calendar of India",
-   "civics",
-   "A calendar that India uses along with the Gregorian calendar.",
-   "India's National Calendar is based on the Saka Era, and its first month is Chaitra. It has been used alongside the Gregorian calendar since 22 March 1957."
-  ],
-  "cal-gregorian": [
-   "Gregorian calendar",
-   "words",
-   "The name of the calendar with 12 months that is used today.",
-   "The calendar used today. It has 12 months and was introduced in 1582 by Pope Gregory XIII. The website timeanddate.com calls it the most widely used calendar in the world."
-  ],
-  "cal-sun": [
-   "The Sun",
-   "science",
-   "The star that Earth travels around.",
-   "The star that Earth travels around. One trip takes about 365 and a quarter days."
-  ],
-  "astronaut": [
-   "Astronaut",
-   "words",
-   "A person who travels and works in space.",
-   "A person trained to travel and work in space."
-  ],
-  "tournament": [
-   "Tournament",
-   "words",
-   "A contest with many games to find a winner.",
-   "A competition in which many players or teams play a series of games to find a winner."
-  ],
-  "cal-julian": [
-   "Julian calendar",
-   "words",
-   "An older calendar, named after Julius Caesar.",
-   "The calendar that Julius Caesar brought in more than 2,000 years ago. Its average year of 365.25 days was slightly too long, so the Gregorian calendar replaced it from 1582."
-  ],
   "cal-leap-year": [
    "Leap year",
    "science",
@@ -501,6 +393,48 @@
    "science",
    "The extra day in a leap year. It is 29 February.",
    "The extra day added to February in a leap year, about every four years. It is 29 February."
+  ],
+  "cal-gregorian": [
+   "Gregorian calendar",
+   "words",
+   "The name of the calendar with 12 months that is used today.",
+   "The calendar used today. It has 12 months and was introduced in 1582 by Pope Gregory XIII. The website timeanddate.com calls it the most widely used calendar in the world."
+  ],
+  "cal-julian": [
+   "Julian calendar",
+   "words",
+   "An older calendar, named after Julius Caesar.",
+   "The calendar that Julius Caesar brought in more than 2,000 years ago. Its average year of 365.25 days was slightly too long, so the Gregorian calendar replaced it from 1582."
+  ],
+  "cal-saka": [
+   "National Calendar of India",
+   "civics",
+   "A calendar that India uses along with the Gregorian calendar.",
+   "India's National Calendar is based on the Saka Era, and its first month is Chaitra. It has been used alongside the Gregorian calendar since 22 March 1957."
+  ],
+  "calendar": [
+   "Calendar",
+   "words",
+   "A chart that shows the days and months of a year.",
+   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
+  ],
+  "cal-sun": [
+   "The Sun",
+   "science",
+   "The star that Earth travels around.",
+   "The star that Earth travels around. One trip takes about 365 and a quarter days."
+  ],
+  "tournament": [
+   "Tournament",
+   "words",
+   "A contest with many games to find a winner.",
+   "A competition in which many players or teams play a series of games to find a winner."
+  ],
+  "astronaut": [
+   "Astronaut",
+   "words",
+   "A person who travels and works in space.",
+   "A person trained to travel and work in space."
   ],
   "parl-parliament": [
    "Parliament",
@@ -561,30 +495,6 @@
    "words",
    "A set of matches between the same two teams.",
    "A set of matches between the same two teams."
-  ],
-  "iride-vega-c": [
-   "Vega-C",
-   "tech",
-   "A rocket from Europe that carries satellites into space.",
-   "A light rocket from Europe with four stages, or parts. It carries satellites up into orbit around Earth."
-  ],
-  "iride-kourou": [
-   "Kourou",
-   "places",
-   "A town in French Guiana, in South America. Europe launches rockets from there.",
-   "A town in French Guiana, in South America. Europe's Spaceport, also called the Guiana Space Centre, is there."
-  ],
-  "iride-iride": [
-   "IRIDE",
-   "tech",
-   "A group of Italian satellites that watch the Earth.",
-   "An Earth-watching satellite system that belongs to the Italian Space Agency. It is developed with the European Space Agency."
-  ],
-  "iride-radar": [
-   "Radar",
-   "science",
-   "A way of seeing by sending out signals and measuring what bounces back.",
-   "A way of finding and picturing things by sending out signals and recording the echoes that bounce back. It works without sunlight and can see through clouds."
   ],
   "isr-hockey": [
    "Hockey",
@@ -708,15 +618,6 @@
     "Meteorologist (forecasts the weather, which helps sports events plan ahead)"
    ]
   },
-  "g-vega-c-iride-radar": {
-   "ctx": "IRIDE belongs to the Italian Space Agency, and ESA coordinates the development of its Nimbus radar satellites, which Thales Alenia Space built as the main contractor. VV31 was the third Vega-C flight run directly by Avio. NASA explains that radar of this kind is an active sensor: it sends out a pulse of energy and records how much is reflected back, so it can picture land even when clouds cover it.",
-   "ask": "Should a country build its own Earth-watching satellites, or rely on pictures shared from satellites that belong to other countries and groups? What are the good points of each choice?",
-   "jobs": [
-    "Satellite engineer (designs and builds spacecraft and the instruments they carry)",
-    "Remote sensing scientist (studies Earth using pictures and data from satellites)",
-    "Emergency planner (helps communities get ready for and respond to floods and landslides)"
-   ]
-  },
   "in-sport-2026-review": {
    "ctx": "Year-end reviews by the news agency PTI and by National Herald both name these three achievements among the highlights of Indian sport in 2026. Manisha Bhanwala won her 59kg world final 8-6 against a wrestler from the USA. FIDE, which runs world chess, reported that Vaishali won the Women's Candidates outright with 8.5 out of 14 and will challenge Ju Wenjun for the Women's World Championship.",
    "ask": "Should a country spend more money on sports where its athletes are already winning, or on sports where it is still building up? What are the good points of each choice?",
@@ -765,11 +666,6 @@
    "v": "6",
    "l": "wickets for Nathan Smith"
   },
-  "g-vega-c-iride-radar": {
-   "type": "number",
-   "v": "6",
-   "l": "radar satellites launched"
-  },
   "in-sport-2026-review": {
    "type": "number",
    "v": "44",
@@ -808,17 +704,6 @@
    "c": 1,
    "right": "Right! Rain stopped the match, so it was a draw and nobody won.",
    "wrong": "Not quite. Rain stopped the match, so it was a draw and nobody won."
-  },
-  "g-vega-c-iride-radar": {
-   "type": "check",
-   "q": "Can these radar satellites see the ground through clouds?",
-   "a": [
-    "Yes, even in the dark",
-    "No, only on clear days"
-   ],
-   "c": 0,
-   "right": "Right! Radar can see the ground through clouds and in the dark.",
-   "wrong": "Not quite. Radar can see the ground through clouds and in the dark."
   },
   "in-sport-2026-review": {
    "type": "check",
@@ -932,8 +817,8 @@
    "o": "The Merriam-Webster dictionary says tournament comes from the Middle English word tornement, which came from French. It dates the first known use to the 13th century. At that time, it says, the word meant a sport for knights on horseback."
   },
   {
-   "k": "iride-radar",
-   "o": "The Merriam-Webster dictionary says the word radar comes from the words radio detecting and ranging. It says the word's first known use was in 1941."
+   "k": "unsc-veto",
+   "o": "The Merriam-Webster dictionary says veto is a Latin word meaning \"I forbid\". It comes from the Latin verb vetare, to forbid."
   }
  ],
  "puzzles": {

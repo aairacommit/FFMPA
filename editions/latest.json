@@ -1,575 +1,1135 @@
 {
  "schema": 1,
- "date": "2026-12-29",
- "edition": "pm",
+ "date": "2026-12-30",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-crosspelta-dinosaur",
+   "id": "g-iss-cooling-restored",
    "scope": "global",
-   "cat": "science",
-   "emoji": "🦕",
-   "date": "2026-12-28",
-   "kind": "news",
-   "x": {
-    "t": "A spiky armoured dinosaur gets a name",
-    "b": [
-     "Scientists have named a new [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi. It had bony armour with spikes.",
-     "Its [[cp-fossil|fossils]] were found in eastern Utah, in the USA. They came from at least three animals. The animals were different sizes.",
-     "Crosspelta lived very long ago, early in a time called the [[cp-cretaceous|Cretaceous]]. Two scientists from Utah shared their findings on 25 December."
-    ]
-   },
-   "o": {
-    "t": "New spiky armoured dinosaur named from fossils found in Utah",
-    "b": [
-     "Scientists have named a new [[cp-ankylosaur|ankylosaur]], a kind of armoured [[dinosaur|dinosaur]]. It is called Crosspelta deblieuxi, and its [[cp-fossil|fossils]] were found in eastern Utah, USA.",
-     "The fossils were found in rock layers called the Cedar Mountain Formation. They date from the very start of the [[cp-cretaceous|Cretaceous period]], a time in Earth's history when dinosaurs lived. The bones come from at least three animals of different sizes. They include bones from the hips, the backbone and an upper arm, and bony armour plates with spines.",
-     "Two scientists at the Utah Geological Survey, James Kirkland and Ethan Warner-Cowgill, described the new dinosaur. Their paper was published on 25 December in Geology of the Intermountain West, a science journal."
-    ]
-   },
-   "think": "If you could study one dinosaur fossil, what would you most want to find out about the animal?",
-   "quiz": {
-    "q": "The fossils of Crosspelta came from at least how many animals?",
-    "a": [
-     "One",
-     "Two",
-     "Three",
-     "Twenty"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Geology of the Intermountain West, 25 Dec",
-     "https://www.giw.utahgeology.org/index.php/GIW/article/view/173"
-    ],
-    [
-     "Sci.News, 28 Dec",
-     "https://www.sci.news/paleontology/crosspelta-deblieuxi-15296.html"
-    ]
-   ],
-   "where": {
-    "n": "Eastern Utah, USA",
-    "lat": 38.8,
-    "lon": -109.6
-   }
-  },
-  {
-   "id": "in-sonamarg-tourists-rescued",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "❄️",
+   "cat": "space",
+   "emoji": "🔧",
    "date": "2026-12-29",
    "kind": "news",
    "x": {
-    "t": "Helpers move hundreds of tourists out of snowy Sonamarg",
+    "t": "Space Station cooling fixed after three spacewalks",
     "b": [
-     "Helpers have moved hundreds of [[sm-stranded|stranded]], or stuck, tourists out of snowy [[sm-sonamarg|Sonamarg]], in Kashmir.",
-     "The snow there is more than 10 feet deep. That is about 3 metres. Road teams cleared the way.",
-     "It was a very cold night too. In Gulmarg, another place in Kashmir, it was 12.5 degrees below zero."
+     "Two [[astronaut|astronauts]] have fixed the cooling on the [[iss-station|International Space Station]]. It took three trips outside.",
+     "Machines get hot when they work. A cooling loop carries that heat away. Its [[iss-pump|pump]] broke, and the loop stopped on 21 December.",
+     "Anil Menon and Joshua Kutryk fitted a spare pump. On Tuesday 29 December they joined its last pipes. Now the cooling works again."
     ]
    },
    "o": {
-    "t": "Hundreds of tourists moved out of snowbound Sonamarg",
+    "t": "Third spacewalk gets Space Station cooling loop working again",
     "b": [
-     "Since Monday evening, 28 December, rescue teams have moved hundreds of [[sm-stranded|stranded]] tourists out of [[sm-sonamarg|Sonamarg]] in Jammu and Kashmir, police said. Stranded means stuck and unable to leave. Sonamarg has more than 10 feet (about 3 metres) of snow.",
-     "Road teams from the Border Roads Organisation cleared the snow from the roads. They were helped by members of the Central Reserve Police Force (CRPF), a national police force.",
-     "It was also the coldest night of the season so far in Srinagar, where the [[sm-minimum|minimum temperature]], the lowest reading, was minus 4.5°C on Tuesday. In Gulmarg it was minus 12.5°C, and in Pahalgam minus 4.4°C. Rescue work continued on Tuesday."
+     "Two [[astronaut|astronauts]] have finished a repair outside the [[iss-station|International Space Station]] that took three [[iss-spacewalk|spacewalks]], trips outside a spacecraft in space. Anil Menon of NASA and Joshua Kutryk of the Canadian Space Agency ended the third one on Tuesday 29 December. It lasted 6 hours and 27 minutes.",
+     "The station's equipment makes heat as it works. Two [[iss-loop|cooling loops]] on the outside carry that heat away. They use [[iss-pump|pumps]], machines that push fluid through pipes. On 21 December one of them, Loop B, shut down.",
+     "On 24 December a stuck clamp stopped the astronauts from removing the failed pump. On 27 December they freed it, removed the pump and fitted a spare. On Tuesday they connected four fluid lines to the spare and moved the old pump to a storage platform outside. Teams on the ground started the new pump, and NASA says Loop B is working normally again."
     ]
    },
-   "think": "Road teams had to clear more than 3 metres of snow. How do you think they clear roads when the snow is that deep?",
+   "think": "The astronauts needed three tries to finish this repair. When have you had to try more than once to fix or finish something, and what helped you keep going?",
    "quiz": {
-    "q": "How cold did it get in Gulmarg?",
+    "q": "How long did the third spacewalk, on Tuesday 29 December, last?",
     "a": [
-     "0°C",
-     "Minus 4.5°C",
-     "Minus 12.5°C",
-     "Minus 30°C"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "PTI via Greater Kashmir, 29 Dec",
-     "https://www.greaterkashmir.com/kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated-12959313"
-    ],
-    [
-     "Deccan Herald, 29 Dec",
-     "https://www.deccanherald.com/india/jammu-and-kashmir/after-snowfall-kashmir-battles-freezing-nights-highway-disruptions-and-flight-curbs-4271052"
-    ],
-    [
-     "NationPress, 29 Dec",
-     "https://www.nationpress.com/national/sonamarg-snow-stranded-tourists-evacuated"
-    ],
-    [
-     "The Hawk, 29 Dec",
-     "https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/parts-of-dal-lake-freeze-as-srinagar-logs-coldest-night-black-ice-disrupts-airport-road-and-city-traffic"
-    ]
-   ],
-   "where": {
-    "n": "Sonamarg, Jammu and Kashmir",
-    "lat": 34.3,
-    "lon": 75.3
-   }
-  },
-  {
-   "id": "in-jaiswal-vht",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-29",
-   "kind": "news",
-   "x": {
-    "t": "Yashasvi Jaiswal scores his fourth hundred of the tournament",
-    "b": [
-     "Yashasvi Jaiswal plays cricket for Mumbai. On Tuesday, Mumbai played Haryana in [[jv-alur|Alur]].",
-     "Jaiswal scored 137 runs and was not out at the end. It was his fourth [[century|century]] in this year's [[jv-vht|Vijay Hazare Trophy]], a cricket competition. A century is 100 runs or more.",
-     "That equals a Mumbai [[jv-record|record]]. Jaiswal now shares it with Prithvi Shaw. Next, Haryana batted to try to beat Mumbai's score."
-    ]
-   },
-   "o": {
-    "t": "Jaiswal hits fourth century to equal a Mumbai record",
-    "b": [
-     "Yashasvi Jaiswal scored 137 not out for Mumbai against Haryana on Tuesday 29 December. Not out means he was still batting when Mumbai's innings ended. The match was in the [[jv-vht|Vijay Hazare Trophy]], a competition where each team bats for up to 50 overs. It was played at the Alur Cricket Ground in [[jv-alur|Alur]].",
-     "Jaiswal reached his [[century|century]], a score of 100 runs, in 114 balls. Later in his innings, he had to retire hurt, which means leaving the field because he was hurt, without being out. He came back to bat and faced 136 balls in all.",
-     "It was his fourth century of the 2026-27 tournament. That equals Prithvi Shaw's Mumbai [[jv-record|record]] for the most centuries in one edition. Mumbai finished with just over 300 runs, and Haryana then batted to try to beat that total."
-    ]
-   },
-   "think": "Jaiswal scored four centuries in one tournament. What do you think helps a player do well again and again?",
-   "quiz": {
-    "q": "How many centuries has Yashasvi Jaiswal scored in this year's Vijay Hazare Trophy?",
-    "a": [
-     "Two",
-     "Three",
-     "Four",
-     "Five"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "IANS, 29 Dec",
-     "https://ianslive.in/vht-jaiswal-hits-fourth-century-equals-shaws-mumbai-record-of-most-tons-in-single-editon--20261229131950"
-    ],
-    [
-     "NewsBytes, 29 Dec",
-     "https://www.newsbytesapp.com/news/sports/yashasvi-jaiswal-slams-his-fourth-ton-of-vht-2026-27/story"
-    ],
-    [
-     "Daily Jagran, 29 Dec",
-     "https://www.thedailyjagran.com/cricket/news/yashasvi-jaiswal-answers-odi-snub-with-fourth-century-in-vijay-hazare-trophy-2026-27-10341714"
-    ]
-   ],
-   "where": {
-    "n": "Alur",
-    "lat": 13.06,
-    "lon": 77.47
-   }
-  },
-  {
-   "id": "g-wwa-climate-2026",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🌦️",
-   "date": "2026-12-29",
-   "kind": "news",
-   "x": {
-    "t": "Scientists check if climate change made big weather events worse",
-    "b": [
-     "Some scientists study big weather events, like heatwaves and floods. They ask one question. Did [[ww-climate-change|climate change]] make them worse?",
-     "Across the world, November was more than 2 degrees Celsius warmer than before big factories. No month on record had been that much warmer.",
-     "This year, the [[ww-wwa|scientists]] listed 142 big weather events. They studied 24 of them closely. Climate change played a part in 19 of them."
-    ]
-   },
-   "o": {
-    "t": "Scientists link climate change to 19 of 24 extreme weather events",
-    "b": [
-     "Scientists can test whether [[ww-climate-change|climate change]] made a heatwave or a flood worse. This is called [[ww-attribution|attribution science]]. One group that does it is [[ww-wwa|World Weather Attribution]] (WWA), a network of researchers. It has published a look back at extreme weather in 2026.",
-     "The report comes after a record month. November 2026 was the first month on record when the world's average temperature was more than 2°C above [[ww-preindustrial|pre-industrial]] levels, meaning the average temperature before modern industry began.",
-     "WWA listed 142 extreme weather events worth considering in 2026 and studied 24 of them in depth. For each one, researchers checked whether climate change had played a role. They found that it played a role in 19 of the 24. In the other five, they did not find a clear link."
-    ]
-   },
-   "think": "Why do you think scientists also report the weather events where they found no clear link to climate change?",
-   "quiz": {
-    "q": "In how many of the 24 events studied in depth did climate change play a role?",
-    "a": [
-     "5",
-     "19",
-     "24",
-     "142"
+     "27 minutes",
+     "6 hours and 27 minutes",
+     "21 hours",
+     "Three days"
     ],
     "c": 1
    },
    "src": [
     [
-     "Al Jazeera, 29 Dec",
-     "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+     "NASA Space Station blog, 29 Dec",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
     ],
     [
-     "Mongabay, 29 Dec",
-     "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
+     "Spaceflight Now, 29 Dec",
+     "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
+    ],
+    [
+     "NASA Space Station blog, 27 Dec",
+     "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+    ],
+    [
+     "Anadolu Agency, 27 Dec",
+     "https://aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755"
     ]
    ]
   },
   {
-   "id": "in-anti-doping-bill",
+   "id": "in-world-blitz-indians",
    "scope": "IN",
-   "cat": "civics",
-   "emoji": "🏅",
+   "cat": "sports",
+   "emoji": "♟️",
    "date": "2026-12-29",
    "kind": "news",
    "x": {
-    "t": "India's lawmakers look at a new law to keep sport fair",
+    "t": "Indian players near the top in super-fast chess",
     "b": [
-     "Using banned drugs to do better in sport is called [[ad-doping|doping]]. It breaks the rules.",
-     "India's lawmakers are looking at a new law. It would bring tougher punishments for people who give athletes banned drugs. Punishments would be even tougher if the athlete is under 18.",
-     "One part of [[ad-parliament|Parliament]] has said yes. The other part took it up on Tuesday. Both must agree before it becomes law."
+     "A big chess [[tournament|tournament]] is on in [[blz-istanbul|Istanbul]], Türkiye. It is the World [[blz-blitz|Blitz]] Championship.",
+     "Blitz is very fast chess. Each player gets just three minutes, plus two seconds for every move.",
+     "After Tuesday 29 December, Hans Niemann is in first place. India's Arjun Erigaisi is one point behind. R Praggnanandhaa and Pranav Venkatesh, also from India, are close too. The last rounds are set for Wednesday 30 December."
     ]
    },
    "o": {
-    "t": "Lok Sabha takes up tougher rules on giving athletes banned drugs",
+    "t": "Indians close to the leaders after day one of World Blitz chess",
     "b": [
-     "Sports Minister Mansukh Mandaviya presented the National Anti-Doping (Amendment) [[ad-bill|Bill]], 2026 in the [[ad-lok-sabha|Lok Sabha]], one of Parliament's two houses, on Tuesday 29 December. A bill is a proposed law; this one would change India's 2022 anti-doping law. [[ad-doping|Doping]] means using banned drugs or methods to do better in sport.",
-     "People who sell or supply banned substances to athletes could face up to five years in prison, a fine of up to Rs 2 lakh, or both. For an athlete under 18, it is up to 10 years, a fine of up to Rs 5 lakh, or both.",
-     "It would bring India's rules in line with a new version of the world anti-doping rules, set by the [[ad-wada|World Anti-Doping Agency]], that starts in 2027. The Rajya Sabha, Parliament's other house, passed the bill last week. A bill becomes a law only after both houses pass it."
+     "Several Indian players are close to the leaders after the first day of the World [[blz-blitz|Blitz]] Championship in [[blz-istanbul|Istanbul]], Türkiye. Blitz is very fast chess: each player has 3 minutes for the whole game, plus 2 extra seconds for every move.",
+     "One [[tournament|tournament]], called the open, has 19 [[blz-round|rounds]], and 13 were played on Tuesday 29 December. Hans Niemann leads with 10.5 points. Arjun Erigaisi has 9.5, one point behind. R Praggnanandhaa and Pranav Venkatesh, who won the World Rapid title on Monday, are among 17 players on 9.",
+     "In the women's tournament, Song Yuxin of China leads with 9 points from 10 rounds. An 11-year-old player is second, half a point behind. Six open rounds and five women's rounds are scheduled for Wednesday 30 December. After that, the top four in each event go on to a [[blz-knockout|knockout]]: semi-finals, then a final."
     ]
    },
-   "think": "Why do you think the bill gives a tougher punishment when the athlete is under 18?",
+   "think": "Would you play a game better with lots of time to think, or when you have to decide quickly? Why?",
    "quiz": {
-    "q": "Under the bill, what is the longest prison time for giving banned drugs to an athlete under 18?",
+    "q": "How much time does each player start with in a game at the World Blitz Championship?",
     "a": [
-     "1 year",
-     "5 years",
-     "10 years",
-     "20 years"
+     "3 minutes",
+     "15 minutes",
+     "One hour",
+     "As long as they like"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "FIDE, 29 Dec",
+     "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+    ],
+    [
+     "The Week in Chess, 23 Dec (standings after 29 Dec)",
+     "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026"
+    ],
+    [
+     "ChessBase, 29 Dec",
+     "https://en.chessbase.com/post/world-rapid-blitz-2026-live"
+    ],
+    [
+     "Chess.com, 29 Dec",
+     "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
+    ],
+    [
+     "PTI via The Week, 26 Dec",
+     "https://www.theweek.in/wire-updates/sports/2026/12/26/vaishali-vantika-shine-as-erigaisi-praggnanandhaa-stumble-at-world-rapid.html"
+    ],
+    [
+     "Deccan Herald, 29 Dec",
+     "https://www.deccanherald.com/sports/other-sports/a-performance-for-the-ages-pranav-wins-world-rapid-chess-championship-4270626"
+    ]
+   ],
+   "where": {
+    "n": "Istanbul, Türkiye",
+    "lat": 41.0,
+    "lon": 29.0
+   }
+  },
+  {
+   "id": "g-alhambra-possible-palace",
+   "scope": "global",
+   "cat": "history",
+   "emoji": "🏰",
+   "date": "2026-12-27",
+   "kind": "news",
+   "x": {
+    "t": "An old plan leads to a possible lost palace",
+    "b": [
+     "Experts in Spain may have found a lost palace. It lies beside the [[alh-alhambra|Alhambra]] in Granada.",
+     "A plan from 1924 had a pencil mark there. [[alh-archaeologist|Archaeologists]] began digging in November. They found brick floors, old walls and four small holes.",
+     "The holes may have held plants in a garden. The experts say it is only a possible palace. A three-year study is planned to find out more."
+    ]
+   },
+   "o": {
+    "t": "Possible lost palace found near Spain's Alhambra after 1924 clue",
+    "b": [
+     "[[alh-archaeologist|Archaeologists]], people who dig to study the past, have found what may be a lost palace in Granada, Spain. It lies on land above the [[alh-alhambra|Alhambra]], a walled city of palaces. One clue was a pencil mark on a plan from 1924.",
+     "Digging began in November 2026. The team uncovered a building about 41 metres long and 12 metres wide. It has brick floors in a zigzag pattern, walls with some [[alh-plaster|plaster]] left, and stone paving outside. Four small holes may be pits where plants grew. The team pictures reception halls and a garden with four beds.",
+     "It was probably built in the time of Muhammad V, a [[alh-nasrid|Nasrid]] ruler who reigned from 1362 to 1391. The Nasrids were a royal family of sultans, or rulers. For now it is only a possible palace: the idea still has to be tested. A three-year research project is planned."
+    ]
+   },
+   "think": "If you found a very old map with a mystery mark on it, how would you decide whether it was worth digging there?",
+   "quiz": {
+    "q": "In which year was the plan drawn that hinted at the buried building?",
+    "a": [
+     "1362",
+     "1391",
+     "1924",
+     "2026"
     ],
     "c": 2
    },
    "src": [
     [
-     "Outlook India, 29 Dec",
-     "https://www.outlookindia.com/national/anti-doping-railways-and-tobacco-board-amendment-bills-on-lok-sabha-agenda-today-what-the-three-legislations-propose"
+     "HeritageDaily, 27 Dec",
+     "https://www.heritagedaily.com/2026/12/possible-14th-century-nasrid-royal-palace-unearthed-at-the-alhambra/160500"
     ],
     [
-     "ANI via The Tribune, 29 Dec",
-     "https://www.tribuneindia.com/news/sports/mansukh-mandaviya-moves-national-anti-doping-amendment-bill-2026-in-lok-sabha"
+     "El Debate, 27 Dec",
+     "https://www.eldebate.com/espana/andalucia/20261227/plano-1924conduce-hallazgo-posible-palacio-nazari-junto-alhambra_495669.html"
     ],
     [
-     "NationPress, 29 Dec",
-     "https://www.nationpress.com/national/anti-doping-bill-targets-drug-supply-chains"
+     "Infobae, 27 Dec",
+     "https://infobae.com/espana/2026/12/27/las-teorias-de-1924-se-confirman-un-siglo-despues-descubren-otro-posible-palacio-nazari-en-la-alhambra-que-pudo-pertenecer-a-una-familia-real"
     ]
    ],
    "where": {
-    "n": "New Delhi, India",
+    "n": "Granada, Spain",
+    "lat": 37.2,
+    "lon": -3.6
+   }
+  },
+  {
+   "id": "in-north-india-fog-alert",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌫️",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Thick fog warning for Delhi and nearby states",
+    "b": [
+     "India's weather office warned of very thick [[fog-fog|fog]] on Tuesday 29 December. The warning was for [[fog-delhi|Delhi]], Punjab, Haryana and parts of Uttar Pradesh.",
+     "Fog is a cloud that sits on the ground. It is made of tiny drops of water.",
+     "Fog often forms on cold, still winter nights. It usually goes away after sunrise, when the ground warms. A [[fog-warning|weather warning]] helps people plan and travel carefully."
+    ]
+   },
+   "o": {
+    "t": "Weather office warns of very dense fog over north India",
+    "b": [
+     "The [[fog-imd|India Meteorological Department]] (IMD), India's national weather office, warned of very dense, or very thick, [[fog-fog|fog]] for Tuesday 29 December. The warning covered [[fog-delhi|Delhi]] and the nearby northern states of Punjab, Haryana and parts of Uttar Pradesh.",
+     "Fog is a cloud at ground level, made of tiny water droplets hanging in the air. Weather scientists call it fog when people can see less than 1,000 metres ahead. One common kind, called [[fog-radiation|radiation fog]], usually forms in winter on clear, calm nights. The ground loses heat, the air just above it cools, and water vapour, the invisible water in the air, turns into droplets.",
+     "A [[fog-warning|weather warning]] tells people early what the weather is expected to do, so they can plan. Dense fog can slow travel, because people cannot see far ahead. Radiation fog usually clears soon after sunrise, as the ground warms up again."
+    ]
+   },
+   "think": "How would you change your morning if you woke up and could not see the end of your street?",
+   "quiz": {
+    "q": "What is fog made of?",
+    "a": [
+     "Smoke from fires",
+     "Fine dust from roads",
+     "Tiny water droplets",
+     "Small flakes of snow"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "News On AIR, 29 Dec",
+     "https://newsonair.gov.in/imd-issues-red-alert-for-very-dense-fog-over-delhi-uttar-pradesh-punjab-and-haryana/"
+    ],
+    [
+     "Business Today, 29 Dec",
+     "https://www.businesstoday.in/india/story/delhi-ncr-weather-imd-warns-of-cold-wave-snowfall-across-north-india-several-flights-61-trains-dealyed-576069-2026-12-29"
+    ],
+    [
+     "Met Office fog guide",
+     "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog"
+    ],
+    [
+     "US National Weather Service fog guide",
+     "https://weather.gov/safety/fog-radiation"
+    ]
+   ],
+   "where": {
+    "n": "Delhi, India",
     "lat": 28.6,
     "lon": 77.2
    }
   },
   {
-   "id": "g-bedingham-182-centurion",
+   "id": "g-sydney-new-year-fireworks",
    "scope": "global",
-   "cat": "sports",
-   "emoji": "🏏",
+   "cat": "culture",
+   "emoji": "🎆",
    "date": "2026-12-29",
    "kind": "news",
    "x": {
-    "t": "South Africa set England 409 runs to win in Centurion",
+    "t": "Sydney gets its New Year fireworks ready",
     "b": [
-     "South Africa and England are playing a [[ct-test|Test match]] in [[ct-centurion|Centurion]], South Africa. A Test match is the longest kind of cricket match.",
-     "On Tuesday, South Africa finished batting. England needed 409 runs to win. That was their [[ct-target|target]].",
-     "South Africa's Kagiso Rabada then took three [[ct-wicket|wickets]]. By lunch, England had 81 runs, with five batters out. The match was still going on."
+     "[[syd-sydney|Sydney]] is a city in Australia. It is getting ready for New Year's Eve.",
+     "The city plans a huge [[syd-fireworks|fireworks]] show on Thursday 31 December. About nine [[syd-tonne|tonnes]] of fireworks will be used. Many will launch from the [[syd-bridge|Sydney Harbour Bridge]].",
+     "There will be two shows. One starts at 9pm. The other starts at midnight, as 2027 begins."
     ]
    },
    "o": {
-    "t": "Rabada strikes as England chase 409 to win in Centurion",
+    "t": "Sydney sets up about nine tonnes of New Year fireworks",
     "b": [
-     "South Africa were all out for 428 on Tuesday 29 December, day four of the second [[ct-test|Test]] against England at [[ct-centurion|Centurion]], South Africa. Marco Jansen finished on 70 not out, meaning he was still batting when the [[ct-innings|innings]] ended.",
-     "That set England a [[ct-target|target]] of 409, the runs they must score to win. Fast bowler Kagiso Rabada then took three [[ct-wicket|wickets]], getting three batters out. Two fell to consecutive balls, one straight after the other. At lunch, England were 81 for 5, meaning 81 runs with five batters out. They needed 328 more.",
-     "England won the first Test, so they lead the three-match series 1-0. If South Africa win here, the series will be 1-1 with one Test left. The match was still going on at lunch on day four."
+     "[[syd-sydney|Sydney]], in Australia, is getting ready for its New Year's Eve [[syd-fireworks|fireworks]] on Thursday 31 December. On Tuesday 29 December, the City of Sydney, the council that runs the event, said crews were finishing the set-up.",
+     "The numbers are big. Organisers plan to use about nine [[syd-tonne|tonnes]] of fireworks, including 13,500 aerial shells, which are fireworks that burst high in the sky. About 40,000 [[syd-pyro|pyrotechnic]] effects are planned. Many will launch from the [[syd-bridge|Sydney Harbour Bridge]], and others from the Sydney Opera House, barges and rooftops around the harbour.",
+     "There will be two shows. The first, called Calling Country, starts at 9pm. The second starts at midnight, as 2027 begins in Sydney. The same fireworks company has made the display for about 30 years. Both shows are due to light up the harbour on Thursday night."
     ]
    },
-   "think": "Two England batters were out on back-to-back balls. How can you stay calm when things go wrong quickly?",
+   "think": "If you could plan a celebration for your town to welcome the new year, what would it look and sound like?",
    "quiz": {
-    "q": "What target did South Africa set England to win the match?",
+    "q": "How many aerial shells do organisers plan to use in Sydney's fireworks?",
     "a": [
-     "81",
-     "182",
-     "409",
-     "428"
+     "135",
+     "1,350",
+     "13,500",
+     "13 million"
     ],
     "c": 2
    },
    "src": [
     [
-     "AP via Yahoo Sports, 29 Dec",
-     "https://sports.yahoo.com/cricket/articles/paceman-rabada-wrecks-england-top-112839216.html"
+     "City of Sydney media release, 29 Dec",
+     "https://newshub.medianet.com.au/2026/12/ready-set-sydney-prepares-for-2027/188133/"
     ],
     [
-     "Reuters via Cyprus Mail, 29 Dec",
-     "https://cyprus-mail.com/2026/12/29/rabada-takes-three-wickets-as-south-africa-close-in-on-victory-over-england"
+     "Sydney Morning Herald (KhanList repost), 3 Dec",
+     "https://khanlist.com/story/a-fly-through-the-galaxy-sydneys-record-new-years-eve-5c8083ed"
     ],
     [
-     "SA Cricket Mag, 29 Dec",
-     "https://www.sacricketmag.com/rabada-rocks-england-before-lunch/"
-    ],
-    [
-     "IOL, 29 Dec",
-     "https://iol.co.za/sport/cricket/proteas/2026-12-29-kagiso-rabada-breathes-fire-as-proteas-close-in-on-centurion-series-levelling-victory/"
+     "Transport for NSW, 22 Dec",
+     "https://transportnsw.info/events/2026/12/sydney-new-years-eve-2026"
     ]
    ],
    "where": {
-    "n": "Centurion, South Africa",
-    "lat": -25.86,
-    "lon": 28.18
+    "n": "Sydney, Australia",
+    "lat": -33.9,
+    "lon": 151.2
    }
   },
   {
-   "id": "in-ojanvu-quantum-computer",
+   "id": "in-india-women-t20-south-africa",
    "scope": "IN",
-   "cat": "tech",
-   "emoji": "💡",
+   "cat": "sports",
+   "emoji": "🏏",
    "date": "2026-12-29",
    "kind": "news",
    "x": {
-    "t": "A Hyderabad company shows a quantum computer that uses light",
+    "t": "South Africa beat India to level the cricket series",
     "b": [
-     "A company in [[qc-hyderabad|Hyderabad]] has shown a new [[qc-quantum-computer|quantum computer]]. It is called Planck 2. It uses light to do its work.",
-     "Some quantum computers must be kept very, very cold. The company says Planck 2 works at room temperature. It says Planck 2 has 336 [[qc-qubit|qubits]], its working parts.",
-     "The company says other people can use it [[qc-cloud|online]], even from far away."
+     "India's women played [[iwt-t20|T20 cricket]] against South Africa on Tuesday 29 December. South Africa won by 29 runs.",
+     "The match was in [[iwt-potch|Potchefstroom]], a city in South Africa. South Africa scored 179 runs. India made 150. For India, [[iwt-amanjot|Amanjot Kaur]] scored 39 runs.",
+     "Each team has now won one match. The third and last match will decide the [[iwt-series|series]]."
     ]
    },
    "o": {
-    "t": "Hyderabad firm says its light-based quantum computer is online",
+    "t": "India women lose second T20 as South Africa level the series",
     "b": [
-     "Ojanvu Quantum Labs, a company based in [[qc-hyderabad|Hyderabad]], announced Planck 2 on Tuesday 29 December. It calls the machine a photonic [[qc-quantum-computer|quantum computer]]. Photonic means it uses light to do its computing.",
-     "The company says Planck 2 has 336 programmable [[qc-qubit|qubits]], the units it computes with. Several existing quantum computers need deep cooling, such as liquid helium or a super-cold fridge called a dilution refrigerator. The company says Planck 2 works at room temperature and needs neither.",
-     "Outside users can reach Planck 2 online through the company's quantum [[qc-cloud|cloud]]. Founder and CEO Siddhu Chelluru said: \"For quantum computing to become useful beyond research laboratories, access to the technology has to become simpler.\""
+     "South Africa's women beat India by 29 runs on Tuesday 29 December in [[iwt-potch|Potchefstroom]], South Africa. It was the second of three [[iwt-t20|T20 internationals]], short cricket matches in which each team bats for up to 20 overs. India had won the first match by five wickets, so the [[iwt-series|series]] is now level at one win each.",
+     "South Africa batted first and scored 179 runs for six wickets. A wicket is when a batter is out. Marizanne Kapp hit 71 runs from 39 balls. India then began their [[iwt-chase|run chase]], needing 180 to win, but finished on 150 for nine. Chloe Tryon took five wickets and was named player of the match. For India, [[iwt-amanjot|Amanjot Kaur]] made 39 not out and Smriti Mandhana 27.",
+     "The third and final match is due to be played in Potchefstroom on Wednesday 30 December. It will decide who wins the series."
     ]
    },
-   "think": "If you could use a quantum computer online, what puzzle or question would you want to try on it?",
+   "think": "India lost this match but can still win the series. How do you get ready to try again after something does not go your way?",
    "quiz": {
-    "q": "What does Planck 2 use to do its computing?",
+    "q": "By how many runs did South Africa win the second T20 international?",
     "a": [
-     "Sound",
-     "Light",
-     "Steam",
-     "Wind"
+     "5 runs",
+     "17 runs",
+     "29 runs",
+     "71 runs"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "ESPNcricinfo, 29 Dec",
+     "https://www.espn.com/cricket/series/24559/report/1548869/south-africa-women-vs-india-women-2nd-t20i-24559"
+    ],
+    [
+     "SA Cricket magazine, 29 Dec",
+     "https://www.sacricketmag.com/tryons-five-wicket-haul-sinks-india/"
+    ],
+    [
+     "Outlook India, 29 Dec",
+     "https://www.outlookindia.com/sports/cricket/india-women-vs-south-africa-women-2nd-t20i-live-score-pitch-report-runs-wicket-ind-w-vs-sa-w-liveblog-latest-commentary-scorecard"
+    ],
+    [
+     "SuperSport, 8 Aug",
+     "https://supersport.com/cricket/news/e85777bf-0bfc-41ea-b016-a100e5a675a8/proteas-womens-inbound-india-tour-schedule-revised-to-include-t20i-series"
+    ]
+   ],
+   "where": {
+    "n": "Potchefstroom, South Africa",
+    "lat": -26.7,
+    "lon": 27.1
+   }
+  },
+  {
+   "id": "g-social-media-age-rules-2027",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "📱",
+   "date": "2026-12-27",
+   "kind": "calendar",
+   "when": "1 January 2027",
+   "x": {
+    "t": "Coming up: age checks and age rules for social media",
+    "b": [
+     "Changes to [[sm-age-social-media|social media]] start on Friday 1 January. They are in two countries, [[sm-age-malaysia|Malaysia]] and [[sm-age-greece|Greece]].",
+     "In Malaysia, four big apps will start [[sm-age-check|age checks]]. People must be at least 16 to have an account. In Greece, a new law starts. Children under 15 cannot have accounts.",
+     "Some people say the rules keep children safe. Others worry about [[sm-age-privacy|privacy]]. They also ask if the checks will work."
+    ]
+   },
+   "o": {
+    "t": "Coming up: age checks in Malaysia, an under-15 rule in Greece",
+    "b": [
+     "On Friday 1 January 2027, changes to age rules for [[sm-age-social-media|social media]] accounts begin in two countries. In [[sm-age-malaysia|Malaysia]], in South East Asia, YouTube, Facebook, Instagram and TikTok will start checking ages to apply a minimum age of 16. In [[sm-age-greece|Greece]], in southern Europe, a law sets the minimum age at 15 on apps such as TikTok, Instagram, Facebook and X.",
+     "The apps must carry out [[sm-age-check|age verification]], a check of a user's real age. In Greece, two apps backed by the state can confirm a person's age.",
+     "Both countries' rules are meant to protect children online. Critics worry about [[sm-age-privacy|privacy]], because age checks can use personal details. Some people warn that teenagers may move to apps with fewer safety rules. Australia brought in a similar rule first, and checking ages has proved hard there. Malaysia's checks are due to be brought in, in stages, by 31 March 2027."
+    ]
+   },
+   "think": "What do you think is a good age to start using social media, and why?",
+   "quiz": {
+    "q": "What is the minimum age for an account on the four platforms in Malaysia, where age checks start on 1 January 2027?",
+    "a": [
+     "10",
+     "13",
+     "16",
+     "21"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "The Star, 24 Dec",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/24/youtube-facebook-instagram-tiktok-to-roll-out-age-verification-in-malaysia-from-2027"
+    ],
+    [
+     "Bernama via Malay Mail, 24 Dec",
+     "https://www.malaymail.com/news/malaysia/2026/12/24/malaysia-to-roll-out-multi-layered-age-verification-for-under-16s-on-meta-google-tiktok-platforms-from-jan-1-2027/248302"
+    ],
+    [
+     "Greek Reporter, 27 Dec",
+     "https://greekreporter.com/2026/12/27/greece-social-media-ban/"
+    ],
+    [
+     "Engadget, 23 Oct",
+     "https://engadget.com/2295143/greece-enacts-social-media-ban-for-kids-under-15/"
+    ],
+    [
+     "Associated Press via WTOP, June 2026",
+     "https://wtop.com/social-media/2026/06/malaysia-enforces-ban-on-social-media-accounts-for-children-younger-than-16/"
+    ]
+   ]
+  },
+  {
+   "id": "g-nature-good-news-2026",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🐢",
+   "date": "2026-12-28",
+   "kind": "calendar",
+   "when": "2026",
+   "x": {
+    "t": "Three happy stories for animals from 2026",
+    "b": [
+     "The year is nearly over. Here is some good news for animals from 2026.",
+     "A tiger named Umit was set free in [[gn-kazakhstan|Kazakhstan]]. Her name means hope. Young [[gn-tortoise|giant tortoises]] went back to an island home.",
+     "In the USA, a huge [[gn-crossing|bridge for wild animals]] opened over a busy road. Now they can cross safely."
+    ]
+   },
+   "o": {
+    "t": "Looking back: three wins for wildlife in 2026",
+    "b": [
+     "As 2026 ends, here are three pieces of good news for nature. All three were in a round-up of environmental wins published on 28 December.",
+     "In February, 158 young [[gn-tortoise|giant tortoises]] were released on Floreana, one of the [[gn-galapagos|Galápagos Islands]]. Tortoises had been missing from that island for more than 100 years. In December, a [[gn-crossing|wildlife crossing]] opened over Highway 101 near Los Angeles, in the USA. It is a bridge for animals, described as the largest of its kind in the world. Mountain lions, coyotes and deer can use it to cross the road safely.",
+     "In [[gn-kazakhstan|Kazakhstan]], a female Amur tiger named Umit, which means hope in Kazakh, was set free. Tigers had disappeared from the country more than 70 years ago. Umit was the first to be released of four tigers brought from Russia in May."
+    ]
+   },
+   "think": "Which animal near where you live would you most like to help, and what could people do for it?",
+   "quiz": {
+    "q": "How many young giant tortoises were released on Floreana in February?",
+    "a": [
+     "15",
+     "58",
+     "158",
+     "1,580"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Euronews, 28 Dec",
+     "https://www.euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026"
+    ],
+    [
+     "Charles Darwin Foundation, 20 Feb",
+     "https://www.darwinfoundation.org/en/news/newsroom/158-endangered-tortoises-released-onto-floreana-island-galapagos-for-first-time-in-over-180-years"
+    ],
+    [
+     "Mongabay, 10 Aug",
+     "https://news.mongabay.com/short-article/2026/08/kazakhstan-releases-first-tiger-into-the-wild-in-70-years/"
+    ],
+    [
+     "Associated Press via WAFB, 3 Dec",
+     "https://www.wafb.com/2026/12/03/worlds-largest-wildlife-crossing-opens-over-busy-freeway-near-los-angeles/?outputType=amp"
+    ]
+   ]
+  },
+  {
+   "id": "in-bank-alert-rules-january",
+   "scope": "IN",
+   "cat": "business",
+   "emoji": "🔔",
+   "date": "2026-12-30",
+   "kind": "calendar",
+   "when": "1 January 2027",
+   "x": {
+    "t": "Coming up: new rules for bank alerts on 1 January",
+    "b": [
+     "A [[ba-alert|bank alert]] is a message. It tells a family that money has left their account.",
+     "New rules for many Indian banks start on 1 January 2027. Banks must send a text for [[ba-epay|electronic payments]] above 500 rupees. For smaller payments, each bank can choose.",
+     "If a payment looks wrong, grown-ups should tell the bank quickly. They can also call the helpline 1930. Never share an [[ba-otp|OTP]], a secret code."
+    ]
+   },
+   "o": {
+    "t": "Coming up: India's new bank alert rules start on 1 January",
+    "b": [
+     "New rules for commercial banks in India are due to start on Friday 1 January 2027. The [[ba-rbi|Reserve Bank of India]], which sets rules for the country's banks, issued them on 24 June 2026. They cover [[ba-alert|bank alerts]] and [[ba-fraud|fraud]], which means tricking someone to take their money.",
+     "A bank alert is a message telling customers that money has moved. Under the rules, banks must send an instant text message for every [[ba-epay|electronic payment]] of more than 500 rupees. For 500 rupees or less, each bank can decide.",
+     "Alerts help families spot a payment they did not make. Banks must tell customers to report one to the bank, and to the cybercrime portal or helpline 1930, quickly. A customer who gives away an [[ba-otp|OTP]], a one-time secret code, may not get back money lost before they report it. From 1 January, families can ask which alerts their bank will send."
+    ]
+   },
+   "think": "If a message about money looked strange to you, who would you tell first, and why?",
+   "quiz": {
+    "q": "Under the new rules, banks must send an instant text message for electronic payments of more than how much?",
+    "a": [
+     "50 rupees",
+     "500 rupees",
+     "5,000 rupees",
+     "50,000 rupees"
     ],
     "c": 1
    },
    "src": [
     [
-     "CIOL, 29 Dec",
-     "https://www.ciol.com/news/ojanvu-brings-336-qubit-quantum-computing-to-the-public-cloud-12959555"
+     "Reserve Bank of India, 24 Jun",
+     "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
     ],
     [
-     "Analytics India Magazine, 29 Dec",
-     "https://analyticsindiamag.com/ai-news/hyderabads-ojanvu-quantum-labs-puts-336-qubit-quantum-computer-on-public-cloud"
+     "PTI via ThePrint, 24 Jun",
+     "https://theprint.in/economy/provide-shadow-reversal-in-5-days-for-credit-card-frauds-rbi-to-banks/2968812/"
     ],
     [
-     "NewsBytes, 29 Dec",
-     "https://www.newsbytesapp.com/news/science/ojanvu-unveils-planck-2-a-room-temperature-quantum-computer/story"
+     "Open magazine, 27 Dec",
+     "https://openthemagazine.com/business/explained-pay-500-via-upi-you-may-get-no-sms-pay-501-you-will-why-is-rbi-changing-the-rules"
     ],
     [
-     "Business Upturn, 29 Dec",
-     "https://businessupturn.com/technology/hyderabad-startup-launches-a-336-qubit-quantum-computer-that-needs-no-deep-cooling/"
+     "The Free Press Journal, 21 Dec",
+     "https://freepressjournal.in/business/upi-transaction-alert-rules-to-change-from-january-1-will-your-bank-stop-sending-sms-notifications"
+    ],
+    [
+     "The Federal, 6 Jul",
+     "https://thefederal.com/category/personal-finance/rbi-digital-fraud-rules-2027-who-can-claim-compensation-and-who-cant-249168"
+    ]
+   ]
+  },
+  {
+   "id": "g-california-rain-rose-parade",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌧️",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "California gets ready for days of rain",
+    "b": [
+     "Weather experts expect lots of rain in [[cal-california|California]], in the USA. They told people days ago, so everyone can get ready.",
+     "The rain is linked to an [[cal-ar|atmospheric river]]. That is a long stream of wet air in the sky. It can drop rain or snow on land.",
+     "A big parade is planned in [[cal-pasadena|Pasadena]] on 1 January. Organisers say it will go ahead, rain or shine."
+    ]
+   },
+   "o": {
+    "t": "Forecasters give California days of warning before heavy rain",
+    "b": [
+     "[[cal-forecaster|Forecasters]] expect several days of heavy rain in Southern [[cal-california|California]], in the USA. The National Weather Service expects the biggest storm to start reaching the Los Angeles area on Wednesday 30 December. The heaviest rain is forecast for Thursday night and Friday 1 January. Forecasts began several days ago, giving people time to get ready.",
+     "The storm is linked to an [[cal-ar|atmospheric river]]. The US weather agency NOAA describes these as long, narrow regions in the air that carry water vapour, which is water as a gas. Over land, they often release it as rain or snow. Most bring useful water, NOAA says, but strong ones can cause flooding.",
+     "Friday is also the day of the Rose Parade in [[cal-pasadena|Pasadena]], a city in the Los Angeles area. Organisers say the parade will go ahead rain or shine."
+    ]
+   },
+   "think": "If heavy rain was forecast for a day you had been looking forward to, how would you get ready and still enjoy it?",
+   "quiz": {
+    "q": "What do organisers say will happen to the Rose Parade on 1 January?",
+    "a": [
+     "It will go ahead rain or shine",
+     "It will move indoors",
+     "It will be held in February instead",
+     "It will be held without any visitors"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ABC7 Los Angeles, 29 Dec",
+     "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20205077/"
+    ],
+    [
+     "Patch, 28 Dec",
+     "https://patch.com/california/los-angeles/atmospheric-river-drench-la-county-through-new-years-day-threaten-rose-parade"
+    ],
+    [
+     "California Post via Yahoo News, 26 Dec",
+     "https://www.yahoo.com/news/weather-news/articles/california-iconic-rose-parade-faces-202640945.html"
+    ],
+    [
+     "Los Angeles Times via The Spokesman-Review, 25 Dec",
+     "https://www.spokesman.com/stories/2026/dec/25/rain-on-the-rose-parade-is-likely-again-with-major/"
+    ],
+    [
+     "NOAA explainer, 21 Feb 2025",
+     "https://noaa.gov/stories/what-are-atmospheric-rivers"
+    ],
+    [
+     "Associated Press via PBS News, 23 Dec 2025",
+     "https://www.pbs.org/newshour/science/whats-an-atmospheric-river-ap-explains-the-weather-phenomenon"
     ]
    ],
    "where": {
-    "n": "Hyderabad, India",
-    "lat": 17.4,
-    "lon": 78.5
+    "n": "Pasadena, California, USA",
+    "lat": 34.1,
+    "lon": -118.1
+   }
+  },
+  {
+   "id": "g-norway-radar-hidden-mounds",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "📡",
+   "date": "2026-12-28",
+   "kind": "news",
+   "x": {
+    "t": "Radar finds hidden mounds under a field in Norway",
+    "b": [
+     "Scientists in [[rk-norway|Norway]] looked under a field without digging. They used a machine called [[rk-radar|ground radar]].",
+     "The radar showed round marks in the soil. They may be 14 or 15 old [[rk-mound|burial mounds]]. Farm ploughs flattened them long ago.",
+     "The field is beside a giant mound called Raknehaugen. It is about 77 metres wide."
+    ]
+   },
+   "o": {
+    "t": "Radar shows traces of lost burial mounds beside a giant one",
+    "b": [
+     "Archaeologists in [[rk-norway|Norway]] have found traces of 14 to 15 possible [[rk-mound|burial mounds]] hidden under a farm field. They did not dig. They used [[rk-radar|ground-penetrating radar]], a tool that sends pulses of radio waves into the ground and measures the waves that are reflected back by things below.",
+     "The field lies beside Raknehaugen, near Jessheim. Raknehaugen is a huge mound about 77 metres across, built around the year 550. Over the centuries, ploughing flattened the smaller mounds around it. But the round ditches that once ringed them are still there under the topsoil.",
+     "A team from [[rk-niku|NIKU]], Norway's institute for cultural heritage research, did the survey in November 2026. A motorised machine with 22 radar antennas covered just over three hectares in one day. NIKU shared the first results on 28 December. The team is still working through the data."
+    ]
+   },
+   "think": "If you could look under the ground anywhere near your home without digging, where would you look, and why?",
+   "quiz": {
+    "q": "What did the archaeologists use to find the hidden mounds?",
+    "a": [
+     "A big digging machine",
+     "Ground-penetrating radar",
+     "A telescope",
+     "A metal spade"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "NIKU (Norwegian Institute for Cultural Heritage Research), 28 Dec",
+     "https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/"
+    ],
+    [
+     "HeritageDaily, 29 Dec",
+     "https://www.heritagedaily.com/2026/12/ground-penetrating-radar-reveals-lost-burial-mounds-surrounding-norways-raknehaugen/160516"
+    ],
+    [
+     "EarthScope Consortium, Ground Penetrating Radar guide",
+     "https://www.earthscope.org/what-is/near-surface-geophysics/gpr/"
+    ]
+   ],
+   "where": {
+    "n": "Jessheim, Norway",
+    "lat": 60.1,
+    "lon": 11.2
+   }
+  },
+  {
+   "id": "g-lindvik-four-hills-opener",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "⛷️",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Norway's Marius Lindvik wins a big ski jumping contest",
+    "b": [
+     "Marius Lindvik is a [[fh-skijump|ski jumper]] from Norway. On Tuesday, he won a big contest in [[fh-oberstdorf|Oberstdorf]], Germany.",
+     "He jumped 135 metres, then 137 metres. A full stadium of 25,500 people watched.",
+     "It was the first part of the [[fh-fourhills|Four Hills Tournament]]. Jumpers compete on four different hills. Their points from all four are added up. The next contest is on 1 January."
+    ]
+   },
+   "o": {
+    "t": "Lindvik wins the first contest of the 75th Four Hills Tournament",
+    "b": [
+     "Norway's Marius Lindvik won the opening competition of the [[fh-fourhills|Four Hills Tournament]] in [[fh-oberstdorf|Oberstdorf]], Germany, on Tuesday 29 December. He jumped 135 metres and 137 metres and scored 308.4 points. A sold-out crowd of 25,500 watched.",
+     "In [[fh-skijump|ski jumping]], athletes ski down a steep ramp and fly as far as they can. Points are given for distance and for style, meaning how well they fly and land. Domen Prevc of Slovenia was second, 13.9 points behind. He is the [[fh-defending|defending champion]], meaning he won the tournament last season. Austria's Stephan Embacher was third.",
+     "This is the 75th Four Hills Tournament. It has four competitions, in Oberstdorf, Garmisch-Partenkirchen, Innsbruck and Bischofshofen. Each jumper's points from all four are added together to find the overall winner. So Lindvik leads, but three competitions remain. The next is in Garmisch-Partenkirchen on 1 January, and the last is in Bischofshofen on 6 January."
+    ]
+   },
+   "think": "The overall winner needs good jumps on four different hills. Why might doing well again and again be harder than doing well once?",
+   "quiz": {
+    "q": "How many competitions make up the Four Hills Tournament?",
+    "a": [
+     "Two",
+     "Three",
+     "Four",
+     "Seventy-five"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "FIS, 29 Dec",
+     "https://www.fis-ski.com/ski-jumping/news/2026-27/lindvik-soars-to-victory-in-four-hills-opener-ahead-of-defending-champion-prevc"
+    ],
+    [
+     "Schwarzwälder Bote, 29 Dec",
+     "https://www.schwarzwaelder-bote.de/sport/auftakt-der-vierschanzentournee-deutsche-skispringer-weit-weg-von-der-weltspitze-79901965.html"
+    ],
+    [
+     "Sportschau, 23 Dec",
+     "https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html"
+    ],
+    [
+     "Time News, 29 Dec",
+     "https://time.news/marius-lindvik-wins-four-hills-opener-oberstdorf/"
+    ]
+   ],
+   "where": {
+    "n": "Oberstdorf, Germany",
+    "lat": 47.4,
+    "lon": 10.3
+   }
+  },
+  {
+   "id": "g-rocket-lab-record-year",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🚀",
+   "date": "2026-12-28",
+   "kind": "news",
+   "x": {
+    "t": "A rocket company has its busiest year",
+    "b": [
+     "A small rocket flew from [[rl-nz|New Zealand]] early on Monday 28 December, New Zealand time. It carried one [[rl-satellite|satellite]] into space.",
+     "The satellite is built to look down at Earth. The rocket belongs to a company called [[rl-rocketlab|Rocket Lab]].",
+     "Customers pay Rocket Lab to carry their satellites. This was its 26th launch of 2026. That is its most ever in one year."
+    ]
+   },
+   "o": {
+    "t": "Rocket Lab ends its record year with a 26th launch",
+    "b": [
+     "A small Electron rocket lifted off from Mahia, in [[rl-nz|New Zealand]], early on Monday 28 December, local time. It carried one [[rl-satellite|Earth observation satellite]], a spacecraft that looks down at our planet, to an [[rl-orbit|orbit]] the company says is about 470 kilometres up.",
+     "The rocket belongs to [[rl-rocketlab|Rocket Lab]], a company that sells rides to space. Customers pay it to carry satellites into orbit. It did not name this customer. It was Rocket Lab's 26th launch of 2026, its most in any year, and its 105th overall.",
+     "A record year means a business did more of its main work than ever. The company says all 26 missions in 2026 succeeded, and that it has set a record five years in a row. It says it has a [[rl-backlog|backlog]], a list of booked work still to do, of more than 100 launches. It aims to beat its record in 2027."
+    ]
+   },
+   "think": "If you owned a satellite that could look down at Earth, what would you want it to watch, and why?",
+   "quiz": {
+    "q": "How many launches did Rocket Lab make in 2026?",
+    "a": [
+     "6",
+     "16",
+     "26",
+     "260"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Rocket Lab, 27 Dec",
+     "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-closes-out-record-breaking-2026-105th"
+    ],
+    [
+     "Nature World News, 28 Dec",
+     "https://www.natureworldnews.com/articles/74727/20261228/rocket-lab-electron-launch-caps-record-2026-lifting-earth-watching-satellite-orbit.htm"
+    ],
+    [
+     "The Motley Fool via Yahoo Finance, 28 Dec",
+     "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-completed-record-26-000601140.html"
+    ]
+   ],
+   "where": {
+    "n": "Mahia, New Zealand",
+    "lat": -39.3,
+    "lon": 177.9
    }
   }
  ],
  "glossary": {
-  "sm-sonamarg": [
-   "Sonamarg",
+  "astronaut": [
+   "Astronaut",
+   "words",
+   "A person who travels and works in space.",
+   "A person trained to travel and work in space."
+  ],
+  "iss-station": [
+   "International Space Station",
    "places",
-   "A place in Jammu and Kashmir, in the north of India. Tourists visit it.",
-   "A place in Jammu and Kashmir, in the north of India, that tourists visit. Heavy snow blocked its roads in December 2026."
+   "A big spacecraft that goes round Earth. Astronauts live and work on it.",
+   "A large spacecraft that circles Earth, where astronauts live and work. NASA also calls it an orbiting laboratory."
   ],
-  "sm-stranded": [
-   "Stranded",
-   "words",
-   "Stuck somewhere and not able to leave.",
-   "Stuck in a place and unable to leave, for example because snow has blocked the roads."
-  ],
-  "sm-minimum": [
-   "Minimum temperature",
+  "iss-spacewalk": [
+   "Spacewalk",
    "science",
-   "The lowest temperature in a day.",
-   "The lowest temperature measured over a day, usually during the night or early morning."
+   "A trip outside a spacecraft in space, wearing a spacesuit.",
+   "Any time an astronaut goes outside a spacecraft while in space, wearing a spacesuit."
   ],
-  "ww-wwa": [
-   "World Weather Attribution",
-   "science",
-   "A group of scientists who study big weather events.",
-   "A network of researchers, known as WWA, who study how climate change affects extreme weather events such as heatwaves and floods."
-  ],
-  "ww-climate-change": [
-   "Climate change",
-   "science",
-   "Changes in Earth's weather over a long time. The world is getting warmer.",
-   "Long-term change in Earth's climate. Global temperatures are rising: November 2026 was more than 2°C above pre-industrial levels."
-  ],
-  "ww-attribution": [
-   "Attribution science",
-   "science",
-   "Science that checks if climate change made weather worse.",
-   "Science that works out whether, and how much, climate change played a role in a particular extreme weather event."
-  ],
-  "ww-preindustrial": [
-   "Pre-industrial",
-   "words",
-   "The time long ago, before modern industry.",
-   "Describes the time before modern industry. Scientists compare today's temperatures with pre-industrial levels to measure warming."
-  ],
-  "jv-vht": [
-   "Vijay Hazare Trophy",
-   "words",
-   "A cricket competition in India. Teams like Mumbai and Haryana play in it.",
-   "A cricket competition in India played in the 50-over format, so each team bats for up to 50 overs of six balls. Teams such as Mumbai and Haryana take part."
-  ],
-  "jv-record": [
-   "Record",
-   "words",
-   "The most anyone has done before.",
-   "The best result anyone has reached. Here, the most centuries by a Mumbai batter in one edition of the Vijay Hazare Trophy."
-  ],
-  "jv-alur": [
-   "Alur",
-   "places",
-   "The place where Mumbai played Haryana.",
-   "The place where Mumbai played Haryana, at the Alur Cricket Ground."
-  ],
-  "dinosaur": [
-   "Dinosaur",
-   "science",
-   "An animal that lived long, long ago. We learn about dinosaurs from fossils.",
-   "A member of a large group of reptiles that lived on Earth for millions of years. Scientists learn about them by studying fossils."
-  ],
-  "cp-ankylosaur": [
-   "Ankylosaur",
-   "science",
-   "A plant-eating dinosaur covered in bony armour.",
-   "A kind of plant-eating dinosaur with bony armour plates in its skin. Crosspelta deblieuxi is a newly named ankylosaur."
-  ],
-  "cp-fossil": [
-   "Fossil",
-   "science",
-   "What is left of a plant or animal from long ago, kept in rock.",
-   "The remains or traces of a living thing from long ago, preserved in rock."
-  ],
-  "cp-cretaceous": [
-   "Cretaceous",
-   "science",
-   "A time long ago when dinosaurs lived.",
-   "A period in Earth's history when dinosaurs lived. Crosspelta deblieuxi lived early in it, in a stage called the Berriasian."
-  ],
-  "ad-doping": [
-   "Doping",
-   "words",
-   "Using banned drugs to try to do better in sport. It is against the rules.",
-   "Using banned drugs or methods to do better in sport. It breaks the rules of sport."
-  ],
-  "ad-parliament": [
-   "Parliament",
-   "civics",
-   "The group that makes India's laws. It has two parts, called houses.",
-   "India's law-making body. It has two houses, the Lok Sabha and the Rajya Sabha."
-  ],
-  "ad-bill": [
-   "Bill",
-   "civics",
-   "An idea for a new law, written down for lawmakers to talk about.",
-   "A written proposal for a new law, or for a change to a law. It becomes a law only after both houses of Parliament pass it."
-  ],
-  "ad-lok-sabha": [
-   "Lok Sabha",
-   "civics",
-   "One of the two parts of India's Parliament.",
-   "One of the two houses of India's Parliament. The other is the Rajya Sabha."
-  ],
-  "ad-wada": [
-   "World Anti-Doping Agency",
-   "civics",
-   "A world group that makes rules to keep sport free of banned drugs.",
-   "An international organisation that sets shared rules against doping in sport, called the World Anti-Doping Code."
-  ],
-  "ct-test": [
-   "Test cricket",
-   "words",
-   "The longest kind of cricket match. Two countries play over several days.",
-   "The longest form of cricket, played between national teams over several days. Each team can bat twice."
-  ],
-  "ct-centurion": [
-   "Centurion",
-   "places",
-   "A place in South Africa with a cricket ground.",
-   "A place in South Africa. Its cricket ground is hosting the second Test between South Africa and England."
-  ],
-  "ct-innings": [
-   "Innings",
-   "words",
-   "One team's turn to bat.",
-   "One team's turn to bat. In a Test match each team can have two innings."
-  ],
-  "ct-target": [
-   "Target",
-   "words",
-   "The number of runs a team needs to win.",
-   "The number of runs the team batting last must reach to win the match."
-  ],
-  "ct-wicket": [
-   "Wicket",
-   "words",
-   "When a batter is out, the other team takes a wicket.",
-   "When the bowling team gets a batter out, it takes a wicket. A team is all out when ten wickets fall."
-  ],
-  "qc-hyderabad": [
-   "Hyderabad",
-   "places",
-   "A big city in India. The company that made Planck 2 is there.",
-   "A large city in India. Ojanvu Quantum Labs, the company that made Planck 2, is based there."
-  ],
-  "qc-quantum-computer": [
-   "Quantum computer",
+  "iss-loop": [
+   "Cooling loop",
    "tech",
-   "A new kind of computer that works in a very different way from the computers at home. Some must be kept very cold.",
-   "A new kind of computer. Several existing quantum computers need deep cooling, such as liquid helium, but Ojanvu says its light-based Planck 2 works at room temperature."
+   "Pipes that carry heat away from machines.",
+   "A set of pipes that moves fluid round and round to carry heat away from equipment. The station has two on its outside."
   ],
-  "qc-qubit": [
-   "Qubit",
+  "iss-pump": [
+   "Pump",
    "tech",
-   "A working part of a quantum computer. The company says Planck 2 has 336.",
-   "A unit that a quantum computer computes with. Ojanvu says Planck 2 has 336 programmable qubits, made from 1,008 qumodes, forms of light that carry the computation."
+   "A machine that pushes liquid or gas through pipes.",
+   "A machine that pushes a liquid or gas through pipes."
   ],
-  "qc-cloud": [
-   "Cloud",
+  "tournament": [
+   "Tournament",
+   "words",
+   "A contest with many games to find a winner.",
+   "A competition in which many players or teams play a series of games to find a winner."
+  ],
+  "blz-blitz": [
+   "Blitz",
+   "words",
+   "Very fast chess. Each player has only a few minutes.",
+   "A very fast kind of chess. At this championship each player has 3 minutes for the whole game, plus 2 seconds for every move."
+  ],
+  "blz-istanbul": [
+   "Istanbul",
+   "places",
+   "A city in the country of Türkiye.",
+   "A city in Türkiye, a country also called Turkey. It is hosting the World Rapid and Blitz Championships from 26 to 30 December."
+  ],
+  "blz-round": [
+   "Round",
+   "words",
+   "One set of games. Each player plays one game.",
+   "One set of games in a tournament, in which each player plays one game."
+  ],
+  "blz-knockout": [
+   "Knockout",
+   "words",
+   "Games where the loser is out and the winner plays on.",
+   "A stage of a competition in which the loser of each match is out and the winner goes on to the next match."
+  ],
+  "alh-alhambra": [
+   "Alhambra",
+   "places",
+   "A very old walled place full of palaces in Granada, Spain.",
+   "A fortified city of palaces in Granada, Spain. A regional minister called it one of the most studied monuments in the world."
+  ],
+  "alh-archaeologist": [
+   "Archaeologist",
+   "people",
+   "A person who digs up old things to learn about the past.",
+   "A person who studies the past by digging up and examining the buildings and objects people left behind."
+  ],
+  "alh-nasrid": [
+   "Nasrid",
+   "people",
+   "A royal family from long ago, linked to the Alhambra.",
+   "A royal family of sultans, or rulers, linked to the Alhambra. One of them, Muhammad V, reigned from 1362 to 1391."
+  ],
+  "alh-plaster": [
+   "Plaster",
+   "words",
+   "A smooth coat spread on walls.",
+   "A smooth coating that is spread over walls and left to harden."
+  ],
+  "fog-fog": [
+   "Fog",
+   "science",
+   "A cloud that sits on the ground.",
+   "A cloud at ground level, made of tiny water droplets, that makes it hard to see far."
+  ],
+  "fog-imd": [
+   "India Meteorological Department",
+   "science",
+   "India's weather office.",
+   "India's national weather office, known as the IMD. It forecasts the weather and gives weather warnings."
+  ],
+  "fog-delhi": [
+   "Delhi",
+   "places",
+   "A very big city in the north of India.",
+   "A very large city in the north of India. It is India's national capital."
+  ],
+  "fog-warning": [
+   "Weather warning",
+   "words",
+   "A message that tells people about difficult weather ahead.",
+   "An early message from a weather office that says what difficult weather is expected, so people can get ready."
+  ],
+  "fog-radiation": [
+   "Radiation fog",
+   "science",
+   "Fog that forms on cold, still nights.",
+   "Fog that forms overnight when the ground loses heat and cools the air just above it. It usually forms in winter under clear, calm skies."
+  ],
+  "syd-sydney": [
+   "Sydney",
+   "places",
+   "A city in Australia, built around a big harbour.",
+   "A city in Australia, built around a large harbour. Its New Year's Eve fireworks are fired from the harbour."
+  ],
+  "syd-fireworks": [
+   "Fireworks",
+   "words",
+   "Things that burst into bright colours and sparks in the sky.",
+   "Devices that burn or burst to make coloured light, sparks and sound, often used at celebrations."
+  ],
+  "syd-tonne": [
+   "Tonne",
+   "words",
+   "A way to measure very heavy things. One tonne is 1,000 kilograms.",
+   "A unit of mass equal to 1,000 kilograms."
+  ],
+  "syd-bridge": [
+   "Sydney Harbour Bridge",
+   "places",
+   "A big bridge across the harbour in Sydney.",
+   "A large bridge across Sydney Harbour. Many of the New Year's Eve fireworks are launched from it."
+  ],
+  "syd-pyro": [
+   "Pyrotechnic",
+   "words",
+   "A word for anything to do with fireworks.",
+   "To do with fireworks. A pyrotechnic effect is one burst, flash or shower of sparks in a display."
+  ],
+  "iwt-t20": [
+   "T20 cricket",
+   "words",
+   "A short kind of cricket match. It is over in a few hours.",
+   "A short form of cricket in which each team bats for up to 20 overs. An over is a set of six balls. A T20 international is a T20 match between two countries."
+  ],
+  "iwt-potch": [
+   "Potchefstroom",
+   "places",
+   "A city in South Africa, a country at the southern end of Africa.",
+   "A city in South Africa where India's women played their second T20 international against South Africa on 29 December."
+  ],
+  "iwt-series": [
+   "Series",
+   "words",
+   "A set of matches between the same two teams.",
+   "A set of matches between the same two teams. The team that wins the most matches wins the series."
+  ],
+  "iwt-chase": [
+   "Run chase",
+   "words",
+   "When the team batting second tries to score more runs than the other team.",
+   "The second half of a cricket match, when the team batting second tries to pass the score set by the team that batted first."
+  ],
+  "iwt-amanjot": [
+   "Amanjot Kaur",
+   "people",
+   "A cricket player for India.",
+   "A cricketer who plays for India's women's team. She scored 39 not out in the second T20 international against South Africa."
+  ],
+  "sm-age-social-media": [
+   "Social media",
    "tech",
-   "Computers you use over the internet, from far away.",
-   "Computers that people use over the internet from somewhere else. Ojanvu's quantum cloud lets outside users run programs on Planck 2."
+   "Apps and websites where people share photos, videos and messages.",
+   "Apps and websites where people post and share photos, videos and messages with other people."
   ],
-  "century": [
-   "Century",
-   "words",
-   "When one batter scores 100 runs or more.",
-   "In cricket, a score of 100 or more runs by one batter in one innings. It is also called a hundred."
+  "sm-age-check": [
+   "Age verification",
+   "tech",
+   "A way for an app to check how old someone is.",
+   "Checking that a user really is the age they say they are before they can have an account."
   ],
-  "checkmate": [
-   "Checkmate",
+  "sm-age-privacy": [
+   "Privacy",
    "words",
-   "The end of a chess game. One king is attacked and cannot escape, so that player loses.",
-   "The position that wins a chess game. A king is under attack, called check, and cannot get out of it. The player who gives checkmate wins."
+   "Keeping things about yourself to yourself.",
+   "Being able to keep your personal information, such as your name or your face, from being seen or used by others without your say."
+  ],
+  "sm-age-malaysia": [
+   "Malaysia",
+   "places",
+   "A country in South East Asia.",
+   "A country in South East Asia. Part of it is on the mainland of Asia and part is on the island of Borneo."
+  ],
+  "sm-age-greece": [
+   "Greece",
+   "places",
+   "A country in southern Europe.",
+   "A country in southern Europe, on the Mediterranean Sea. Its capital city is Athens."
+  ],
+  "gn-kazakhstan": [
+   "Kazakhstan",
+   "places",
+   "A very big country in Asia.",
+   "A very large country in Central Asia. Tigers disappeared from it more than 70 years ago."
+  ],
+  "gn-tortoise": [
+   "Giant tortoise",
+   "science",
+   "A very big, slow animal with a hard shell that lives on land.",
+   "A very large land reptile with a heavy shell. Giant tortoises live on the Galápagos Islands."
+  ],
+  "gn-galapagos": [
+   "Galápagos Islands",
+   "places",
+   "A group of islands far out in the Pacific Ocean.",
+   "A group of islands in the Pacific Ocean that belong to Ecuador. Floreana is one of them."
+  ],
+  "gn-crossing": [
+   "Wildlife crossing",
+   "words",
+   "A bridge or tunnel that lets wild animals get across a road safely.",
+   "A bridge or tunnel built so that wild animals can cross a road without meeting traffic."
+  ],
+  "ba-alert": [
+   "Bank alert",
+   "words",
+   "A message from a bank that says money has moved.",
+   "A message a bank sends, often by SMS or email, to tell a customer that money has gone into or out of their account."
+  ],
+  "ba-epay": [
+   "Electronic payment",
+   "tech",
+   "Paying with a phone, card or computer, not with cash.",
+   "Money sent from one account to another using a phone, card or computer, with no cash changing hands."
+  ],
+  "ba-otp": [
+   "OTP",
+   "tech",
+   "A secret code a bank sends you. It works only once.",
+   "Short for one-time password: a secret code, used only once, that a bank sends to check that a payment is really yours. It should never be shared."
+  ],
+  "ba-rbi": [
+   "Reserve Bank of India",
+   "civics",
+   "The main bank of India. It makes rules for other banks.",
+   "India's central bank, often called the RBI. It sets rules that the country's banks must follow."
+  ],
+  "ba-fraud": [
+   "Fraud",
+   "words",
+   "Tricking someone to take their money.",
+   "Tricking or lying to someone in order to take their money or something else of value. It is against the law."
+  ],
+  "cal-california": [
+   "California",
+   "places",
+   "A state on the west side of the USA.",
+   "A state on the west coast of the USA. Los Angeles and Pasadena are in its southern part."
+  ],
+  "cal-ar": [
+   "Atmospheric river",
+   "science",
+   "A long stream of wet air high in the sky that can bring lots of rain or snow.",
+   "A long, narrow region in the atmosphere that carries water vapour. When it reaches land it often releases the water as rain or snow."
+  ],
+  "cal-pasadena": [
+   "Pasadena",
+   "places",
+   "A city in California, in the USA, where the Rose Parade is held.",
+   "A city in the Los Angeles area of California, USA. The Rose Parade is held there on New Year's Day."
+  ],
+  "cal-forecaster": [
+   "Forecaster",
+   "words",
+   "A person who works out what the weather will probably be like.",
+   "A person who studies weather information to work out what the weather is likely to do in the coming hours and days."
+  ],
+  "rk-norway": [
+   "Norway",
+   "places",
+   "A country in the north of Europe.",
+   "A country in northern Europe. Raknehaugen is near Jessheim, in Norway."
+  ],
+  "rk-radar": [
+   "Ground-penetrating radar",
+   "science",
+   "A machine that sends signals into the ground to show what is hidden there.",
+   "A tool that sends pulses of radio waves into the ground and measures the waves reflected back. It lets scientists map buried things without digging."
+  ],
+  "rk-mound": [
+   "Burial mound",
+   "words",
+   "A hill of earth that people built long ago over a grave.",
+   "A heap of earth, and sometimes wood or stone, that people long ago built over a grave."
+  ],
+  "rk-niku": [
+   "NIKU",
+   "science",
+   "A group of scientists in Norway who study old places and things.",
+   "The Norwegian Institute for Cultural Heritage Research. Its archaeologists did the radar survey beside Raknehaugen."
+  ],
+  "fh-skijump": [
+   "Ski jumping",
+   "words",
+   "A winter sport. People ski down a ramp and fly through the air.",
+   "A winter sport in which athletes ski down a steep ramp, take off and fly as far as they can. They earn points for distance and for style."
+  ],
+  "fh-oberstdorf": [
+   "Oberstdorf",
+   "places",
+   "A town in Germany with a big ski jumping hill.",
+   "A town in Germany. The first competition of the Four Hills Tournament is held there."
+  ],
+  "fh-fourhills": [
+   "Four Hills Tournament",
+   "words",
+   "A ski jumping contest held on four different hills.",
+   "A ski jumping tournament with four competitions, in Oberstdorf, Garmisch-Partenkirchen, Innsbruck and Bischofshofen. The points from all four are added together to find the overall winner."
+  ],
+  "fh-defending": [
+   "Defending champion",
+   "words",
+   "The person or team that won last time.",
+   "The person or team that won a competition the last time it was held and is now trying to win it again."
+  ],
+  "rl-nz": [
+   "New Zealand",
+   "places",
+   "A country made of islands in the Pacific Ocean.",
+   "An island country in the south-west Pacific Ocean. Rocket Lab launches rockets from Mahia, in New Zealand."
+  ],
+  "rl-satellite": [
+   "Satellite",
+   "tech",
+   "A machine that travels around Earth, high up in space.",
+   "A machine that circles Earth in space. An Earth observation satellite looks down and takes pictures or measurements of our planet."
+  ],
+  "rl-rocketlab": [
+   "Rocket Lab",
+   "tech",
+   "A company that sends small rockets into space.",
+   "A company that launches small rockets called Electron. Customers pay it to carry their satellites into orbit."
+  ],
+  "rl-orbit": [
+   "Orbit",
+   "science",
+   "The path something follows as it goes round and round Earth.",
+   "The curved path a satellite follows as it travels around Earth."
+  ],
+  "rl-backlog": [
+   "Backlog",
+   "words",
+   "A list of jobs that are booked but not done yet.",
+   "Work that customers have already ordered from a business but that has not been done yet."
+  ],
+  "calendar": [
+   "Calendar",
+   "words",
+   "A chart that shows the days and months of a year.",
+   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
   ],
   "cal-leap-year": [
    "Leap year",
    "science",
    "A year with one extra day in February.",
    "A year with 366 days instead of 365. February has 29 days in a leap year."
+  ],
+  "cal-leap-day": [
+   "Leap day",
+   "science",
+   "The extra day in a leap year. It is 29 February.",
+   "The extra day added to February in a leap year, about every four years. It is 29 February."
   ],
   "cal-gregorian": [
    "Gregorian calendar",
@@ -583,207 +1143,352 @@
    "The star that Earth travels around.",
    "The star that Earth travels around. One trip takes about 365 and a quarter days."
   ],
-  "cal-leap-day": [
-   "Leap day",
-   "science",
-   "The extra day in a leap year. It is 29 February.",
-   "The extra day added to February in a leap year, about every four years. It is 29 February."
-  ],
-  "calendar": [
-   "Calendar",
+  "cal-julian": [
+   "Julian calendar",
    "words",
-   "A chart that shows the days and months of a year.",
-   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
+   "An older calendar, named after Julius Caesar.",
+   "The calendar that Julius Caesar brought in more than 2,000 years ago. Its average year of 365.25 days was slightly too long, so the Gregorian calendar replaced it from 1582."
+  ],
+  "cal-saka": [
+   "National Calendar of India",
+   "civics",
+   "A calendar that India uses along with the Gregorian calendar.",
+   "India's National Calendar is based on the Saka Era, and its first month is Chaitra. It has been used alongside the Gregorian calendar since 22 March 1957."
   ]
  },
  "deep": {
-  "in-sonamarg-tourists-rescued": {
-   "ctx": "More than 10 feet of snow in Sonamarg blocked the roads and left tourists stuck there. On Monday evening, 28 December, the first tourists began leaving in vehicles, and rescue work continued on Tuesday 29 December. Teams from the Border Roads Organisation cleared the roads, helped by the Central Reserve Police Force.",
-   "ask": "When deep snow blocks the roads, should tourists be moved out as soon as possible, or wait until the roads are fully cleared and safer?",
+  "g-iss-cooling-restored": {
+   "ctx": "The International Space Station has two external cooling loops. They help control temperatures on board by carrying away the heat made by its equipment. The repair took three spacewalks, on 24, 27 and 29 December, and the last one was Anil Menon's eighth spacewalk and Joshua Kutryk's fifth.",
+   "ask": "When something breaks on a spacecraft, is it better to send astronauts outside to fix it quickly, or to take longer to plan so that fewer trips outside are needed?",
    "jobs": [
-    "Road engineer",
-    "Meteorologist",
-    "Disaster management officer"
+    "Astronaut (a person trained to travel and work in space)",
+    "Flight controller (someone on the ground who watches a spacecraft's systems and guides the crew)",
+    "Thermal engineer (an engineer who designs ways to keep machines at the right temperature)"
    ]
   },
-  "g-wwa-climate-2026": {
-   "ctx": "World Weather Attribution is a network of researchers who study how climate change affects extreme weather events. It does not study every event: in 2026 it listed 142 extreme events worth considering and chose 24 to study in depth. In five of those 24, the researchers did not find a clear link to climate change.",
-   "ask": "Scientists can study only a few events closely each year. Should they choose the events that affected the most people, or spread their studies across different kinds of weather and different parts of the world?",
+  "in-world-blitz-indians": {
+   "ctx": "The World Blitz Championship comes straight after the World Rapid Championship at the same event in Istanbul, which runs from 26 to 30 December. The blitz rounds use the Swiss system, in which nobody is knocked out, and only afterwards do the top four play semi-finals and a final for the medals. After 13 rounds, Hans Niemann led the open event on 10.5 points, with two players half a point behind him.",
+   "ask": "Is very fast chess a fair test of who the best player is, or does it reward quick hands and calm nerves more than deep thinking?",
    "jobs": [
-    "Climate scientist",
-    "Meteorologist (a scientist who studies and forecasts weather)",
-    "Statistician (an expert in working with numbers and data)"
+    "Chess coach (teaches players how to plan and improve)",
+    "Arbiter (the referee who makes sure chess games follow the rules)",
+    "Sports journalist (reports on matches and explains them to the public)"
    ]
   },
-  "in-jaiswal-vht": {
-   "ctx": "The Vijay Hazare Trophy is played in the 50-over format, and this match between Mumbai and Haryana was in Elite Group B. Jaiswal reached his hundred in 114 balls, retired hurt during his innings, then returned to finish on 137 not out off 136 balls. His four centuries in the 2026-27 edition equal Prithvi Shaw's record for the most by a Mumbai batter in one edition.",
-   "ask": "When a batter is hurt but scoring well, should they come back to help the team, or rest so the injury does not get worse?",
+  "g-alhambra-possible-palace": {
+   "ctx": "The dig is in an area called the Dehesa del Generalife, on land above the Alhambra's palaces. It was led by two researchers from the School of Arabic Studies, part of CSIC, the Spanish National Research Council. The three-year project that follows is planned to study the building more closely and to work out how it fitted with the farming and water systems around it.",
+   "ask": "When archaeologists find something exciting, should they announce it straight away as 'possible', or wait until they are sure, even if that takes years?",
    "jobs": [
-    "Professional cricketer",
-    "Sports physiotherapist",
-    "Cricket statistician"
+    "Archaeologist (studies the past by digging up and examining what people left behind)",
+    "Conservator (protects and repairs old buildings and objects)",
+    "Surveyor (measures land and draws accurate plans and maps)"
    ]
   },
-  "g-crosspelta-dinosaur": {
-   "ctx": "Ankylosaurs are often called the armoured dinosaurs, and Crosspelta belongs to one group of them, the polacanthids. The researchers say it shares features with two other dinosaurs, Mymoorapelta and Gastonia. Its remains come from at least three animals of different sizes.",
-   "ask": "Should important fossils like these be shown in museums where many people can see them, or kept mainly in research collections where scientists can study them closely?",
+  "in-north-india-fog-alert": {
+   "ctx": "The UK's Met Office says fog is counted internationally when people can see less than 1,000 metres, a measure used mainly for aviation. It calls fog dense when people can see less than 100 metres, and says dense fog can cause severe travel disruption. The US National Weather Service says radiation fog forms overnight and goes away the next day under the sun's rays.",
+   "ask": "When very dense fog is forecast, should schools and offices start later so fewer people travel in it, or should people keep their usual timings and travel more carefully?",
    "jobs": [
-    "Palaeontologist (a scientist who studies fossils)",
-    "Geologist (a scientist who studies rocks)",
-    "Fossil preparator (someone who carefully frees fossils from rock)"
+    "Meteorologist (a scientist who studies and forecasts the weather)",
+    "Air traffic controller (someone who guides planes safely on the ground and in the sky)",
+    "Train driver (someone who drives trains and follows the signals)"
    ]
   },
-  "in-anti-doping-bill": {
-   "ctx": "The bill amends the National Anti-Doping Act, 2022, and targets the people who traffic, sell or supply banned substances to athletes. It would bring India's rules in line with a revised World Anti-Doping Agency Code that takes effect in 2027. The Rajya Sabha passed it last week, and the Lok Sabha took it up on Tuesday 29 December for discussion and passage.",
-   "ask": "Which would do more to keep sport free of banned drugs: tougher punishments for the people who supply them, or more teaching for young athletes and coaches about the rules?",
+  "g-sydney-new-year-fireworks": {
+   "ctx": "The City of Sydney says more fireworks than ever before will be launched this year, and the Sydney Morning Herald also called the display a record. The same fireworks company has run the display for about 30 years.",
+   "ask": "Big fireworks displays bring crowds together, but they also cost money and make noise and smoke. Should cities keep them, or try quieter displays such as light or drone shows?",
    "jobs": [
-    "Sports doctor",
-    "Lawyer",
-    "Doping control officer"
+    "Pyrotechnician (designs fireworks displays and fires them safely)",
+    "Event producer (plans and runs big public events)",
+    "Transport planner (works out how large crowds can travel safely)"
    ]
   },
-  "g-bedingham-182-centurion": {
-   "ctx": "England won the first Test, so they lead the three-match series 1-0. In this second Test, South Africa reached 428 in their second innings, with Marco Jansen 70 not out. Kagiso Rabada then took 3 for 36 in six overs, leaving England 81 for 5 at lunch on day four, needing 328 more.",
-   "ask": "When a team needs a very big score to win, should it attack and try to win, or bat carefully and try not to lose?",
+  "in-india-women-t20-south-africa": {
+   "ctx": "India won the first match of this three-match series by five wickets, and South Africa's 29-run win makes it one win each. In the second match Chloe Tryon took five wickets for 16 runs for South Africa, and Prema Rawat took two wickets for 23 runs for India.",
+   "ask": "When a captain wins the coin toss, is it better to bat first and set a target, or to bat second and know exactly how many runs are needed?",
    "jobs": [
-    "Professional cricketer",
-    "Cricket umpire",
-    "Cricket groundskeeper"
+    "Cricket coach (helps players improve their skills and plan for matches)",
+    "Scorer (records every run and wicket in a match)",
+    "Sports journalist (reports on matches for readers and viewers)"
    ]
   },
-  "in-ojanvu-quantum-computer": {
-   "ctx": "The news reports about Planck 2 are based on Ojanvu's own announcement, so its performance claims come from the company. Several existing quantum computers need liquid helium, super-cold fridges called dilution refrigerators, or vacuum chambers, and Ojanvu says Planck 2 needs none of these. The company says its next machine, Planck 3, is planned for the fourth quarter of 2027.",
-   "ask": "Should brand-new technology like this be open for anyone to try online straight away, or kept for experts until it has been fully tested?",
+  "g-social-media-age-rules-2027": {
+   "ctx": "Australia brought in a social media age rule before Malaysia and Greece, and reports say checking ages has been hard to carry out there. Greece's parliament passed its law in October 2026. Malaysia's checks follow its Child Protection Code, which is part of the country's Online Safety Act 2025.",
+   "ask": "Who should decide when a child is ready for social media: governments, the companies that run the apps, or families? What could each one get right, and what could each one get wrong?",
    "jobs": [
-    "Quantum engineer",
-    "Optical physicist",
-    "Software developer"
+    "Online safety officer (helps keep people safe on apps and websites)",
+    "Privacy lawyer (advises on how personal information may be collected and used)",
+    "Software engineer (builds and tests apps and their safety tools)"
+   ]
+  },
+  "g-nature-good-news-2026": {
+   "ctx": "All three stories are about helping wild animals return to, or move through, places that people have changed. Giant tortoises had been gone from Floreana for more than a century, and tigers from Kazakhstan for more than 70 years. The California crossing is billed as the largest wildlife crossing in the world and spans Highway 101 near Los Angeles.",
+   "ask": "Is it better to spend money bringing animals back to places they have vanished from, or on protecting the wild places where animals still live?",
+   "jobs": [
+    "Wildlife biologist (studies wild animals and how they live)",
+    "Park ranger (looks after protected land and its animals)",
+    "Civil engineer (designs bridges and roads, including crossings for animals)"
+   ]
+  },
+  "in-bank-alert-rules-january": {
+   "ctx": "The Reserve Bank of India issued these directions on 24 June 2026, and they apply to electronic banking transactions made on or after 1 January 2027. They also bring in compensation for small frauds: a person whose loss is up to 50,000 rupees can get 85 per cent of the net loss or 25,000 rupees, whichever is less, once in a lifetime. Banks must still send email alerts for all electronic transactions when a customer has given an email address.",
+   "ask": "Should banks text customers about every payment, however small, or do too many messages make people stop reading them?",
+   "jobs": [
+    "Bank fraud investigator (someone who checks payments that look wrong)",
+    "Cybersecurity analyst (someone who protects computer systems and accounts)",
+    "Banking regulator (someone who writes and checks the rules banks follow)"
+   ]
+  },
+  "g-california-rain-rose-parade": {
+   "ctx": "Atmospheric rivers are not only a hazard. NOAA says most are weak systems whose rain and snow are crucial to the water supply, and the Associated Press also describes them as vital to water supplies. Both say atmospheric rivers can also bring flooding, which is why forecasts made days ahead matter.",
+   "ask": "When heavy rain is forecast for a big outdoor event, should organisers carry on so that people are not let down, or postpone it to be extra careful? Who should make that choice?",
+   "jobs": [
+    "Meteorologist (a scientist who studies and forecasts the weather)",
+    "Emergency planner (helps towns and cities get ready for storms and floods)",
+    "Hydrologist (a scientist who studies how water moves through rivers and land)"
+   ]
+  },
+  "g-norway-radar-hidden-mounds": {
+   "ctx": "Raknehaugen is described as the largest artificial burial mound in the Nordic region. It is about 77 metres across and originally stood about 15 metres high, and an estimated 75,000 logs were used to build it around AD 550. The radar results are preliminary: some of the ring ditches had already been seen in photographs taken from the air, while others were not known before.",
+   "ask": "When radar can show what lies under the ground, should archaeologists still dig up old sites to learn more, or leave them untouched for people in the future?",
+   "jobs": [
+    "Archaeologist (studies how people lived long ago from what they left behind)",
+    "Geophysicist (uses instruments to study what lies under the ground)",
+    "Radar engineer (designs and builds radar machines)"
+   ]
+  },
+  "g-lindvik-four-hills-opener": {
+   "ctx": "The Four Hills Tournament is in its 75th edition. Its overall winner is found by adding each jumper's points from all four competitions, not by adding up finishing places. Domen Prevc of Slovenia won last season's tournament.",
+   "ask": "Is it fairer to choose a champion by adding up points over several contests, or by one final contest on a single day?",
+   "jobs": [
+    "Ski jumping coach (helps athletes improve how they jump)",
+    "Sports judge (gives points for style)",
+    "Meteorologist (studies wind and weather, which matter in outdoor sport)"
+   ]
+  },
+  "g-rocket-lab-record-year": {
+   "ctx": "Rocket Lab says this flight carried a single Earth observation satellite to an orbit about 470 kilometres above Earth, for a customer that was kept confidential. It was the company's 105th launch overall. Rocket Lab says every one of its 26 missions in 2026 succeeded and that it enters 2027 with more than 100 launches still on its order list.",
+   "ask": "Should launch companies have to say who owns every satellite they send up, or is it fair for some customers to stay private?",
+   "jobs": [
+    "Launch engineer (prepares and checks rockets before they fly)",
+    "Satellite image analyst (studies pictures of Earth taken from space)",
+    "Business manager (plans how a company finds customers and earns money)"
    ]
   }
  },
  "keys": {
-  "in-sonamarg-tourists-rescued": {
+  "g-iss-cooling-restored": {
    "type": "number",
-   "v": "Minus 12.5°C",
-   "l": "Minimum temperature in Gulmarg, Kashmir, on Tuesday 29 December"
+   "v": "6 h 27 min",
+   "l": "Length of the third spacewalk, on Tuesday 29 December"
   },
-  "g-wwa-climate-2026": {
+  "in-world-blitz-indians": {
    "type": "number",
-   "v": "19 of 24",
-   "l": "Extreme weather events studied in depth in 2026 where climate change played a role"
+   "v": "3 min + 2 s",
+   "l": "Time each player gets for a World Blitz game: 3 minutes, plus 2 seconds added for every move"
   },
-  "in-jaiswal-vht": {
+  "g-alhambra-possible-palace": {
    "type": "number",
-   "v": "4",
-   "l": "Centuries Yashasvi Jaiswal has scored in this year's Vijay Hazare Trophy"
+   "v": "41 m",
+   "l": "Approximate length of the building uncovered near the Alhambra (it is about 12 m wide)"
   },
-  "g-crosspelta-dinosaur": {
+  "in-north-india-fog-alert": {
    "type": "number",
-   "v": "3",
-   "l": "Minimum number of Crosspelta animals the fossils came from"
+   "v": "1,000 metres",
+   "l": "Weather scientists call it fog when people can see less than this far"
   },
-  "in-anti-doping-bill": {
+  "g-sydney-new-year-fireworks": {
    "type": "number",
-   "v": "10",
-   "l": "Years in prison, at most, under the bill for supplying banned drugs to an athlete under 18"
+   "v": "13,500",
+   "l": "Aerial shells planned for Sydney's New Year's Eve fireworks"
   },
-  "g-bedingham-182-centurion": {
+  "in-india-women-t20-south-africa": {
    "type": "number",
-   "v": "409",
-   "l": "Runs England need to win the second Test, their target"
+   "v": "29 runs",
+   "l": "South Africa's winning margin over India in the second T20 international"
   },
-  "in-ojanvu-quantum-computer": {
+  "g-social-media-age-rules-2027": {
    "type": "number",
-   "v": "336",
-   "l": "Programmable qubits in Planck 2, the company says"
+   "v": "16",
+   "l": "Minimum age for an account on four big platforms in Malaysia, where age checks start on 1 January 2027"
+  },
+  "g-nature-good-news-2026": {
+   "type": "number",
+   "v": "158",
+   "l": "Young giant tortoises released on Floreana Island in February 2026"
+  },
+  "in-bank-alert-rules-january": {
+   "type": "number",
+   "v": "Rs 500",
+   "l": "Banks must send an instant text message alert for electronic payments of more than this amount"
+  },
+  "g-norway-radar-hidden-mounds": {
+   "type": "number",
+   "v": "14 to 15",
+   "l": "Possible flattened burial mounds traced by radar beside Raknehaugen"
+  },
+  "g-lindvik-four-hills-opener": {
+   "type": "number",
+   "v": "308.4 points",
+   "l": "Marius Lindvik's winning score in Oberstdorf"
+  },
+  "g-rocket-lab-record-year": {
+   "type": "number",
+   "v": "26",
+   "l": "Rocket Lab launches in 2026, a record for the company"
   }
  },
  "xkeys": {
-  "in-sonamarg-tourists-rescued": {
+  "g-iss-cooling-restored": {
    "type": "check",
-   "q": "Did helpers move tourists out of snowy Sonamarg?",
+   "q": "Did the astronauts fix the cooling in one trip outside?",
    "a": [
-    "Yes, hundreds of them",
-    "No, nobody left"
-   ],
-   "c": 0,
-   "right": "Right! Helpers moved hundreds of tourists out.",
-   "wrong": "Not quite. Helpers moved hundreds of tourists out."
-  },
-  "g-wwa-climate-2026": {
-   "type": "check",
-   "q": "Did climate change play a part in most of the 24 events?",
-   "a": [
-    "Yes, in 19 of them",
-    "No, in none of them"
-   ],
-   "c": 0,
-   "right": "Right! Climate change played a part in 19 of the 24 events the scientists studied closely.",
-   "wrong": "Not quite. Climate change played a part in 19 of the 24 events the scientists studied closely."
-  },
-  "in-jaiswal-vht": {
-   "type": "check",
-   "q": "Is this Yashasvi Jaiswal's fourth century in this year's Vijay Hazare Trophy?",
-   "a": [
-    "Yes, it is his fourth",
-    "No, it is his first"
-   ],
-   "c": 0,
-   "right": "Right! It is his fourth century this year.",
-   "wrong": "Not quite. It is his fourth century this year."
-  },
-  "g-crosspelta-dinosaur": {
-   "type": "check",
-   "q": "Did all the Crosspelta fossils come from one animal?",
-   "a": [
-    "Yes, just one",
-    "No, at least three"
+    "Yes, in one trip",
+    "No, it took three trips"
    ],
    "c": 1,
-   "right": "Right! The fossils came from at least three animals of different sizes.",
-   "wrong": "Not quite. The fossils came from at least three animals of different sizes."
+   "right": "Right! It took three trips outside to fix the cooling.",
+   "wrong": "Not quite. It took three trips outside to fix the cooling."
   },
-  "in-anti-doping-bill": {
+  "in-world-blitz-indians": {
    "type": "check",
-   "q": "Who would the new law punish?",
+   "q": "Is blitz a slow kind of chess?",
    "a": [
-    "People who give athletes banned drugs",
-    "Children who play sport"
-   ],
-   "c": 0,
-   "right": "Right! It is about people who give athletes banned drugs.",
-   "wrong": "Not quite. It is about people who give athletes banned drugs."
-  },
-  "g-bedingham-182-centurion": {
-   "type": "check",
-   "q": "Do England need 409 runs to win this Test match?",
-   "a": [
-    "Yes, 409 runs",
-    "No, only 81 runs"
-   ],
-   "c": 0,
-   "right": "Right! England need 409 runs to win.",
-   "wrong": "Not quite. England need 409 runs to win. They had 81 at lunch."
-  },
-  "in-ojanvu-quantum-computer": {
-   "type": "check",
-   "q": "Does the company say Planck 2 must be kept very cold?",
-   "a": [
-    "Yes, very cold",
-    "No, it works at room temperature"
+    "Yes, it is slow",
+    "No, it is very fast"
    ],
    "c": 1,
-   "right": "Right! The company says Planck 2 works at room temperature.",
-   "wrong": "Not quite. The company says Planck 2 works at room temperature."
+   "right": "Right! In blitz each player gets just three minutes, plus two seconds a move.",
+   "wrong": "Not quite. Blitz is very fast: three minutes each, plus two seconds a move."
+  },
+  "g-alhambra-possible-palace": {
+   "type": "check",
+   "q": "Are the experts sure they have found a palace?",
+   "a": [
+    "Yes, they are sure",
+    "No, it is a possible palace"
+   ],
+   "c": 1,
+   "right": "Right! They say it is a possible palace, and a three-year study is planned.",
+   "wrong": "Not quite. They say it is only a possible palace for now."
+  },
+  "in-north-india-fog-alert": {
+   "type": "check",
+   "q": "Is fog a cloud that sits on the ground?",
+   "a": [
+    "Yes, it is a cloud on the ground",
+    "No, it is smoke from a fire"
+   ],
+   "c": 0,
+   "right": "Right! Fog is a cloud that sits on the ground, made of tiny drops of water.",
+   "wrong": "Not quite. Fog is a cloud that sits on the ground, made of tiny drops of water."
+  },
+  "g-sydney-new-year-fireworks": {
+   "type": "check",
+   "q": "Does Sydney plan a fireworks show at 9pm as well as at midnight?",
+   "a": [
+    "Yes, there are two shows",
+    "No, only one at midnight"
+   ],
+   "c": 0,
+   "right": "Right! One show starts at 9pm and the other at midnight.",
+   "wrong": "Not quite. There are two shows: one at 9pm and one at midnight."
+  },
+  "in-india-women-t20-south-africa": {
+   "type": "check",
+   "q": "Did India win the match on Tuesday 29 December?",
+   "a": [
+    "Yes, India won",
+    "No, South Africa won"
+   ],
+   "c": 1,
+   "right": "Right! South Africa won by 29 runs.",
+   "wrong": "Not quite. South Africa won by 29 runs."
+  },
+  "g-social-media-age-rules-2027": {
+   "type": "check",
+   "q": "Do the changes on 1 January happen in two countries?",
+   "a": [
+    "Yes, in Malaysia and Greece",
+    "No, in only one country"
+   ],
+   "c": 0,
+   "right": "Right! Malaysia starts age checks and Greece starts its new law on 1 January.",
+   "wrong": "Not quite. The changes are in two countries, Malaysia and Greece."
+  },
+  "g-nature-good-news-2026": {
+   "type": "check",
+   "q": "Was a tiger named Umit set free in Kazakhstan?",
+   "a": [
+    "Yes, she was set free",
+    "No, she stayed in a zoo"
+   ],
+   "c": 0,
+   "right": "Right! Umit, whose name means hope, was set free in Kazakhstan.",
+   "wrong": "Not quite. Umit, whose name means hope, was set free in Kazakhstan."
+  },
+  "in-bank-alert-rules-january": {
+   "type": "check",
+   "q": "Must banks send a text for electronic payments above 500 rupees?",
+   "a": [
+    "Yes, they must",
+    "No, never"
+   ],
+   "c": 0,
+   "right": "Right! From 1 January 2027, banks must text for electronic payments above 500 rupees.",
+   "wrong": "Not quite. From 1 January 2027, banks must text for electronic payments above 500 rupees."
+  },
+  "g-california-rain-rose-parade": {
+   "type": "check",
+   "q": "Do organisers say the parade will go ahead even if it rains?",
+   "a": [
+    "Yes, rain or shine",
+    "No, it is called off"
+   ],
+   "c": 0,
+   "right": "Right! Organisers say the parade will go ahead, rain or shine.",
+   "wrong": "Not quite. Organisers say the parade will go ahead, rain or shine."
+  },
+  "g-norway-radar-hidden-mounds": {
+   "type": "check",
+   "q": "Did the scientists dig up the field to find the hidden mounds?",
+   "a": [
+    "Yes, they dug it all up",
+    "No, they used radar"
+   ],
+   "c": 1,
+   "right": "Right! They used ground radar to look under the field without digging.",
+   "wrong": "Not quite. They used ground radar to look under the field without digging."
+  },
+  "g-lindvik-four-hills-opener": {
+   "type": "check",
+   "q": "Is the Four Hills Tournament held on just one hill?",
+   "a": [
+    "Yes, just one hill",
+    "No, four different hills"
+   ],
+   "c": 1,
+   "right": "Right! Jumpers compete on four different hills.",
+   "wrong": "Not quite. Jumpers compete on four different hills."
+  },
+  "g-rocket-lab-record-year": {
+   "type": "check",
+   "q": "Was this Rocket Lab's first launch of 2026?",
+   "a": [
+    "Yes, the first",
+    "No, the 26th"
+   ],
+   "c": 1,
+   "right": "Right! It was the 26th launch of 2026, the company's most in one year.",
+   "wrong": "Not quite. It was the 26th launch of 2026, the company's most in one year."
   }
  },
  "today": {
   "days": [],
   "born": [
    {
-    "name": "Kuvempu",
-    "year": 1904,
-    "what": "Kuppali Venkatappa Puttappa, known as Kuvempu, was born on 29 December 1904. He was a writer in the Kannada language. He won the Jnanpith Award for his writing, and in 1988 the Government of India gave him the Padma Vibhushan, a national honour.",
+    "name": "Rudyard Kipling",
+    "year": 1865,
+    "what": "Rudyard Kipling was born on 30 December 1865 in Bombay, the city now called Mumbai. He was a writer of stories and poems. His book The Jungle Book came out in 1894 and is one of his best-known books for children. In 1907 he won the Nobel Prize in Literature, a major prize for writers.",
     "where": [
      "IN"
     ]
@@ -791,61 +1496,57 @@
   ]
  },
  "learn": {
-  "subject": "History",
-  "cat": "history",
-  "link": "From this morning's story about Pranav Venkatesh winning the World Rapid chess title in Istanbul",
+  "subject": "Science",
+  "cat": "science",
+  "link": "From this week's news about heavy snow in Kashmir",
   "x": {
-   "t": "How does chess work?",
+   "t": "How does snow form?",
    "b": [
-    "Chess is a game for two players. The board has 64 squares. Each player starts with 16 pieces.",
-    "The player with the white pieces moves first. Each player has one king. When a king is attacked, it is called check.",
-    "If the king is in check and cannot get out, that is checkmate. Chess grew out of an old Indian game called chaturanga. That game was played in India more than 1,300 years ago."
+    "Snow begins high up in a cold cloud. A snowflake starts as a tiny ice crystal. It often forms around a speck of dust.",
+    "The crystal grows slowly in the cloud. More water from the air freezes onto it. Every snowflake has six sides or six points.",
+    "The shape depends on how cold the air is. It also depends on how much water is in the air. Weather experts say two snowflakes are very unlikely to be exactly alike."
    ],
-   "remember": "Chess is played on 64 squares, with 16 pieces for each player. Checkmate means the king is in check and cannot get out.",
-   "q": "How many squares does a chess board have?",
+   "remember": "A snowflake starts as a tiny ice crystal in a cold cloud. Every snowflake has six sides or six points.",
+   "q": "How many sides or points does a snowflake have?",
    "a": [
-    "16",
-    "64",
-    "100"
+    "Four",
+    "Six",
+    "Ten"
    ],
    "c": 1
   },
   "o": {
-   "t": "Chess: 64 squares and a very old Indian game",
+   "t": "How a snowflake gets its six sides",
    "b": [
-    "Chess is a board game for two players. The board is a grid of 8 squares by 8, which makes 64 squares. Each player starts with 16 pieces: one king, one queen, two rooks, two bishops, two knights and eight pawns. The player with the white pieces moves first.",
-    "A king that is attacked by one of the other player's pieces is said to be in check. If the king is in check and cannot get out of check, that is checkmate.",
-    "Chess grew out of chaturanga, an old Indian board game for two players. It was played in India more than 1,300 years ago, and it is seen as the earliest game that chess grew from. The name means \"four limbs\" in Sanskrit. From India the game spread westwards. The word checkmate goes back to the Persian words shah mat."
+    "Snow forms inside cold clouds. A snowflake starts as a tiny ice crystal high in a cold cloud, often around a speck of dust. NOAA, a United States government science agency, and the Met Office, the United Kingdom's weather service, both explain how this small crystal turns into a snowflake.",
+    "The crystal grows slowly inside the cloud. The Met Office says water from the air freezes onto the ice crystal as it falls. Frozen water has a six-sided structure, which means its tiniest parts join together in a pattern with six sides. That is why, the Met Office says, all snowflakes have six sides or six points.",
+    "The final shape depends on the temperature and on how much water is in the air. NOAA says even very small changes make a difference, and that different parts of a cloud have different temperatures and moisture. So NOAA says you will never find two truly identical flakes. The Met Office says this cannot really be tested, but that it is true as a general rule."
    ],
-   "remember": "Chess is played on 64 squares, with 16 pieces for each player. It grew out of chaturanga, a game played in India more than 1,300 years ago.",
-   "q": "What is the name of the old Indian game that chess grew out of?",
+   "remember": "A snowflake starts as a tiny ice crystal in a cold cloud and grows as it falls. It has six sides or points, and its shape depends on temperature and moisture.",
+   "q": "Which two things does the shape of a snowflake depend on?",
    "a": [
-    "Chaturanga",
-    "Sudoku",
-    "Kabaddi"
+    "The temperature and how much water is in the air",
+    "The time of day and the speed of the wind",
+    "The colour of the cloud and the height of the mountains"
    ],
    "c": 0
   }
  },
  "backThen": {
-  "y": 1993,
-  "t": "A world agreement on the variety of living things begins",
-  "o": "On 29 December 1993, the Convention on Biological Diversity entered into force, which means it began to apply. A convention is an agreement between countries. Biological diversity means the variety of living things. Countries could first sign the agreement on 5 June 1992, at a meeting known as the Rio Earth Summit, and it received 168 signatures. UNESCO, a United Nations body, lists its three aims: the conservation of biological diversity, which means looking after it; using its parts in a way that can last; and sharing fairly the benefits that come from using genetic resources.",
-  "x": "On this day in 1993, a big agreement between countries began. It is called the Convention on Biological Diversity. Biological diversity means all the different living things. One aim of the agreement is to look after them.",
-  "why": "One aim of the agreement is the conservation of biological diversity, which means looking after the many kinds of living things."
+  "y": 1943,
+  "t": "Netaji raises the Tricolour at Port Blair",
+  "o": "On 30 December 1943, Subhas Chandra Bose raised a national flag, the Tricolour, at Port Blair in the Andaman Islands. The city is now called Sri Vijaya Puram. He is often called Netaji. At that time India was under British rule. The Government of India's Utsav website says that Netaji, while in exile, led a struggle to free India from British rule. Exile means living away from your own country. He had arrived at Port Blair the day before. The Government of India says this was the first time the Tricolour was hoisted on Indian soil. Hoisted means raised up high. The government still marks the day.",
+  "x": "On this day in 1943, Subhas Chandra Bose raised a flag called the Tricolour. He did it at Port Blair in the Andaman Islands. The city is now called Sri Vijaya Puram. People often call him Netaji. He worked to free India from British rule. India still remembers this day.",
+  "why": "The Government of India describes it as the first time the Tricolour was hoisted on Indian soil, and it still marks the day."
  },
  "hiddenWords": [
   {
-   "k": "checkmate",
-   "o": "Checkmate goes back to the Persian words shah mat. One dictionary says they mean \"the king is helpless\". The word came into English from French in the 1300s."
+   "k": "astronaut",
+   "o": "The Merriam-Webster dictionary says astronaut is built from two parts, astro- and -naut. Astro- comes from the Greek word astron, which means star."
   },
   {
-   "k": "cal-leap-year",
-   "o": "The Merriam-Webster dictionary dates the first known use of leap year to the 14th century. The website Etymonline says the name probably comes from what happens to dates. A date usually falls one day of the week later each year, but after a leap day it leaps ahead by an extra day."
-  },
-  {
-   "k": "century",
-   "o": "Century comes from the Latin word centuria, a group of one hundred. It comes from centum, the Latin word for hundred."
+   "k": "tournament",
+   "o": "The Merriam-Webster dictionary says tournament comes from the Middle English word tornement, which came from French. It dates the first known use to the 13th century. At that time, it says, the word meant a sport for knights on horseback."
   }
  ],
  "puzzles": {
@@ -1325,7 +2026,8 @@
    {
     "d": "2026-12-30",
     "h": "Who made our calendar?",
-    "lock": "Wednesday: who made our calendar? The story behind the calendar introduced in 1582."
+    "o": "The calendar we use took a long time to get right. More than 2,000 years ago, Julius Caesar brought in a new calendar, now called the Julian calendar after him. NASA says he followed the advice of Sosigenes, an astronomer from Alexandria. As Tuesday's part explained, its average year of 365.25 days was slightly too long. The error added up. NASA says that by the 1500s the calendar had drifted about ten days against the seasons. In 1582 Pope Gregory XIII introduced a corrected calendar, which is named the Gregorian calendar after him. A pope is the head of the Roman Catholic Church. The Library of Congress says the astronomer Christopher Clavius led the work, using calculations by Aloysius Lilius. To catch up, ten days were skipped: 4 October 1582 was followed by 15 October. Spain, Portugal and most Italian states changed at once. Britain and its colonies changed in 1752, when 2 September was followed by 14 September. India also has a National Calendar, based on the Saka Era. Know India, a Government of India website, says it has been used alongside the Gregorian calendar since 22 March 1957. On Thursday we ask who sees the New Year first.",
+    "x": "Long ago, Julius Caesar brought in a new calendar. That was more than 2,000 years ago. It is called the Julian calendar. Its year was a tiny bit too long. Slowly, the dates slipped away from the seasons. By the 1500s they were about ten days out. In 1582, Pope Gregory XIII brought in a corrected calendar. A pope is the head of the Roman Catholic Church. Ten days were skipped that October. We still use this calendar today. On Thursday we ask who sees the New Year first."
    },
    {
     "d": "2026-12-31",
@@ -1343,7 +2045,9 @@
    "cal-leap-year",
    "cal-leap-day",
    "cal-gregorian",
-   "cal-sun"
+   "cal-sun",
+   "cal-julian",
+   "cal-saka"
   ],
   "poll": {
    "q": "Which calendar question would you most like answered this week?",

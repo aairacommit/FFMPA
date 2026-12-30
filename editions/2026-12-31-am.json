@@ -564,6 +564,56 @@
    }
   },
   {
+   "id": "g-centurion-test-result",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "South Africa beat England to level the Test series",
+    "b": [
+     "South Africa beat England in a [[cen-test|Test match]] on Tuesday 29 December. They played in [[cen-centurion|Centurion, South Africa]].",
+     "England needed 409 runs to win. That was their [[cen-target|target]]. They made only 217, so South Africa won by 191 runs.",
+     "Each team has now won one Test. The third and last Test is in Cape Town. If one team wins it, they win the [[cen-series|series]]."
+    ]
+   },
+   "o": {
+    "t": "South Africa beat England by 191 runs to level Test series at 1-1",
+    "b": [
+     "South Africa beat England by 191 runs in the second [[cen-test|Test]] at [[cen-centurion|Centurion, South Africa]], on Tuesday 29 December. A Test is a cricket match played over several days. England won the first Test, so the three-match [[cen-series|series]] is now level at 1-1.",
+     "England's [[cen-target|target]], the score they had to reach, was 409 runs. They were all out for 217, which means their turn to bat was over. Fast bowlers Kagiso Rabada and Anrich Nortje took four wickets each. A wicket is when a batter is out. Gus Atkinson top-scored for England in both [[cen-innings|innings]], with 75 and 48. Earlier, David Bedingham made 182 runs for South Africa.",
+     "A Test series can turn: England led, and now the teams are level. The third and last Test is in Cape Town. The team that wins it will win the series."
+    ]
+   },
+   "think": "England were ahead in the series and now it is level. How would you get ready for one last, very important match?",
+   "quiz": {
+    "q": "By how many runs did South Africa win the second Test?",
+    "a": [
+     "75 runs",
+     "191 runs",
+     "217 runs",
+     "409 runs"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Sky Sports, 29 Dec",
+     "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order"
+    ],
+    [
+     "Times of India via Yahoo Sports, 29 Dec",
+     "https://sports.yahoo.com/boxing/articles/boxing-day-test-south-africa-190900299.html"
+    ]
+   ],
+   "where": {
+    "n": "Centurion, South Africa",
+    "lat": -25.86,
+    "lon": 28.18
+   }
+  },
+  {
    "id": "g-vienna-new-year-concert",
    "scope": "global",
    "cat": "culture",
@@ -963,6 +1013,36 @@
    "civics",
    "A calendar that India uses along with the Gregorian calendar.",
    "India's National Calendar is based on the Saka Era, and its first month is Chaitra. It has been used alongside the Gregorian calendar since 22 March 1957."
+  ],
+  "cen-test": [
+   "Test match",
+   "words",
+   "A long kind of cricket match, played over several days.",
+   "A cricket match between two countries, played over several days."
+  ],
+  "cen-centurion": [
+   "Centurion",
+   "places",
+   "A place in the country of South Africa.",
+   "A place in South Africa where South Africa and England played the second Test of their series."
+  ],
+  "cen-target": [
+   "Target",
+   "words",
+   "The score a team must reach to win.",
+   "The score the team batting last must reach to win a cricket match."
+  ],
+  "cen-series": [
+   "Series",
+   "words",
+   "A set of matches between the same two teams.",
+   "A set of matches between the same two teams. This one has three Tests."
+  ],
+  "cen-innings": [
+   "Innings",
+   "words",
+   "A team's turn to bat in cricket.",
+   "A team's or a player's turn to bat in a cricket match."
   ]
  },
  "deep": {
@@ -1056,6 +1136,15 @@
     "Film archivist (stores and protects old films so they can still be watched)"
    ]
   },
+  "g-centurion-test-result": {
+   "ctx": "This was the second Test of a three-match series, and England had won the first. David Bedingham made 182 runs in South Africa's second innings, and England were then left needing 409 to win. Kagiso Rabada and Anrich Nortje took four wickets each as England were all out for 217.",
+   "ask": "When a team needs a very big score like 409, is it better to attack and try to win, or to bat carefully and try not to lose?",
+   "jobs": [
+    "Umpire (makes the decisions on the field during a match)",
+    "Sports statistician (keeps and studies the numbers from matches)",
+    "Sports photographer (takes pictures of the key moments in a match)"
+   ]
+  },
   "g-vienna-new-year-concert": {
    "ctx": "The Vienna Philharmonic plays its New Year's Concert in the Golden Hall of the Musikverein, a concert hall in Vienna. Tugan Sokhiev conducts it for the first time in 2027. The orchestra says he has worked with it since 2009, and he conducted its Summer Night Concert in 2025.",
    "ask": "When a concert comes round every year, should it keep to familiar music that people already love, or try something new each time?",
@@ -1111,6 +1200,11 @@
    "type": "number",
    "v": "1931",
    "l": "The year these works were first published. They enter the public domain in the United States on 1 January 2027"
+  },
+  "g-centurion-test-result": {
+   "type": "number",
+   "v": "191 runs",
+   "l": "South Africa's winning margin over England in the second Test"
   },
   "g-vienna-new-year-concert": {
    "type": "number",
@@ -1228,6 +1322,17 @@
    "c": 1,
    "right": "Right! Copyright lasts for a limited time. After that, anyone may copy and share the work.",
    "wrong": "Not quite. Copyright protects creators for a limited time, not for ever."
+  },
+  "g-centurion-test-result": {
+   "type": "check",
+   "q": "Is the Test series over?",
+   "a": [
+    "Yes, it is finished",
+    "No, one Test is left"
+   ],
+   "c": 1,
+   "right": "Right! The third and last Test is in Cape Town.",
+   "wrong": "Not quite. The third and last Test is in Cape Town."
   },
   "g-vienna-new-year-concert": {
    "type": "check",

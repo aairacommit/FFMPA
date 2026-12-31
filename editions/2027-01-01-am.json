@@ -526,60 +526,6 @@
    ]
   },
   {
-   "id": "g-armenia-plastic-rule",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🥤",
-   "date": "2027-01-01",
-   "kind": "news",
-   "x": {
-    "t": "Armenia's rule on throwaway plastic is set to start today",
-    "b": [
-     "Some plastic things are used once and then thrown away. They are called [[arm-single-use|single-use]] plastics.",
-     "The country of [[arm-armenia|Armenia]] has a new rule about them. The law says it starts today, 1 January 2027. Shops and cafes may not hand out most plastic bags. A few kinds are still allowed.",
-     "Throwaway plastic things for eating and drinking are not allowed there either. The rule aims to cut throwaway plastic."
-    ]
-   },
-   "o": {
-    "t": "Armenia restricts single-use plastic from 1 January 2027",
-    "b": [
-     "A law in [[arm-armenia|Armenia]] restricts [[arm-single-use|single-use]] plastic products from today, Friday 1 January 2027. Single-use means made to be used once and then thrown away.",
-     "Shops and catering places, such as cafes and restaurants, may not sell, use or hand out bags made of [[arm-polyethylene|polyethylene]], a kind of plastic. Single-use containers and tableware made of plastic or polystyrene, a foam material, are not allowed there either. The Ministry of Environment lists plates, cups, spoons, forks, knives, straws and stir sticks.",
-     "Some bags are still allowed. These are bags for weighing and packing loose produce, such as fruit and vegetables, and garbage bags made from [[arm-recycled|recycled]] materials. The news agency ARKA reported that Armenia's parliament, the National Assembly, passed the rule as changes to the law on trade and services. In December, the news agency Armenpress reported an environment ministry official saying the law would start as scheduled."
-    ]
-   },
-   "think": "Which things do you use only once and then throw away? What could you use again and again instead?",
-   "quiz": {
-    "q": "What does single-use mean?",
-    "a": [
-     "Made to be used by one person only",
-     "Made to last for many years",
-     "Made to be used once and then thrown away",
-     "Made from one kind of paper"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Ministry of Environment of Armenia, 25 Mar",
-     "https://environment.gov.am/en/articles/նորություններ/reduction-of-single-use-plastic-products"
-    ],
-    [
-     "ARKA News Agency, 25 Mar",
-     "https://arka.am/en/news/economy/armenia-bans-sale-of-single-use-plastic-bags-starting-in-2027/"
-    ],
-    [
-     "Armenpress, 16 Dec",
-     "https://armenpress.am/en/article/1268482"
-    ]
-   ],
-   "where": {
-    "n": "Armenia",
-    "lat": 40.2,
-    "lon": 44.5
-   }
-  },
-  {
    "id": "g-lithuania-eu-presidency",
    "scope": "global",
    "cat": "civics",
@@ -599,7 +545,7 @@
     "b": [
      "Today, Friday 1 January 2027, [[lt-lithuania|Lithuania]] begins its turn holding the [[lt-presidency|Presidency]] of the [[lt-council|Council of the European Union]]. The [[lt-eu|European Union]], or EU, is a group of European countries that work together. The presidency is not one person. It is the job of chairing meetings and guiding the work.",
      "The job rotates, which means member countries take turns. Each turn lasts six months. Lithuania takes over from Ireland, and its term is due to run until 30 June. This is Lithuania's second presidency. Its first was in 2013.",
-     "Lithuania's Ministry of Finance and the public broadcaster LRT name its priorities, or main aims. They include support for Ukraine, security and defence, and competitiveness, which means helping Europe's businesses do well. There will also be talks on the EU's next long-term [[lt-budget|budget]], a plan for how money will be spent."
+     "Lithuania's Ministry of Finance and the public broadcaster LRT name its priorities, or main aims. They include competitiveness, which means helping Europe's businesses do well. There will also be talks on the EU's next long-term [[lt-budget|budget]], a plan for how money will be spent."
     ]
    },
    "think": "At home or at school, when is taking turns the fairest way to share a job? Can you think of a time when it does not work so well?",
@@ -934,30 +880,6 @@
    "The metal rails that trains run on.",
    "The metal rails, and the ground under them, that trains run on."
   ],
-  "arm-single-use": [
-   "Single-use",
-   "words",
-   "Made to be used once and then thrown away.",
-   "Made to be used once and then thrown away, like some plastic bags and tableware."
-  ],
-  "arm-armenia": [
-   "Armenia",
-   "places",
-   "A country. It has a new rule about throwaway plastic.",
-   "A country whose parliament is called the National Assembly. Under its law, single-use plastic products are restricted from 1 January 2027."
-  ],
-  "arm-polyethylene": [
-   "Polyethylene",
-   "science",
-   "A kind of plastic. Some bags are made of it.",
-   "A kind of plastic. Under Armenia's rule, shops and catering places may not sell, use or hand out bags made of it."
-  ],
-  "arm-recycled": [
-   "Recycled",
-   "words",
-   "Made from used things that have been turned into something new.",
-   "Made from used materials that have been processed so they can be used again."
-  ],
   "lt-eu": [
    "European Union (EU)",
    "civics",
@@ -1152,17 +1074,8 @@
     "Track engineer (builds and repairs railway tracks)"
    ]
   },
-  "g-armenia-plastic-rule": {
-   "ctx": "Armenia's Ministry of Environment and the news agency ARKA both reported in March 2026 that single-use plastic products would be restricted from 1 January 2027. Under the rule, shops and catering places may not sell, use or hand out polyethylene bags, with exceptions for bags used to weigh and pack loose produce and for garbage bags made from recycled materials. ARKA reported that the National Assembly, Armenia's parliament, passed the rule as changes to the law on trade and services.",
-   "ask": "Is a law against single-use plastic in shops and cafes the best way to cut waste, or should shoppers and businesses be left to choose for themselves? What are the strongest reasons on each side?",
-   "jobs": [
-    "Environmental scientist (studies how people affect land, water and air)",
-    "Materials engineer (designs and tests materials, such as new kinds of packaging)",
-    "Policy adviser (helps governments plan and write rules)"
-   ]
-  },
   "g-lithuania-eu-presidency": {
-   "ctx": "Lithuania is due to hold the Presidency of the Council of the EU from 1 January to 30 June 2027, taking over from Ireland. It is the country's second presidency: the first was in 2013. Lithuania's Ministry of Finance and LRT both name support for Ukraine, security and defence, competitiveness and talks on the next long-term budget as priorities, and the ministry says that budget covers 2028 to 2034.",
+   "ctx": "Lithuania is due to hold the Presidency of the Council of the EU from 1 January to 30 June 2027, taking over from Ireland. It is the country's second presidency: the first was in 2013. Lithuania's Ministry of Finance and LRT both name competitiveness and talks on the next long-term budget among the priorities, and the ministry says that budget covers 2028 to 2034.",
    "ask": "Is passing the presidency to a different country every six months the fairest way to share the job, or would longer turns help each country get more done? What are the strongest reasons on each side?",
    "jobs": [
     "Diplomat (represents a country in talks with other countries)",
@@ -1352,17 +1265,6 @@
    "c": 0,
    "right": "Right! 74 trains will run faster because the tracks are better.",
    "wrong": "Not quite. 74 trains will run faster. Workers made the tracks better."
-  },
-  "g-armenia-plastic-rule": {
-   "type": "check",
-   "q": "Under the new rule, may shops in Armenia hand out plastic bags as before?",
-   "a": [
-    "Yes, they may",
-    "No, they may not"
-   ],
-   "c": 1,
-   "right": "Right! Shops and cafes may not hand out most plastic bags.",
-   "wrong": "Not quite. Under the rule, shops and cafes may not hand out most plastic bags."
   },
   "g-lithuania-eu-presidency": {
    "type": "check",

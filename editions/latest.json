@@ -1,671 +1,1034 @@
 {
  "schema": 1,
- "date": "2026-12-31",
- "edition": "pm",
+ "date": "2027-01-01",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "g-pacific-welcomes-2027",
+   "id": "in-cheetahs-63",
+   "scope": "IN",
+   "cat": "nature",
+   "emoji": "🐆",
+   "date": "2026-12-30",
+   "kind": "news",
+   "x": {
+    "t": "India now has 63 cheetahs after a record year for cubs",
+    "b": [
+     "India now has 63 [[cheetah|cheetahs]]. A cheetah is a big wild cat with a spotted coat.",
+     "Cheetahs had disappeared from India long ago. In 2022, India began bringing them back from other countries.",
+     "In 2026, a record 36 cubs were born. Most of India's cheetahs live in [[chee-kuno|Kuno National Park]] in Madhya Pradesh. Many of them were born in India."
+    ]
+   },
+   "o": {
+    "t": "India's cheetah numbers reach 63 after a record 36 cubs",
+    "b": [
+     "India's [[cheetah|cheetah]] population rose to 63 in 2026, the news agency PTI reported on 30 December. A record 36 cubs were born during the year. Not every cub survives, and 27 of them did. In all, 44 of India's cheetahs were born in India.",
+     "The cheetah was declared [[chee-extinct|extinct]] in India in 1952, meaning none were left living there. On 17 September 2022, India launched a [[chee-reintroduction|reintroduction]] programme, a plan to bring an animal back to a place where it once lived. Prime Minister Narendra Modi released eight cheetahs from Namibia into [[chee-kuno|Kuno National Park]]. Twelve more arrived from South Africa in February 2023, and nine from Botswana in February 2026.",
+     "The cheetahs now live in three protected places, all in Madhya Pradesh. Kuno National Park has 57, Gandhi Sagar Wildlife Sanctuary has four and Veerangana Durgavati Tiger Reserve has two."
+    ]
+   },
+   "think": "Cheetahs disappeared from India and are now being brought back. If you could help one animal return to a place where it used to live, which would you choose, and what would it need?",
+   "quiz": {
+    "q": "How many cheetah cubs were born in India in 2026?",
+    "a": [
+     "8",
+     "12",
+     "36",
+     "63"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "PTI via Deccan Herald, 30 Dec",
+     "https://www.deccanherald.com/india/cheetahs-find-footing-in-india-as-record-36-cubs-lift-population-to-63-in-2026-highest-in-asia-4272209"
+    ],
+    [
+     "National Herald, 30 Dec",
+     "https://www.nationalheraldindia.com/environment/indias-cheetah-population-rises-to-63-but-33-have-died-since-reintroduction"
+    ]
+   ],
+   "where": {
+    "n": "Kuno National Park",
+    "lat": 25.7,
+    "lon": 77.2
+   }
+  },
+  {
+   "id": "g-world-welcomes-2027",
    "scope": "global",
    "cat": "culture",
-   "emoji": "🎆",
-   "date": "2026-12-31",
+   "emoji": "🎇",
+   "date": "2027-01-01",
    "kind": "news",
    "x": {
-    "t": "The first places on Earth welcome 2027",
+    "t": "Fireworks and a big bell as more cities welcome 2027",
     "b": [
-     "The New Year does not arrive everywhere at once. Each part of the world has its own clock time.",
-     "Kiritimati is an island in [[nyp-kiribati|Kiribati]]. It was the first island where people live to reach 2027. In India, it was only 3:30 in the afternoon.",
-     "An hour later, Auckland in New Zealand lit up the sky with fireworks. India's turn comes at midnight tonight."
+     "The New Year kept moving around the world. City after city reached midnight.",
+     "In Sydney, Australia, fireworks burst over the Harbour Bridge and the Opera House. Hong Kong held its biggest New Year fireworks show ever.",
+     "In Seoul, South Korea, crowds stood in the cold for a bell ringing ceremony. In Dubai, fireworks lit up the [[wny-burj|Burj Khalifa]], the world's tallest building."
     ]
    },
    "o": {
-    "t": "Pacific islands and New Zealand are first to welcome 2027",
+    "t": "Sydney, Hong Kong, Seoul and Dubai take their turn to welcome 2027",
     "b": [
-     "On Thursday 31 December, Kiritimati, an island in [[nyp-kiribati|Kiribati]], was the first inhabited island to welcome 2027, the news agency dpa reported. Inhabited means that people live there. Its midnight came at 10:00 GMT, or Greenwich Mean Time, a world time that other clock times are counted from. That was 3:30 pm in India.",
-     "The world is divided into [[nyp-timezone|time zones]], areas where clocks are set to the same time. Because each zone reaches midnight at a different moment, the New Year arrives in one place after another. Fifteen minutes after Kiritimati, New Zealand's Chatham Islands reached 2027.",
-     "At 11:00 GMT, or 4:30 pm in India, Auckland in New Zealand became the first major city to welcome 1 [[january|January]] 2027. Fireworks lit up the night sky around its Sky Tower. India's turn comes at midnight tonight, Indian time."
+     "After the Pacific islands and New Zealand, more cities welcomed 2027 one by one. In Sydney, Australia, fireworks burst over the Harbour Bridge and the Opera House at midnight, news agencies reported. That was 6:30 pm on Thursday 31 December in India.",
+     "Why does midnight arrive at different moments? The Earth spins once each day, so day and night reach different places at different times. The world is divided into [[wny-timezone|time zones]], areas where clocks are set to the same time.",
+     "Asia came next. Hong Kong held its largest New Year fireworks display ever, a 15-minute show launched from 23 boats and ships in [[wny-harbour|Victoria Harbour]]. In Seoul, South Korea, crowds stood in freezing cold for the bell ringing ceremony at [[wny-bosingak|Bosingak]]. Later, fireworks lit up Dubai's [[wny-burj|Burj Khalifa]], the world's tallest building. As the Earth keeps turning, midnight reaches the remaining time zones."
     ]
    },
-   "think": "When it was already 2027 on Kiritimati, it was still the afternoon of 31 December in India. How would you explain to a younger child how two places can be in different years at the same moment?",
+   "think": "Some cities welcomed 2027 with fireworks and one with a ringing bell. How does your family or your town mark a new beginning, and why do you think people like to do it together?",
    "quiz": {
-    "q": "Which island where people live was the first to welcome 2027, the news agency dpa reported?",
+    "q": "What kind of ceremony did crowds in Seoul stand in the cold for?",
     "a": [
-     "Auckland",
-     "Kiritimati",
-     "Mumbai",
-     "Sydney"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "dpa via Yahoo News, 31 Dec",
-     "https://www.yahoo.com/news/world/articles/pacific-islands-enter-2027-celebrations-104826212.html"
-    ],
-    [
-     "Citizen Digital, 31 Dec",
-     "https://citizen.digital/article/kiribati-becomes-first-country-in-the-world-to-enter-2027-as-millions-prepare-to-usher-in-new-year-n396379"
-    ],
-    [
-     "Associated Press via 2News, 31 Dec",
-     "https://www.2news.com/news/world/south-pacific-islands-first-to-welcome-2027-as-fireworks-light-up-auckland/article_decd68ac-15ca-5df9-b0c3-8cd714bf9cf2.html"
-    ],
-    [
-     "Associated Press via The Korea Times, 31 Dec",
-     "https://www.koreatimes.co.kr/world/20261231/south-pacific-islands-1st-to-welcome-2027-as-fireworks-light-up-auckland"
-    ],
-    [
-     "1News, 31 Dec",
-     "https://www.1news.co.nz/2026/12/31/fireworks-festivals-and-heat-alerts-as-nz-rings-in-2027/"
-    ],
-    [
-     "IANS via The Hawk, 31 Dec",
-     "https://www.thehawk.in/news/world/southeast-asia/new-zealand-rings-in-2027-with-dazzling-fireworks-in-auckland"
-    ]
-   ],
-   "where": {
-    "n": "Kiritimati, Kiribati",
-    "lat": 1.9,
-    "lon": -157.4
-   }
-  },
-  {
-   "id": "in-sensex-nifty-2026-close",
-   "scope": "IN",
-   "cat": "business",
-   "emoji": "📊",
-   "date": "2026-12-31",
-   "kind": "news",
-   "x": {
-    "t": "India's share scoreboards rise today but end the year lower",
-    "b": [
-     "People can buy small parts of big companies, called shares. A [[share-index|share index]] is like a scoreboard for the prices of a group of shares. India has two main ones: the [[sensex|Sensex]] and the Nifty.",
-     "On Thursday 31 December, both went up. But over the whole year, both still ended a little lower.",
-     "Before 2026, they had gone up every year for ten years in a row."
-    ]
-   },
-   "o": {
-    "t": "Sensex and Nifty rise on the last day but end 2026 lower",
-    "b": [
-     "India's two main [[share-index|share indexes]] rose on Thursday 31 December, the last trading day of 2026. A share index is a scoreboard for the prices of a group of company shares, small parts of companies that people can buy. The [[sensex|Sensex]] follows 30 companies on the BSE, a [[stock-exchange|stock exchange]], or market for shares. The [[nifty|Nifty 50]] follows 50 on the NSE.",
-     "The Sensex closed at 82,249.19, up 702.77 points, the units an index is counted in. The Nifty closed at 25,309.90, up 231.25 points.",
-     "Yet both ended the year lower. A yearly score compares the end of 2026 with the end of 2025, so one good day could not undo a weaker year. The Sensex fell about 3.5% over 2026 and the Nifty about 3%. This first yearly fall since 2015 ends ten straight years of rises. Market watchers now look ahead to 2027."
-    ]
-   },
-   "think": "Why might it help to look at how something changes over a whole year, and not just on one day?",
-   "quiz": {
-    "q": "Before 2026, how many years in a row had the Sensex and Nifty gone up?",
-    "a": [
-     "Three",
-     "Five",
-     "Ten",
-     "Twenty"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "PTI via Deccan Herald, 31 Dec",
-     "https://www.deccanherald.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually-4273424"
-    ],
-    [
-     "Reuters via Business Recorder, 31 Dec",
-     "https://www.brecorder.com/news/40456177/indian-shares-rise-in-years-last-session-register-first-annual-loss-since-2015"
-    ],
-    [
-     "Daily Jagran, 31 Dec",
-     "https://www.thedailyjagran.com/business/news/stock-market-on-december-31-2026-sensex-rallies-702-points-yet-annual-decline-breaks-decade-long-winning-streak-10342030"
-    ],
-    [
-     "ANI via Devdiscourse, 29 Dec",
-     "https://www.devdiscourse.com/article/business/4026783-sensex-nifty-set-to-end-2026-in-red-after-decade-long-winning-streak-though-pharma-outperforms"
-    ]
-   ]
-  },
-  {
-   "id": "g-russia-ukraine-prisoners-home",
-   "scope": "global",
-   "cat": "world",
-   "emoji": "🕊️",
-   "date": "2026-12-31",
-   "kind": "news",
-   "x": {
-    "t": "Russia and Ukraine pause fighting for New Year",
-    "b": [
-     "Russia and Ukraine are at war. On Thursday, they began a two-day [[pex-truce|truce]]. A truce is a pause in fighting.",
-     "On the same day, 350 Ukrainian soldiers came home. They were [[pex-pow|prisoners of war]]. Russia said 350 of its people came home too.",
-     "More soldiers could go home around 7 January. Talks to end the war could start again in January."
-    ]
-   },
-   "o": {
-    "t": "Russia and Ukraine begin New Year truce and swap more prisoners",
-    "b": [
-     "On Thursday 31 December, Russia and Ukraine began a two-day New Year [[pex-truce|truce]], an agreement to stop fighting for a set time. The truce and the prisoner swaps come from efforts led by the United States to reach a settlement, or agreement, to end the war.",
-     "Also on Thursday, 350 Ukrainian [[pex-pow|prisoners of war]] came home, Ukraine's President Volodymyr Zelenskyy said. A prisoner of war is a soldier held by the other side during a war. Russia's Defence Ministry said 350 people returned to Russia. The prisoners were flown to [[pex-gomel|Gomel]], a city in [[pex-belarus|Belarus]]. It was the second day of swaps, after 350 went home each way on Wednesday.",
-     "More swaps are planned. Davyd Arakhamia, who leads the governing party's group in Ukraine's parliament, said another exchange is planned for around 7 January. Peace talks led by the United States could start again in January."
-    ]
-   },
-   "think": "A short truce does not end a war. Why might small steps, like a pause in fighting or sending prisoners home, still matter?",
-   "quiz": {
-    "q": "How long is the New Year truce that began on Thursday 31 December?",
-    "a": [
-     "Two hours",
-     "Two days",
-     "Two weeks",
-     "Two months"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "AP via ClickOrlando, 31 Dec",
-     "https://www.clickorlando.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
-    ],
-    [
-     "CBS News, 31 Dec",
-     "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
-    ],
-    [
-     "Kyiv Independent, 31 Dec",
-     "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
-    ],
-    [
-     "Brussels Signal, 31 Dec",
-     "https://brusselssignal.eu/2026/12/russia-and-ukraine-free-hundreds-more-prisoners-in-largest-swap-of-the-war/"
-    ],
-    [
-     "Interfax-Ukraine, 31 Dec",
-     "https://en.interfax.com.ua/news/general/1260451.html"
-    ]
-   ],
-   "where": {
-    "n": "Gomel, Belarus",
-    "lat": 52.4,
-    "lon": 31.0
-   },
-   "olderOnly": true,
-   "sensitive": "conflict"
-  },
-  {
-   "id": "g-new-year-resolutions-study",
-   "scope": "global",
-   "cat": "science",
-   "emoji": "🎯",
-   "date": "2026-12-28",
-   "kind": "news",
-   "x": {
-    "t": "A study finds 6 in 10 people kept up their New Year's resolution",
-    "b": [
-     "A New Year's [[nyr-resolution|resolution]] is a promise to change something in the new year. Scientists in [[nyr-stockholm|Stockholm, Sweden]] studied 554 people and their resolutions.",
-     "The most common resolution was to exercise more. By December, about 6 in 10 people were still mostly keeping theirs.",
-     "So many resolutions do last the whole year. If yours has a wobbly week, you can keep going."
-    ]
-   },
-   "o": {
-    "t": "Six in ten people in a study still kept their resolution in December",
-    "b": [
-     "Researchers at [[nyr-stockholm|Stockholm University]] in Sweden followed 554 people who made a New Year's [[nyr-resolution|resolution]], a promise to change something in the new year. Their study was published in PLOS One, a science [[nyr-journal|journal]]. At the end of January, 81% were fully or partly keeping their resolution. In April it was 67%.",
-     "In December, about six in ten were still largely keeping it. Exercise was the most common resolution.",
-     "Per Carlbring, a [[nyr-psychology|psychology]] professor at Stockholm University, said: \"New Year's resolutions have an undeservedly bad reputation.\" In this study, most people did keep going. So if your goal slips for a week, you can keep going too."
-    ]
-   },
-   "think": "What is one small, clear goal you could set for 2027, and who could help you keep it?",
-   "quiz": {
-    "q": "About how many people in the study were still largely keeping their resolution in December?",
-    "a": [
-     "1 in 10",
-     "3 in 10",
-     "6 in 10",
-     "9 in 10"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Stockholm University via EurekAlert, 28 Dec",
-     "https://www.eurekalert.org/news-releases/1156667"
-    ],
-    [
-     "The Brussels Times with Belga, 29 Dec",
-     "https://www.brusselstimes.com/2467224/most-new-years-resolutions-still-survive-after-12-months-study-shows"
-    ]
-   ],
-   "where": {
-    "n": "Stockholm, Sweden",
-    "lat": 59.3,
-    "lon": 18.1
-   }
-  },
-  {
-   "id": "in-delimitation-commission",
-   "scope": "IN",
-   "cat": "civics",
-   "emoji": "🗺️",
-   "date": "2026-12-31",
-   "kind": "news",
-   "x": {
-    "t": "India will redraw the map of its voting areas",
-    "b": [
-     "India is divided into voting areas called [[dlc-constituency|constituencies]]. People in each area choose a leader to speak for them.",
-     "The number of people in places changes. The government says the areas must be redrawn. It wants each one to have a fair share of people.",
-     "The government has set up a [[dlc-commission|team]] to redraw the areas. A retired judge will lead it. It has two years for the job."
-    ]
-   },
-   "o": {
-    "t": "New Delimitation Commission to redraw India's election map",
-    "b": [
-     "India's central government has set up a [[dlc-commission|Delimitation Commission]], it was reported on 31 December. Delimitation means drawing the boundaries of [[dlc-constituency|constituencies]]. These are the areas that each elect one member to the [[dlc-loksabha|Lok Sabha]] or to a state assembly, a state's law-making body.",
-     "Populations change over time, and the government says the boundaries must be updated to match. The commission's work is also linked to a plan to reserve, or keep aside, one third of seats for women. The opposition Congress party opposes the new delimitation law, and senior leader Jairam Ramesh has said two years is too little time for the job.",
-     "Justice Satish Chandra Sharma, a retired judge of the Supreme Court, India's highest court, will lead it. Chief Election Commissioner Gyanesh Kumar, India's top election official, is a member, with the State Election Commissioners of the states concerned. The commission has two years to finish."
-    ]
-   },
-   "think": "If your class were split into teams, how would you make sure every team was fair?",
-   "quiz": {
-    "q": "How long does the new Delimitation Commission have to finish its work?",
-    "a": [
-     "Two years",
-     "Two months",
-     "Ten years",
-     "One week"
+     "A bell ringing ceremony",
+     "A boat race",
+     "A kite flying contest",
+     "A lantern parade"
     ],
     "c": 0
    },
    "src": [
     [
-     "News On AIR, 31 Dec",
-     "https://newsonair.gov.in/centre-constitutes-delimitation-commission-to-redraw-boundaries-of-lok-sabha-and-state-assembly-constituencies-in-view-of-changes-in-population/"
+     "Associated Press via PBS News, 31 Dec",
+     "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
     ],
     [
-     "The Tribune, 31 Dec",
-     "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief/"
+     "AFP via New Vision, 31 Dec",
+     "https://www.newvision.co.ug/category/news/new-years-capital-sydney-ushers-in-2027-with-NV_246574_122026"
     ],
     [
-     "ThePrint (PTI), 8 Dec",
-     "https://theprint.in/india/congress-slams-imminent-delimitation-as-pre-cooked-exercise-farce/3120460/"
+     "NBC News via NBC New York, 31 Dec",
+     "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/"
     ],
     [
-     "The News Mill (ANI), 8 Dec",
-     "https://thenewsmill.com/2026/12/jairam-ramesh-calls-two-year-delimitation-deadline-a-farce/"
+     "Euronews, 31 Dec",
+     "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
+    ],
+    [
+     "The Standard, 1 Jan",
+     "https://www.thestandard.com.hk/news/article/352821/Crowds-cheer-as-record-fireworks-light-up-Victoria-Harbour-to-welcome-2027"
+    ],
+    [
+     "The Korea Times, 1 Jan",
+     "https://www.koreatimes.co.kr/southkorea/20270101/thousands-brave-cold-to-ring-in-2027-in-seoul"
+    ],
+    [
+     "Seoul Economic Daily, 1 Jan",
+     "https://en.sedaily.com/society/2027/01/01/seoul-crowds-brave-freezing-night-to-ring-in-2027"
+    ],
+    [
+     "ANI via The Tribune, 1 Jan",
+     "https://www.tribuneindia.com/news/world/burj-khalifa-lights-up-dubai-skyline-with-spectacular-fireworks-to-welcome-2027"
+    ],
+    [
+     "What's On, 1 Jan",
+     "https://whatson.ae/2027/01/burj-khalifa-fireworks-new-years-eve-2027/"
     ]
-   ],
-   "where": {
-    "n": "New Delhi, India",
-    "lat": 28.6,
-    "lon": 77.2
-   },
-   "olderOnly": true,
-   "sensitive": "politics"
+   ]
   },
   {
-   "id": "in-tribal-sports-meet",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏹",
-   "date": "2026-12-31",
-   "kind": "news",
-   "x": {
-    "t": "More than 1,200 tribal athletes meet for a big sports event",
-    "b": [
-     "More than 1,200 athletes from all over India are in [[bhubaneswar|Bhubaneswar]], Odisha. They come from [[tribal|tribal communities]], also called Adivasi communities. These groups have their own languages and customs.",
-     "They are competing in running races, [[archery|archery]] and a [[marathon|marathon]], a very long running race. Archery is shooting arrows at targets.",
-     "[[murmu|President Droupadi Murmu]] opened the event on 31 December. She told the young athletes not to be afraid."
-    ]
-   },
-   "o": {
-    "t": "President Murmu opens national sports meet for tribal athletes",
-    "b": [
-     "More than 1,200 [[tribal|tribal]] athletes from across India are competing at Kalinga Stadium in [[bhubaneswar|Bhubaneswar]], Odisha, from 31 December to 3 January. Tribal communities, often called Adivasi communities, are groups with their own languages, customs and traditions.",
-     "The event is the 25th national tribal sports meet, so it is called the silver jubilee edition, a name often used for a 25th celebration. Athletes compete in athletics, meaning running, jumping and throwing events. They also compete in [[archery|archery]], shooting arrows at a target with a bow, and in a [[marathon|marathon]], a long-distance running race. The organiser is Akhil Bharatiya Vanavasi Kalyan Ashram.",
-     "[[murmu|President Droupadi Murmu]] opened the meet on Thursday. The President is India's head of state. She told the young athletes not to be afraid and to keep their self-confidence."
-    ]
-   },
-   "think": "The President told the athletes not to be afraid. What helps you feel brave when you try something new?",
-   "quiz": {
-    "q": "Which sports are in the national tribal sports meet?",
-    "a": [
-     "Cricket, football and hockey",
-     "Swimming, tennis and chess",
-     "Running, archery and a marathon",
-     "Boxing, cycling and judo"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "OdishaBytes, 31 Dec",
-     "https://odishabytes.com/youth-form-cornerstone-of-progress-president-murmu-at-25th-national-tribal-sports-meet-in-bhubaneswar/"
-    ],
-    [
-     "News On AIR, 31 Dec",
-     "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-25th-janjati-national-sports-competition-in-bhubaneswar-today/"
-    ],
-    [
-     "Odisharay, 31 Dec",
-     "https://odisharay.com/show-the-world-your-courage-president-droupadi-murmu-to-tribal-athletes/"
-    ],
-    [
-     "Organiser, 31 Dec",
-     "https://organiser.org/2026/12/31/435608/bharat/25th-all-india-tribal-sports-meet-limited-resources-cannot-hold-back-talent-says-president-murmu-in-bhubaneswar/"
-    ],
-    [
-     "OrissaPOST, 25 Dec",
-     "https://www.orissapost.com/odisha-prez-murmu-to-open-tribal-games-dec-31/"
-    ],
-    [
-     "Organiser, 25 Dec",
-     "https://organiser.org/2026/12/25/434600/bharat/odisha/odisha-president-murmu-to-inaugurate-25th-all-india-tribal-sports-meet-on-december-31-1200-athletes-will-compete/"
-    ]
-   ],
-   "where": {
-    "n": "Bhubaneswar, Odisha",
-    "lat": 20.3,
-    "lon": 85.8
-   }
-  },
-  {
-   "id": "g-portugal-bottle-return",
+   "id": "g-quadrantids-2027",
    "scope": "global",
-   "cat": "planet",
-   "emoji": "♻️",
-   "date": "2026-12-31",
-   "kind": "news",
+   "cat": "space",
+   "emoji": "🌠",
+   "date": "2026-12-30",
+   "kind": "calendar",
+   "when": "2027-01-04",
    "x": {
-    "t": "Portugal recycles many more bottles with a money-back plan",
+    "t": "Coming up: the first shooting stars of 2027",
     "b": [
-     "In Portugal, drinks in bottles and cans cost a little extra. People get that money back when they return the empty bottle or can.",
-     "This plan started in April. A nature group called ZERO looked at the numbers.",
-     "Plastic bottle [[pbr-recycling|recycling]] went up by more than half this year. Recycling turns old things into new things. ZERO says the plan helped. ZERO says it saved Portugal money too."
+     "A [[meteor|meteor]] is a streak of light in the night sky. People call it a shooting star. But it is not a star.",
+     "It is a tiny bit of space rock or dust. It burns up in Earth's air.",
+     "A [[quad-shower|meteor shower]] called the Quadrantids comes on Monday 4 January. Look after midnight and before dawn. You watch with your eyes. Go out with a grown-up."
     ]
    },
    "o": {
-    "t": "Portugal's bottle return scheme helps recycling jump by 56%",
+    "t": "Coming up: Quadrantids, the year's first meteor shower",
     "b": [
-     "In April 2026, Portugal started a [[pbr-deposit|deposit return scheme]] called Volta. A deposit is a small amount of money you pay when you buy a drink in a bottle or can. You get it back when you return the empty container.",
-     "Figures from ZERO, an [[pbr-environmental|environmental group]] that works to protect nature, show that plastic bottle [[pbr-recycling|recycling]] rose by 56% compared with the year before. Recycling means turning used materials into new things. About 40,000 tonnes of bottles were recycled in 2026, up from about 26,000 tonnes in 2025. ZERO says the new scheme helped make this happen.",
-     "The scheme also saves money. ZERO estimates savings of about 14 million euros: about 11.6 million for Portugal's government and about 2.4 million for local councils. Across Portugal, people can keep returning their empty bottles and cans to get their deposits back."
+     "The first [[quad-shower|meteor shower]] of the year, the Quadrantids, is predicted to peak around 3:30 [[quad-utc|UTC]] on Monday 4 January. UTC is a world time that other clock times are counted from. A meteor shower is a time when many meteors can be seen.",
+     "A [[meteor|meteor]] is a streak of light made when a small piece of space rock or dust burns up in Earth's air. People call it a shooting star. The meteors seem to come from a point in the north-northeast sky, called the [[quad-radiant|radiant]].",
+     "The best time is after midnight and before dawn. The Moon will be a thin crescent, so moonlight should not spoil the view. 3:30 UTC is 9:00 am in India, after sunrise, so in India the hours before dawn on Monday are the time to look. You watch with your eyes. Go out with a grown-up."
     ]
    },
-   "think": "Would a small money reward make you more likely to return a bottle? What else could help people recycle more?",
+   "think": "If you saw a shooting star, how would you explain to a friend what it really is?",
    "quiz": {
-    "q": "By how much did plastic bottle recycling rise in Portugal, according to ZERO?",
+    "q": "What is a meteor?",
     "a": [
-     "5%",
-     "26%",
-     "56%",
-     "100%"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Euronews via Yahoo News, 31 Dec",
-     "https://au.news.yahoo.com/portugal-bottle-return-scheme-boosted-101815412.html"
-    ],
-    [
-     "SOL and Lusa, 30 Dec",
-     "https://sol.iol.pt/sociedade/noticias/sistema-volta-gera-poupanca-de-14-milhoes-de-euros-e-aumenta-reciclagem-de-garrafas-em-56/20261230/6b355edf0cf2bb75e800f284"
-    ]
-   ],
-   "where": {
-    "n": "Portugal",
-    "lat": 39.5,
-    "lon": -8.0
-   }
-  },
-  {
-   "id": "g-kane-williamson-knighted",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-31",
-   "kind": "news",
-   "x": {
-    "t": "Cricket's Kane Williamson is now Sir Kane",
-    "b": [
-     "Kane Williamson played cricket for New Zealand for 16 years. He was once the team's captain.",
-     "Now he has been given a [[kwk-knighthood|knighthood]]. It is a big thank you for his work in cricket. He can now be called Sir Kane.",
-     "He is one of 182 New Zealanders on this year's [[kwk-honours|New Year Honours]] list."
-    ]
-   },
-   "o": {
-    "t": "Former New Zealand captain Kane Williamson becomes Sir Kane",
-    "b": [
-     "Kane Williamson, a former New Zealand cricket captain, has been made a Knight Companion of the [[kwk-order|New Zealand Order of Merit]] \"for services to cricket\". This [[kwk-knighthood|knighthood]] means he can now be called Sir Kane. He is one of 182 New Zealanders in the country's [[kwk-honours|New Year Honours]], a list that thanks people for their work.",
-     "Williamson played international cricket for 16 years and retired in June 2026. He scored 19,346 international runs, including 33 Test [[kwk-century|centuries]]. Tests are long matches played over several days. A century is 100 runs or more by one batter in one turn at batting.",
-     "As captain, he led New Zealand to the first [[kwk-wtc|World Test Championship]] title in 2021. He also captained them in the 2019 World Cup final. Sir Kane is one of seven new knights and dames, as women given this honour are called, on this year's list."
-    ]
-   },
-   "think": "Kane Williamson was thanked for what he did for cricket. Who would you like to thank for helping others, and why?",
-   "quiz": {
-    "q": "What can Kane Williamson now be called?",
-    "a": [
-     "Lord Kane",
-     "Sir Kane",
-     "Captain Kane",
-     "King Kane"
+     "A star that falls out of the sky",
+     "A streak of light made when space rock or dust burns up in Earth's air",
+     "A thin crescent Moon",
+     "A point in the sky called the radiant"
     ],
     "c": 1
    },
    "src": [
     [
-     "New Zealand Department of the Prime Minister and Cabinet, 31 Dec",
-     "https://www.dpmc.govt.nz/publications/new-year-honours-list-2027"
+     "EarthSky, 30 Dec",
+     "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
     ],
     [
-     "Otago Daily Times (RNZ), 30 Dec",
-     "https://www.odt.co.nz/news/national/2027-new-year-honours-seven-new-zealanders-named-knights-and-dames-cphm3yjv"
+     "Farmers' Almanac, 24 Dec",
+     "https://www.farmersalmanac.com/quadrantid-meteor-shower"
+    ]
+   ]
+  },
+  {
+   "id": "in-isro-14-launches-2027",
+   "scope": "IN",
+   "cat": "space",
+   "emoji": "🚀",
+   "date": "2026-12-30",
+   "kind": "news",
+   "x": {
+    "t": "ISRO plans 14 rocket launches in 2027",
+    "b": [
+     "India's space agency is called [[isro-isro|ISRO]]. It plans 14 [[isro-launch|launches]] in 2027.",
+     "A launch is when a rocket lifts off and flies to space. Rockets can carry [[isro-satellite|satellites]]. A satellite is a machine that circles the Earth.",
+     "Minister Jitendra Singh told the [[isro-loksabha|Lok Sabha]] about the plan on Wednesday. Another group, NSIL, plans two more launches. So 2027 could be a busy year for India's rockets."
+    ]
+   },
+   "o": {
+    "t": "ISRO plans 14 launches in 2027, minister tells Lok Sabha",
+    "b": [
+     "India's space agency, the Indian Space Research Organisation, or [[isro-isro|ISRO]], plans 14 [[isro-launch|launches]] in 2027. Minister Jitendra Singh told the [[isro-loksabha|Lok Sabha]], a house of India's Parliament, about the plan on Wednesday 30 December.",
+     "A launch is the moment a rocket lifts off to carry something into space. Often that is a [[isro-satellite|satellite]], a machine that circles the Earth. The minister said NewSpace India Limited, or NSIL, plans two more launches in 2027.",
+     "He also said ISRO can now give more time to national missions, meaning big projects for the whole country. The minister said India's [[isro-spaceeconomy|space economy]], the money made from space work, is worth about 9 billion US dollars. He said it is expected to reach 45 billion dollars in 10 years. Next, people will watch how many of the planned launches lift off in 2027."
+    ]
+   },
+   "think": "If you could send one satellite into space, what job would you want it to do for people on Earth?",
+   "quiz": {
+    "q": "How many launches does ISRO plan in 2027, as the minister told the Lok Sabha?",
+    "a": [
+     "2",
+     "9",
+     "14",
+     "45"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "News On AIR, 31 Dec",
+     "https://newsonair.gov.in/isro-plans-14-launches-in-2027-with-focus-on-national-missions/"
     ],
     [
-     "Argus English, 31 Dec",
-     "https://argusenglish.in/sports/sir-kane-williamson-how-the-former-new-zealand-skipper-nearly-missed-his-knighthood"
+     "Metro Vaartha (agency report), 30 Dec",
+     "https://english.metrovaartha.com/news/national/isro-plans-14-launches-in-2027-no-disruptions-in-space-sector-union-minister-jitendra-singh-in-ls"
     ],
     [
-     "myKhel, 31 Dec",
-     "https://www.mykhel.com/more-sports/december-31-sports-bulletin-2026-nathan-lyon-sooryavanshi-carlsen-history-463507.html"
+     "The Hans India (agency report), 31 Dec",
+     "https://www.thehansindia.com/news/cities/new-delhi/no-privatisation-isro-lines-up-14-launches-for-2027-1157753"
+    ]
+   ]
+  },
+  {
+   "id": "g-greaves-darts-run",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🎯",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Beau Greaves makes darts history before her run ends",
+    "b": [
+     "Beau Greaves is a 22 year old darts player. She has made history at the [[dart-pdc|PDC World Darts Championship]] in London.",
+     "She reached the [[dart-last-16|last 16]]. That means only 16 players were left. No woman had ever gone that far before.",
+     "On Tuesday, former world champion Rob Cross beat her. Her record run is now over."
+    ]
+   },
+   "o": {
+    "t": "Beau Greaves's historic darts run ends in the last 16",
+    "b": [
+     "Beau Greaves, who is 22, became the first woman ever to reach the fourth round of the [[dart-pdc|PDC World Darts Championship]]. The fourth round is also called the [[dart-last-16|last 16]], because only 16 players are left. The championship is held at Alexandra Palace, London.",
+     "Greaves beat Jack Drayton in the third round. On Tuesday 29 December, she faced Rob Cross, a former world champion. Cross won by four [[dart-set|sets]] to two. A set is one part of a darts match. His [[dart-average|average]] was 103.48. In darts, an average is the average number of points scored with each three darts.",
+     "Sky Sports reported that Greaves said afterwards: \"It took me too long to get into it, but that is my own fault.\" Cross now plays Luke Littler in the quarter-finals. Littler beat Cor Dekker 4-1 on the same day."
+    ]
+   },
+   "think": "Beau Greaves lost her match, but she went further than any woman before her. Can you lose and still feel proud of what you did? When has that happened to you?",
+   "quiz": {
+    "q": "Who beat Beau Greaves in the last 16 of the PDC World Darts Championship?",
+    "a": [
+     "Luke Littler",
+     "Jack Drayton",
+     "Rob Cross",
+     "Cor Dekker"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Sky Sports, 30 Dec",
+     "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
+    ],
+    [
+     "Sport1, 29 Dec (Cross v Greaves)",
+     "https://sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-was-fuer-eine-show-ex-weltmeister-cross-stoppt-greaves"
+    ],
+    [
+     "Sport1, 29 Dec (Littler)",
+     "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-souveraener-sieg-von-luke-littler-hat-folgen"
     ]
    ],
    "where": {
-    "n": "New Zealand",
-    "lat": -41.0,
-    "lon": 174.0
+    "n": "Alexandra Palace, London",
+    "lat": 51.6,
+    "lon": -0.1
    }
+  },
+  {
+   "id": "in-jaiswal-fourth-century",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Yashasvi Jaiswal hits his fourth century of the tournament",
+    "b": [
+     "Cricketer Yashasvi Jaiswal has scored another [[jais-century|century]]. A century means 100 runs or more.",
+     "He made 137 runs for Mumbai against Haryana on Tuesday. Nobody got him out.",
+     "It was his fourth century in this [[jais-vijay-hazare|Vijay Hazare Trophy]]. That equals a record for a Mumbai batter."
+    ]
+   },
+   "o": {
+    "t": "Jaiswal equals a Mumbai record with his fourth century",
+    "b": [
+     "On Tuesday 29 December, Yashasvi Jaiswal scored an [[jais-not-out|unbeaten]] 137 off 136 balls for Mumbai against Haryana. Unbeaten, or not out, means the batter was not dismissed. The match was in the [[jais-vijay-hazare|Vijay Hazare Trophy]], a one-day cricket tournament between Indian state teams. The news agency PTI filed its report from Bengaluru.",
+     "It was Jaiswal's fourth [[jais-century|century]] of this edition of the tournament. A century is a score of 100 runs or more. With it, he equalled Prithvi Shaw's record for the most centuries by a Mumbai batter in a single edition.",
+     "The game was an Elite Group B fixture, which means a match in the group stage. PTI reported that Mumbai won by six runs and finished top of Group B. After the group stage come the [[jais-knockout|knockouts]], rounds in which a team that loses is out of the tournament."
+    ]
+   },
+   "think": "Jaiswal scored a century four times in one tournament. What do you think helps a person do something difficult well again and again, not just once?",
+   "quiz": {
+    "q": "How many centuries has Yashasvi Jaiswal scored in this edition of the Vijay Hazare Trophy?",
+    "a": [
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "PTI via The Week, 29 Dec",
+     "https://www.theweek.in/wire-updates/sports/2026/12/29/jaiswal-s-fourth-ton-powers-mumbai-to-top-spot-gujarat-also-qualify-for-knockouts.html"
+    ],
+    [
+     "IANS via ap7am, 29 Dec",
+     "https://www.ap7am.com/en/142454/vht-jaiswal-hits-fourth-century-equals-shaws-mumbai-record-of-most-tons-in-single-editon"
+    ]
+   ],
+   "where": {
+    "n": "Bengaluru",
+    "lat": 13.0,
+    "lon": 77.6
+   }
+  },
+  {
+   "id": "g-mars-life-salt-crust",
+   "scope": "global",
+   "cat": "science",
+   "emoji": "🧂",
+   "date": "2026-12-30",
+   "kind": "news",
+   "x": {
+    "t": "Could tiny life hide under salt on Mars?",
+    "b": [
+     "Nobody has found life on [[mars-mars|Mars]]. But two scientists have a new idea about where to look.",
+     "They suggest [[mars-microbe|tiny living things]] could hide just under a crust of salt. That is only 1 to 2 millimetres down.",
+     "Such life would sleep nearly all year. It might wake for fewer than 100 hours each Mars year."
+    ]
+   },
+   "o": {
+    "t": "Scientists suggest where life on Mars might hide today",
+    "b": [
+     "Nobody has found life on [[mars-mars|Mars]]. But two scientists, Dirk Schulze-Makuch and Kai Waldemar Finster, have suggested where it might hide if it exists today. Their article in the science journal PNAS Nexus was reported this week.",
+     "They describe an imaginary [[mars-microbe|microbe]], a living thing too small to see. It could sit 1 to 2 millimetres below a [[mars-saltcrust|salt crust]], a layer of salt that lets light through and soaks up water. It might be active for fewer than 100 hours in each Martian year. The rest of the time it would be [[mars-dormant|dormant]], meaning alive but resting.",
+     "Recent Mars missions have found organic compounds, chemicals that contain carbon, but scientists do not know whether living things made them. The authors suggest future searches look at salt deposits that absorb water, lava tubes, which are tunnels left by lava, and deep underground."
+    ]
+   },
+   "think": "If you could send a robot to look for life on Mars, where would you tell it to look first, and why?",
+   "quiz": {
+    "q": "How far below a salt crust do the scientists suggest life on Mars could be hiding?",
+    "a": [
+     "1 to 2 millimetres",
+     "1 to 2 metres",
+     "100 metres",
+     "100 kilometres"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ScienceDaily, 30 Dec",
+     "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    ],
+    [
+     "PNAS Nexus news release via EurekAlert, 29 Dec",
+     "https://www.eurekalert.org/news-releases/1156990"
+    ],
+    [
+     "Leonard David's Inside Outer Space, 29 Dec",
+     "https://www.leonarddavid.com/new-research-bolsters-search-for-life-on-mars/"
+    ]
+   ]
+  },
+  {
+   "id": "g-ces-2027-preview",
+   "scope": "global",
+   "cat": "tech",
+   "emoji": "📺",
+   "date": "2026-12-31",
+   "kind": "news",
+   "x": {
+    "t": "Coming up: a big show for new gadgets",
+    "b": [
+     "A big technology show called CES starts on Wednesday 6 January. It is in [[ces-las-vegas|Las Vegas]], in the United States.",
+     "It is a [[ces-trade-show|trade show]]. Companies show their new products there. Buyers and reporters come to look.",
+     "Hisense plans to show a new television. LG is expected to show new televisions too. Some of these things may reach shops later."
+    ]
+   },
+   "o": {
+    "t": "Coming up: CES 2027, where companies show new gadgets",
+    "b": [
+     "CES 2027, a yearly technology [[ces-trade-show|trade show]], runs from Wednesday 6 January to Saturday 9 January in [[ces-las-vegas|Las Vegas]], in the state of Nevada in the United States. A trade show is an event where companies show new products to buyers and reporters.",
+     "Hisense plans to show a television of a type called RGB MiniLED. RGB stands for red, green and blue, and this television adds [[ces-cyan|cyan]], a blue-green colour, as a fourth colour. LG is expected to show its new 2027 televisions. ASUS plans gaming announcements under its ROG brand, and Lenovo has an event on 6 January.",
+     "The website Android Authority expects LG to bring a two-legged [[ces-robot|robot]] called CLOiD. Shows like this matter because some of the products shown there may later reach shops. The show opens on Wednesday 6 January, when visitors will see what the companies really bring."
+    ]
+   },
+   "think": "If you could invent one gadget to show at a big technology show, what would it do and who would it help?",
+   "quiz": {
+    "q": "In which city is the CES technology show held?",
+    "a": [
+     "Las Vegas",
+     "Auckland",
+     "Mumbai",
+     "London"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Android Authority, 31 Dec",
+     "https://androidauthority.com/ces-2027-what-to-expect-3748244"
+    ],
+    [
+     "Business Standard, 25 Dec",
+     "https://www.business-standard.com/technology/tech-news/ces-2027-dates-schedule-product-launches-what-to-expect-126122500349_1.html"
+    ],
+    [
+     "audioXpress, 8 Oct",
+     "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+    ]
+   ]
+  },
+  {
+   "id": "g-alexandria-tombs",
+   "scope": "global",
+   "cat": "history",
+   "emoji": "🏺",
+   "date": "2026-12-29",
+   "kind": "news",
+   "x": {
+    "t": "Old tombs and ancient objects found in Alexandria, Egypt",
+    "b": [
+     "[[alex-archaeologist|Archaeologists]] have found old tombs in [[alex-alexandria|Alexandria]], a city in Egypt. Archaeologists study things left behind by people long ago.",
+     "The team found four water jars made of pottery. They found lamps, cooking pots and small clay figures too. There was also a carved head from a white marble statue.",
+     "Objects like these can show how people lived long ago. The team will keep working there."
+    ]
+   },
+   "o": {
+    "t": "Ancient tombs and pottery jars uncovered in Alexandria",
+    "b": [
+     "On Tuesday 29 December 2026, Egypt's Ministry of Tourism and Antiquities announced a find in [[alex-alexandria|Alexandria]], Egypt. [[alex-archaeologist|Archaeologists]], people who study the past through objects, uncovered tombs in the ancient city's western [[alex-necropolis|necropolis]], meaning an ancient cemetery. The tombs come from the Ptolemaic and Roman periods, two times in Egypt's ancient history.",
+     "The Egyptian team, led by Mohamed El-Sayed Abu Bakr, found four pottery water jars called [[alex-hydria|hydriae]], a carved white marble statue head, lamps and cooking vessels. There was a small figure of the Egyptian god Bes. Some tombs were shaped like couches modelled on ancient Greek furniture.",
+     "Hisham El-Leithy, of the Supreme Council of Antiquities, said the find is notable for the variety of tomb types at one site. Such objects help experts learn about daily life long ago. Work continues, to work out the different periods when the cemetery was used."
+    ]
+   },
+   "think": "If people far in the future found the things in your kitchen, what could they learn about how you live?",
+   "quiz": {
+    "q": "How many pottery water jars did the team find?",
+    "a": [
+     "Two",
+     "Four",
+     "Ten",
+     "Forty"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Xinhua via The Star, 30 Dec",
+     "https://www.thestar.com.my/news/world/2026/12/30/egypt-uncovers-greco-roman-tombs-funerary-artifacts-in-alexandria"
+    ],
+    [
+     "GreekReporter, 29 Dec",
+     "https://greekreporter.com/2026/12/29/royal-tomb-alexandria-royal-quarter/"
+    ],
+    [
+     "HeritageDaily, 29 Dec",
+     "https://www.heritagedaily.com/2026/12/ptolemaic-and-roman-tombs-containing-rare-funerary-artefacts-unearthed-in-alexandria/160527"
+    ]
+   ],
+   "where": {
+    "n": "Alexandria, Egypt",
+    "lat": 31.2,
+    "lon": 29.9
+   }
+  },
+  {
+   "id": "in-southern-railway-timetable",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "🚆",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "74 trains get faster on Southern Railway",
+    "b": [
+     "Today is 1 January. A new train [[srt-timetable|timetable]] starts on [[srt-sr|Southern Railway]].",
+     "A timetable is a list of when trains leave and arrive. In the new one, 74 trains will run faster.",
+     "Why? Workers made the [[srt-track|tracks]] better. So trips can take less time. If you travel by train, check the time first."
+    ]
+   },
+   "o": {
+    "t": "Southern Railway's new timetable speeds up 74 trains",
+    "b": [
+     "A new [[srt-timetable|timetable]], a list of when trains leave and arrive, starts on [[srt-sr|Southern Railway]] on Friday 1 January 2027. Southern Railway is a zone, which means one part of India's railway network.",
+     "In the new timetable, 74 trains are set to run faster. They are 65 Mail, Express and [[srt-superfast|Superfast]] trains and nine Passenger trains, which are different kinds of train service. Four pairs of trains are also moving up to the Superfast group.",
+     "Why are trains speeding up? Southern Railway said track upgrades and maintenance work, which means repairing and looking after the [[srt-track|tracks]], had helped trains to run faster. Families who travel by train may find that their train leaves or arrives at a new time, so it helps to check before a journey."
+    ]
+   },
+   "think": "If your train journey became 30 minutes shorter, what would you do with the extra time?",
+   "quiz": {
+    "q": "How many trains are set to run faster in Southern Railway's new timetable?",
+    "a": [
+     "4",
+     "9",
+     "47",
+     "74"
+    ],
+    "c": 3
+   },
+   "src": [
+    [
+     "DT Next, 28 Dec",
+     "https://www.dtnext.in/news/tamilnadu/southern-railway-releases-2027-timetable-speeds-up-74-trains-including-nine-old-trains"
+    ],
+    [
+     "The Daily Jagran, 28 Dec",
+     "https://www.thedailyjagran.com/india/news/southern-railway-update-70-express-superfast-and-passenger-trains-to-get-new-numbers-from-jan-1-check-list-10341616"
+    ],
+    [
+     "Kerala Kaumudi, 29 Dec",
+     "https://www.keralakaumudi.com/en/kerala/general/southern-railway-new-timetable-2027-kerala-trains-1842278"
+    ]
+   ]
+  },
+  {
+   "id": "g-armenia-plastic-rule",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🥤",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "Armenia's rule on throwaway plastic starts from 1 January",
+    "b": [
+     "Some plastic things are used once and then thrown away. They are called [[arm-single-use|single-use]] plastics.",
+     "[[arm-armenia|Armenia]] is a country with a new rule about them. Under the law, it starts from 1 January 2027. Shops and cafes may not hand out plastic bags.",
+     "Throwaway plastic tableware is not allowed there either. Tableware means things we eat and drink with. The rule aims to cut throwaway plastic."
+    ]
+   },
+   "o": {
+    "t": "Armenia restricts single-use plastic from 1 January 2027",
+    "b": [
+     "Under the law, [[arm-armenia|Armenia]] restricts [[arm-single-use|single-use]] plastic products starting from today, Friday 1 January 2027. Single-use means made to be used once and then thrown away.",
+     "Shops and catering places, such as cafes and restaurants, may not sell, use or hand out bags made of [[arm-polyethylene|polyethylene]], a kind of plastic. Single-use containers and tableware made of plastic or polystyrene, a foam material, are not allowed there either. The Ministry of Environment lists plates, cups, spoons, forks, knives, straws and stir sticks.",
+     "Some bags are still allowed. These are bags for weighing and packing loose produce, such as fruit and vegetables, and garbage bags made from [[arm-recycled|recycled]] materials. The news agency ARKA reported that Armenia's parliament, the National Assembly, passed the rule as changes to the law on trade and services. Under the law, shops and cafes must follow the rule from now on."
+    ]
+   },
+   "think": "Which things do you use only once and then throw away? What could you use again and again instead?",
+   "quiz": {
+    "q": "What does single-use mean?",
+    "a": [
+     "Made to be used by one person only",
+     "Made to last for many years",
+     "Made to be used once and then thrown away",
+     "Made from one kind of paper"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Ministry of Environment of Armenia, 25 Mar",
+     "https://environment.gov.am/en/articles/նորություններ/reduction-of-single-use-plastic-products"
+    ],
+    [
+     "ARKA News Agency, 25 Mar",
+     "https://arka.am/en/news/economy/armenia-bans-sale-of-single-use-plastic-bags-starting-in-2027/"
+    ]
+   ],
+   "where": {
+    "n": "Armenia",
+    "lat": 40.2,
+    "lon": 44.5
+   }
+  },
+  {
+   "id": "g-lithuania-eu-presidency",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "🤝",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "Lithuania takes its turn to lead EU meetings",
+    "b": [
+     "Do you take turns at school? Some countries take turns too.",
+     "The [[lt-eu|European Union]] is a group of 27 countries in Europe. They work together. Every six months, a different country leads some of their meetings.",
+     "Today, 1 January, the turn of [[lt-lithuania|Lithuania]] begins. Its turn is due to last until 30 June. Before Lithuania, it was Ireland's turn."
+    ]
+   },
+   "o": {
+    "t": "Lithuania begins six months chairing EU Council meetings",
+    "b": [
+     "Today, Friday 1 January 2027, [[lt-lithuania|Lithuania]] begins its turn holding the [[lt-presidency|Presidency]] of the [[lt-council|Council of the European Union]]. The [[lt-eu|European Union]], or EU, is a group of 27 European countries that work together. The presidency is not one person. It is the job of chairing meetings and guiding the work.",
+     "The job rotates, which means member countries take turns. Each turn lasts six months. Lithuania takes over from Ireland, and its term is due to run until 30 June. This is Lithuania's second presidency. Its first was in 2013.",
+     "Lithuania's Ministry of Finance and the public broadcaster LRT name its priorities, or main aims. They are support for Ukraine, security and defence, and competitiveness, which means helping Europe's businesses do well. There will also be talks on the EU's next long-term [[lt-budget|budget]], a plan for how money will be spent."
+    ]
+   },
+   "think": "At home or at school, when is taking turns the fairest way to share a job? Can you think of a time when it does not work so well?",
+   "quiz": {
+    "q": "How long does each country's turn leading the meetings last?",
+    "a": [
+     "Six weeks",
+     "Six months",
+     "One year",
+     "Two years"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Lithuanian Ministry of Finance, 11 Dec",
+     "https://finmin.lrv.lt/en/news/lithuania-takes-over-the-ecofin-on-1-january-2027-focus-on-ukraine-european-security-defence-and-competitiveness-mw3Q"
+    ],
+    [
+     "LRT, Dec 2026",
+     "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+    ]
+   ],
+   "where": {
+    "n": "Lithuania",
+    "lat": 54.7,
+    "lon": 25.3
+   }
+  },
+  {
+   "id": "g-markets-2026-year-end",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "📈",
+   "date": "2026-12-31",
+   "kind": "news",
+   "x": {
+    "t": "Share markets end 2026 a little higher",
+    "b": [
+     "A [[mkt-share|share]] is a tiny piece of a company that people can buy.",
+     "A [[mkt-index|share index]] is a number that tracks many share prices together. A big American share index finished 2026 about 6 percent higher.",
+     "It fell on the year's last trading day, though. Share prices go down as well as up."
+    ]
+   },
+   "o": {
+    "t": "US and European share markets end 2026 higher",
+    "b": [
+     "Thursday 31 December was the last trading day of 2026 for [[mkt-stockmarket|stock markets]], where [[mkt-share|shares]], small parts of companies, are bought and sold. America's S&P 500 closed at 7,265.61. It is a [[mkt-index|share index]], a number that tracks many share prices together.",
+     "The S&P 500 fell 0.9 percent on the day but ended the year 6.1 percent higher. The Dow Jones, another American index, rose 3 percent. Britain's FTSE 100 gained 10.3 percent, its sixth yearly rise in a row. Europe's STOXX 600 rose about 12 percent.",
+     "Reports said rising oil prices and higher [[mkt-interest|interest rates]], the cost of borrowing money, worried people who buy shares during the year. Prices can go down as well as up. After the New Year's Day holiday, American trading begins again."
+    ]
+   },
+   "think": "Why do you think the price of something, like a share, can change from one day to the next?",
+   "quiz": {
+    "q": "By about how much did the big American share index, the S&P 500, rise in 2026?",
+    "a": [
+     "About 20 percent",
+     "About 12 percent",
+     "About 6 percent",
+     "It did not change at all"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Associated Press via ABC News, 31 Dec",
+     "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
+    ],
+    [
+     "Yahoo Finance, 31 Dec",
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+    ],
+    [
+     "Reuters via Business Recorder, 31 Dec",
+     "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+    ],
+    [
+     "The Irish Times, 31 Dec",
+     "https://www.irishtimes.com/business/markets/2026/12/31/markets-in-europe-leave-2026-behind-with-strong-gains-over-the-year/"
+    ],
+    [
+     "The Brief, 31 Dec",
+     "https://www.thebrief.news/en/standard/article/53859/ftse-100-ends-2026-at-10954-points-up-103-for-the-year"
+    ]
+   ]
   }
  ],
  "glossary": {
-  "share-index": [
-   "Share index",
-   "words",
-   "A number that shows how the prices of a group of companies are doing, like a scoreboard.",
-   "A number that tracks the prices of a chosen group of company shares. When most of those prices rise, the index goes up; when most fall, it goes down."
+  "cheetah": [
+   "Cheetah",
+   "science",
+   "A big wild cat with a spotted coat.",
+   "A big wild cat with a spotted coat. It was declared extinct in India in 1952 and is now being brought back."
   ],
-  "sensex": [
-   "Sensex",
-   "words",
-   "One of India's two main share scoreboards.",
-   "A share index that follows the prices of 30 companies on the BSE, a stock exchange in India. It is one of India's two main share indexes."
-  ],
-  "nifty": [
-   "Nifty 50",
-   "words",
-   "India's other main share scoreboard.",
-   "A share index that follows the prices of 50 companies on the NSE, a stock exchange in India. It is one of India's two main share indexes."
-  ],
-  "stock-exchange": [
-   "Stock exchange",
-   "words",
-   "A market where people buy and sell small parts of companies, called shares.",
-   "An organised market where shares of companies are bought and sold. Share prices change during the day as people buy and sell."
-  ],
-  "tribal": [
-   "Tribal communities",
-   "words",
-   "Groups of people with their own languages, customs and ways of life. In India, many are called Adivasi.",
-   "Tribal means belonging to a tribe, a community that shares its own language, customs and traditions. In India, many tribal communities are called Adivasi communities."
-  ],
-  "bhubaneswar": [
-   "Bhubaneswar",
+  "chee-kuno": [
+   "Kuno National Park",
    "places",
-   "A city in the state of Odisha, India.",
-   "A city in Odisha, a state of India. The 25th national tribal sports meet is being held at its Kalinga Stadium."
+   "A park for wild animals in Madhya Pradesh, India.",
+   "A national park in Madhya Pradesh, India. Eight cheetahs from Namibia were released there in September 2022."
   ],
-  "murmu": [
-   "Droupadi Murmu",
-   "people",
-   "The President of India.",
-   "The President of India, the country's head of state. She opened the 25th national tribal sports meet in Bhubaneswar on 31 December 2026."
+  "chee-extinct": [
+   "Extinct",
+   "science",
+   "When a kind of animal is no longer living in a place.",
+   "No longer living. An animal can be extinct in one country while it still lives in others."
   ],
-  "archery": [
-   "Archery",
-   "words",
-   "A sport where you shoot arrows at a target with a bow.",
-   "A sport in which athletes use a bow to shoot arrows at a target. Arrows that land closer to the centre score more points."
+  "chee-reintroduction": [
+   "Reintroduction",
+   "science",
+   "Bringing an animal back to a place where it used to live.",
+   "Bringing a kind of animal back to a place where it once lived but had disappeared."
   ],
-  "marathon": [
-   "Marathon",
-   "words",
-   "A very long running race.",
-   "A long-distance running race, usually held on roads. Runners need to pace themselves to reach the finish."
-  ],
-  "january": [
-   "January",
-   "words",
-   "The first month of the year.",
-   "The first month of the year."
-  ],
-  "nyp-kiribati": [
-   "Kiribati",
-   "places",
-   "A country made of islands in the Pacific Ocean.",
-   "A country made up of islands in the Pacific Ocean. Kiritimati is one of its islands."
-  ],
-  "nyp-timezone": [
+  "wny-timezone": [
    "Time zone",
    "science",
    "An area where clocks all show the same time.",
    "An area of the world where clocks are set to the same time. As the Earth turns, midnight reaches each zone at a different moment."
   ],
-  "pex-truce": [
-   "Truce",
-   "words",
-   "When two sides agree to stop fighting for a short time.",
-   "An agreement between two sides to stop fighting for a set time."
-  ],
-  "pex-pow": [
-   "Prisoner of war",
-   "words",
-   "A soldier held by the other side during a war.",
-   "A soldier held by the other side during a war."
-  ],
-  "pex-belarus": [
-   "Belarus",
+  "wny-burj": [
+   "Burj Khalifa",
    "places",
-   "A country next to Ukraine.",
-   "A country that shares a border with Ukraine."
+   "A very, very tall tower in the city of Dubai.",
+   "A tower in the city of Dubai. News reports describe it as the world's tallest building."
   ],
-  "pex-gomel": [
-   "Gomel",
+  "wny-harbour": [
+   "Victoria Harbour",
    "places",
-   "A city in Belarus.",
-   "A city in Belarus, also spelled Homel. Prisoners in the New Year swaps were flown there."
+   "A harbour in Hong Kong. A harbour is calm water where boats and ships can stay.",
+   "A harbour in Hong Kong. A harbour is a sheltered area of water where boats and ships can stay safely."
   ],
-  "pbr-deposit": [
-   "Deposit return scheme",
-   "civics",
-   "You pay a little extra for a drink, and get it back when you return the bottle.",
-   "A system where shoppers pay a small deposit on a bottle or can and get it back when they return the empty container."
-  ],
-  "pbr-environmental": [
-   "Environmental group",
-   "civics",
-   "A group that works to protect nature.",
-   "An organisation that works to protect nature and the environment, for example by studying pollution or waste."
-  ],
-  "pbr-recycling": [
-   "Recycling",
-   "science",
-   "Turning old things into new things.",
-   "Collecting used materials, such as plastic, glass or metal, and turning them into new products."
-  ],
-  "nyr-resolution": [
-   "Resolution",
-   "words",
-   "A promise to yourself to change something, often made at New Year.",
-   "A firm decision to do something or change a habit. A New Year's resolution is made for the start of a new year."
-  ],
-  "nyr-stockholm": [
-   "Stockholm",
+  "wny-bosingak": [
+   "Bosingak",
    "places",
-   "The capital city of Sweden, a country in northern Europe.",
-   "The capital of Sweden, in northern Europe. Stockholm University, which led this study, is there."
+   "A place in Seoul with a big bell.",
+   "A pavilion in Seoul, South Korea, where a bell ringing ceremony is held at New Year. A pavilion is a building used for special events."
   ],
-  "nyr-journal": [
-   "Journal",
+  "meteor": [
+   "Meteor",
    "science",
-   "A magazine where scientists share their work.",
-   "A publication where scientists share new research. Other experts check the work before it is published."
+   "A streak of light in the sky. It is made when a tiny bit of space rock or dust burns up in Earth's air.",
+   "A streak of light made when a small piece of space rock or dust burns up in Earth's air. People call it a shooting star, but it is not a star."
   ],
-  "nyr-psychology": [
-   "Psychology",
+  "quad-shower": [
+   "Meteor shower",
    "science",
-   "The study of how people think and feel.",
-   "The science of how people think, feel and behave. Psychologists study things like habits and choices."
+   "A time when many meteors can be seen.",
+   "A time when many meteors can be seen in the sky."
   ],
-  "kwk-knighthood": [
-   "Knighthood",
-   "civics",
-   "An honour that lets a man be called Sir.",
-   "A high honour. A man who receives it becomes a knight and can be called Sir. A woman given the same level of honour is called Dame."
+  "quad-radiant": [
+   "Radiant",
+   "science",
+   "The spot in the sky that the meteors seem to come from.",
+   "The point in the sky that the meteors of a shower seem to come from."
   ],
-  "kwk-order": [
-   "New Zealand Order of Merit",
-   "civics",
-   "A set of honours New Zealand gives to say thank you.",
-   "New Zealand's own set of honours for people who have done important work for the country. Knight Companion is one level of it."
+  "quad-utc": [
+   "UTC",
+   "science",
+   "A world clock time. Other clock times are counted from it.",
+   "A world time that other clock times are counted from."
   ],
-  "kwk-honours": [
-   "New Year Honours",
-   "civics",
-   "A list that says thank you to people for their work.",
-   "A list published at New Year to thank people for what they have done. New Zealand publishes its own list."
+  "isro-isro": [
+   "ISRO",
+   "science",
+   "India's space agency. It sends rockets to space.",
+   "The Indian Space Research Organisation, India's space agency."
   ],
-  "kwk-century": [
-   "Century",
-   "words",
-   "100 runs or more by one cricket player in one go.",
-   "In cricket, 100 runs or more scored by one batter in a single innings, their turn at batting."
+  "isro-launch": [
+   "Launch",
+   "science",
+   "When a rocket lifts off and flies up to space.",
+   "The moment a rocket lifts off from the ground to carry something into space."
   ],
-  "kwk-wtc": [
-   "World Test Championship",
-   "words",
-   "A competition to find the best Test cricket team.",
-   "A competition between countries to find the best team in Test cricket, the long form of the game played over several days. The first title was decided in 2021."
+  "isro-satellite": [
+   "Satellite",
+   "science",
+   "A machine that circles the Earth in space.",
+   "A machine sent into space to circle the Earth or another body in space."
   ],
-  "dlc-commission": [
-   "Delimitation Commission",
-   "civics",
-   "A team that redraws the areas where people vote.",
-   "A body set up by the central government to redraw the boundaries of Lok Sabha and state assembly constituencies."
-  ],
-  "dlc-constituency": [
-   "Constituency",
-   "civics",
-   "An area whose people choose one leader to speak for them.",
-   "An area whose voters elect one member to the Lok Sabha or to a state assembly."
-  ],
-  "dlc-loksabha": [
+  "isro-loksabha": [
    "Lok Sabha",
    "civics",
-   "A part of India's Parliament. Its members are chosen by voters.",
-   "The House of Parliament whose members are elected directly by voters in constituencies across India."
+   "A part of India's Parliament, where leaders talk about the country.",
+   "A house of India's Parliament, where members ask ministers questions and discuss laws."
   ],
-  "champion": [
-   "Champion",
+  "isro-spaceeconomy": [
+   "Space economy",
    "words",
-   "A person or team that wins a competition.",
-   "A person or team that wins a competition."
+   "The money made from work to do with space.",
+   "All the money made from work to do with space, such as building and launching rockets and satellites."
+  ],
+  "dart-pdc": [
+   "PDC World Darts Championship",
+   "words",
+   "A big darts contest held at Alexandra Palace in London.",
+   "A darts championship held at Alexandra Palace in London. It is played in rounds, and a player who loses a match is out."
+  ],
+  "dart-last-16": [
+   "Last 16",
+   "words",
+   "The round when only 16 players are left.",
+   "The round of a contest in which only 16 players are left. At this championship it is the fourth round."
+  ],
+  "dart-set": [
+   "Set",
+   "words",
+   "One part of a darts match.",
+   "One part of a darts match. Rob Cross won this match by four sets to two."
+  ],
+  "dart-average": [
+   "Average",
+   "words",
+   "In darts, the points a player usually scores with three darts.",
+   "In darts, the average number of points a player scores with each three darts."
+  ],
+  "jais-century": [
+   "Century",
+   "words",
+   "A score of 100 runs or more by one batter.",
+   "In cricket, a score of 100 runs or more by one batter in a single innings."
+  ],
+  "jais-vijay-hazare": [
+   "Vijay Hazare Trophy",
+   "words",
+   "A one-day cricket tournament between Indian state teams.",
+   "A one-day cricket tournament between Indian state teams. It has a group stage, then knockouts."
+  ],
+  "jais-not-out": [
+   "Unbeaten (not out)",
+   "words",
+   "When nobody gets a batter out.",
+   "A batter is unbeaten, or not out, when the innings ends and the batter has not been dismissed."
+  ],
+  "jais-knockout": [
+   "Knockouts",
+   "words",
+   "Matches where the team that loses is out of the tournament.",
+   "Rounds of a tournament in which a team that loses is out and the winner moves on."
+  ],
+  "mars-mars": [
+   "Mars",
+   "science",
+   "A planet that goes around the Sun, like Earth does.",
+   "A planet that travels around the Sun, as Earth does."
+  ],
+  "mars-microbe": [
+   "Microbe",
+   "science",
+   "A living thing so tiny you cannot see it with your eyes.",
+   "A living thing too small to see without a microscope, such as a bacterium."
+  ],
+  "mars-saltcrust": [
+   "Salt crust",
+   "science",
+   "A hard layer of salt on top of the ground.",
+   "A hard layer of salt on the surface of the ground. The scientists describe one that lets light through and absorbs water."
+  ],
+  "mars-dormant": [
+   "Dormant",
+   "words",
+   "Alive but resting, like a seed waiting to grow.",
+   "Alive but not active, as a seed is before it starts to grow."
+  ],
+  "ces-trade-show": [
+   "Trade show",
+   "words",
+   "A big event where companies show their new products.",
+   "An event where companies show new products to buyers and reporters."
+  ],
+  "ces-las-vegas": [
+   "Las Vegas",
+   "places",
+   "A city in the United States. The CES show is held there.",
+   "A city in the state of Nevada in the United States, where CES 2027 is held."
+  ],
+  "ces-cyan": [
+   "Cyan",
+   "words",
+   "A blue-green colour.",
+   "A blue-green colour."
+  ],
+  "ces-robot": [
+   "Robot",
+   "tech",
+   "A machine that can do some jobs by itself.",
+   "A machine that can be programmed to carry out tasks by itself."
+  ],
+  "alex-archaeologist": [
+   "Archaeologist",
+   "people",
+   "A person who studies things left behind by people long ago.",
+   "A person who studies the past through the objects and places that people left behind."
+  ],
+  "alex-alexandria": [
+   "Alexandria",
+   "places",
+   "A city in Egypt.",
+   "A city in Egypt. Tombs from the Ptolemaic and Roman periods were uncovered in the western necropolis of ancient Alexandria."
+  ],
+  "alex-necropolis": [
+   "Necropolis",
+   "words",
+   "An ancient cemetery.",
+   "An ancient cemetery. The tombs in this story were uncovered in the western necropolis of ancient Alexandria."
+  ],
+  "alex-hydria": [
+   "Hydria",
+   "words",
+   "A water jar made of pottery. More than one are called hydriae.",
+   "A pottery water jar. The plural is hydriae. Four well-preserved ones were found in the Alexandria tombs."
+  ],
+  "srt-timetable": [
+   "Timetable",
+   "words",
+   "A list of when trains leave and arrive.",
+   "A list that shows the times when trains, buses or classes start and finish."
+  ],
+  "srt-sr": [
+   "Southern Railway",
+   "civics",
+   "One part of India's big train network.",
+   "A railway zone, which means one part of India's railway network."
+  ],
+  "srt-superfast": [
+   "Superfast",
+   "words",
+   "A name for some of the faster trains.",
+   "A name given to a group of faster train services in India."
+  ],
+  "srt-track": [
+   "Track",
+   "tech",
+   "The metal rails that trains run on.",
+   "The metal rails, and the ground under them, that trains run on."
+  ],
+  "arm-single-use": [
+   "Single-use",
+   "words",
+   "Made to be used once and then thrown away.",
+   "Made to be used once and then thrown away, like some plastic bags and tableware."
+  ],
+  "arm-armenia": [
+   "Armenia",
+   "places",
+   "A country. It has a new rule about throwaway plastic.",
+   "A country whose parliament is called the National Assembly. Under its law, single-use plastic products are restricted from 1 January 2027."
+  ],
+  "arm-polyethylene": [
+   "Polyethylene",
+   "science",
+   "A kind of plastic. Some bags are made of it.",
+   "A kind of plastic. Under Armenia's rule, shops and catering places may not sell, use or hand out bags made of it."
+  ],
+  "arm-recycled": [
+   "Recycled",
+   "words",
+   "Made from used things that have been turned into something new.",
+   "Made from used materials that have been processed so they can be used again."
+  ],
+  "lt-eu": [
+   "European Union (EU)",
+   "civics",
+   "A group of 27 countries in Europe that work together.",
+   "A group of 27 European countries that work together. It is often called the EU for short."
+  ],
+  "lt-lithuania": [
+   "Lithuania",
+   "places",
+   "A country in Europe. It is part of the European Union.",
+   "A country in Europe that is a member of the European Union. Its turn holding the presidency is due to run from 1 January to 30 June 2027."
+  ],
+  "lt-presidency": [
+   "Presidency",
+   "civics",
+   "The job of leading meetings and guiding the work. It is not one person.",
+   "Here, the job of chairing meetings and guiding the work. It is held by a country, not by one person, and it passes to a different member country every six months."
+  ],
+  "lt-council": [
+   "Council of the European Union",
+   "civics",
+   "A part of the European Union. Countries take turns to lead its meetings.",
+   "A part of the European Union. A different member country chairs its meetings every six months."
+  ],
+  "lt-budget": [
+   "Budget",
+   "words",
+   "A plan for how money will be spent.",
+   "A plan for how money will be spent over a set time."
+  ],
+  "mkt-share": [
+   "Share",
+   "words",
+   "A tiny piece of a company that a person can buy.",
+   "One of the equal parts that a company is divided into. People can buy and sell shares."
+  ],
+  "mkt-stockmarket": [
+   "Stock market",
+   "words",
+   "A place where people buy and sell tiny pieces of companies.",
+   "A place, or a computer system, where shares in companies are bought and sold."
+  ],
+  "mkt-index": [
+   "Share index",
+   "words",
+   "A number that tracks many share prices together.",
+   "A number that tracks the prices of a chosen group of shares, to show whether they are rising or falling overall. The S&P 500 and the FTSE 100 are share indexes."
+  ],
+  "mkt-interest": [
+   "Interest rate",
+   "words",
+   "The extra money you pay back when you borrow money.",
+   "The cost of borrowing money, shown as a percentage of the amount borrowed."
+  ],
+  "calendar": [
+   "Calendar",
+   "words",
+   "A chart that shows the days and months of a year.",
+   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
+  ],
+  "cal-leap-year": [
+   "Leap year",
+   "science",
+   "A year with one extra day in February.",
+   "A year with 366 days instead of 365. February has 29 days in a leap year."
+  ],
+  "cal-leap-day": [
+   "Leap day",
+   "science",
+   "The extra day in a leap year. It is 29 February.",
+   "The extra day added to February in a leap year, about every four years. It is 29 February."
   ],
   "cal-gregorian": [
    "Gregorian calendar",
@@ -679,23 +1042,11 @@
    "The star that Earth travels around.",
    "The star that Earth travels around. One trip takes about 365 and a quarter days."
   ],
-  "cal-leap-year": [
-   "Leap year",
-   "science",
-   "A year with one extra day in February.",
-   "A year with 366 days instead of 365. February has 29 days in a leap year."
-  ],
   "cal-julian": [
    "Julian calendar",
    "words",
    "An older calendar, named after Julius Caesar.",
    "The calendar that Julius Caesar brought in more than 2,000 years ago. Its average year of 365.25 days was slightly too long, so the Gregorian calendar replaced it from 1582."
-  ],
-  "cal-leap-day": [
-   "Leap day",
-   "science",
-   "The extra day in a leap year. It is 29 February.",
-   "The extra day added to February in a leap year, about every four years. It is 29 February."
   ],
   "cal-saka": [
    "National Calendar of India",
@@ -703,286 +1054,406 @@
    "A calendar that India uses along with the Gregorian calendar.",
    "India's National Calendar is based on the Saka Era, and its first month is Chaitra. It has been used alongside the Gregorian calendar since 22 March 1957."
   ],
-  "calendar": [
-   "Calendar",
-   "words",
-   "A chart that shows the days and months of a year.",
-   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
+  "cal-consul": [
+   "Consul",
+   "civics",
+   "A leader of ancient Rome. Two were chosen each year.",
+   "One of the two leaders chosen to lead ancient Rome for one year. From 153 BCE, consuls began to take power on 1 January."
   ]
  },
  "deep": {
-  "in-sensex-nifty-2026-close": {
-   "ctx": "The Sensex follows 30 companies on the BSE, and the Nifty 50 follows 50 companies on the NSE. Both indexes had risen every year from 2016 to 2025, so 2026 brought their first yearly fall since 2015. Reports said foreign investors taking money out of Indian shares was one reason for the weaker year.",
-   "ask": "When people judge how a share market is doing, should they look mostly at one year's result, or at how it has done over many years?",
+  "in-cheetahs-63": {
+   "ctx": "The cheetah was declared extinct in India in 1952. India launched its reintroduction programme on 17 September 2022 with eight cheetahs from Namibia, followed by twelve from South Africa in February 2023 and nine from Botswana in February 2026. Of the 63 cheetahs in India at the end of 2026, 44 were born in the country.",
+   "ask": "Is bringing an animal back to a country where it had disappeared the best use of conservation effort, or should that effort go first to animals that still live there?",
    "jobs": [
-    "Financial journalist (reports on markets, companies and money news)",
-    "Economist (studies how money, work and trade move through a country)",
-    "Data analyst (turns large sets of numbers into clear charts and findings)"
+    "Wildlife biologist (studies animals and how they live)",
+    "Wildlife veterinarian (looks after the health of wild animals)",
+    "Forest ranger (protects parks and the animals that live in them)"
    ]
   },
-  "in-tribal-sports-meet": {
-   "ctx": "This is the 25th edition of the meet, its silver jubilee, and it was announced in advance on 25 December. More than 1,200 athletes are taking part over four days, from 31 December 2026 to 3 January 2027. Odisha's Governor Braj Mohan Ram and Chief Minister Mohan Charan Majhi were also at the opening.",
-   "ask": "Do special national competitions for athletes from tribal communities help them most, or would the same effort do more good in open competitions for everyone?",
-   "jobs": [
-    "Athletics coach (trains runners, jumpers and throwers)",
-    "Sports physiotherapist (helps athletes avoid injuries and recover from them)",
-    "Sports event manager (plans venues, timetables and travel for big competitions)"
-   ]
-  },
-  "g-pacific-welcomes-2027": {
-   "ctx": "The news agency dpa reported that Kiritimati was the first inhabited island to welcome 2027 and that New Zealand's Chatham Islands followed 15 minutes later. The Associated Press reported that Auckland became the first major city in the world to welcome 2027, with fireworks lighting up the sky around its Sky Tower.",
-   "ask": "Should big cities spend money on large New Year fireworks shows, or would it be better to use that money in other ways? What are the strongest reasons on each side?",
+  "g-world-welcomes-2027": {
+   "ctx": "News agencies reported that fireworks burst over Sydney's Harbour Bridge and Opera House at the stroke of midnight, which was 1300 GMT. Hong Kong then held what Euronews and The Standard described as its largest New Year fireworks display ever, a 15-minute show launched from 23 vessels in Victoria Harbour. In Seoul, crowds gathered in freezing cold for the bell ringing ceremony at Bosingak, and in Dubai fireworks and a fountain show marked midnight at the Burj Khalifa.",
+   "ask": "Hong Kong's show was its largest ever. Should cities try to make each New Year display bigger than the last, or are older, quieter traditions such as ringing a bell a better way to mark the moment?",
    "jobs": [
     "Pyrotechnician (designs and safely sets off fireworks displays)",
-    "Event manager (plans and runs large public events)",
-    "Geographer (studies places, maps and how people live in them)"
+    "Photojournalist (takes photographs that tell news stories)",
+    "Tourism officer (helps bring visitors to a city and plans things for them to do)"
    ]
   },
-  "g-russia-ukraine-prisoners-home": {
-   "ctx": "The news agency AP reported that the truce and the prisoner swaps are part of US-led efforts to reach a settlement to end the war. Thursday's swap was the second day of exchanges, after 350 prisoners went home each way on Wednesday 30 December. Both sides accused each other of breaking an earlier truce, and news reports give different totals for how many prisoners will be exchanged in all.",
-   "ask": "Is it better to agree short pauses in fighting and smaller deals like prisoner swaps, or to put all efforts into a full peace agreement? What are the strongest reasons for each view?",
+  "g-quadrantids-2027": {
+   "ctx": "EarthSky and Farmers' Almanac both predict that the Quadrantids will peak around 3:30 UTC on 4 January 2027, when the Moon will be a thin crescent. The two guides give different figures for how many meteors there could be: about 80 an hour in ideal conditions (Farmers' Almanac) and briefly over 100 (EarthSky). EarthSky says the Quadrantids favour the Northern Hemisphere because the radiant is far north in the sky, and that the object that makes them is an asteroid named 2003 EH1.",
+   "ask": "Should towns switch off some street lights on meteor shower nights so that people can see the sky, or do lit streets matter more? What are the strongest reasons on each side?",
    "jobs": [
-    "Diplomat (represents their country and talks with other countries to settle disagreements)",
-    "Mediator (helps two sides that disagree to talk and reach an agreement)",
-    "Interpreter (helps people who speak different languages understand each other during talks)"
+    "Astronomer (studies stars, planets and other objects in space)",
+    "Planetarium educator (teaches visitors about the night sky)",
+    "Science journalist (explains science news to the public)"
    ]
   },
-  "g-portugal-bottle-return": {
-   "ctx": "Portugal's Volta deposit return scheme began operating in April 2026, according to Euronews and the Portuguese news agency Lusa. Figures from the environmental group ZERO show about 40,000 tonnes of plastic bottles recycled in 2026, against about 26,000 tonnes in 2025, and estimated savings of about 14 million euros for the government and local councils. The newspaper SOL reported that the scheme may have contributed to the rise.",
-   "ask": "Should every country make shoppers pay a deposit on bottles and cans, or should recycling be left to people's own choice? What are the strongest reasons for each view?",
+  "in-isro-14-launches-2027": {
+   "ctx": "The minister told the Lok Sabha that ISRO can now focus more on national missions. He said India's space economy is worth about 9 billion US dollars and is expected to reach 45 billion US dollars in 10 years. Reports of his reply also said that non-government groups can now take a bigger part in India's space work.",
+   "ask": "Should most of a country's space launches be run by its government space agency, or should private companies do more of them? What are the strongest reasons on each side?",
    "jobs": [
-    "Recycling plant manager (runs a site where used materials are sorted and made ready to reuse)",
-    "Environmental scientist (studies how people affect nature and how to protect it)",
-    "Waste management officer (plans how a town collects and deals with rubbish)"
+    "Aerospace engineer (designs and tests rockets and spacecraft)",
+    "Satellite engineer (builds satellites and keeps them working)",
+    "Mission controller (watches and guides a space flight from the ground)"
    ]
   },
-  "g-new-year-resolutions-study": {
-   "ctx": "The study was led by Stockholm University and published in the journal PLOS One. Researchers checked on 554 people through the year: 81% were fully or partly keeping their resolution at the end of January, 67% in April and about six in ten in December.",
-   "ask": "Is it better to tell friends and family about your resolution so they can help, or to keep it private so there is less pressure?",
+  "g-greaves-darts-run": {
+   "ctx": "Greaves, 22, was the first woman ever to reach the fourth round, the last 16, of the PDC World Darts Championship, after beating Jack Drayton in the third round. Rob Cross, a former world champion, beat her 4-2 in sets with an average of 103.48. Cross now plays Luke Littler, who beat Cor Dekker 4-1 on the same day, in the quarter-finals.",
+   "ask": "In sports like darts, is it better for women and men to compete in the same championships, in separate ones, or in both?",
    "jobs": [
-    "Psychologist (studies how people think, feel and behave, and helps them make changes)",
-    "Statistician (works out what the numbers in a study really show)",
-    "Science journalist (explains new research to the public)"
+    "Sports commentator (describes matches for people watching or listening)",
+    "Sports psychologist (helps athletes stay calm and focused under pressure)",
+    "Darts referee (calls the scores and makes sure a match follows the rules)"
    ]
   },
-  "g-kane-williamson-knighted": {
-   "ctx": "Williamson was made a Knight Companion of the New Zealand Order of Merit (KNZM) in the New Year Honours List 2027, published by New Zealand's Department of the Prime Minister and Cabinet. He is one of 182 New Zealanders on the list, which names four new knights and three new dames. He retired from international cricket in June 2026 after a 16-year career.",
-   "ask": "Is giving people special titles such as Sir and Dame a good way for a country to say thank you, or are there better ways? What are the strongest reasons on each side?",
+  "in-jaiswal-fourth-century": {
+   "ctx": "The Vijay Hazare Trophy is a one-day cricket tournament between Indian state teams. Jaiswal's unbeaten 137 off 136 balls against Haryana was his fourth century of the 2026-27 edition, which equalled Prithvi Shaw's record for the most centuries by a Mumbai batter in a single edition. PTI reported that Mumbai won by six runs and finished top of Elite Group B.",
+   "ask": "Should a player be judged more by personal records, such as centuries, or by how often their team wins?",
    "jobs": [
-    "Cricket coach (trains players and plans how a team will play)",
-    "Sports commentator (describes matches live on TV or radio)",
-    "Sports journalist (reports on matches and interviews players)"
+    "Cricket coach (helps players improve their skills and prepare for matches)",
+    "Sports statistician (keeps and studies the numbers and records from matches)",
+    "Sports journalist (reports on matches and players)"
    ]
   },
-  "in-delimitation-commission": {
-   "ctx": "Delimitation is the process of redrawing the boundaries of Lok Sabha and state assembly constituencies as populations change. The new commission was set up through a Law Ministry notification and its term is two years from the date the notification was published. Its work is linked to the plan to reserve one third of seats in the Lok Sabha and state assemblies for women.",
-   "ask": "Should seats be shared out only by how many people live in each area, or should other things, such as the size of an area or a state's past record on population, also count? What could be fair about each way?",
+  "g-mars-life-salt-crust": {
+   "ctx": "The article is a Perspective in the journal PNAS Nexus by Dirk Schulze-Makuch of Technische Universität Berlin and Kai Waldemar Finster of Aarhus University. Recent Mars missions have detected organic compounds, but it is not confirmed that living things produced them. The authors name water-absorbing salt deposits, lava tubes and the deeper Martian subsurface as promising places to search.",
+   "ask": "If microbes might be living on Mars today, should people avoid landing there so they do not disturb them, or is exploring the planet more important?",
    "jobs": [
-    "Election officer (helps plan and run elections and voter lists)",
-    "Cartographer (a map-maker who draws boundaries using data)",
-    "Demographer (a scientist who studies how populations grow and change)"
+    "Astrobiologist (studies whether life could exist beyond Earth)",
+    "Microbiologist (studies tiny living things such as bacteria)",
+    "Planetary geologist (studies the rocks and surfaces of planets and moons)"
+   ]
+  },
+  "g-ces-2027-preview": {
+   "ctx": "CES is a yearly technology trade show, and CES 2027 runs from 6 to 9 January 2027 in Las Vegas, Nevada. The trade magazine audioXpress reported that the organiser, the Consumer Technology Association, said CES 2026 had 148,392 participants by independent audit and more than 4,100 exhibitors. It also reported that the organiser said the themes are AI, robotics and connected mobility.",
+   "ask": "Are big trade shows still the best way for companies to show new inventions, or could online launches do the job just as well with less travel? What are the strongest reasons on each side?",
+   "jobs": [
+    "Product designer (plans how a new device looks and works)",
+    "Robotics engineer (designs and builds robots)",
+    "Technology journalist (reports on new devices and explains them to readers)"
+   ]
+  },
+  "g-alexandria-tombs": {
+   "ctx": "Egypt's Ministry of Tourism and Antiquities announced the find on 29 December 2026, at a site in the western necropolis of ancient Alexandria that is on land belonging to the Egyptian Tax Authority. The tomb types include stone sarcophagi, or stone coffins, tombs cut into rock, tombs shaped like couches modelled on ancient Greek furniture, and wall niches. Other finds include two plaster heads, a faience figure of the Egyptian god Bes, a figure of a woman in the form of a sphinx, terracotta figurines of Harpocrates, amphorae and a large alabaster vessel.",
+   "ask": "When ancient objects are found on land that a city still uses, should the site be kept as it is for study, or should the objects be moved to a museum so the land can be used again? What are the strongest reasons on each side?",
+   "jobs": [
+    "Archaeologist (studies the past by digging up and examining old objects)",
+    "Conservator (cleans, repairs and protects old objects)",
+    "Museum curator (looks after a museum's collection and plans its displays)"
+   ]
+  },
+  "in-southern-railway-timetable": {
+   "ctx": "Southern Railway's revised timetable takes effect on 1 January 2027, and 74 trains are set to run faster: 65 Mail, Express and Superfast services and nine Passenger trains. Southern Railway said track upgrades and maintenance work had helped to raise train speeds. Kerala Kaumudi reported that 14 trains running in Kerala will see changes to their timings from 1 January.",
+   "ask": "When a railway has money to spend, should it first make existing trains faster, or add new trains to places that have few? What are the strongest reasons on each side?",
+   "jobs": [
+    "Train driver (drives trains safely along their routes)",
+    "Timetable planner (works out when each train should leave and arrive)",
+    "Track engineer (builds and repairs railway tracks)"
+   ]
+  },
+  "g-armenia-plastic-rule": {
+   "ctx": "Armenia's Ministry of Environment and the news agency ARKA both reported in March 2026 that single-use plastic products would be restricted from 1 January 2027. Under the rule, shops and catering places may not sell, use or hand out polyethylene bags, with exceptions for bags used to weigh and pack loose produce and for garbage bags made from recycled materials. ARKA reported that the National Assembly, Armenia's parliament, passed the rule as changes to the law on trade and services.",
+   "ask": "Is a law against single-use plastic in shops and cafes the best way to cut waste, or should shoppers and businesses be left to choose for themselves? What are the strongest reasons on each side?",
+   "jobs": [
+    "Environmental scientist (studies how people affect land, water and air)",
+    "Materials engineer (designs and tests materials, such as new kinds of packaging)",
+    "Policy adviser (helps governments plan and write rules)"
+   ]
+  },
+  "g-lithuania-eu-presidency": {
+   "ctx": "Lithuania is due to hold the Presidency of the Council of the EU from 1 January to 30 June 2027, taking over from Ireland. It is the country's second presidency: the first was in 2013, and the broadcaster LRT notes that Lithuania last held the role when Croatia became the EU's 27th member. Lithuania's Ministry of Finance and LRT both name support for Ukraine, security and defence, competitiveness and talks on the next long-term budget as priorities, and the ministry says that budget covers 2028 to 2034.",
+   "ask": "Is passing the presidency to a different country every six months the fairest way to share the job, or would longer turns help each country get more done? What are the strongest reasons on each side?",
+   "jobs": [
+    "Diplomat (represents a country in talks with other countries)",
+    "Interpreter (turns what people say in meetings into another language)",
+    "Economist (studies how money, jobs and businesses work)"
+   ]
+  },
+  "g-markets-2026-year-end": {
+   "ctx": "The Associated Press reported that the S&P 500 ended 2026 6.1 percent higher, while the Nasdaq, another American index, rose more than 5 percent. Reuters reported that Europe's STOXX 600 had its fourth yearly gain in a row. It also reported that oil prices surged during the year, which pushed up inflation and led central banks to raise interest rates.",
+   "ask": "Should every school teach students how share markets work, or is that better learned at home and later in life? What are the strongest reasons on each side?",
+   "jobs": [
+    "Economist (studies how people, companies and countries earn and spend money)",
+    "Financial journalist (reports news about companies, markets and money)",
+    "Accountant (keeps and checks the money records of people and companies)"
    ]
   }
  },
  "keys": {
-  "in-sensex-nifty-2026-close": {
+  "in-cheetahs-63": {
    "type": "number",
-   "v": "82,249.19",
-   "l": "Where the Sensex closed on 31 December 2026"
+   "v": "63",
+   "l": "Cheetahs in India in 2026"
   },
-  "in-tribal-sports-meet": {
+  "g-world-welcomes-2027": {
    "type": "number",
-   "v": "1,200+",
-   "l": "Tribal athletes from across India taking part"
+   "v": "15",
+   "l": "Minutes Hong Kong's record fireworks show lasted"
   },
-  "g-pacific-welcomes-2027": {
+  "g-quadrantids-2027": {
    "type": "number",
-   "v": "3:30 pm",
-   "l": "Time in India when Kiritimati welcomed 2027"
+   "v": "3:30 UTC",
+   "l": "Predicted peak time on Monday 4 January"
   },
-  "g-russia-ukraine-prisoners-home": {
+  "in-isro-14-launches-2027": {
    "type": "number",
-   "v": "350",
-   "l": "Ukrainian prisoners of war who came home on Thursday 31 December"
+   "v": "14",
+   "l": "Launches ISRO plans in 2027"
   },
-  "g-portugal-bottle-return": {
+  "g-greaves-darts-run": {
    "type": "number",
-   "v": "56%",
-   "l": "Rise in plastic bottle recycling in Portugal, according to ZERO"
+   "v": "16",
+   "l": "Players left in the round Greaves reached"
   },
-  "g-new-year-resolutions-study": {
+  "in-jaiswal-fourth-century": {
    "type": "number",
-   "v": "6 in 10",
-   "l": "People still largely keeping their New Year's resolution in December"
+   "v": "4",
+   "l": "Centuries by Jaiswal in this tournament"
   },
-  "g-kane-williamson-knighted": {
+  "g-mars-life-salt-crust": {
    "type": "number",
-   "v": "19,346",
-   "l": "International runs Kane Williamson scored for New Zealand"
+   "v": "1 to 2 mm",
+   "l": "Depth under a salt crust where the scientists suggest life could hide"
   },
-  "in-delimitation-commission": {
+  "g-ces-2027-preview": {
    "type": "number",
-   "v": "2",
-   "l": "Years the Delimitation Commission has to finish its work"
+   "v": "4",
+   "l": "Days CES 2027 runs, from 6 to 9 January"
+  },
+  "g-alexandria-tombs": {
+   "type": "number",
+   "v": "4",
+   "l": "Pottery water jars found in the tombs"
+  },
+  "in-southern-railway-timetable": {
+   "type": "number",
+   "v": "74",
+   "l": "Trains set to run faster"
+  },
+  "g-lithuania-eu-presidency": {
+   "type": "number",
+   "v": "6",
+   "l": "Months each country's turn lasts"
+  },
+  "g-markets-2026-year-end": {
+   "type": "number",
+   "v": "6.1%",
+   "l": "Rise in America's S&P 500 share index in 2026"
   }
  },
  "xkeys": {
-  "in-sensex-nifty-2026-close": {
+  "in-cheetahs-63": {
    "type": "check",
-   "q": "Did the Sensex and Nifty end 2026 higher or lower than they ended 2025?",
+   "q": "Where do most of India's cheetahs live?",
    "a": [
-    "Lower",
-    "Higher"
+    "Kuno National Park",
+    "In a city zoo"
    ],
    "c": 0,
-   "right": "Right! They went up on the last day, but ended the whole year a little lower.",
-   "wrong": "Not quite. They went up on the last day, but ended the whole year a little lower."
+   "right": "Right! Most of them live in Kuno National Park in Madhya Pradesh.",
+   "wrong": "Not quite. Most of them live in Kuno National Park in Madhya Pradesh."
   },
-  "in-tribal-sports-meet": {
+  "g-world-welcomes-2027": {
    "type": "check",
-   "q": "How many athletes are taking part in the sports meet?",
+   "q": "Which city held its biggest New Year fireworks show ever?",
    "a": [
-    "About 12",
-    "More than 1,200"
-   ],
-   "c": 1,
-   "right": "Right! More than 1,200 athletes from across India are taking part.",
-   "wrong": "Not quite. More than 1,200 athletes from across India are taking part."
-  },
-  "g-pacific-welcomes-2027": {
-   "type": "check",
-   "q": "Did the New Year reach every place at the same time?",
-   "a": [
-    "Yes, all at once",
-    "No, one place after another"
-   ],
-   "c": 1,
-   "right": "Right! Kiritimati got there first. India's turn is at midnight.",
-   "wrong": "Not quite. It comes one place after another. Kiritimati was first."
-  },
-  "g-russia-ukraine-prisoners-home": {
-   "type": "check",
-   "q": "Did Russia and Ukraine agree to pause fighting?",
-   "a": [
-    "Yes, for two days",
-    "No, not at all"
+    "Hong Kong",
+    "Seoul"
    ],
    "c": 0,
-   "right": "Right! They began a two-day truce on Thursday.",
-   "wrong": "Not quite. They began a two-day truce on Thursday."
+   "right": "Right! Hong Kong held its biggest New Year fireworks show ever.",
+   "wrong": "Not quite. It was Hong Kong. Seoul held a bell ringing ceremony."
   },
-  "g-portugal-bottle-return": {
+  "g-quadrantids-2027": {
    "type": "check",
-   "q": "What do you get when you return a bottle in Portugal?",
+   "q": "Is a shooting star really a star?",
    "a": [
-    "Your money back",
-    "Nothing at all"
-   ],
-   "c": 0,
-   "right": "Right! You get back the little extra you paid.",
-   "wrong": "Not quite. You get back the little extra you paid."
-  },
-  "g-new-year-resolutions-study": {
-   "type": "check",
-   "q": "Did most people in the study give up on their resolution?",
-   "a": [
-    "Yes, most gave up",
-    "No, most kept going"
+    "Yes, it is a star",
+    "No, it is space rock or dust"
    ],
    "c": 1,
-   "right": "Right! About 6 in 10 were still mostly keeping it in December.",
-   "wrong": "Not quite. About 6 in 10 were still mostly keeping it in December."
+   "right": "Right! It is a tiny bit of space rock or dust burning up in Earth's air.",
+   "wrong": "Not quite. It is a tiny bit of space rock or dust, not a star."
   },
-  "g-kane-williamson-knighted": {
+  "in-isro-14-launches-2027": {
    "type": "check",
-   "q": "Which sport did Kane Williamson play?",
+   "q": "How many launches does ISRO plan in 2027?",
    "a": [
-    "Football",
-    "Cricket"
-   ],
-   "c": 1,
-   "right": "Right! He played cricket for New Zealand for 16 years.",
-   "wrong": "Not quite. He played cricket for New Zealand for 16 years."
-  },
-  "in-delimitation-commission": {
-   "type": "check",
-   "q": "Will the new team redraw India's voting areas?",
-   "a": [
-    "Yes, it will",
-    "No, it will not"
+    "14",
+    "2"
    ],
    "c": 0,
-   "right": "Right! The team will redraw the areas so each has a fair share of people.",
-   "wrong": "Not quite. The team will redraw the areas so each has a fair share of people."
+   "right": "Right! ISRO plans 14 launches in 2027.",
+   "wrong": "Not quite. ISRO plans 14. NSIL plans two more."
+  },
+  "g-greaves-darts-run": {
+   "type": "check",
+   "q": "Had any woman reached the last 16 before Beau Greaves?",
+   "a": [
+    "Yes, many had",
+    "No, she was the first"
+   ],
+   "c": 1,
+   "right": "Right! Beau Greaves was the first woman ever to get that far.",
+   "wrong": "Not quite. Beau Greaves was the first woman ever to get that far."
+  },
+  "in-jaiswal-fourth-century": {
+   "type": "check",
+   "q": "What is a century in cricket?",
+   "a": [
+    "100 runs or more",
+    "Four runs from one ball"
+   ],
+   "c": 0,
+   "right": "Right! A century means 100 runs or more. Jaiswal made 137.",
+   "wrong": "Not quite. A century means 100 runs or more. Jaiswal made 137."
+  },
+  "g-mars-life-salt-crust": {
+   "type": "check",
+   "q": "Has anyone found life on Mars?",
+   "a": [
+    "No, it is only an idea so far",
+    "Yes, under the salt"
+   ],
+   "c": 0,
+   "right": "Right! Nobody has found life on Mars. Scientists only suggest where to look.",
+   "wrong": "Not quite. Nobody has found life on Mars. It is an idea about where to look."
+  },
+  "g-ces-2027-preview": {
+   "type": "check",
+   "q": "What do companies do at a trade show?",
+   "a": [
+    "Show their new products",
+    "Hide their new products"
+   ],
+   "c": 0,
+   "right": "Right! Companies show their new products to buyers and reporters.",
+   "wrong": "Not quite. Companies show their new products there."
+  },
+  "g-alexandria-tombs": {
+   "type": "check",
+   "q": "What were the four water jars made of?",
+   "a": [
+    "Pottery",
+    "Gold"
+   ],
+   "c": 0,
+   "right": "Right! The team found four water jars made of pottery.",
+   "wrong": "Not quite. The four water jars were made of pottery."
+  },
+  "in-southern-railway-timetable": {
+   "type": "check",
+   "q": "In the new timetable, will 74 trains run faster or slower?",
+   "a": [
+    "Faster",
+    "Slower"
+   ],
+   "c": 0,
+   "right": "Right! 74 trains will run faster because the tracks are better.",
+   "wrong": "Not quite. 74 trains will run faster. Workers made the tracks better."
+  },
+  "g-armenia-plastic-rule": {
+   "type": "check",
+   "q": "Under the new rule, may shops in Armenia hand out plastic bags?",
+   "a": [
+    "Yes, they may",
+    "No, they may not"
+   ],
+   "c": 1,
+   "right": "Right! Shops and cafes may not hand out plastic bags.",
+   "wrong": "Not quite. Under the rule, shops and cafes may not hand out plastic bags."
+  },
+  "g-lithuania-eu-presidency": {
+   "type": "check",
+   "q": "How often does a different country take a turn?",
+   "a": [
+    "Every six months",
+    "Every six years"
+   ],
+   "c": 0,
+   "right": "Right! Each turn lasts six months. Lithuania's turn begins today.",
+   "wrong": "Not quite. A different country takes a turn every six months."
+  },
+  "g-markets-2026-year-end": {
+   "type": "check",
+   "q": "Do share prices only ever go up?",
+   "a": [
+    "Yes, always up",
+    "No, they go up and down"
+   ],
+   "c": 1,
+   "right": "Right! Share prices go down as well as up.",
+   "wrong": "Not quite. Share prices go down as well as up."
   }
  },
  "today": {
   "days": [
    {
-    "name": "New Year's Eve",
-    "what": "31 December is the last day of the year in the Gregorian calendar, the calendar most of the world uses. 2026 ends today, Thursday 31 December, and 2027 begins on Friday 1 January. Midnight does not arrive everywhere at once. The website timeanddate.com says Kiribati, an island country in the Pacific Ocean, is the first country to enter the New Year. A famous tradition is the lowering of a lit ball in Times Square, New York, on New Year's Eve. The Times Square Alliance says the ball was first lowered in 1907."
+    "name": "New Year's Day",
+    "what": "1 January is New Year's Day. The website timeanddate.com says it marks the start of the year in the Gregorian calendar, and The Old Farmer's Almanac says the Gregorian calendar is the calendar in use today. The year 2027 begins today, a Friday. The website timeanddate.com says the start of New Year's Day is usually marked by fireworks and music as the clock strikes midnight. The Old Farmer's Almanac says the custom is to wish each other a Happy New Year. History.com lists making resolutions for the new year among the common traditions. A resolution is a promise you make to yourself."
    }
   ],
   "born": [
    {
-    "name": "Henri Matisse",
-    "year": 1869,
-    "what": "Henri Matisse was born on 31 December 1869 in Le Cateau-Cambrésis, in northern France. He was a painter. MoMA, the Museum of Modern Art in New York, says the brightly coloured work he made in the summers of 1904 and 1905 became known as Fauvism. Encyclopedia.com describes Fauvism as a style of art that uses colour, and sometimes distorted shapes, to send its message. MoMA says that in his last years he made cut-outs from brightly painted paper. He died in 1954."
+    "name": "Satyendra Nath Bose",
+    "year": 1894,
+    "what": "Satyendra Nath Bose was born on 1 January 1894 in Calcutta, now called Kolkata. The magazine Physics Today describes him as a theoretical physicist who made major contributions to quantum mechanics, the science of the tiniest things in nature. MacTutor, a history of mathematics website at the University of St Andrews, says he sent a paper to the scientist Albert Einstein in 1924, and that his work led to what is called Einstein-Bose statistics. Both say the scientist Paul Dirac coined the word boson for particles that follow these statistics. So a whole family of particles carries Bose's name. MacTutor says he died in Calcutta on 4 February 1974."
    }
   ]
  },
  "learn": {
   "subject": "Science",
   "cat": "science",
-  "link": "For New Year's Eve, when many cities light up the sky with fireworks",
+  "link": "For the first days of January, when Earth comes closest to the Sun in the middle of India's winter",
   "x": {
-   "t": "How do fireworks get their colours?",
+   "t": "Why is it winter when Earth is closest to the Sun?",
    "b": [
-    "Fireworks light up the sky in many colours. The colours come from metals. Science experts at USGS, a United States science agency, list which metal gives which colour.",
-    "The metals glow in their own colours when they get very hot. Strontium gives deep red. Barium gives bright green. Copper gives blue and sodium gives yellow.",
-    "The US Consumer Product Safety Commission says young children must never play with fireworks. Grown-ups handle fireworks. Children watch from a safe distance."
+    "Here is a surprise. NASA says Earth is closest to the Sun in January. Yet it is winter in the northern half of the world. India is in that half.",
+    "So what makes the seasons? NASA says Earth's tilted axis causes them. The axis is the line Earth spins around. It leans to one side.",
+    "In June, the northern half of Earth leans toward the Sun. Sunlight hits it more directly, so it is summer there. In December and January, the southern half leans toward the Sun instead. Then the northern half has winter."
    ],
-   "remember": "Metals glow in their own colours when they get very hot. Strontium gives red, barium gives green and copper gives blue.",
-   "q": "Which colour does copper give in fireworks?",
+   "remember": "The seasons come from Earth's tilt, not from how far Earth is from the Sun.",
+   "q": "What causes the seasons?",
    "a": [
-    "Blue",
-    "Red",
-    "Green"
+    "Earth's tilted axis",
+    "Earth's distance from the Sun",
+    "The Moon"
    ],
    "c": 0
   },
   "o": {
-   "t": "How each firework colour comes from a different element",
+   "t": "Seasons come from Earth's tilt, not its distance from the Sun",
    "b": [
-    "The US Geological Survey (USGS), a United States government science agency, says mineral elements provide the colour in fireworks. An element is a basic substance, such as copper or sodium. On the USGS list, barium gives bright greens, strontium gives deep reds, copper gives blues and sodium gives yellows.",
-    "How does a hot element give out light? The Smithsonian Science Education Center explains that when atoms in an element soak up heat energy, they give the energy out again as a photon, which we see as light. An atom is a tiny building block of everything. PBS NewsHour quotes the fireworks expert John Conkling, who says that at high temperatures an electron, a tiny part of an atom, can jump to a higher energy level. When it cools off, it drops back down and gives out light.",
-    "PBS NewsHour says a first blast sends the firework upward. When its outer case bursts, pellets containing the colour mixtures are thrown outward. It adds that blue is the most difficult colour for fireworks experts to create. The US Consumer Product Safety Commission says: \"Never allow young children to play with or ignite fireworks, including sparklers.\" To ignite means to light. So fireworks are for grown-ups to handle, and children watch from a safe distance."
+    "Earth's distance from the Sun changes a little during the year. NASA says Earth is closest to the Sun in January, a point called perihelion, and farthest in July, a point called aphelion. The website EarthSky says that in 2027 the closest point comes on 3 January by UTC, a world time, when Earth will be 147,104,592 km from the Sun.",
+    "So why is it not summer? NASA says many people believe that Earth is closer to the Sun in summer, but that Earth's distance from the Sun is not the cause of the seasons. The US Naval Observatory says the distance at perihelion is only about 3 percent less than at aphelion, an effect too weak to cause the seasons. The real cause, NASA says, is Earth's tilted axis. An axis is the imaginary line that a planet spins around. The Naval Observatory gives the tilt as 23.4 degrees.",
+    "NASA explains that as Earth orbits the Sun, its tilted axis always points in the same direction. In June it is summer in the Northern Hemisphere, the northern half of the world, because the Sun's rays hit that part of Earth more directly. When the South Pole tilts toward the Sun, it is winter in the Northern Hemisphere. A Class 9 geography lesson on IIT Kanpur's SATHEE website says India lies entirely in the Northern Hemisphere. That is why Earth can be nearest the Sun during India's winter."
    ],
-   "remember": "Different elements glow in different colours when they are heated: strontium gives deep red, barium bright green, copper blue and sodium yellow. Fireworks are for grown-ups to handle.",
-   "q": "Which metal makes fireworks glow deep red?",
+   "remember": "Earth is closest to the Sun in early January, but its tilted axis, not its distance, causes the seasons. In December and January the Northern Hemisphere, where India lies, has winter.",
+   "q": "In which month is Earth closest to the Sun?",
    "a": [
-    "Strontium",
-    "Barium",
-    "Copper"
+    "January",
+    "July",
+    "March"
    ],
    "c": 0
   }
  },
  "backThen": {
-  "y": 1879,
-  "t": "Edison shows his electric light to the public",
-  "o": "On 31 December 1879, New Year's Eve, Thomas Edison gave the first public demonstration of his electric light. A demonstration means showing people how something works. It took place at his laboratory in Menlo Park, New Jersey. The Smithsonian's National Museum of American History holds a carbon-filament bulb that it says Edison used in this first public demonstration of his most famous invention, the first practical electric incandescent lamp. Incandescent means giving light by being heated until it glows. A filament is the thin thread inside a bulb that glows, and this one was made of carbon. The Henry Ford museum also lists the demonstration with the date 31 December 1879. It showed the public that electric light could be practical.",
-  "x": "On this day in 1879, Thomas Edison showed people his electric light. It was New Year's Eve. He did it at his laboratory, a place for experiments, in Menlo Park, New Jersey. Inside the bulb was a thin thread called a filament. It was made of carbon. The thread glowed when it was heated. A museum still keeps a lamp from that night.",
-  "why": "The Smithsonian's National Museum of American History describes it as the first public demonstration of the first practical electric incandescent lamp. It showed the public that electric light could be practical."
+  "y": 1983,
+  "t": "The ARPANET switches to TCP/IP, the rules the internet still uses",
+  "o": "On 1 January 1983, a computer network called the ARPANET began using a new set of rules called TCP/IP. The Internet Society, a group that supports the internet, calls the ARPANET a direct predecessor of today's Internet. A predecessor is something that came before. The rules computers follow to send information to each other are called a protocol. The Internet Society says the change required all connected computers to convert to the new protocol. Vint Cerf wrote on Google's blog on 1 January 2013 that in 1981 Jon Postel published a plan to move the 400 hosts of the ARPANET from an older protocol, called NCP, to TCP/IP. A host is a computer connected to a network. The plan set a deadline of 1 January 1983. \"On that day, the operational Internet was born,\" Cerf wrote. He added that TCP/IP now underpins the entire Internet.",
+  "x": "On this day in 1983, a computer network called the ARPANET changed its rules. Its computers began to use new rules called TCP/IP. The rules help computers send information to each other. The ARPANET came before the internet we use now. The internet still uses these rules today.",
+  "why": "The Internet Society says the open TCP/IP protocol is now a foundational technology for the networks around the world that make up the global Internet. Foundational means that other things are built on it."
  },
  "hiddenWords": [
   {
-   "k": "january",
-   "o": "The Merriam-Webster dictionary says January comes from the Latin word Januarius, the first month of the ancient Roman year, which was named after Janus. It dates the first known use to the 14th century."
+   "k": "cheetah",
+   "o": "The Merriam-Webster dictionary says cheetah comes from the Hindi word cītā and the Urdu word chītā, which mean leopard. These come from the Sanskrit word citraka, from citra, which means bright or variegated. Variegated means having patches of different colours. It dates the first known use of the word in English to 1563."
   },
   {
-   "k": "champion",
-   "o": "The Merriam-Webster dictionary says champion comes from the Medieval Latin word campio, by way of Anglo-French and Middle English. It says the word is akin to the Old English word cempa, which means warrior. Akin means related. It dates the first known use of the noun to the 13th century."
+   "k": "meteor",
+   "o": "The Merriam-Webster dictionary says meteor comes, by way of Middle English, Middle French and Medieval Latin, from the Greek word meteōron, from meteōros, which means high in air. It dates the first known use to the 15th century, in the meaning of something that happens in the air, such as lightning or a snowfall."
   }
  ],
  "puzzles": {
@@ -1474,7 +1945,8 @@
    {
     "d": "2027-01-01",
     "h": "Why does the year start on 1 January?",
-    "lock": "Friday: why does the year start on 1 January? And why some calendars begin the year on other days."
+    "o": "Today is 1 January, the first day of 2027. But why does the year start today? The answer goes back to ancient Rome. National Geographic says an early Roman calendar began in March, a month named after the Roman god Mars. That is why some month names seem odd today: History.com explains that September meant seventh month and December meant tenth month. January was named after Janus, the Roman god of beginnings. The World History Encyclopedia says Janus was seen as having two faces, because every door looks in two directions. Rome was led by two consuls, leaders chosen to serve for one year. The University of Chicago's Encyclopaedia Romana says that in 153 BCE consuls began to take power on 1 January. History.com says that under Julius Caesar's calendar, their terms still began on that day. Later, the date moved. History.com says that after the fall of Rome, many Christian societies began the year on 25 December or 25 March. It says the Gregorian calendar of 1582, which Wednesday's part explained, eventually led New Year back to 1 January. In England, a law said the year would no longer begin on 25 March after the last day of December 1751. Not every calendar starts today. The Government of India says the National Calendar begins with the month of Chaitra, on 22 March normally and 21 March in a leap year. The United Nations says Nowruz, which means new day, marks the first day of spring, usually on 21 March. More than 300 million people celebrate it as their new year. Royal Museums Greenwich says Lunar New Year falls on a different date every year. In 2027 it is Saturday 6 February. That ends our week of counting down. The calendar has turned, and 2027 has now begun.",
+    "x": "Happy New Year! Today is 1 January 2027. Why does the year start today? Long ago, the Roman year began in March. January was named after Janus, a Roman god of beginnings. In 153 BCE, Rome's leaders began their work on 1 January. Much later, many countries chose that day too. England changed from 25 March in 1752. Some calendars start on other days. India's National Calendar usually begins on 22 March. Nowruz, a spring new year, is usually on 21 March. Lunar New Year comes on 6 February this year. Our calendar week ends here. 2027 has begun!"
    }
   ],
   "words": [
@@ -1484,7 +1956,8 @@
    "cal-gregorian",
    "cal-sun",
    "cal-julian",
-   "cal-saka"
+   "cal-saka",
+   "cal-consul"
   ],
   "poll": {
    "q": "Which calendar question would you most like answered this week?",

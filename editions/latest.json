@@ -1,760 +1,557 @@
 {
  "schema": 1,
  "date": "2026-12-31",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-mumbai-metro-new-year-eve",
-   "scope": "IN",
-   "cat": "civics",
-   "emoji": "🚇",
+   "id": "g-pacific-welcomes-2027",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎆",
    "date": "2026-12-31",
-   "kind": "calendar",
-   "when": "31 December 2026",
+   "kind": "news",
    "x": {
-    "t": "Mumbai Metro will run late tonight for New Year's Eve",
+    "t": "The first places on Earth welcome 2027",
     "b": [
-     "Tonight is New Year's Eve. [[mm-mumbai|Mumbai]] has a plan to help people get home late.",
-     "So [[mm-metro|Mumbai Metro One]] will keep its trains running until 3 am. It will add 28 extra trips.",
-     "The metro changed its [[mm-timetable|timetable]] for tonight. A timetable is a plan of when trains run. The plan was reported on 25 December."
+     "The New Year does not arrive everywhere at once. Each part of the world has its own clock time.",
+     "Kiritimati is an island in [[nyp-kiribati|Kiribati]]. It was the first island where people live to reach 2027. In India, it was only 3:30 in the afternoon.",
+     "An hour later, Auckland in New Zealand lit up the sky with fireworks. India's turn comes at midnight tonight."
     ]
    },
    "o": {
-    "t": "Mumbai Metro One to run until 3 am with 28 extra trips tonight",
+    "t": "Pacific islands and New Zealand are first to welcome 2027",
     "b": [
-     "Tonight, Thursday 31 December 2026, is New Year's Eve, and [[mm-mumbai|Mumbai]] has a plan for the busy night. [[mm-metro|Mumbai Metro One]], the line between Versova, Andheri and Ghatkopar, will keep running until 3 am on Friday 1 January 2027.",
-     "The line will run 28 extra trips. That makes 512 [[mm-service|services]], or train trips, in total: 484 regular ones plus 28 extra. The last trains leave Versova at 2:14 am and Ghatkopar at 2:40 am. Trains will come every 3 minutes 20 seconds at the busiest times, and every 5 minutes 55 seconds at quieter times.",
-     "Busy nights like this are planned days ahead. Mumbai Metro One Private Limited, the company that runs the line, announced the plan, and it was reported on 25 December. It changes the [[mm-timetable|timetable]], which is a plan of when trains run. The late trains start tonight, so people can get home."
+     "On Thursday 31 December, Kiritimati, an island in [[nyp-kiribati|Kiribati]], was the first inhabited island to welcome 2027, the news agency dpa reported. Inhabited means that people live there. Its midnight came at 10:00 GMT, or Greenwich Mean Time, a world time that other clock times are counted from. That was 3:30 pm in India.",
+     "The world is divided into [[nyp-timezone|time zones]], areas where clocks are set to the same time. Because each zone reaches midnight at a different moment, the New Year arrives in one place after another. Fifteen minutes after Kiritimati, New Zealand's Chatham Islands reached 2027.",
+     "At 11:00 GMT, or 4:30 pm in India, Auckland in New Zealand became the first major city to welcome 1 [[january|January]] 2027. Fireworks lit up the night sky around its Sky Tower. India's turn comes at midnight tonight, Indian time."
     ]
    },
-   "think": "If you had to plan trains or buses for a very busy night in your town, what would you need to know first?",
+   "think": "When it was already 2027 on Kiritimati, it was still the afternoon of 31 December in India. How would you explain to a younger child how two places can be in different years at the same moment?",
    "quiz": {
-    "q": "Until what time will Mumbai Metro One keep running for New Year's Eve?",
+    "q": "Which island where people live was the first to welcome 2027, the news agency dpa reported?",
     "a": [
-     "Midnight",
-     "1 am",
-     "3 am",
-     "5 am"
+     "Auckland",
+     "Kiritimati",
+     "Mumbai",
+     "Sydney"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "dpa via Yahoo News, 31 Dec",
+     "https://www.yahoo.com/news/world/articles/pacific-islands-enter-2027-celebrations-104826212.html"
+    ],
+    [
+     "Citizen Digital, 31 Dec",
+     "https://citizen.digital/article/kiribati-becomes-first-country-in-the-world-to-enter-2027-as-millions-prepare-to-usher-in-new-year-n396379"
+    ],
+    [
+     "Associated Press via 2News, 31 Dec",
+     "https://www.2news.com/news/world/south-pacific-islands-first-to-welcome-2027-as-fireworks-light-up-auckland/article_decd68ac-15ca-5df9-b0c3-8cd714bf9cf2.html"
+    ],
+    [
+     "Associated Press via The Korea Times, 31 Dec",
+     "https://www.koreatimes.co.kr/world/20261231/south-pacific-islands-1st-to-welcome-2027-as-fireworks-light-up-auckland"
+    ],
+    [
+     "1News, 31 Dec",
+     "https://www.1news.co.nz/2026/12/31/fireworks-festivals-and-heat-alerts-as-nz-rings-in-2027/"
+    ],
+    [
+     "IANS via The Hawk, 31 Dec",
+     "https://www.thehawk.in/news/world/southeast-asia/new-zealand-rings-in-2027-with-dazzling-fireworks-in-auckland"
+    ]
+   ],
+   "where": {
+    "n": "Kiritimati, Kiribati",
+    "lat": 1.9,
+    "lon": -157.4
+   }
+  },
+  {
+   "id": "in-sensex-nifty-2026-close",
+   "scope": "IN",
+   "cat": "business",
+   "emoji": "📊",
+   "date": "2026-12-31",
+   "kind": "news",
+   "x": {
+    "t": "India's share scoreboards rise today but end the year lower",
+    "b": [
+     "People can buy small parts of big companies, called shares. A [[share-index|share index]] is like a scoreboard for the prices of a group of shares. India has two main ones: the [[sensex|Sensex]] and the Nifty.",
+     "On Thursday 31 December, both went up. But over the whole year, both still ended a little lower.",
+     "Before 2026, they had gone up every year for ten years in a row."
+    ]
+   },
+   "o": {
+    "t": "Sensex and Nifty rise on the last day but end 2026 lower",
+    "b": [
+     "India's two main [[share-index|share indexes]] rose on Thursday 31 December, the last trading day of 2026. A share index is a scoreboard for the prices of a group of company shares, small parts of companies that people can buy. The [[sensex|Sensex]] follows 30 companies on the BSE, a [[stock-exchange|stock exchange]], or market for shares. The [[nifty|Nifty 50]] follows 50 on the NSE.",
+     "The Sensex closed at 82,249.19, up 702.77 points, the units an index is counted in. The Nifty closed at 25,309.90, up 231.25 points.",
+     "Yet both ended the year lower. A yearly score compares the end of 2026 with the end of 2025, so one good day could not undo a weaker year. The Sensex fell about 3.5% over 2026 and the Nifty about 3%. This first yearly fall since 2015 ends ten straight years of rises. Market watchers now look ahead to 2027."
+    ]
+   },
+   "think": "Why might it help to look at how something changes over a whole year, and not just on one day?",
+   "quiz": {
+    "q": "Before 2026, how many years in a row had the Sensex and Nifty gone up?",
+    "a": [
+     "Three",
+     "Five",
+     "Ten",
+     "Twenty"
     ],
     "c": 2
    },
    "src": [
     [
-     "Free Press Journal, 25 Dec",
-     "https://www.freepressjournal.in/mumbai/mumbai-metro-one-to-run-till-3-am-on-new-years-eve-with-28-additional-services-on-versova-andheri-ghatkopar-corridor-check-timings"
+     "PTI via Deccan Herald, 31 Dec",
+     "https://www.deccanherald.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually-4273424"
     ],
     [
-     "The Daily Jagran, 26 Dec",
-     "https://www.thedailyjagran.com/india/news/mumbai-metro-timing-on-dec-31-services-to-run-till-3-am-additional-28-trips-added-to-tackle-new-year-rush-10341429"
+     "Reuters via Business Recorder, 31 Dec",
+     "https://www.brecorder.com/news/40456177/indian-shares-rise-in-years-last-session-register-first-annual-loss-since-2015"
     ],
     [
-     "Navbharat Live, 26 Dec",
-     "https://navbharatlive.com/maharashtra/mumbai/mumbai-metro-local-train-services-extended-for-new-year-2027-celebrations-auk01"
-    ]
-   ],
-   "where": {
-    "n": "Mumbai, India",
-    "lat": 19.1,
-    "lon": 72.9
-   }
-  },
-  {
-   "id": "in-world-blitz-final",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "♟️",
-   "date": "2026-12-30",
-   "kind": "news",
-   "x": {
-    "t": "Carlsen wins fast chess title, and an 11-year-old reaches a final",
-    "b": [
-     "Top chess players met in [[blz-istanbul|Istanbul, Türkiye]]. Their event ended on Wednesday 30 December.",
-     "In [[blz-blitz|blitz]] chess, each player has only a few minutes. Players must think very fast. Magnus Carlsen is [[champion|champion]] for the 10th time.",
-     "Zhu Jiner of China won the women's title. She beat an 11-year-old player from England. India's Arjun Erigaisi finished 6th."
-    ]
-   },
-   "o": {
-    "t": "Carlsen wins 10th World Blitz title as India's players miss knockout",
-    "b": [
-     "Magnus Carlsen of Norway won his 10th World [[blz-blitz|Blitz]] title in [[blz-istanbul|Istanbul, Türkiye]], on Wednesday 30 December. Blitz is very fast chess: each player had 3 minutes, plus 2 seconds added for each move.",
-     "After a [[blz-swiss|Swiss stage]] of 19 rounds, where players collect points, the top four played a [[blz-knockout|knockout]], where the loser goes out. In the final Carlsen beat a teenage grandmaster from Türkiye. Grandmaster is a top chess title. No Indian reached the knockout: Arjun Erigaisi finished 6th and V Pranav, the new World Rapid [[champion|champion]], 12th.",
-     "Zhu Jiner of China won her first World Blitz title, beating an 11-year-old player from England in the women's final. FIDE, the world chess body, says that player is the youngest finalist in the event's history. Koneru Humpy was the best-placed Indian woman, 7th. The championship is now over."
-    ]
-   },
-   "think": "In blitz chess there is very little time to think. What helps you stay calm when you have to decide something quickly?",
-   "quiz": {
-    "q": "How many World Blitz titles has Magnus Carlsen now won?",
-    "a": [
-     "4",
-     "10",
-     "15",
-     "19"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "FIDE, 30 Dec",
-     "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+     "Daily Jagran, 31 Dec",
+     "https://www.thedailyjagran.com/business/news/stock-market-on-december-31-2026-sensex-rallies-702-points-yet-annual-decline-breaks-decade-long-winning-streak-10342030"
     ],
     [
-     "Chess.com, 30 Dec",
-     "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
-    ],
-    [
-     "PTI via ETV Bharat, 31 Dec",
-     "https://www.etvbharat.com/en/sports/carlsen-reigns-supreme-with-10th-world-blitz-title-indian-gms-miss-knockouts-enn26123100212"
-    ],
-    [
-     "Reuters via CTV News, 30 Dec",
-     "https://www.ctvnews.ca/sports/article/norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel/"
-    ]
-   ],
-   "where": {
-    "n": "Istanbul, Türkiye",
-    "lat": 41.0,
-    "lon": 29.0
-   }
-  },
-  {
-   "id": "g-earth-closest-sun-january",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌍",
-   "date": "2026-12-31",
-   "kind": "calendar",
-   "when": "3 January 2027",
-   "x": {
-    "t": "Coming up: Earth is closest to the Sun on Sunday",
-    "b": [
-     "On Sunday 3 [[january|January]], Earth will be closest to the Sun all year. This point is called [[peri-perihelion|perihelion]].",
-     "Yet it is winter in India. Why? Earth spins around a tilted line, its [[peri-axis|axis]]. Earth's north leans away from the Sun now. So tilt makes the seasons, not distance.",
-     "A [[peri-quadrantids|meteor shower]], a show of shooting stars, is coming. Look before dawn on Monday 4 January, with a grown-up."
-    ]
-   },
-   "o": {
-    "t": "Coming up: Earth is nearest the Sun on 3 January, in our winter",
-    "b": [
-     "On the morning of Sunday 3 [[january|January]] 2027, by India's clocks, Earth reaches [[peri-perihelion|perihelion]]. That is the point in its orbit, its path around the Sun, where Earth is closest to the Sun. The two will be about 147.1 million kilometres apart. This happens every year in early January.",
-     "So why is it winter in India? Earth has seasons because its [[peri-axis|axis]], the imaginary line it spins around, is tilted. The northern half of Earth now leans away from the Sun. NASA and NOAA say this shows distance from the Sun does not cause the seasons. The farthest point, [[peri-aphelion|aphelion]], comes in July.",
-     "The [[peri-quadrantids|Quadrantid meteor shower]], a show of shooting stars, is predicted to peak at about 9 am in India on Monday 4 January, in daylight. So look before dawn that day, with a grown-up."
-    ]
-   },
-   "think": "Many people guess that winter comes when Earth is far from the Sun. Why do you think that guess feels right, even though it is wrong?",
-   "quiz": {
-    "q": "What causes the seasons on Earth?",
-    "a": [
-     "Earth's distance from the Sun",
-     "The tilt of Earth's axis",
-     "Meteor showers",
-     "The month of July"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "EarthSky, 16 Dec",
-     "https://earthsky.org/astronomy-essentials/earth-comes-closest-to-sun-every-year-in-early-january/"
-    ],
-    [
-     "timeanddate.com",
-     "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
-    ],
-    [
-     "NASA Space Place",
-     "https://spaceplace.nasa.gov/seasons/en"
-    ],
-    [
-     "NOAA",
-     "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
-    ],
-    [
-     "EarthSky, 29 Dec",
-     "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+     "ANI via Devdiscourse, 29 Dec",
+     "https://www.devdiscourse.com/article/business/4026783-sensex-nifty-set-to-end-2026-in-red-after-decade-long-winning-streak-though-pharma-outperforms"
     ]
    ]
-  },
-  {
-   "id": "g-uk-new-year-honours",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🏅",
-   "date": "2026-12-30",
-   "kind": "news",
-   "x": {
-    "t": "Wallace and Gromit's creator gets a big thank you",
-    "b": [
-     "The United Kingdom has a special way to say thank you. It is called the [[nyh-honours|New Year Honours]] list.",
-     "The new list came out late on Wednesday, UK time. [[nyh-park|Nick Park]] is on it. He created Wallace and Gromit. He receives a [[nyh-knighthood|knighthood]]. Now he will be called Sir Nick Park.",
-     "Racing driver Lando Norris is on the list too. The list thanks people for many kinds of work."
-    ]
-   },
-   "o": {
-    "t": "Wallace and Gromit creator honoured in UK New Year list",
-    "b": [
-     "The United Kingdom published its [[nyh-honours|New Year Honours]] list for 2027 late on Wednesday 30 December 2026, UK time. An honours list is how a country says thank you to people for what they have done.",
-     "[[nyh-park|Nick Park]], the [[nyh-animator|animator]] who created Wallace and Gromit, receives a [[nyh-knighthood|knighthood]], which means he will be called Sir Nick Park. It is for his work in animation and for charity. Formula One driver Lando Norris receives an [[nyh-mbe|MBE]], one of the awards on the list, for motorsport and charity. Tabby Stoecker and Matt Weston, who compete in the winter sport of skeleton, also receive MBEs.",
-     "Cyclist Dame Sarah Storey receives a GBE, another honour on the list, for work on active transport, meaning walking and cycling. Margaret Busby is made a dame for services to literature. The list thanks people for many kinds of work."
-    ]
-   },
-   "think": "If your school or neighbourhood made its own thank-you list, who would you put on it, and why?",
-   "quiz": {
-    "q": "Which honour does Nick Park, the creator of Wallace and Gromit, receive?",
-    "a": [
-     "A knighthood",
-     "An MBE",
-     "A GBE",
-     "An OBE"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Evening Standard via Yahoo News UK, 30 Dec",
-     "https://uk.news.yahoo.com/showbiz-stars-recognised-honours-2027-223139570.html"
-    ],
-    [
-     "LBC, 30 Dec",
-     "https://www.lbc.co.uk/article/lando-norris-nick-park-steph-mcgovern-honours-list-5Hjdq8D_2/"
-    ],
-    [
-     "Hello!, 30 Dec",
-     "https://www.hellomagazine.com/royalty/943723/king-charles-2027-new-year-honours-list/"
-    ]
-   ],
-   "where": {
-    "n": "London, United Kingdom",
-    "lat": 51.5,
-    "lon": -0.1
-   }
-  },
-  {
-   "id": "in-india-women-t20-decider",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2026-12-30",
-   "kind": "news",
-   "x": {
-    "t": "South Africa beat India to win the cricket series 2-1",
-    "b": [
-     "India's women played South Africa at [[t20d-t20|T20 cricket]] on Wednesday 30 December. The match was in [[t20d-potch|Potchefstroom, South Africa]].",
-     "It was the [[t20d-decider|decider]]: each team had won one match. India scored 134 runs. South Africa passed that score with 16 balls left.",
-     "So South Africa win the [[t20d-series|series]] 2-1. Smriti Mandhana made 37 runs for India. The series is now over."
-    ]
-   },
-   "o": {
-    "t": "South Africa win deciding T20, take women's series 2-1 over India",
-    "b": [
-     "South Africa's women beat India by seven wickets on Wednesday 30 December in [[t20d-potch|Potchefstroom, South Africa]]. It was the third and last [[t20d-t20|T20 international]], a short cricket match of up to 20 overs for each team. India won the first match and South Africa the second, so this was the [[t20d-decider|decider]]: the match that settles a [[t20d-series|series]].",
-     "South Africa chose to bowl first. India scored 134 for 7, meaning seven batters were out. Smriti Mandhana made 37, Deepti Sharma 29 and Amanjot Kaur 23. Tumi Sekhukhune took 4 wickets for 20 runs. A wicket is when a batter is out.",
-     "Then came the [[t20d-chase|chase]], when the team batting second must pass the first team's score. South Africa reached 136 for 3 with 16 balls left. Sune Luus made 66 not out, still batting at the end, and Laura Wolvaardt 54. South Africa win the series 2-1."
-    ]
-   },
-   "think": "India won the first match but lost the series. What can a team learn from a loss that it cannot learn from a win?",
-   "quiz": {
-    "q": "How many runs did India score in the third and last match?",
-    "a": [
-     "120",
-     "134",
-     "150",
-     "166"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "CricketTimes, 30 Dec",
-     "https://crickettimes.com/2026/12/sa-w-vs-ind-w-3rd-t20i-sune-luus-laura-wolvaardt-and-bowlers-shine-in-south-africas-series-clinching-win/"
-    ],
-    [
-     "India.com, 31 Dec",
-     "https://www.india.com/sports/cricket/smriti-mandhanas-team-india-end-2026-with-heartbreak-south-africa-women-bounce-back-from-0-1-to-seal-t20i-series-2-1-8558338/"
-    ],
-    [
-     "ANI via The News Mill, 31 Dec",
-     "https://thenewsmill.com/2026/12/south-africa-women-beat-india-to-win-t20i-series-2-1/"
-    ]
-   ],
-   "where": {
-    "n": "Potchefstroom, South Africa",
-    "lat": -26.7,
-    "lon": 27.1
-   }
-  },
-  {
-   "id": "g-tang-mirror-asuka",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🪞",
-   "date": "2026-12-28",
-   "kind": "news",
-   "x": {
-    "t": "A very old bronze mirror is found in Japan",
-    "b": [
-     "[[tm-archaeologist|Archaeologists]] in Japan have found a very old mirror. They found it in [[tm-asuka|Asuka]].",
-     "The mirror is made of [[tm-bronze|bronze]], a metal. It was made in China more than 1,200 years ago. Reports say it is the first of its kind found in Japan.",
-     "How did it get there? Experts think it may have come by ship. Old objects show how things travelled long ago."
-    ]
-   },
-   "o": {
-    "t": "Mirror made in China over 1,200 years ago is found in Japan",
-    "b": [
-     "[[tm-archaeologist|Archaeologists]], people who dig to study the past, have found a [[tm-bronze|bronze]] mirror at an old burial site in Japan. Bronze is a metal. The site is in [[tm-asuka|Asuka]], in Nara Prefecture, a region of the country. Archaeology magazine reported the find on Monday 28 December 2026.",
-     "The mirror was made in China in the 8th century, the 700s, during the [[tm-tang|Tang dynasty]]. A dynasty is a line of rulers from one family. That is more than 1,200 years ago. Reports say it is the first mirror of its kind found in Japan.",
-     "Researchers think it may have reached Japan on Japanese ships that sailed to China, or with travellers from [[tm-silla|Silla]], a kingdom on the Korean Peninsula. Finds like this show how goods and ideas travelled between countries long ago. At a museum, look for objects that came from far away."
-    ]
-   },
-   "think": "What object in your home came from another country, and how do you think it travelled to you?",
-   "quiz": {
-    "q": "What is the mirror found in Asuka made of?",
-    "a": [
-     "Bronze",
-     "Glass",
-     "Wood",
-     "Stone"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Archaeology magazine, 28 Dec",
-     "https://archaeology.org/news/2026/12/28/tang-dynasty-mirror-unearthed-in-japan/"
-    ],
-    [
-     "HeritageDaily, 30 Dec",
-     "https://www.heritagedaily.com/2026/12/exceptionally-rare-tang-dynasty-bronze-mirror-unearthed-in-japan/160535"
-    ]
-   ],
-   "where": {
-    "n": "Asuka, Nara, Japan",
-    "lat": 34.5,
-    "lon": 135.8
-   }
   },
   {
    "id": "g-russia-ukraine-prisoners-home",
    "scope": "global",
    "cat": "world",
-   "emoji": "🤝",
-   "date": "2026-12-30",
+   "emoji": "🕊️",
+   "date": "2026-12-31",
    "kind": "news",
    "x": {
-    "t": "Soldiers go home in a Russia and Ukraine exchange",
+    "t": "Russia and Ukraine pause fighting for New Year",
     "b": [
-     "Russia and Ukraine are at war. On Wednesday, both sides sent some soldiers home.",
-     "Each side sent 350 soldiers back. They were [[pex-pow|prisoners of war]], soldiers held by the other side. The exchange took place in [[pex-belarus|Belarus]].",
-     "The United States helped the two sides agree. More soldiers were expected to go home on Thursday."
+     "Russia and Ukraine are at war. On Thursday, they began a two-day [[pex-truce|truce]]. A truce is a pause in fighting.",
+     "On the same day, 350 Ukrainian soldiers came home. They were [[pex-pow|prisoners of war]]. Russia said 350 of its people came home too.",
+     "More soldiers could go home around 7 January. Talks to end the war could start again in January."
     ]
    },
    "o": {
-    "t": "Russia and Ukraine each send 350 prisoners of war home",
+    "t": "Russia and Ukraine begin New Year truce and swap more prisoners",
     "b": [
-     "On Wednesday 30 December, Russia and Ukraine exchanged 350 [[pex-pow|prisoners of war]] from each side. A prisoner of war is a soldier held by the other side during a war. The exchange took place in [[pex-belarus|Belarus]], at a crossing on its border with Ukraine. Russia's Defence Ministry and Ukraine's President Volodymyr Zelenskyy both confirmed it.",
-     "The United States helped to [[pex-broker|broker]], or arrange, the exchange. It is part of a larger agreement to return more than 3,400 prisoners in total. Even in a war, two sides can agree on some things with help.",
-     "The exchange came just before a short New Year [[pex-ceasefire|ceasefire]], a pause in fighting. Wednesday's exchange was the first part of two. Another 350 prisoners from each side were expected to go home on Thursday 31 December, making 700 from each side."
+     "On Thursday 31 December, Russia and Ukraine began a two-day New Year [[pex-truce|truce]], an agreement to stop fighting for a set time. The truce and the prisoner swaps come from efforts led by the United States to reach a settlement, or agreement, to end the war.",
+     "Also on Thursday, 350 Ukrainian [[pex-pow|prisoners of war]] came home, Ukraine's President Volodymyr Zelenskyy said. A prisoner of war is a soldier held by the other side during a war. Russia's Defence Ministry said 350 people returned to Russia. The prisoners were flown to [[pex-gomel|Gomel]], a city in [[pex-belarus|Belarus]]. It was the second day of swaps, after 350 went home each way on Wednesday.",
+     "More swaps are planned. Davyd Arakhamia, who leads the governing party's group in Ukraine's parliament, said another exchange is planned for around 7 January. Peace talks led by the United States could start again in January."
     ]
    },
-   "think": "Two sides in a war still agreed to send prisoners home. Why might it help to have someone else in the room when two sides find it hard to talk?",
+   "think": "A short truce does not end a war. Why might small steps, like a pause in fighting or sending prisoners home, still matter?",
    "quiz": {
-    "q": "How many prisoners of war from each side went home on Wednesday 30 December?",
+    "q": "How long is the New Year truce that began on Thursday 31 December?",
     "a": [
-     "35",
-     "350",
-     "700",
-     "3,400"
+     "Two hours",
+     "Two days",
+     "Two weeks",
+     "Two months"
     ],
     "c": 1
    },
    "src": [
     [
-     "AP via PBS NewsHour, 30 Dec",
-     "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+     "AP via ClickOrlando, 31 Dec",
+     "https://www.clickorlando.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
     ],
     [
-     "France 24 and AFP via Yahoo News, 30 Dec",
-     "https://uk.news.yahoo.com/russia-ukraine-swap-350-pows-141225988.html"
+     "CBS News, 31 Dec",
+     "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
     ],
     [
-     "Kyiv Independent, 30 Dec",
-     "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+     "Kyiv Independent, 31 Dec",
+     "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
+    ],
+    [
+     "Brussels Signal, 31 Dec",
+     "https://brusselssignal.eu/2026/12/russia-and-ukraine-free-hundreds-more-prisoners-in-largest-swap-of-the-war/"
+    ],
+    [
+     "Interfax-Ukraine, 31 Dec",
+     "https://en.interfax.com.ua/news/general/1260451.html"
     ]
    ],
    "where": {
-    "n": "Belarus",
-    "lat": 53.9,
-    "lon": 27.6
+    "n": "Gomel, Belarus",
+    "lat": 52.4,
+    "lon": 31.0
    },
    "olderOnly": true,
    "sensitive": "conflict"
   },
   {
-   "id": "g-un-handover-new-council-seats",
+   "id": "g-new-year-resolutions-study",
    "scope": "global",
-   "cat": "civics",
-   "emoji": "🇺🇳",
-   "date": "2026-12-31",
-   "kind": "calendar",
-   "when": "1 January 2027",
-   "x": {
-    "t": "Coming up: a new leader and new seats at the UN",
-    "b": [
-     "Two things change at the [[unh-un|United Nations]], or UN, on 1 January.",
-     "Today is António Guterres's last day as leader, after 10 years. Catherine Pollard leads next, for two months. She is a [[unh-caretaker|caretaker]]: a leader for a short time. She is the first woman to lead it.",
-     "Five countries start two-year turns on the [[unh-council|Security Council]], a group of 15 countries. Kyrgyzstan joins for the first time."
-    ]
-   },
-   "o": {
-    "t": "Coming up: UN gets a caretaker leader and five new Council members",
-    "b": [
-     "Today, 31 December, is António Guterres's last day as [[unh-sg|Secretary-General]], the leader of the [[unh-un|United Nations]] (UN), after 10 years. On 1 January 2027, Catherine Pollard of Guyana takes over for two months as [[unh-caretaker|caretaker]], someone doing a job for a short time. She is the first woman to lead the UN.",
-     "A caretaker is needed because the [[unh-council|Security Council]], a UN group of 15 countries, could not agree on a new leader. No candidate had the support of all five permanent members, which each have a [[unh-veto|veto]], the power of one member to stop a decision.",
-     "That day, Austria, Portugal, Trinidad and Tobago, Zimbabwe and Kyrgyzstan begin two-year terms on the Council. It is a first for Kyrgyzstan. They replace Denmark, Greece, Pakistan, Panama and Somalia, whose terms end on 31 December. UN jobs and seats change hands by set rules and elections."
-    ]
-   },
-   "think": "Why do you think important jobs and seats are given for a set time, and not for ever?",
-   "quiz": {
-    "q": "Which country will sit on the UN Security Council for the first time from 1 January 2027?",
-    "a": [
-     "Austria",
-     "Portugal",
-     "Kyrgyzstan",
-     "Zimbabwe"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "AP via Times of Israel, 24 Dec",
-     "https://www.timesofisrael.com/un-approves-caretaker-secretary-general-after-failing-to-pick-new-leader/amp/"
-    ],
-    [
-     "Al Jazeera, 23 Dec",
-     "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
-    ],
-    [
-     "News On AIR, 24 Dec",
-     "https://newsonair.gov.in/un-general-assembly-approves-catherine-pollard-as-caretaker-secretary-general/"
-    ],
-    [
-     "UN News, 3 Jun",
-     "https://news.un.org/en/story/2026/06/1167636"
-    ],
-    [
-     "PTI via Business Standard, 4 Jun",
-     "https://www.business-standard.com/world-news/austria-portugal-among-5-nations-elected-to-unsc-germany-suffers-setback-126060400085_1.html"
-    ]
-   ]
-  },
-  {
-   "id": "g-california-device-age-signal",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "📱",
+   "cat": "science",
+   "emoji": "🎯",
    "date": "2026-12-28",
-   "kind": "calendar",
-   "when": "1 January 2027",
+   "kind": "news",
    "x": {
-    "t": "Coming up: new devices in California must ask your age",
+    "t": "A study finds 6 in 10 people kept up their New Year's resolution",
     "b": [
-     "A new law starts on 1 January in [[cal-age-california|California]], in the United States.",
-     "New devices, such as phones, must ask the user's age when first set up. The device then tells apps an [[cal-age-bracket|age group]]. It does not tell them the exact age.",
-     "Supporters say it protects [[cal-age-privacy|privacy]], keeping your details to yourself. Critics worry big companies get more power."
+     "A New Year's [[nyr-resolution|resolution]] is a promise to change something in the new year. Scientists in [[nyr-stockholm|Stockholm, Sweden]] studied 554 people and their resolutions.",
+     "The most common resolution was to exercise more. By December, about 6 in 10 people were still mostly keeping theirs.",
+     "So many resolutions do last the whole year. If yours has a wobbly week, you can keep going."
     ]
    },
    "o": {
-    "t": "Coming up: California law says new devices must ask a user's age",
+    "t": "Six in ten people in a study still kept their resolution in December",
     "b": [
-     "From 1 January 2027, a new law takes effect in [[cal-age-california|California]], a state in the United States. When a new device, such as a phone, is set up, its [[cal-age-os|operating system]], the main software that runs it, must ask the account holder for the user's age or birth date.",
-     "The operating system then sends apps a signal with an [[cal-age-bracket|age bracket]], or age group, not the exact age. There are four: under 13, 13 to 15, 16 to 17, and 18 and over.",
-     "The aim is for apps to know when a user is a child, without people sending documents that show who they are. The law's author, California lawmaker Buffy Wicks, says it puts [[cal-age-privacy|privacy]] first. The Electronic Frontier Foundation, a digital rights group, says the law could strengthen big companies that make operating systems and devices. Devices and apps already in use have until July 2027."
+     "Researchers at [[nyr-stockholm|Stockholm University]] in Sweden followed 554 people who made a New Year's [[nyr-resolution|resolution]], a promise to change something in the new year. Their study was published in PLOS One, a science [[nyr-journal|journal]]. At the end of January, 81% were fully or partly keeping their resolution. In April it was 67%.",
+     "In December, about six in ten were still largely keeping it. Exercise was the most common resolution.",
+     "Per Carlbring, a [[nyr-psychology|psychology]] professor at Stockholm University, said: \"New Year's resolutions have an undeservedly bad reputation.\" In this study, most people did keep going. So if your goal slips for a week, you can keep going too."
     ]
    },
-   "think": "Would you be happy for a phone to tell apps your age group? What might be good about it, and what might worry you?",
+   "think": "What is one small, clear goal you could set for 2027, and who could help you keep it?",
    "quiz": {
-    "q": "From 1 January 2027, what must a new device in California ask when it is set up?",
+    "q": "About how many people in the study were still largely keeping their resolution in December?",
     "a": [
-     "The user's school",
-     "The user's favourite app",
-     "The user's home address",
-     "The user's age"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "Fast Company, 28 Dec",
-     "https://fastcompany.com/91663741/your-phone-could-soon-be-asking-how-old-you-are-heres-why"
-    ],
-    [
-     "Net Influencer, 28 Dec",
-     "https://www.netinfluencer.com/age-checks-set-to-spread-across-social-platforms-app-stores-and-devices-in-2027/"
-    ],
-    [
-     "Ashurst Perkins Coie, 2 Dec",
-     "https://www.ashurstperkinscoie.com/en/insights/new-state-rules-for-games-and-apps-take-effect-january-1/"
-    ],
-    [
-     "EdSource, 18 Dec",
-     "https://edsource.org/2026/california-school-laws-2027/772556"
-    ]
-   ],
-   "where": {
-    "n": "California, United States",
-    "lat": 36.8,
-    "lon": -119.4
-   }
-  },
-  {
-   "id": "g-public-domain-day-1931",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "📚",
-   "date": "2026-12-31",
-   "kind": "calendar",
-   "when": "1 January 2027",
-   "x": {
-    "t": "Coming up: old books and films become free to share",
-    "b": [
-     "Friday 1 January is [[pd-public-domain-day|Public Domain Day]]. In the United States, books, films and songs from 1931 become free to share.",
-     "[[pd-copyright|Copyright]] is a rule that protects creators for a limited time. After that, anyone may copy and share their work.",
-     "A [[pd-babar|Babar]] book from 1931 is one of them. Classic monster films and old songs are too."
-    ]
-   },
-   "o": {
-    "t": "Coming up: works from 1931 enter the US public domain on 1 January",
-    "b": [
-     "On Friday 1 January 2027, known as [[pd-public-domain-day|Public Domain Day]], books, films and songs first published in 1931 enter the [[pd-public-domain|public domain]] in the United States. Public domain means the [[pd-copyright|copyright]] has ended. Copyright is the legal right of creators to control copies of their work.",
-     "Under United States law, it lasts for a limited time. Then anyone may copy, share and build on the work without asking permission or paying. The list includes Jean de Brunhoff's [[pd-babar|Babar]] story from 1931, Charlie Chaplin's film \"City Lights\", the classic monster films \"Dracula\" and \"Frankenstein\", and Pearl S. Buck's book \"The Good Earth\".",
-     "The news agency AP notes that the earliest forms of Mickey Mouse and Winnie the Pooh have become public property in recent years. From Friday, people there can use the 1931 works to make new things."
-    ]
-   },
-   "think": "If a story you wrote became free for everyone to change and share one day, how would you feel about that?",
-   "quiz": {
-    "q": "Works first published in which year enter the public domain in the United States on 1 January 2027?",
-    "a": [
-     "1913",
-     "1921",
-     "1931",
-     "1941"
+     "1 in 10",
+     "3 in 10",
+     "6 in 10",
+     "9 in 10"
     ],
     "c": 2
    },
    "src": [
     [
-     "AP via ABC7 New York, 13 Dec",
-     "https://abc7ny.com/story/dracula-frankenstein-movies-will-enter-public-domain-2027/20157986/"
+     "Stockholm University via EurekAlert, 28 Dec",
+     "https://www.eurekalert.org/news-releases/1156667"
     ],
     [
-     "Popular Science, 27 Dec",
-     "https://www.popsci.com/technology/dracula-frankenstein-enter-public-domain-2027/"
-    ],
-    [
-     "The Public Domain Review",
-     "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+     "The Brussels Times with Belga, 29 Dec",
+     "https://www.brusselstimes.com/2467224/most-new-years-resolutions-still-survive-after-12-months-study-shows"
     ]
    ],
    "where": {
-    "n": "United States",
-    "lat": 39.8,
-    "lon": -98.6
+    "n": "Stockholm, Sweden",
+    "lat": 59.3,
+    "lon": 18.1
    }
   },
   {
-   "id": "g-centurion-test-result",
+   "id": "in-delimitation-commission",
+   "scope": "IN",
+   "cat": "civics",
+   "emoji": "🗺️",
+   "date": "2026-12-31",
+   "kind": "news",
+   "x": {
+    "t": "India will redraw the map of its voting areas",
+    "b": [
+     "India is divided into voting areas called [[dlc-constituency|constituencies]]. People in each area choose a leader to speak for them.",
+     "The number of people in places changes. The government says the areas must be redrawn. It wants each one to have a fair share of people.",
+     "The government has set up a [[dlc-commission|team]] to redraw the areas. A retired judge will lead it. It has two years for the job."
+    ]
+   },
+   "o": {
+    "t": "New Delimitation Commission to redraw India's election map",
+    "b": [
+     "India's central government has set up a [[dlc-commission|Delimitation Commission]], it was reported on 31 December. Delimitation means drawing the boundaries of [[dlc-constituency|constituencies]]. These are the areas that each elect one member to the [[dlc-loksabha|Lok Sabha]] or to a state assembly, a state's law-making body.",
+     "Populations change over time, and the government says the boundaries must be updated to match. The commission's work is also linked to a plan to reserve, or keep aside, one third of seats for women. The opposition Congress party opposes the new delimitation law, and senior leader Jairam Ramesh has said two years is too little time for the job.",
+     "Justice Satish Chandra Sharma, a retired judge of the Supreme Court, India's highest court, will lead it. Chief Election Commissioner Gyanesh Kumar, India's top election official, is a member, with the State Election Commissioners of the states concerned. The commission has two years to finish."
+    ]
+   },
+   "think": "If your class were split into teams, how would you make sure every team was fair?",
+   "quiz": {
+    "q": "How long does the new Delimitation Commission have to finish its work?",
+    "a": [
+     "Two years",
+     "Two months",
+     "Ten years",
+     "One week"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "News On AIR, 31 Dec",
+     "https://newsonair.gov.in/centre-constitutes-delimitation-commission-to-redraw-boundaries-of-lok-sabha-and-state-assembly-constituencies-in-view-of-changes-in-population/"
+    ],
+    [
+     "The Tribune, 31 Dec",
+     "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief/"
+    ],
+    [
+     "ThePrint (PTI), 8 Dec",
+     "https://theprint.in/india/congress-slams-imminent-delimitation-as-pre-cooked-exercise-farce/3120460/"
+    ],
+    [
+     "The News Mill (ANI), 8 Dec",
+     "https://thenewsmill.com/2026/12/jairam-ramesh-calls-two-year-delimitation-deadline-a-farce/"
+    ]
+   ],
+   "where": {
+    "n": "New Delhi, India",
+    "lat": 28.6,
+    "lon": 77.2
+   },
+   "olderOnly": true,
+   "sensitive": "politics"
+  },
+  {
+   "id": "in-tribal-sports-meet",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏹",
+   "date": "2026-12-31",
+   "kind": "news",
+   "x": {
+    "t": "More than 1,200 tribal athletes meet for a big sports event",
+    "b": [
+     "More than 1,200 athletes from all over India are in [[bhubaneswar|Bhubaneswar]], Odisha. They come from [[tribal|tribal communities]], also called Adivasi communities. These groups have their own languages and customs.",
+     "They are competing in running races, [[archery|archery]] and a [[marathon|marathon]], a very long running race. Archery is shooting arrows at targets.",
+     "[[murmu|President Droupadi Murmu]] opened the event on 31 December. She told the young athletes not to be afraid."
+    ]
+   },
+   "o": {
+    "t": "President Murmu opens national sports meet for tribal athletes",
+    "b": [
+     "More than 1,200 [[tribal|tribal]] athletes from across India are competing at Kalinga Stadium in [[bhubaneswar|Bhubaneswar]], Odisha, from 31 December to 3 January. Tribal communities, often called Adivasi communities, are groups with their own languages, customs and traditions.",
+     "The event is the 25th national tribal sports meet, so it is called the silver jubilee edition, a name often used for a 25th celebration. Athletes compete in athletics, meaning running, jumping and throwing events. They also compete in [[archery|archery]], shooting arrows at a target with a bow, and in a [[marathon|marathon]], a long-distance running race. The organiser is Akhil Bharatiya Vanavasi Kalyan Ashram.",
+     "[[murmu|President Droupadi Murmu]] opened the meet on Thursday. The President is India's head of state. She told the young athletes not to be afraid and to keep their self-confidence."
+    ]
+   },
+   "think": "The President told the athletes not to be afraid. What helps you feel brave when you try something new?",
+   "quiz": {
+    "q": "Which sports are in the national tribal sports meet?",
+    "a": [
+     "Cricket, football and hockey",
+     "Swimming, tennis and chess",
+     "Running, archery and a marathon",
+     "Boxing, cycling and judo"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "OdishaBytes, 31 Dec",
+     "https://odishabytes.com/youth-form-cornerstone-of-progress-president-murmu-at-25th-national-tribal-sports-meet-in-bhubaneswar/"
+    ],
+    [
+     "News On AIR, 31 Dec",
+     "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-25th-janjati-national-sports-competition-in-bhubaneswar-today/"
+    ],
+    [
+     "Odisharay, 31 Dec",
+     "https://odisharay.com/show-the-world-your-courage-president-droupadi-murmu-to-tribal-athletes/"
+    ],
+    [
+     "Organiser, 31 Dec",
+     "https://organiser.org/2026/12/31/435608/bharat/25th-all-india-tribal-sports-meet-limited-resources-cannot-hold-back-talent-says-president-murmu-in-bhubaneswar/"
+    ],
+    [
+     "OrissaPOST, 25 Dec",
+     "https://www.orissapost.com/odisha-prez-murmu-to-open-tribal-games-dec-31/"
+    ],
+    [
+     "Organiser, 25 Dec",
+     "https://organiser.org/2026/12/25/434600/bharat/odisha/odisha-president-murmu-to-inaugurate-25th-all-india-tribal-sports-meet-on-december-31-1200-athletes-will-compete/"
+    ]
+   ],
+   "where": {
+    "n": "Bhubaneswar, Odisha",
+    "lat": 20.3,
+    "lon": 85.8
+   }
+  },
+  {
+   "id": "g-portugal-bottle-return",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "♻️",
+   "date": "2026-12-31",
+   "kind": "news",
+   "x": {
+    "t": "Portugal recycles many more bottles with a money-back plan",
+    "b": [
+     "In Portugal, drinks in bottles and cans cost a little extra. People get that money back when they return the empty bottle or can.",
+     "This plan started in April. A nature group called ZERO looked at the numbers.",
+     "Plastic bottle [[pbr-recycling|recycling]] went up by more than half this year. Recycling turns old things into new things. ZERO says the plan helped. ZERO says it saved Portugal money too."
+    ]
+   },
+   "o": {
+    "t": "Portugal's bottle return scheme helps recycling jump by 56%",
+    "b": [
+     "In April 2026, Portugal started a [[pbr-deposit|deposit return scheme]] called Volta. A deposit is a small amount of money you pay when you buy a drink in a bottle or can. You get it back when you return the empty container.",
+     "Figures from ZERO, an [[pbr-environmental|environmental group]] that works to protect nature, show that plastic bottle [[pbr-recycling|recycling]] rose by 56% compared with the year before. Recycling means turning used materials into new things. About 40,000 tonnes of bottles were recycled in 2026, up from about 26,000 tonnes in 2025. ZERO says the new scheme helped make this happen.",
+     "The scheme also saves money. ZERO estimates savings of about 14 million euros: about 11.6 million for Portugal's government and about 2.4 million for local councils. Across Portugal, people can keep returning their empty bottles and cans to get their deposits back."
+    ]
+   },
+   "think": "Would a small money reward make you more likely to return a bottle? What else could help people recycle more?",
+   "quiz": {
+    "q": "By how much did plastic bottle recycling rise in Portugal, according to ZERO?",
+    "a": [
+     "5%",
+     "26%",
+     "56%",
+     "100%"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "Euronews via Yahoo News, 31 Dec",
+     "https://au.news.yahoo.com/portugal-bottle-return-scheme-boosted-101815412.html"
+    ],
+    [
+     "SOL and Lusa, 30 Dec",
+     "https://sol.iol.pt/sociedade/noticias/sistema-volta-gera-poupanca-de-14-milhoes-de-euros-e-aumenta-reciclagem-de-garrafas-em-56/20261230/6b355edf0cf2bb75e800f284"
+    ]
+   ],
+   "where": {
+    "n": "Portugal",
+    "lat": 39.5,
+    "lon": -8.0
+   }
+  },
+  {
+   "id": "g-kane-williamson-knighted",
    "scope": "global",
    "cat": "sports",
    "emoji": "🏏",
-   "date": "2026-12-29",
+   "date": "2026-12-31",
    "kind": "news",
    "x": {
-    "t": "South Africa beat England to level the Test series",
+    "t": "Cricket's Kane Williamson is now Sir Kane",
     "b": [
-     "South Africa beat England in a cricket [[cen-test|Test match]] on Tuesday 29 December. They played in [[cen-centurion|Centurion, South Africa]].",
-     "England needed 409 runs to win. That was their [[cen-target|target]]. They made only 217, so South Africa won by 191 runs.",
-     "Each team has now won one Test. The third and last Test is in Cape Town. If one team wins it, they win the [[cen-series|series]]."
+     "Kane Williamson played cricket for New Zealand for 16 years. He was once the team's captain.",
+     "Now he has been given a [[kwk-knighthood|knighthood]]. It is a big thank you for his work in cricket. He can now be called Sir Kane.",
+     "He is one of 182 New Zealanders on this year's [[kwk-honours|New Year Honours]] list."
     ]
    },
    "o": {
-    "t": "South Africa beat England by 191 runs to level Test series at 1-1",
+    "t": "Former New Zealand captain Kane Williamson becomes Sir Kane",
     "b": [
-     "South Africa beat England by 191 runs in the second [[cen-test|Test]] at [[cen-centurion|Centurion, South Africa]], on Tuesday 29 December. A Test is a cricket match played over several days. England won the first Test, so the three-match [[cen-series|series]] is now level at 1-1.",
-     "England's [[cen-target|target]], the score they had to reach, was 409 runs. They were all out for 217, which means their turn to bat was over. Bowlers Kagiso Rabada and Anrich Nortje took four wickets each. A wicket is when a batter is out. Gus Atkinson top-scored for England in both [[cen-innings|innings]], with 75 and 48. Earlier, David Bedingham made 182 runs for South Africa.",
-     "A Test series can turn: England led, and now the teams are level. The third and last Test is in Cape Town. The team that wins it will win the series."
+     "Kane Williamson, a former New Zealand cricket captain, has been made a Knight Companion of the [[kwk-order|New Zealand Order of Merit]] \"for services to cricket\". This [[kwk-knighthood|knighthood]] means he can now be called Sir Kane. He is one of 182 New Zealanders in the country's [[kwk-honours|New Year Honours]], a list that thanks people for their work.",
+     "Williamson played international cricket for 16 years and retired in June 2026. He scored 19,346 international runs, including 33 Test [[kwk-century|centuries]]. Tests are long matches played over several days. A century is 100 runs or more by one batter in one turn at batting.",
+     "As captain, he led New Zealand to the first [[kwk-wtc|World Test Championship]] title in 2021. He also captained them in the 2019 World Cup final. Sir Kane is one of seven new knights and dames, as women given this honour are called, on this year's list."
     ]
    },
-   "think": "England were ahead in the series and now it is level. How would you get ready for one last, very important match?",
+   "think": "Kane Williamson was thanked for what he did for cricket. Who would you like to thank for helping others, and why?",
    "quiz": {
-    "q": "By how many runs did South Africa win the second Test?",
+    "q": "What can Kane Williamson now be called?",
     "a": [
-     "75 runs",
-     "191 runs",
-     "217 runs",
-     "409 runs"
+     "Lord Kane",
+     "Sir Kane",
+     "Captain Kane",
+     "King Kane"
     ],
     "c": 1
    },
    "src": [
     [
-     "Sky Sports, 29 Dec",
-     "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order"
+     "New Zealand Department of the Prime Minister and Cabinet, 31 Dec",
+     "https://www.dpmc.govt.nz/publications/new-year-honours-list-2027"
     ],
     [
-     "Times of India via Yahoo Sports, 29 Dec",
-     "https://sports.yahoo.com/boxing/articles/boxing-day-test-south-africa-190900299.html"
+     "Otago Daily Times (RNZ), 30 Dec",
+     "https://www.odt.co.nz/news/national/2027-new-year-honours-seven-new-zealanders-named-knights-and-dames-cphm3yjv"
+    ],
+    [
+     "Argus English, 31 Dec",
+     "https://argusenglish.in/sports/sir-kane-williamson-how-the-former-new-zealand-skipper-nearly-missed-his-knighthood"
+    ],
+    [
+     "myKhel, 31 Dec",
+     "https://www.mykhel.com/more-sports/december-31-sports-bulletin-2026-nathan-lyon-sooryavanshi-carlsen-history-463507.html"
     ]
    ],
    "where": {
-    "n": "Centurion, South Africa",
-    "lat": -25.86,
-    "lon": 28.18
-   }
-  },
-  {
-   "id": "g-vienna-new-year-concert",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🎻",
-   "date": "2026-12-31",
-   "kind": "calendar",
-   "when": "1 January 2027",
-   "x": {
-    "t": "Coming up: a famous New Year concert in Vienna",
-    "b": [
-     "A famous concert welcomes the New Year tomorrow. It happens in [[vnc-vienna|Vienna]], a city in Austria.",
-     "An [[vnc-orchestra|orchestra]] called the Vienna Philharmonic will play. An orchestra is a big group of musicians.",
-     "[[vnc-sokhiev|Tugan Sokhiev]] is the [[vnc-conductor|conductor]]. A conductor leads the players and keeps them together. He leads this concert for the first time."
-    ]
-   },
-   "o": {
-    "t": "Coming up: Vienna's New Year's Concert has a first-time conductor",
-    "b": [
-     "The Vienna Philharmonic, an [[vnc-orchestra|orchestra]] in [[vnc-vienna|Vienna]], Austria, plays its New Year's Concert tomorrow, Friday 1 January 2027. An orchestra is a large group of musicians who play together. The concert takes place in the Golden Hall of the Musikverein, a concert hall in Vienna.",
-     "[[vnc-sokhiev|Tugan Sokhiev]] will conduct the New Year's Concert for the first time. A [[vnc-conductor|conductor]] is the person who leads an orchestra and keeps the players together. He already knows these musicians. The orchestra says he has worked with it since 2009, and he conducted its Summer Night Concert in 2025.",
-     "The broadcaster PBS lists the music, which includes the [[vnc-waltz|waltz]] \"On the Beautiful Blue Danube\" and the \"Radetzky March\". A waltz is a kind of dance music. Some music traditions come round every year, and this one returns tomorrow, on New Year's Day."
-    ]
-   },
-   "think": "Is there a song or piece of music your family enjoys at the same time every year? Why do you think people like that?",
-   "quiz": {
-    "q": "What does a conductor do?",
-    "a": [
-     "Sells tickets for the concert",
-     "Leads the orchestra and keeps the players together",
-     "Builds the concert hall",
-     "Plays every instrument alone"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Vienna Philharmonic",
-     "https://www.wienerphilharmoniker.at/en/magazin/the-new-years-concert-2027-will-be-conducted-by-tugan-sokhiev/6227"
-    ],
-    [
-     "PBS Great Performances",
-     "https://www.pbs.org/wnet/gperf/from-vienna-the-new-years-celebration-2027-about/18218/"
-    ]
-   ],
-   "where": {
-    "n": "Vienna, Austria",
-    "lat": 48.2,
-    "lon": 16.4
+    "n": "New Zealand",
+    "lat": -41.0,
+    "lon": 174.0
    }
   }
  ],
  "glossary": {
-  "champion": [
-   "Champion",
+  "share-index": [
+   "Share index",
    "words",
-   "A person or team that wins a competition.",
-   "A person or team that wins a competition."
+   "A number that shows how the prices of a group of companies are doing, like a scoreboard.",
+   "A number that tracks the prices of a chosen group of company shares. When most of those prices rise, the index goes up; when most fall, it goes down."
   ],
-  "blz-blitz": [
-   "Blitz chess",
+  "sensex": [
+   "Sensex",
    "words",
-   "A very fast kind of chess. Each player has only a few minutes.",
-   "A very fast form of chess in which each player has only a few minutes for the whole game."
+   "One of India's two main share scoreboards.",
+   "A share index that follows the prices of 30 companies on the BSE, a stock exchange in India. It is one of India's two main share indexes."
   ],
-  "blz-istanbul": [
-   "Istanbul",
+  "nifty": [
+   "Nifty 50",
+   "words",
+   "India's other main share scoreboard.",
+   "A share index that follows the prices of 50 companies on the NSE, a stock exchange in India. It is one of India's two main share indexes."
+  ],
+  "stock-exchange": [
+   "Stock exchange",
+   "words",
+   "A market where people buy and sell small parts of companies, called shares.",
+   "An organised market where shares of companies are bought and sold. Share prices change during the day as people buy and sell."
+  ],
+  "tribal": [
+   "Tribal communities",
+   "words",
+   "Groups of people with their own languages, customs and ways of life. In India, many are called Adivasi.",
+   "Tribal means belonging to a tribe, a community that shares its own language, customs and traditions. In India, many tribal communities are called Adivasi communities."
+  ],
+  "bhubaneswar": [
+   "Bhubaneswar",
    "places",
-   "A city in the country of Türkiye.",
-   "A city in Türkiye where the World Blitz Championship was played on 29 and 30 December 2026."
+   "A city in the state of Odisha, India.",
+   "A city in Odisha, a state of India. The 25th national tribal sports meet is being held at its Kalinga Stadium."
   ],
-  "blz-swiss": [
-   "Swiss stage",
+  "murmu": [
+   "Droupadi Murmu",
+   "people",
+   "The President of India.",
+   "The President of India, the country's head of state. She opened the 25th national tribal sports meet in Bhubaneswar on 31 December 2026."
+  ],
+  "archery": [
+   "Archery",
    "words",
-   "A part of a contest where players play many rounds and collect points.",
-   "A stage of a tournament in which players play a set number of rounds and are ranked by the points they collect."
+   "A sport where you shoot arrows at a target with a bow.",
+   "A sport in which athletes use a bow to shoot arrows at a target. Arrows that land closer to the centre score more points."
   ],
-  "blz-knockout": [
-   "Knockout",
+  "marathon": [
+   "Marathon",
    "words",
-   "A contest where the loser of each match goes out.",
-   "A stage of a tournament in which the loser of each match goes out and the winner moves on."
+   "A very long running race.",
+   "A long-distance running race, usually held on roads. Runners need to pace themselves to reach the finish."
   ],
-  "t20d-t20": [
-   "T20 cricket",
+  "january": [
+   "January",
    "words",
-   "A short kind of cricket match.",
-   "A short form of cricket in which each team bats for up to 20 overs. A T20 international is a T20 match between two countries."
+   "The first month of the year.",
+   "The first month of the year."
   ],
-  "t20d-potch": [
-   "Potchefstroom",
+  "nyp-kiribati": [
+   "Kiribati",
    "places",
-   "A city in the country of South Africa.",
-   "A city in South Africa where India's women played their third T20 international against South Africa on 30 December."
+   "A country made of islands in the Pacific Ocean.",
+   "A country made up of islands in the Pacific Ocean. Kiritimati is one of its islands."
   ],
-  "t20d-decider": [
-   "Decider",
+  "nyp-timezone": [
+   "Time zone",
+   "science",
+   "An area where clocks all show the same time.",
+   "An area of the world where clocks are set to the same time. As the Earth turns, midnight reaches each zone at a different moment."
+  ],
+  "pex-truce": [
+   "Truce",
    "words",
-   "The last match, which shows who wins when the teams are level.",
-   "The final match of a series when the teams are level, so its winner wins the series."
-  ],
-  "t20d-series": [
-   "Series",
-   "words",
-   "A set of matches between the same two teams.",
-   "A set of matches between the same two teams. The team that wins the most matches wins the series."
-  ],
-  "t20d-chase": [
-   "Chase",
-   "words",
-   "When the team batting second tries to pass the other team's score.",
-   "The part of a cricket match when the team batting second tries to pass the score set by the team that batted first."
-  ],
-  "unh-un": [
-   "United Nations",
-   "civics",
-   "A group where countries meet and work together. It is called the UN for short.",
-   "An organisation where countries work together, called the UN for short. Its leader is the Secretary-General."
-  ],
-  "unh-sg": [
-   "Secretary-General",
-   "civics",
-   "The leader of the United Nations.",
-   "The title of the leader of the United Nations."
-  ],
-  "unh-caretaker": [
-   "Caretaker",
-   "words",
-   "Someone who does a job for a short time.",
-   "A person who does a job for a short time until a permanent person is chosen."
-  ],
-  "unh-council": [
-   "Security Council",
-   "civics",
-   "A group of 15 countries at the United Nations.",
-   "A part of the United Nations with 15 member countries. Five of them are permanent members, and each of those has a veto."
-  ],
-  "unh-veto": [
-   "Veto",
-   "words",
-   "The power to say no and stop a decision.",
-   "The power of one member to stop a decision."
+   "When two sides agree to stop fighting for a short time.",
+   "An agreement between two sides to stop fighting for a set time."
   ],
   "pex-pow": [
    "Prisoner of war",
@@ -768,227 +565,107 @@
    "A country next to Ukraine.",
    "A country that shares a border with Ukraine."
   ],
-  "pex-broker": [
-   "Broker",
-   "words",
-   "To help two sides reach an agreement.",
-   "To help arrange an agreement between two sides."
-  ],
-  "pex-ceasefire": [
-   "Ceasefire",
-   "words",
-   "A pause in fighting.",
-   "An agreed pause in fighting during a war."
-  ],
-  "cal-age-california": [
-   "California",
+  "pex-gomel": [
+   "Gomel",
    "places",
-   "A state in the United States.",
-   "A state in the United States."
+   "A city in Belarus.",
+   "A city in Belarus, also spelled Homel. Prisoners in the New Year swaps were flown there."
   ],
-  "cal-age-os": [
-   "Operating system",
-   "tech",
-   "The main software that runs a phone, tablet or computer.",
-   "The main software that runs a phone, tablet or computer."
-  ],
-  "cal-age-bracket": [
-   "Age bracket",
-   "words",
-   "An age group, such as under 13.",
-   "An age group, such as 13 to 15, used in place of an exact age."
-  ],
-  "cal-age-privacy": [
-   "Privacy",
-   "words",
-   "Keeping things about yourself to yourself.",
-   "Being able to keep your personal information from being seen or used by others without your say."
-  ],
-  "january": [
-   "January",
-   "words",
-   "The first month of the year.",
-   "The first month of the year."
-  ],
-  "peri-perihelion": [
-   "Perihelion",
-   "science",
-   "The point where Earth is closest to the Sun.",
-   "The point in Earth's orbit, its path around the Sun, where Earth is closest to the Sun."
-  ],
-  "peri-axis": [
-   "Axis",
-   "science",
-   "The imaginary line that Earth spins around.",
-   "The imaginary line that Earth spins around. Earth's axis is tilted."
-  ],
-  "peri-aphelion": [
-   "Aphelion",
-   "science",
-   "The point where Earth is farthest from the Sun.",
-   "The point in Earth's orbit where Earth is farthest from the Sun. It comes in July."
-  ],
-  "peri-quadrantids": [
-   "Quadrantid meteor shower",
-   "science",
-   "A show of shooting stars in the night sky in early January.",
-   "A meteor shower, a show of shooting stars in the night sky, that is predicted to peak on 4 January 2027."
-  ],
-  "pd-public-domain": [
-   "Public domain",
+  "pbr-deposit": [
+   "Deposit return scheme",
    "civics",
-   "Works that everyone is free to copy and share.",
-   "Works whose copyright has ended, so anyone may copy, share and build on them without asking permission or paying."
+   "You pay a little extra for a drink, and get it back when you return the bottle.",
+   "A system where shoppers pay a small deposit on a bottle or can and get it back when they return the empty container."
   ],
-  "pd-public-domain-day": [
-   "Public Domain Day",
+  "pbr-environmental": [
+   "Environmental group",
    "civics",
-   "A name for 1 January, when older works become free for everyone.",
-   "A name for 1 January, the day when works enter the public domain in the United States."
+   "A group that works to protect nature.",
+   "An organisation that works to protect nature and the environment, for example by studying pollution or waste."
   ],
-  "pd-copyright": [
-   "Copyright",
-   "civics",
-   "A rule that lets creators control copies of their work for a limited time.",
-   "The legal right of creators to control copies of their work. It lasts for a limited time."
+  "pbr-recycling": [
+   "Recycling",
+   "science",
+   "Turning old things into new things.",
+   "Collecting used materials, such as plastic, glass or metal, and turning them into new products."
   ],
-  "pd-babar": [
-   "Babar",
+  "nyr-resolution": [
+   "Resolution",
    "words",
-   "A little elephant in a story by Jean de Brunhoff.",
-   "The little elephant in \"Histoire de Babar, le petit éléphant\", a story by Jean de Brunhoff first published in 1931."
+   "A promise to yourself to change something, often made at New Year.",
+   "A firm decision to do something or change a habit. A New Year's resolution is made for the start of a new year."
   ],
-  "tm-archaeologist": [
-   "Archaeologist",
-   "people",
-   "A person who digs up old things to learn about the past.",
-   "A person who studies the past by digging up and examining the objects people left behind."
-  ],
-  "tm-asuka": [
-   "Asuka",
+  "nyr-stockholm": [
+   "Stockholm",
    "places",
-   "A place in Japan.",
-   "A place in Nara Prefecture, a region of Japan."
+   "The capital city of Sweden, a country in northern Europe.",
+   "The capital of Sweden, in northern Europe. Stockholm University, which led this study, is there."
   ],
-  "tm-bronze": [
-   "Bronze",
-   "words",
-   "A kind of metal.",
-   "A kind of metal. The mirror found in Asuka is made of it."
+  "nyr-journal": [
+   "Journal",
+   "science",
+   "A magazine where scientists share their work.",
+   "A publication where scientists share new research. Other experts check the work before it is published."
   ],
-  "tm-tang": [
-   "Tang dynasty",
-   "people",
-   "A family of rulers in China long ago.",
-   "A line of rulers from one family in China. The mirror was made during its time, in the 8th century."
+  "nyr-psychology": [
+   "Psychology",
+   "science",
+   "The study of how people think and feel.",
+   "The science of how people think, feel and behave. Psychologists study things like habits and choices."
   ],
-  "tm-silla": [
-   "Silla",
-   "places",
-   "A kingdom from long ago on the Korean Peninsula.",
-   "A kingdom on the Korean Peninsula long ago."
-  ],
-  "mm-mumbai": [
-   "Mumbai",
-   "places",
-   "A city in India.",
-   "A city in India. Its Metro One line will run late on New Year's Eve."
-  ],
-  "mm-metro": [
-   "Mumbai Metro One",
-   "places",
-   "A train line in Mumbai.",
-   "A metro line in Mumbai that runs between Versova, Andheri and Ghatkopar. A metro is a train service for travel inside a city."
-  ],
-  "mm-timetable": [
-   "Timetable",
-   "words",
-   "A plan of when trains run.",
-   "A plan that shows the times when trains, buses or other services run."
-  ],
-  "mm-service": [
-   "Service",
-   "words",
-   "One train trip along a line.",
-   "In transport, one trip that a train or bus makes along its route."
-  ],
-  "vnc-vienna": [
-   "Vienna",
-   "places",
-   "A city in Austria.",
-   "A city in Austria. The Vienna Philharmonic plays its New Year's Concert there."
-  ],
-  "vnc-orchestra": [
-   "Orchestra",
-   "words",
-   "A big group of musicians who play together.",
-   "A large group of musicians who play different instruments together."
-  ],
-  "vnc-conductor": [
-   "Conductor",
-   "words",
-   "The person who leads an orchestra.",
-   "The person who leads an orchestra and keeps the players together."
-  ],
-  "vnc-sokhiev": [
-   "Tugan Sokhiev",
-   "people",
-   "The conductor of this New Year's Concert.",
-   "The conductor of the Vienna Philharmonic's New Year's Concert on 1 January 2027, his first time leading it."
-  ],
-  "vnc-waltz": [
-   "Waltz",
-   "words",
-   "A kind of dance music.",
-   "A kind of dance music."
-  ],
-  "nyh-honours": [
-   "New Year Honours",
-   "civics",
-   "A list that says thank you to people for their work.",
-   "A list the United Kingdom publishes to thank people for what they have done."
-  ],
-  "nyh-park": [
-   "Nick Park",
-   "people",
-   "The man who created Wallace and Gromit.",
-   "The animator who created Wallace and Gromit. He receives a knighthood for his work in animation and for charity."
-  ],
-  "nyh-knighthood": [
+  "kwk-knighthood": [
    "Knighthood",
    "civics",
    "An honour that lets a man be called Sir.",
-   "An honour on the United Kingdom's honours list. A man who receives it is called Sir."
+   "A high honour. A man who receives it becomes a knight and can be called Sir. A woman given the same level of honour is called Dame."
   ],
-  "nyh-mbe": [
-   "MBE",
+  "kwk-order": [
+   "New Zealand Order of Merit",
    "civics",
-   "One of the awards on the honours list.",
-   "The name of one of the awards on the United Kingdom's honours list."
+   "A set of honours New Zealand gives to say thank you.",
+   "New Zealand's own set of honours for people who have done important work for the country. Knight Companion is one level of it."
   ],
-  "nyh-animator": [
-   "Animator",
+  "kwk-honours": [
+   "New Year Honours",
+   "civics",
+   "A list that says thank you to people for their work.",
+   "A list published at New Year to thank people for what they have done. New Zealand publishes its own list."
+  ],
+  "kwk-century": [
+   "Century",
    "words",
-   "A person who makes drawings or models seem to move on screen.",
-   "A person who makes drawings or models appear to move on screen."
+   "100 runs or more by one cricket player in one go.",
+   "In cricket, 100 runs or more scored by one batter in a single innings, their turn at batting."
   ],
-  "calendar": [
-   "Calendar",
+  "kwk-wtc": [
+   "World Test Championship",
    "words",
-   "A chart that shows the days and months of a year.",
-   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
+   "A competition to find the best Test cricket team.",
+   "A competition between countries to find the best team in Test cricket, the long form of the game played over several days. The first title was decided in 2021."
   ],
-  "cal-leap-year": [
-   "Leap year",
-   "science",
-   "A year with one extra day in February.",
-   "A year with 366 days instead of 365. February has 29 days in a leap year."
+  "dlc-commission": [
+   "Delimitation Commission",
+   "civics",
+   "A team that redraws the areas where people vote.",
+   "A body set up by the central government to redraw the boundaries of Lok Sabha and state assembly constituencies."
   ],
-  "cal-leap-day": [
-   "Leap day",
-   "science",
-   "The extra day in a leap year. It is 29 February.",
-   "The extra day added to February in a leap year, about every four years. It is 29 February."
+  "dlc-constituency": [
+   "Constituency",
+   "civics",
+   "An area whose people choose one leader to speak for them.",
+   "An area whose voters elect one member to the Lok Sabha or to a state assembly."
+  ],
+  "dlc-loksabha": [
+   "Lok Sabha",
+   "civics",
+   "A part of India's Parliament. Its members are chosen by voters.",
+   "The House of Parliament whose members are elected directly by voters in constituencies across India."
+  ],
+  "champion": [
+   "Champion",
+   "words",
+   "A person or team that wins a competition.",
+   "A person or team that wins a competition."
   ],
   "cal-gregorian": [
    "Gregorian calendar",
@@ -1002,11 +679,23 @@
    "The star that Earth travels around.",
    "The star that Earth travels around. One trip takes about 365 and a quarter days."
   ],
+  "cal-leap-year": [
+   "Leap year",
+   "science",
+   "A year with one extra day in February.",
+   "A year with 366 days instead of 365. February has 29 days in a leap year."
+  ],
   "cal-julian": [
    "Julian calendar",
    "words",
    "An older calendar, named after Julius Caesar.",
    "The calendar that Julius Caesar brought in more than 2,000 years ago. Its average year of 365.25 days was slightly too long, so the Gregorian calendar replaced it from 1582."
+  ],
+  "cal-leap-day": [
+   "Leap day",
+   "science",
+   "The extra day in a leap year. It is 29 February.",
+   "The extra day added to February in a leap year, about every four years. It is 29 February."
   ],
   "cal-saka": [
    "National Calendar of India",
@@ -1014,336 +703,217 @@
    "A calendar that India uses along with the Gregorian calendar.",
    "India's National Calendar is based on the Saka Era, and its first month is Chaitra. It has been used alongside the Gregorian calendar since 22 March 1957."
   ],
-  "cen-test": [
-   "Test match",
+  "calendar": [
+   "Calendar",
    "words",
-   "A long kind of cricket match, played over several days.",
-   "A cricket match between two countries, played over several days."
-  ],
-  "cen-centurion": [
-   "Centurion",
-   "places",
-   "A place in the country of South Africa.",
-   "A place in South Africa where South Africa and England played the second Test of their series."
-  ],
-  "cen-target": [
-   "Target",
-   "words",
-   "The score a team must reach to win.",
-   "The score the team batting last must reach to win a cricket match."
-  ],
-  "cen-series": [
-   "Series",
-   "words",
-   "A set of matches between the same two teams.",
-   "A set of matches between the same two teams. This one has three Tests."
-  ],
-  "cen-innings": [
-   "Innings",
-   "words",
-   "A team's turn to bat in cricket.",
-   "A team's or a player's turn to bat in a cricket match."
+   "A chart that shows the days and months of a year.",
+   "A system for counting days, months and years. The word comes from the Latin word kalendae, the first day of the month for the ancient Romans."
   ]
  },
  "deep": {
-  "in-mumbai-metro-new-year-eve": {
-   "ctx": "Mumbai Metro One Private Limited runs the line between Versova, Andheri and Ghatkopar. Its New Year's Eve plan was reported on 25 December, days before the busy night. The plan adds 28 trips to the 484 regular ones, making 512 services, with trains every 3 minutes 20 seconds at the busiest times.",
-   "ask": "Late trains help people get home, but they also mean that staff must work through the night. Should a city run late trains on every big festival night, or only on a few?",
+  "in-sensex-nifty-2026-close": {
+   "ctx": "The Sensex follows 30 companies on the BSE, and the Nifty 50 follows 50 companies on the NSE. Both indexes had risen every year from 2016 to 2025, so 2026 brought their first yearly fall since 2015. Reports said foreign investors taking money out of Indian shares was one reason for the weaker year.",
+   "ask": "When people judge how a share market is doing, should they look mostly at one year's result, or at how it has done over many years?",
    "jobs": [
-    "Transport planner (works out when and how often trains and buses should run)",
-    "Metro train operator (drives the train and keeps passengers safe)",
-    "Station controller (watches platforms and trains so that crowds keep moving safely)"
+    "Financial journalist (reports on markets, companies and money news)",
+    "Economist (studies how money, work and trade move through a country)",
+    "Data analyst (turns large sets of numbers into clear charts and findings)"
    ]
   },
-  "in-world-blitz-final": {
-   "ctx": "In the open Swiss stage Hans Niemann was first with 15 points and Magnus Carlsen second with 14, before Carlsen won the knockout. In the women's Swiss stage Zhu Jiner was first with 12 points and the 11-year-old player from England second with 11.5. Among India's other players, Nihal Sarin finished 16th in the open section with 12 points and R Vaishali 9th in the women's section with 10.",
-   "ask": "Blitz gives each player only a few minutes. Is fast chess as good a test of a player's skill as slow chess, or does it mostly reward quick nerves?",
+  "in-tribal-sports-meet": {
+   "ctx": "This is the 25th edition of the meet, its silver jubilee, and it was announced in advance on 25 December. More than 1,200 athletes are taking part over four days, from 31 December 2026 to 3 January 2027. Odisha's Governor Braj Mohan Ram and Chief Minister Mohan Charan Majhi were also at the opening.",
+   "ask": "Do special national competitions for athletes from tribal communities help them most, or would the same effort do more good in open competitions for everyone?",
    "jobs": [
-    "Chess coach (teaches players how to plan their moves and manage their time)",
-    "Chess arbiter (the referee who makes sure the rules are followed)",
-    "Sports commentator (explains the action live for people watching)"
+    "Athletics coach (trains runners, jumpers and throwers)",
+    "Sports physiotherapist (helps athletes avoid injuries and recover from them)",
+    "Sports event manager (plans venues, timetables and travel for big competitions)"
    ]
   },
-  "g-earth-closest-sun-january": {
-   "ctx": "Perihelion happens every year in early January, and the opposite point, aphelion, comes in July. In 2027 perihelion falls at about 3:00 UTC on 3 January, when Earth is 91,406,556 miles, or 147,104,592 km, from the Sun. India's clocks are 5 hours 30 minutes ahead of UTC, so that is Sunday morning in India.",
-   "ask": "Many people believe the seasons come from Earth's distance from the Sun. When a common idea is wrong, is it better to correct it straight away, or to let people test it and work out the answer themselves?",
+  "g-pacific-welcomes-2027": {
+   "ctx": "The news agency dpa reported that Kiritimati was the first inhabited island to welcome 2027 and that New Zealand's Chatham Islands followed 15 minutes later. The Associated Press reported that Auckland became the first major city in the world to welcome 2027, with fireworks lighting up the sky around its Sky Tower.",
+   "ask": "Should big cities spend money on large New Year fireworks shows, or would it be better to use that money in other ways? What are the strongest reasons on each side?",
    "jobs": [
-    "Astronomer (studies the Sun, planets, stars and space)",
-    "Planetarium presenter (explains the night sky to visitors)",
-    "Science writer (explains science in plain words for readers)"
-   ]
-  },
-  "g-uk-new-year-honours": {
-   "ctx": "The United Kingdom's New Year Honours list for 2027 was published late on Wednesday 30 December 2026, UK time. The names cover different kinds of work, including animation, motorsport, winter sport, active transport and literature. The Evening Standard calls Lando Norris, who receives an MBE, the F1 world champion.",
-   "ask": "Should honours go to people who are already famous for their work, such as film-makers and sports stars, or mainly to people whose work is less well known?",
-   "jobs": [
-    "Animator (makes drawings or models seem to move on screen)",
-    "Author (writes books and stories)",
-    "Sports coach (trains athletes and helps them improve)"
-   ]
-  },
-  "in-india-women-t20-decider": {
-   "ctx": "India won the first match of this three-match series, and South Africa then won the next two to take it 2-1. In the decider Laura Wolvaardt made 54 off 37 balls and Sune Luus 66 not out off 51 balls, after Tumi Sekhukhune had taken 4 wickets for 20 runs.",
-   "ask": "Is a three-match series long enough to show which team is really better, or can one good or bad day decide too much?",
-   "jobs": [
-    "Cricket analyst (studies match numbers and video to help a team plan)",
-    "Physiotherapist (helps players avoid injuries and recover from them)",
-    "Groundskeeper (prepares and looks after the pitch and the field)"
-   ]
-  },
-  "g-tang-mirror-asuka": {
-   "ctx": "The mirror was found at the Amakashi no Oka site in Asuka, and Archaeology magazine cited the Japanese newspaper The Asahi Shimbun. It was made in China in the 8th century, during the Tang dynasty. Archaeology magazine says the burial site was used during Japan's Heian period, which lasted from AD 794 to 1185, and HeritageDaily says researchers believe the mirror reached Japan early in that period. Archaeology magazine says it is the first time such a mirror has been found in Japan, and HeritageDaily calls it the first complete example of its type found there.",
-   "ask": "When an object made in one country is found long afterwards in another, whose history does it mostly tell: the people who made it, or the people who kept it?",
-   "jobs": [
-    "Archaeologist (studies the past by digging up and examining what people left behind)",
-    "Museum curator (looks after a museum's objects and decides how to show them)",
-    "Conservator (cleans, protects and repairs old objects)"
+    "Pyrotechnician (designs and safely sets off fireworks displays)",
+    "Event manager (plans and runs large public events)",
+    "Geographer (studies places, maps and how people live in them)"
    ]
   },
   "g-russia-ukraine-prisoners-home": {
-   "ctx": "Wednesday's exchange is part of a larger agreement to return more than 3,400 prisoners in total, and the news agency AFP reported that about 2,000 were exchanged in mid-December. AFP also reported that the exchange followed talks in Abu Dhabi in November, and Russia's Defence Ministry said the United Arab Emirates helped as well as the United States, the news agency AP reported. The exchange came just before a short New Year ceasefire, a pause in fighting.",
-   "ask": "When two countries are at war, should other countries step in to help them make agreements such as prisoner exchanges, or is it better for the two sides to work things out by themselves? What are the strongest reasons for each view?",
+   "ctx": "The news agency AP reported that the truce and the prisoner swaps are part of US-led efforts to reach a settlement to end the war. Thursday's swap was the second day of exchanges, after 350 prisoners went home each way on Wednesday 30 December. Both sides accused each other of breaking an earlier truce, and news reports give different totals for how many prisoners will be exchanged in all.",
+   "ask": "Is it better to agree short pauses in fighting and smaller deals like prisoner swaps, or to put all efforts into a full peace agreement? What are the strongest reasons for each view?",
    "jobs": [
     "Diplomat (represents their country and talks with other countries to settle disagreements)",
     "Mediator (helps two sides that disagree to talk and reach an agreement)",
-    "Humanitarian worker (helps people affected by war or disaster)"
+    "Interpreter (helps people who speak different languages understand each other during talks)"
    ]
   },
-  "g-un-handover-new-council-seats": {
-   "ctx": "The Security Council has 15 members, and five of them are permanent: Britain, China, France, Russia and the United States. On 3 June 2026 the 193-member General Assembly elected five countries to two-year terms beginning on 1 January 2027. Catherine Pollard has worked for the UN since 1989, and the General Assembly approved her as caretaker on Wednesday 23 December.",
-   "ask": "Five countries keep permanent seats on the Security Council, while others serve two-year terms. Is it better for a group like this to have some members who stay, or should every seat change hands? What are the strongest reasons on each side?",
+  "g-portugal-bottle-return": {
+   "ctx": "Portugal's Volta deposit return scheme began operating in April 2026, according to Euronews and the Portuguese news agency Lusa. Figures from the environmental group ZERO show about 40,000 tonnes of plastic bottles recycled in 2026, against about 26,000 tonnes in 2025, and estimated savings of about 14 million euros for the government and local councils. The newspaper SOL reported that the scheme may have contributed to the rise.",
+   "ask": "Should every country make shoppers pay a deposit on bottles and cans, or should recycling be left to people's own choice? What are the strongest reasons for each view?",
    "jobs": [
-    "Diplomat (represents their country and talks with other countries)",
-    "International civil servant (works for an organisation such as the UN, not for one country)",
-    "Interpreter (turns speeches into other languages so people at meetings can understand each other)"
+    "Recycling plant manager (runs a site where used materials are sorted and made ready to reuse)",
+    "Environmental scientist (studies how people affect nature and how to protect it)",
+    "Waste management officer (plans how a town collects and deals with rubbish)"
    ]
   },
-  "g-california-device-age-signal": {
-   "ctx": "The law is California's Digital Age Assurance Act, also called AB 1043. Apple is among the companies affected, and penalties can be up to $7,500 for each affected child. Net Influencer reports that the law says a device must ask for an age but does not require age verification, meaning checking that the answer is true.",
-   "ask": "Should a phone's operating system tell apps a user's age group, should each app find out a user's age for itself, or should neither happen?",
+  "g-new-year-resolutions-study": {
+   "ctx": "The study was led by Stockholm University and published in the journal PLOS One. Researchers checked on 554 people through the year: 81% were fully or partly keeping their resolution at the end of January, 67% in April and about six in ten in December.",
+   "ask": "Is it better to tell friends and family about your resolution so they can help, or to keep it private so there is less pressure?",
    "jobs": [
-    "Software engineer (builds and tests the programs that run on phones and computers)",
-    "Privacy lawyer (advises on how personal information may be collected and used)",
-    "Online safety officer (helps keep people safe on apps and websites)"
+    "Psychologist (studies how people think, feel and behave, and helps them make changes)",
+    "Statistician (works out what the numbers in a study really show)",
+    "Science journalist (explains new research to the public)"
    ]
   },
-  "g-public-domain-day-1931": {
-   "ctx": "On 1 January 2027, known as Public Domain Day, works published in 1931 enter the public domain in the United States. AP notes that the earliest forms of Mickey Mouse and Winnie the Pooh have become public property in recent years, since 2019. This change is about United States law.",
-   "ask": "Should creators and their families control a work for a very long time, or should stories, films and songs become free for everyone sooner? What is fair to the people who made them, and what is fair to everyone else?",
+  "g-kane-williamson-knighted": {
+   "ctx": "Williamson was made a Knight Companion of the New Zealand Order of Merit (KNZM) in the New Year Honours List 2027, published by New Zealand's Department of the Prime Minister and Cabinet. He is one of 182 New Zealanders on the list, which names four new knights and three new dames. He retired from international cricket in June 2026 after a 16-year career.",
+   "ask": "Is giving people special titles such as Sir and Dame a good way for a country to say thank you, or are there better ways? What are the strongest reasons on each side?",
    "jobs": [
-    "Copyright lawyer (advises on who may copy and use creative work)",
-    "Librarian (looks after books and helps people find them)",
-    "Film archivist (stores and protects old films so they can still be watched)"
+    "Cricket coach (trains players and plans how a team will play)",
+    "Sports commentator (describes matches live on TV or radio)",
+    "Sports journalist (reports on matches and interviews players)"
    ]
   },
-  "g-centurion-test-result": {
-   "ctx": "This was the second Test of a three-match series, and England had won the first. David Bedingham made 182 runs in South Africa's second innings, and England were then left needing 409 to win. Kagiso Rabada and Anrich Nortje took four wickets each as England were all out for 217.",
-   "ask": "When a team needs a very big score like 409, is it better to attack and try to win, or to bat carefully and try not to lose?",
+  "in-delimitation-commission": {
+   "ctx": "Delimitation is the process of redrawing the boundaries of Lok Sabha and state assembly constituencies as populations change. The new commission was set up through a Law Ministry notification and its term is two years from the date the notification was published. Its work is linked to the plan to reserve one third of seats in the Lok Sabha and state assemblies for women.",
+   "ask": "Should seats be shared out only by how many people live in each area, or should other things, such as the size of an area or a state's past record on population, also count? What could be fair about each way?",
    "jobs": [
-    "Umpire (makes the decisions on the field during a match)",
-    "Sports statistician (keeps and studies the numbers from matches)",
-    "Sports photographer (takes pictures of the key moments in a match)"
-   ]
-  },
-  "g-vienna-new-year-concert": {
-   "ctx": "The Vienna Philharmonic plays its New Year's Concert in the Golden Hall of the Musikverein, a concert hall in Vienna. Tugan Sokhiev conducts it for the first time in 2027. The orchestra says he has worked with it since 2009, and he conducted its Summer Night Concert in 2025.",
-   "ask": "When a concert comes round every year, should it keep to familiar music that people already love, or try something new each time?",
-   "jobs": [
-    "Conductor (leads an orchestra and keeps the players together)",
-    "Orchestra musician (plays an instrument as part of a large group)",
-    "Sound engineer (records music and makes sure it sounds clear)"
+    "Election officer (helps plan and run elections and voter lists)",
+    "Cartographer (a map-maker who draws boundaries using data)",
+    "Demographer (a scientist who studies how populations grow and change)"
    ]
   }
  },
  "keys": {
-  "in-mumbai-metro-new-year-eve": {
+  "in-sensex-nifty-2026-close": {
    "type": "number",
-   "v": "28",
-   "l": "Extra trips Mumbai Metro One will run on New Year's Eve"
+   "v": "82,249.19",
+   "l": "Where the Sensex closed on 31 December 2026"
   },
-  "in-world-blitz-final": {
+  "in-tribal-sports-meet": {
    "type": "number",
-   "v": "10",
-   "l": "World Blitz titles won by Magnus Carlsen"
+   "v": "1,200+",
+   "l": "Tribal athletes from across India taking part"
   },
-  "g-earth-closest-sun-january": {
+  "g-pacific-welcomes-2027": {
    "type": "number",
-   "v": "147.1 million",
-   "l": "About this many kilometres between Earth and the Sun on 3 January 2027, the closest point of the year"
-  },
-  "in-india-women-t20-decider": {
-   "type": "number",
-   "v": "2-1",
-   "l": "The series score, in South Africa's favour"
-  },
-  "g-tang-mirror-asuka": {
-   "type": "number",
-   "v": "1,200",
-   "l": "More than this many years have passed since the bronze mirror was made in China"
+   "v": "3:30 pm",
+   "l": "Time in India when Kiritimati welcomed 2027"
   },
   "g-russia-ukraine-prisoners-home": {
    "type": "number",
    "v": "350",
-   "l": "Prisoners of war from each side who went home on Wednesday 30 December"
+   "l": "Ukrainian prisoners of war who came home on Thursday 31 December"
   },
-  "g-un-handover-new-council-seats": {
+  "g-portugal-bottle-return": {
    "type": "number",
-   "v": "5",
-   "l": "Countries starting two-year terms on the UN Security Council on 1 January 2027"
+   "v": "56%",
+   "l": "Rise in plastic bottle recycling in Portugal, according to ZERO"
   },
-  "g-california-device-age-signal": {
+  "g-new-year-resolutions-study": {
    "type": "number",
-   "v": "4",
-   "l": "Age groups a device can report to apps under California's new law"
+   "v": "6 in 10",
+   "l": "People still largely keeping their New Year's resolution in December"
   },
-  "g-public-domain-day-1931": {
+  "g-kane-williamson-knighted": {
    "type": "number",
-   "v": "1931",
-   "l": "The year these works were first published. They enter the public domain in the United States on 1 January 2027"
+   "v": "19,346",
+   "l": "International runs Kane Williamson scored for New Zealand"
   },
-  "g-centurion-test-result": {
+  "in-delimitation-commission": {
    "type": "number",
-   "v": "191 runs",
-   "l": "South Africa's winning margin over England in the second Test"
-  },
-  "g-vienna-new-year-concert": {
-   "type": "number",
-   "v": "2009",
-   "l": "The year Tugan Sokhiev first worked with the Vienna Philharmonic, the orchestra says"
+   "v": "2",
+   "l": "Years the Delimitation Commission has to finish its work"
   }
  },
  "xkeys": {
-  "in-mumbai-metro-new-year-eve": {
+  "in-sensex-nifty-2026-close": {
    "type": "check",
-   "q": "Will Mumbai Metro One run extra trips tonight?",
+   "q": "Did the Sensex and Nifty end 2026 higher or lower than they ended 2025?",
    "a": [
-    "Yes, 28 extra trips",
-    "No, it will close early"
+    "Lower",
+    "Higher"
    ],
    "c": 0,
-   "right": "Right! The line will add 28 extra trips and run until 3 am.",
-   "wrong": "Not quite. The line will add 28 extra trips and run until 3 am."
+   "right": "Right! They went up on the last day, but ended the whole year a little lower.",
+   "wrong": "Not quite. They went up on the last day, but ended the whole year a little lower."
   },
-  "in-world-blitz-final": {
+  "in-tribal-sports-meet": {
    "type": "check",
-   "q": "Does each player have a lot of time in blitz chess?",
+   "q": "How many athletes are taking part in the sports meet?",
    "a": [
-    "Yes, many hours",
-    "No, only a few minutes"
+    "About 12",
+    "More than 1,200"
    ],
    "c": 1,
-   "right": "Right! In blitz, each player has only a few minutes.",
-   "wrong": "Not quite. In blitz, each player has only a few minutes."
+   "right": "Right! More than 1,200 athletes from across India are taking part.",
+   "wrong": "Not quite. More than 1,200 athletes from across India are taking part."
   },
-  "g-earth-closest-sun-january": {
+  "g-pacific-welcomes-2027": {
    "type": "check",
-   "q": "Is Earth closest to the Sun when it is winter in India?",
+   "q": "Did the New Year reach every place at the same time?",
    "a": [
-    "Yes, on 3 January",
-    "No, that is in summer"
-   ],
-   "c": 0,
-   "right": "Right! Earth is closest to the Sun on 3 January, and it is winter in India.",
-   "wrong": "Not quite. Earth is closest to the Sun on 3 January, in India's winter."
-  },
-  "g-uk-new-year-honours": {
-   "type": "check",
-   "q": "Is the honours list a way for a country to say thank you?",
-   "a": [
-    "Yes, it thanks people for their work",
-    "No, it is a list of new rules"
-   ],
-   "c": 0,
-   "right": "Right! The list thanks people for what they have done.",
-   "wrong": "Not quite. The list thanks people for what they have done."
-  },
-  "in-india-women-t20-decider": {
-   "type": "check",
-   "q": "Who won the cricket series?",
-   "a": [
-    "South Africa",
-    "India"
-   ],
-   "c": 0,
-   "right": "Right! South Africa won the series 2-1.",
-   "wrong": "Not quite. South Africa won the series 2-1."
-  },
-  "g-tang-mirror-asuka": {
-   "type": "check",
-   "q": "Is the old mirror made of glass?",
-   "a": [
-    "Yes, it is glass",
-    "No, it is bronze, a metal"
+    "Yes, all at once",
+    "No, one place after another"
    ],
    "c": 1,
-   "right": "Right! The mirror is made of bronze, a metal.",
-   "wrong": "Not quite. The mirror is made of bronze, a metal."
+   "right": "Right! Kiritimati got there first. India's turn is at midnight.",
+   "wrong": "Not quite. It comes one place after another. Kiritimati was first."
   },
   "g-russia-ukraine-prisoners-home": {
    "type": "check",
-   "q": "Did both sides send soldiers home?",
+   "q": "Did Russia and Ukraine agree to pause fighting?",
    "a": [
-    "No, only one side did",
-    "Yes, 350 from each side"
-   ],
-   "c": 1,
-   "right": "Right! Each side sent 350 soldiers back.",
-   "wrong": "Not quite. Each side sent 350 soldiers back."
-  },
-  "g-un-handover-new-council-seats": {
-   "type": "check",
-   "q": "Is Kyrgyzstan joining the Security Council for the first time?",
-   "a": [
-    "Yes, for the first time",
-    "No, it has been before"
+    "Yes, for two days",
+    "No, not at all"
    ],
    "c": 0,
-   "right": "Right! Kyrgyzstan joins the Security Council for the first time.",
-   "wrong": "Not quite. Kyrgyzstan joins the Security Council for the first time."
+   "right": "Right! They began a two-day truce on Thursday.",
+   "wrong": "Not quite. They began a two-day truce on Thursday."
   },
-  "g-california-device-age-signal": {
+  "g-portugal-bottle-return": {
    "type": "check",
-   "q": "Does the device tell apps your exact age?",
+   "q": "What do you get when you return a bottle in Portugal?",
    "a": [
-    "No, it tells them an age group",
-    "Yes, your exact age"
+    "Your money back",
+    "Nothing at all"
    ],
    "c": 0,
-   "right": "Right! The device tells apps an age group, not the exact age.",
-   "wrong": "Not quite. The device tells apps an age group, not the exact age."
+   "right": "Right! You get back the little extra you paid.",
+   "wrong": "Not quite. You get back the little extra you paid."
   },
-  "g-public-domain-day-1931": {
+  "g-new-year-resolutions-study": {
    "type": "check",
-   "q": "Does copyright protect a creator's work for ever?",
+   "q": "Did most people in the study give up on their resolution?",
    "a": [
-    "Yes, for ever",
-    "No, for a limited time"
+    "Yes, most gave up",
+    "No, most kept going"
    ],
    "c": 1,
-   "right": "Right! Copyright lasts for a limited time. After that, anyone may copy and share the work.",
-   "wrong": "Not quite. Copyright protects creators for a limited time, not for ever."
+   "right": "Right! About 6 in 10 were still mostly keeping it in December.",
+   "wrong": "Not quite. About 6 in 10 were still mostly keeping it in December."
   },
-  "g-centurion-test-result": {
+  "g-kane-williamson-knighted": {
    "type": "check",
-   "q": "Is the Test series over?",
+   "q": "Which sport did Kane Williamson play?",
    "a": [
-    "Yes, it is finished",
-    "No, one Test is left"
+    "Football",
+    "Cricket"
    ],
    "c": 1,
-   "right": "Right! The third and last Test is in Cape Town.",
-   "wrong": "Not quite. The third and last Test is in Cape Town."
+   "right": "Right! He played cricket for New Zealand for 16 years.",
+   "wrong": "Not quite. He played cricket for New Zealand for 16 years."
   },
-  "g-vienna-new-year-concert": {
+  "in-delimitation-commission": {
    "type": "check",
-   "q": "Is Tugan Sokhiev leading the New Year's Concert for the first time?",
+   "q": "Will the new team redraw India's voting areas?",
    "a": [
-    "Yes, it is his first time",
-    "No, he leads it every year"
+    "Yes, it will",
+    "No, it will not"
    ],
    "c": 0,
-   "right": "Right! Tugan Sokhiev leads the New Year's Concert for the first time.",
-   "wrong": "Not quite. Tugan Sokhiev leads the New Year's Concert for the first time."
+   "right": "Right! The team will redraw the areas so each has a fair share of people.",
+   "wrong": "Not quite. The team will redraw the areas so each has a fair share of people."
   }
  },
  "today": {
@@ -1357,7 +927,7 @@
    {
     "name": "Henri Matisse",
     "year": 1869,
-    "what": "Henri Matisse was born on 31 December 1869 in Le Cateau-Cambrésis, in northern France. He was a painter. MoMA, the Museum of Modern Art in New York, says the brightly coloured work he made in the summers of 1904 and 1905 became known as Fauvism. Encyclopedia.com describes Fauvism as a style of art that uses colour, and sometimes distorted shapes, to send its message. MoMA says that in his last years he made cut-outs from brightly painted paper. He died in 1954 in Cimiez, near Nice, France."
+    "what": "Henri Matisse was born on 31 December 1869 in Le Cateau-Cambrésis, in northern France. He was a painter. MoMA, the Museum of Modern Art in New York, says the brightly coloured work he made in the summers of 1904 and 1905 became known as Fauvism. Encyclopedia.com describes Fauvism as a style of art that uses colour, and sometimes distorted shapes, to send its message. MoMA says that in his last years he made cut-outs from brightly painted paper. He died in 1954."
    }
   ]
  },

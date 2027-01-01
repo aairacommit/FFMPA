@@ -1,713 +1,1167 @@
 {
  "schema": 1,
- "date": "2027-01-01",
- "edition": "pm",
+ "date": "2027-01-02",
+ "edition": "am",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-maruti-record-2026",
-   "scope": "IN",
-   "cat": "business",
-   "emoji": "🚗",
-   "date": "2027-01-01",
-   "kind": "news",
-   "x": {
-    "t": "A car company has a slow December",
-    "b": [
-     "[[car-maruti|Maruti Suzuki]] makes cars in India. In December 2026, it sold fewer cars than a year before.",
-     "A fire at a factory that makes its parts slowed things down.",
-     "A car needs thousands of parts. Many different companies make them. This is called a [[car-supply-chain|supply chain]]. If one part is missing, the car cannot be finished."
-    ]
-   },
-   "o": {
-    "t": "Maruti Suzuki's December sales fall 19.1% after supplier fire",
-    "b": [
-     "[[car-maruti|Maruti Suzuki]], a company that makes cars in India, sold 1,76,153 vehicles in December 2026, the news agencies PTI and Reuters reported on 1 January. Outside India, that number is written 176,153. It is 19.1% fewer than in December a year earlier.",
-     "Both reported that a fire at a factory belonging to a [[car-supplier|supplier]], a company that makes parts for Maruti, disrupted its production. A car is built from thousands of parts made by many different companies. This chain of companies is called a [[car-supply-chain|supply chain]]. If one link stops, the whole car factory can slow down.",
-     "Neither report named the parts maker. The story shows how one problem in a supply chain can spread: when one factory stops, others that depend on it can slow down too."
-    ]
-   },
-   "think": "Think of something you use every day, like a school bag or a bicycle. How many different parts does it have, and who might make them?",
-   "quiz": {
-    "q": "By how much did Maruti Suzuki's December sales fall?",
-    "a": [
-     "8.6%",
-     "19.1%",
-     "34.5%",
-     "50%"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "PTI via Deccan Herald, 1 Jan",
-     "https://www.deccanherald.com/business/indias-passenger-vehicle-dispatches-cross-5-million-mark-in-2026-december-sales-decline-4274354"
-    ],
-    [
-     "Reuters via Business Standard, 1 Jan",
-     "https://www.business-standard.com/companies/news/maruti-suzuki-factory-inventory-hits-zero-dealer-stocks-at-one-day-supply-127010100508_1.html"
-    ]
-   ],
-   "where": {
-    "n": "India",
-    "lat": 22.0,
-    "lon": 79.0
-   }
-  },
-  {
-   "id": "in-imd-warmest-2026",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌡️",
-   "date": "2027-01-01",
-   "kind": "news",
-   "x": {
-    "t": "2026 was India's warmest year since records began",
-    "b": [
-     "[[imd-imd|India's weather scientists]] say 2026 was India's warmest year on record. Their records go back to 1901.",
-     "Each year, they compare the temperature with what is normal. In 2026, India was 0.67 degrees Celsius [[imd-anomaly|warmer than usual]]. It just beat 2024, the warmest year before it.",
-     "The scientists expect January to be warmer than usual in most places. They think rain from January to March will be normal."
-    ]
-   },
-   "o": {
-    "t": "IMD says 2026 was India's warmest year since records began in 1901",
-    "b": [
-     "The [[imd-imd|India Meteorological Department]] (IMD), India's weather agency, says 2026 was the country's warmest year since records began in 1901. IMD head M Mohapatra shared the findings on 31 December.",
-     "Scientists compare years using an [[imd-anomaly|anomaly]]: how far a value is above or below normal. In 2026, India's temperature was 0.67°C above the [[imd-lpa|long period average]], the normal based on many years of records. That beat 2024's record of 0.65°C. IMD linked the heat to a very strong [[imd-elnino|El Niño]], a natural warming of part of the Pacific Ocean. The year was also dry, with 86% of usual rain.",
-     "For January 2027, IMD expects warmer days and nights than normal across most of India. Places such as Punjab, Haryana and Ladakh may have cooler days than usual. It expects normal rain from January to March, with more in northwest India. It forecasts El Niño will last until May 2027."
-    ]
-   },
-   "think": "Scientists compare each year with a long-term average to spot changes. What is something in your own life you could measure every day to see whether it is changing?",
-   "quiz": {
-    "q": "Which year held India's warmest-year record before 2026?",
-    "a": [
-     "1901",
-     "2024",
-     "2025",
-     "2027"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "India TV News, 1 Jan",
-     "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347"
-    ],
-    [
-     "PTI via DT Next, 1 Jan",
-     "https://www.dtnext.in/news/national/2026-indias-warmest-year-since-1901-imd"
-    ],
-    [
-     "Free Press Journal, 1 Jan",
-     "https://www.freepressjournal.in/lifestyle/a-record-breaking-year-for-heat-imd-declares-2026-indias-warmest-year-since-1901"
-    ],
-    [
-     "WION, 1 Jan",
-     "https://www.wionews.com/india-news/2026-was-india-s-hottest-year-since-1901-imd-flags-strong-el-ni-o-impact-1798790759500"
-    ]
-   ],
-   "where": {
-    "n": "India",
-    "lat": 22.0,
-    "lon": 79.0
-   }
-  },
-  {
-   "id": "in-gurez-avalanche-helpers",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🚁",
-   "date": "2026-12-31",
-   "kind": "news",
-   "olderOnly": true,
-   "x": {
-    "t": "Helpers reach a snowy mountain village in Kashmir",
-    "b": [
-     "An [[gur-avalanche|avalanche]] is when lots of snow slides down a mountain slope. One hit a village in the [[gur-gurez|Gurez Valley]] in Jammu and Kashmir.",
-     "Soldiers and rescue teams are helping people there. Helicopters flew some people to safety.",
-     "More snow may fall soon. So people nearby have been asked to be very careful."
-    ]
-   },
-   "o": {
-    "t": "Army and rescue teams help Gurez village after avalanche",
-    "b": [
-     "Rescue teams, the Army and the Indian Air Force are helping a remote mountain village in Jammu and Kashmir after an [[gur-avalanche|avalanche]], a huge mass of snow sliding down a mountain slope. It hit GG Sheikh village in the [[gur-gurez|Gurez Valley]], in Bandipora district, after days of very heavy snow. Rescue work was under way on Thursday, 31 December. Sadly, officials said some people lost their lives.",
-     "An Air Force Chinook, a large helicopter, flew some people out. Chief Minister Omar Abdullah asked the central government for more helicopters and more teams from the [[gur-ndrf|National Disaster Response Force (NDRF)]].",
-     "Bad weather has slowed the work and at times kept helicopters on the ground, The Tribune reported. Weather experts expect more snow in Kashmir's high mountains in the coming days, and people nearby have been asked to take great care."
-    ]
-   },
-   "think": "Rescue teams sometimes walk for hours through deep snow to help people. What do you think helps a team of helpers work well together?",
-   "quiz": {
-    "q": "Where did the avalanche in this story hit a village?",
-    "a": [
-     "The Gurez Valley in Jammu and Kashmir",
-     "The coast of Kerala",
-     "The Thar Desert in Rajasthan",
-     "The Sundarbans in West Bengal"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "AP via PBS NewsHour, 31 Dec",
-     "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
-    ],
-    [
-     "The Tribune, 1 Jan",
-     "https://www.tribuneindia.com/news/j-k/bad-weather-hampers-rescue-op-cm-omar-abdullah-seeks-assistance-from-centre"
-    ],
-    [
-     "Outlook, 1 Jan",
-     "https://www.outlookindia.com/national/could-not-have-imagined-such-a-heavy-death-toll-omar-abdullah-after-gurez-avalanche"
-    ],
-    [
-     "The Pioneer, 31 Dec",
-     "https://dailypioneer.com/india/gurez-avalanche-omar-abdullah-over-60-feared-dead"
-    ],
-    [
-     "The Week, 1 Jan",
-     "https://www.theweek.in/news/india/2027/01/01/jammu-and-kashmir-weather-alert-avalanche-warning.html"
-    ],
-    [
-     "Kashmir Horizon, 1 Jan",
-     "https://thekashmirhorizon.com/2027/01/01/imd-issues-advisory-ahead-of-anticipated-rain-snowfall-spell-across-jk-from-january-01-to-08/"
-    ]
-   ],
-   "where": {
-    "n": "Gurez Valley, Jammu and Kashmir",
-    "lat": 34.6,
-    "lon": 74.9
-   }
-  },
-  {
-   "id": "in-zimbabwe-eden-training",
-   "scope": "IN",
-   "cat": "sports",
-   "emoji": "🏏",
-   "date": "2027-01-01",
-   "kind": "news",
-   "x": {
-    "t": "Zimbabwe's cricket team practises in Kolkata",
-    "b": [
-     "[[zim-zimbabwe|Zimbabwe]]'s cricket team has come to India. The players have started practising at [[zim-eden|Eden Gardens]] in Kolkata.",
-     "They will play India in three [[zim-odi|one-day matches]]. The first match is on 3 January in Kolkata.",
-     "Zimbabwe last came to India for a series like this in 2002. That was more than 20 years ago!"
-    ]
-   },
-   "o": {
-    "t": "Zimbabwe train at Eden Gardens before first India tour since 2002",
-    "b": [
-     "[[zim-zimbabwe|Zimbabwe]]'s men's cricket team has started training at [[zim-eden|Eden Gardens]] in Kolkata, the news agency PTI and the website India.com reported on 1 January. The team is in India to play three [[zim-odi|one-day internationals]] (ODIs), matches between two countries that are finished in a single day.",
-     "It is Zimbabwe's first [[zim-bilateral|bilateral]] tour of India since 2002, 24 years ago. A bilateral series is one played between just two countries, rather than a tournament with many teams. Sikandar Raza captains Zimbabwe, and Shreyas Iyer captains India.",
-     "The first match is at Eden Gardens on Sunday 3 January. The teams then play in Hyderabad on 6 January and in Mumbai on 9 January. Training at the ground early helps visiting players get used to the pitch before the real games begin."
-    ]
-   },
-   "think": "If you were visiting another country to play a sport, what would you want to practise first, and why?",
-   "quiz": {
-    "q": "In which city is the first match of the series?",
-    "a": [
-     "Mumbai",
-     "Hyderabad",
-     "Kolkata",
-     "Nagpur"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "PTI via Outlook India, 1 Jan",
-     "https://www.outlookindia.com/sports/cricket/zimbabwe-india-tour-training-new-years-eve-eden-gardens-odi-series"
-    ],
-    [
-     "India.com, 1 Jan",
-     "https://www.india.com/sports/cricket/after-24-years-zimbabwe-return-to-india-begin-practice-at-eden-gardens-ahead-of-odi-series-8558737/"
-    ],
-    [
-     "Willow via Yahoo Sports, 31 Dec",
-     "https://sports.yahoo.com/cricket/articles/india-vs-zimbabwe-sikandar-raza-111100296.html"
-    ],
-    [
-     "ICC, 14 Dec",
-     "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/zimbabwe-name-squad-for-odi-series-in-india"
-    ],
-    [
-     "Deccan Herald, 23 Dec",
-     "https://deccanherald.com/sports/cricket/india-vs-zimbabweshreyas-iyer-named-captain-for-three-match-odi-series-4264637"
-    ]
-   ],
-   "where": {
-    "n": "Eden Gardens, Kolkata",
-    "lat": 22.6,
-    "lon": 88.3
-   }
-  },
-  {
-   "id": "g-sweet-protein-thaumatin",
+   "id": "g-un-first-woman-leader",
    "scope": "global",
-   "cat": "science",
-   "emoji": "🍬",
-   "date": "2026-12-31",
+   "cat": "civics",
+   "emoji": "🇺🇳",
+   "date": "2027-01-01",
    "kind": "news",
    "x": {
-    "t": "How a super sweet fruit protein works on your tongue",
+    "t": "A woman leads the United Nations for the first time",
     "b": [
-     "Your tongue has tiny [[sweet-receptor|sweet sensors]]. Each one works like a lock.",
-     "Sugar fits inside like a key. Then the lock closes, and you taste sweet.",
-     "Scientists in New York studied [[sweet-thaumatin|thaumatin]]. It comes from a fruit in West Africa. It is too big to fit inside. So it grabs the outside and closes the lock anyway. Scientists say this could help them make new sweet things for food."
+     "The [[unl-un|United Nations]] is a group of 193 countries. It has a new leader for now.",
+     "Her name is [[unl-pollard|Catherine Pollard]]. She comes from Guyana. She is the first woman to lead the United Nations.",
+     "She is a [[unl-caretaker|caretaker]]. That means she looks after the job for two months. Countries are still choosing the next leader."
     ]
    },
    "o": {
-    "t": "How a super sweet fruit protein switches on our taste sensor",
+    "t": "The UN has a caretaker leader, the first woman in the job",
     "b": [
-     "Columbia University scientists in New York have found how [[sweet-thaumatin|thaumatin]], a sweet protein made by a West African fruit, switches on the human [[sweet-receptor|sweet taste receptor]], a sensor that works like a lock. Proteins are natural substances that living things make. Comparing their tiniest pieces, called molecules, thaumatin is more than 100,000 times sweeter than table sugar. Their study appeared in the journal Cell on 31 December 2026.",
-     "Sugar fits into a pocket on the receptor like a key, and the pocket closes. Thaumatin is more than 60 times larger than a sugar molecule, far too big to fit. Using [[sweet-cryoem|cryo-electron microscopy]], which shows the 3D shape of frozen molecules, the team found that thaumatin grips the outside and forces the pocket shut.",
-     "Charles Zuker, the study's senior scientist, said thaumatin \"hijacks\", or takes over, the receptor's own switch. He said the findings could help scientists design new protein sweeteners."
+     "[[unl-pollard|Catherine Pollard]], from Guyana, is the [[unl-caretaker|caretaker]] Secretary-General, or leader, of the [[unl-un|United Nations]] (UN), a group of 193 countries with headquarters in New York. Her two-month term began on 1 January, the date set by the [[unl-ga|General Assembly]], the UN's news service, UN News, said. It said she is the first woman to lead the UN.",
+     "She was picked in two steps. The [[unl-sc|Security Council]], a group of 15 countries, recommended her. Then the General Assembly, where every member sits, appointed her on 23 December. The Council could not agree in time on who should follow António Guterres, the news agency AP and Al Jazeera reported.",
+     "A caretaker looks after a job for a short time. Pollard is due to serve until 28 February and will not be considered for the permanent post, UN News said. The Council has two months to agree on the next Secretary-General, AP reported."
     ]
    },
-   "think": "If scientists could design a brand new sweet ingredient, what would you want it to be like, and why?",
+   "think": "If your class could not agree on a new captain, who should look after things until you decide?",
    "quiz": {
-    "q": "Why can't thaumatin fit into the pocket of the sweet taste receptor?",
+    "q": "How long is Catherine Pollard's term as caretaker leader of the UN?",
     "a": [
-     "It is far too big",
-     "It is too cold",
-     "It is too salty",
-     "It is far too small"
+     "Two weeks",
+     "Two months",
+     "Two years",
+     "Ten years"
     ],
-    "c": 0
+    "c": 1
    },
    "src": [
     [
-     "Columbia University Zuckerman Institute via EurekAlert, 31 Dec",
-     "https://www.eurekalert.org/news-releases/1157418"
+     "UN News, 23 Dec",
+     "https://news.un.org/en/story/2026/12/1169065"
     ],
     [
-     "Tech Explorist, 1 Jan",
-     "https://www.techexplorist.com/fruit-protein-thaumatin-sweeter-than-sugar/122140/"
+     "AP via CP24, 30 Dec",
+     "https://www.cp24.com/news/world/2026/12/30/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers/"
+    ],
+    [
+     "Al Jazeera, 23 Dec",
+     "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+    ],
+    [
+     "UN News, 3 Jun",
+     "https://news.un.org/en/story/2026/06/1167636"
+    ],
+    [
+     "Reuters via Times of Israel, 3 Jun",
+     "https://www.timesofisrael.com/germany-misses-out-as-five-new-countries-elected-as-un-security-council-members/amp/"
     ]
    ],
    "where": {
-    "n": "New York, USA",
-    "lat": 40.8,
+    "n": "United Nations headquarters, New York",
+    "lat": 40.7,
     "lon": -74.0
    }
   },
   {
-   "id": "g-california-rain-rose-parade",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🌧️",
+   "id": "in-kuno-five-cubs-new-year",
+   "scope": "IN",
+   "cat": "nature",
+   "emoji": "🐆",
    "date": "2027-01-01",
    "kind": "news",
    "x": {
-    "t": "Big storm moves California's Rose Parade to 2 January",
+    "t": "Five cheetah cubs are born on New Year's Day",
     "b": [
-     "Helpers in California, in the USA, are keeping people safe during a big storm.",
-     "The storm brought heavy rain and some flooding. Some people were told to leave home for a while to stay safe. Some roads were closed.",
-     "The Rose [[parade|Parade]] in [[crp-pasadena|Pasadena]] is usually held on New Year's Day. Because of the storm, it was moved. It will now take place on Saturday 2 January."
+     "Five baby [[kuno-cheetah|cheetahs]] were born on New Year's Day. Their mother is called Veera.",
+     "They live in [[kuno-park|Kuno National Park]] in Madhya Pradesh. India now has 68 cheetahs. Before the cubs came, there were 63.",
+     "India is bringing cheetahs back. This is called [[kuno-reintro|reintroduction]]. A minister congratulated the park team and the animal doctors."
     ]
    },
    "o": {
-    "t": "California storm moves the Rose Parade to Saturday 2 January",
+    "t": "Five cubs on New Year's Day take India's cheetah count to 68",
     "b": [
-     "Officials in California, in the USA, have been working to keep people safe during a powerful winter storm. The storm brought heavy rain, flooding and [[crp-mudslide|mudslides]] to Southern and Central California, The Weather Channel and news agencies reported. Officials ordered [[crp-evac|evacuations]], telling people in some areas to leave their homes, and closed some highways.",
-     "On Thursday 31 December, a [[crp-tornado|tornado]] touched down in Altadena, near Los Angeles. A tornado is a spinning column of air that reaches from a storm cloud to the ground. It was rated at least EF0, the lowest level of tornado strength.",
-     "Because of the storm, organisers moved the famous Rose [[parade|Parade]] in [[crp-pasadena|Pasadena]] from New Year's Day to Saturday 2 January. They confirmed the new date on 31 December. Organisers said it is the first time in the parade's history that it has been postponed."
+     "Five [[kuno-cheetah|cheetah]] cubs were born at [[kuno-park|Kuno National Park]] in Madhya Pradesh on 1 January 2027. Their mother, Veera, is seven years old. This is her second [[kuno-litter|litter]], a group of babies born together. Environment Minister Bhupender Yadav announced the births, the public broadcaster News On AIR and the news agency ANI reported.",
+     "India now has 68 cheetahs, and 49 of them were born in India. That is five more than the 63 counted before the cubs arrived. The births are part of Project Cheetah. The newspaper Free Press Journal said the project aims at [[kuno-reintro|reintroduction]]: bringing an animal back to a place where it once lived.",
+     "The minister congratulated the Kuno team, including vets and field staff. Forest officials are now closely watching the health and safety of Veera and her cubs, the Free Press Journal reported."
     ]
    },
-   "think": "Organisers moved the parade to keep people safe. Has the weather ever changed your plans? What did you do instead?",
+   "think": "The new year began with five new cubs. What would a park team need to do to help baby wild animals grow up safely?",
    "quiz": {
-    "q": "What day was the Rose Parade moved to?",
+    "q": "How many cheetahs does India have now, after the five cubs were born?",
     "a": [
-     "Thursday 31 December",
-     "Saturday 2 January",
-     "Sunday 3 January",
-     "Monday 4 January"
+     "5",
+     "49",
+     "63",
+     "68"
     ],
-    "c": 1
+    "c": 3
    },
    "src": [
     [
-     "Reuters via GMA News, 1 Jan",
-     "https://www.gmanetwork.com/news/topstories/world/1014264/rose-parade-in-california-moved-to-saturday-due-to-storm-forecast-postponed-for-first-time/story/"
+     "News On AIR, 1 Jan",
+     "https://newsonair.gov.in/kuno-national-park-welcomes-five-cheetah-cubs-on-new-years-day/"
     ],
     [
-     "LAist, 30 Dec",
-     "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement"
+     "Free Press Journal, 1 Jan",
+     "https://www.freepressjournal.in/bhopal/kuno-welcomes-5-cheetah-cubs-on-new-years-day-indias-cheetah-population-rises-to-68"
     ],
     [
-     "The Weather Channel, 31 Dec",
-     "https://weather.com/2026/12/31/storms/severe/storm-slams-california-with-flooding-a-tornado-and-feet-of-snow"
-    ],
-    [
-     "Saudi Gazette (agencies), 1 Jan",
-     "https://saudigazette.com.sa/article/667371/world/southern-california-braces-for-potentially-catastrophic-incoming-storm"
+     "ANI via Asianet Newsable, 1 Jan",
+     "https://newsable.asianetnews.com/india/five-cheetah-cubs-born-to-veera-at-kuno-national-park-on-new-years-day-articleshow-g09mtdd"
     ]
    ],
    "where": {
-    "n": "Pasadena, California, USA",
-    "lat": 34.1,
-    "lon": -118.1
+    "n": "Kuno National Park",
+    "lat": 25.7,
+    "lon": 77.2
    }
   },
   {
-   "id": "g-pope-peace-day-ai",
-   "scope": "global",
-   "cat": "tech",
-   "emoji": "🕊️",
-   "date": "2027-01-01",
+   "id": "in-cricket-la28-qualified",
+   "scope": "IN",
+   "cat": "sports",
+   "emoji": "🏏",
+   "date": "2026-12-31",
    "kind": "news",
    "x": {
-    "t": "The Pope's peace message is about AI",
+    "t": "India's cricket team is going to the Olympics",
     "b": [
-     "Pope Leo XIV leads the Catholic Church. On 1 January, he led a church service in [[pope-basilica|St Peter's Basilica]].",
-     "The Catholic Church calls this day the [[pope-peaceday|World Day of Peace]]. His peace message this year was about [[pope-ai|artificial intelligence]], or AI. AI is computer programs that can learn.",
-     "The Pope said people want peace and freedom more and more. He asked that technology be used for peace."
+     "India's men's cricket team will play at the 2028 Olympics. The Games are in Los Angeles, USA.",
+     "Only six teams can play. Four got in because of their [[la28-ranking|ranking]]. A ranking is a list that puts teams in order.",
+     "India, Great Britain, Australia and South Africa are in. The USA is in as the [[la28-host|host]]. One place is still open."
     ]
    },
    "o": {
-    "t": "Pope Leo XIV's World Day of Peace message focuses on AI",
+    "t": "India qualifies for Olympic cricket at Los Angeles 2028",
     "b": [
-     "Pope Leo XIV, the leader of the Catholic Church, led Mass in [[pope-basilica|St Peter's Basilica]] in Vatican City on 1 January 2027, the Associated Press (AP) and Vatican News reported. Mass is the main Catholic church service. The Catholic Church marks 1 January as the [[pope-peaceday|World Day of Peace]].",
-     "His written message for the day is about [[pope-ai|artificial intelligence]] (AI): computer systems that learn patterns from huge amounts of information and can then answer questions or make choices. AP said the message calls for \"disarming technology\". To disarm means to take weapons away. Vatican News put it as \"Politics must disarm technology to serve peace\".",
-     "In his [[pope-homily|homily]], a talk during Mass, the Pope said \"the thirst for peace and freedom is growing\". He also said that neither power nor fast progress in technology can guarantee salvation, which in Christian belief means being saved by God."
+     "India's men's cricket team has qualified for the 2028 Olympic Games in Los Angeles, USA. The [[la28-icc|International Cricket Council]] (ICC), cricket's world body, confirmed five of the six teams on 31 December. The matches will be [[la28-t20|T20]], a short form of cricket with 20 overs for each side.",
+     "Four teams qualified through the ICC's T20 [[la28-ranking|rankings]], a list that orders teams by results. The top-ranked eligible team from each of four regions on 31 December got a place: India for Asia, Great Britain for Europe, Australia for Oceania and South Africa for Africa. Great Britain qualified through England's ranking. The USA plays as [[la28-host|host]].",
+     "The ICC said cricket is returning to the Olympics for the first time in 128 years. The sixth place is due to be decided at a [[la28-qualifier|qualifier]] in Bangladesh from 5 to 13 February 2028. Eight teams are due to play for that one place."
     ]
    },
-   "think": "AI tools can help with homework, games and drawing. What is one job you would happily give to an AI, and one choice you think a person should always make?",
+   "think": "If you could add one sport or game to the Olympics, which would you choose, and why?",
    "quiz": {
-    "q": "What was the Pope's written peace message for 2027 about?",
+    "q": "How did India's men's team earn its place at the 2028 Olympics?",
     "a": [
-     "Space travel",
-     "Artificial intelligence",
-     "Football",
-     "Ocean animals"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "AP via AOL, 1 Jan",
-     "https://www.aol.com/articles/pope-years-message-urges-peace-102143000.html"
-    ],
-    [
-     "Vatican News, 1 Jan",
-     "https://vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html"
-    ]
-   ],
-   "where": {
-    "n": "Vatican City",
-    "lat": 41.9,
-    "lon": 12.5
-   }
-  },
-  {
-   "id": "g-kyrgyzstan-plastic-bags",
-   "scope": "global",
-   "cat": "planet",
-   "emoji": "🛍️",
-   "date": "2027-01-01",
-   "kind": "news",
-   "x": {
-    "t": "Kyrgyzstan says no to plastic bags",
-    "b": [
-     "[[kyr-kyrgyzstan|Kyrgyzstan]] is a country in Central Asia. From 1 January, nobody there can make, sell or give away plastic bags.",
-     "The bags are made of a plastic called [[kyr-polyethylene|polyethylene]]. The aim is to use fewer plastic bags and protect nature.",
-     "One area, [[kyr-issykkul|Issyk-Kul]], tried the ban first in 2023. Now the whole country is doing it."
-    ]
-   },
-   "o": {
-    "t": "Kyrgyzstan's ban on plastic bags begins across the country",
-    "b": [
-     "A ban on making, selling and giving away plastic bags took effect across [[kyr-kyrgyzstan|Kyrgyzstan]], a country in Central Asia, on 1 January 2027, the national news agency Kabar and the news site open.kg reported. The ban covers bags made of [[kyr-polyethylene|polyethylene]], a light, bendy plastic used for thin shopping bags.",
-     "The country did not start from nothing. A trial version, called a [[kyr-pilot|pilot]], has run in the [[kyr-issykkul|Issyk-Kul]] region since 2023. A pilot tests an idea in one place first, so people can learn from it before it is used everywhere.",
-     "Both reports said the aim is to cut the use of plastic bags and protect the environment. Neither report said what shoppers will use instead, or what happens to people who break the rule."
-    ]
-   },
-   "think": "What could your family use instead of plastic bags when you go shopping?",
-   "quiz": {
-    "q": "Where did Kyrgyzstan first try out its plastic bag ban?",
-    "a": [
-     "The Issyk-Kul region",
-     "The capital city",
-     "One supermarket",
-     "A school playground"
+     "It was Asia's top-ranked eligible team in the ICC T20 rankings",
+     "It won a qualifier in Bangladesh",
+     "It is the host country",
+     "It won the last Olympic cricket event"
     ],
     "c": 0
    },
    "src": [
     [
-     "Kabar, 1 Jan",
-     "https://en.kabar.kg/news/kyrgyzstans-nationwide-plastic-bag-ban-takes-effect/"
+     "ICC, 31 Dec",
+     "https://www.icc-cricket.com/news/five-men-s-teams-confirm-qualification-for-la28"
     ],
     [
-     "open.kg, 1 Jan",
-     "https://open.kg/en/news/local-news/152067-v-kyrgyzstane-s-1-janvarja-vvoditsja-zapret-na-proizvodstvo-i-prodazhu-polijetilenovyh-paketov.html"
+     "ANI via The Tribune, 31 Dec",
+     "https://www.tribuneindia.com/news/cricket-at-olympics-2028/india-among-teams-confirmed-for-mens-womens-cricket-at-la28-olympics"
+    ],
+    [
+     "News On AIR, 1 Jan",
+     "https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf"
     ]
    ],
    "where": {
-    "n": "Kyrgyzstan",
-    "lat": 41.5,
-    "lon": 74.6
+    "n": "Los Angeles, USA",
+    "lat": 34.1,
+    "lon": -118.2
    }
   },
   {
-   "id": "g-united-cup-opener",
+   "id": "g-greece-under15-social-media",
    "scope": "global",
-   "cat": "sports",
-   "emoji": "🎾",
+   "cat": "tech",
+   "emoji": "📱",
    "date": "2027-01-01",
    "kind": "news",
    "x": {
-    "t": "Croatia win the first contest of the United Cup tennis event",
+    "t": "Greece's social media rule for under-15s begins",
     "b": [
-     "The [[uc-united-cup|United Cup]] is a tennis event for teams. Men and women play on the same team for their country.",
-     "The first contest was in [[uc-perth|Perth]], Australia. Croatia played Kazakhstan. Each country won one singles match. Singles means one player against another.",
-     "Then came a [[uc-mixed-doubles|mixed doubles]] match. One man and one woman played on each side. Croatia won it, so Croatia won 2-1."
+     "[[gsm-greece|Greece]] has a new rule. Children under 15 can no longer have [[gsm-social|social media]] accounts.",
+     "The rule began on 1 January. The companies that run the apps must check how old people are.",
+     "Greece's government says the rule is needed. A doctor who works with children thinks some may use the apps in secret."
     ]
    },
    "o": {
-    "t": "Croatia beat Kazakhstan 2-1 in the opening tie of the United Cup",
+    "t": "Greece's ban on social media accounts for under-15s starts",
     "b": [
-     "Croatia beat Kazakhstan 2-1 on Friday 1 January in [[uc-perth|Perth]], Australia, in the first [[uc-tie|tie]] of the 2027 [[uc-united-cup|United Cup]], the news agencies AAP and Belga reported. A tie is a contest between two countries made up of several matches. In this team event, men and women play together for their country.",
-     "Each tie has a men's singles, a women's singles and a [[uc-mixed-doubles|mixed doubles]] match, where one man and one woman play on each side. Dino Prizmic of Croatia beat Aleksandr Shevchenko 4-6, 6-3, 6-4. Then Yulia Putintseva of Kazakhstan beat Donna Vekic 7-5, 6-3, so the tie was level at 1-1.",
-     "The mixed doubles decided it. Vekic and Mate Pavic beat Shevchenko and Zhibek Kulambayeva 6-4, 2-6, 10-3. The last part was a [[uc-tiebreak|match tiebreak]], a short game played to settle the match. More United Cup ties are being played in Perth and Sydney."
+     "Since 1 January, children under 15 in [[gsm-greece|Greece]] can no longer hold [[gsm-social|social media]] accounts, the news agency AP and the Australian broadcaster ABC reported. Greece's parliament passed the law in October. The companies that run the platforms must carry out [[gsm-agecheck|age verification]], checking how old each user is.",
+     "Prime Minister Kyriakos Mitsotakis called the move \"difficult but necessary\", ABC reported. AP reported that Dimitris Papastergiou, the Minister of Digital Governance, said it is \"not the perfect law\".",
+     "Others doubt it will work. Athanasios Kanellopoulos, a [[gsm-psych|psychiatrist]] for children and teenagers, called the ban \"the easy answer to a difficult question\", AP reported. He expects some children to keep using social media and hide it from adults. Australia began a rule for under-16s in December 2025, and AP and Euronews reported that some children there got round the age checks. The United Kingdom plans an under-16 rule from May."
     ]
    },
-   "think": "In the United Cup, men and women play on the same team. What games or sports do you know where everyone can play together on one team?",
+   "think": "What would you miss, and what would you not miss, if you had no social media until you were 15?",
    "quiz": {
-    "q": "Which match decided the tie between Croatia and Kazakhstan?",
+    "q": "Under Greece's new rule, who must check how old users are?",
     "a": [
-     "The men's singles",
-     "The women's singles",
-     "The mixed doubles",
-     "A penalty shootout"
+     "Parents",
+     "Teachers",
+     "The companies that run the platforms",
+     "The children themselves"
     ],
     "c": 2
    },
    "src": [
     [
-     "AAP via Yahoo Australia, 1 Jan",
-     "https://au.news.yahoo.com/croatia-beat-kazakhstan-kickstart-united-091152219.html"
+     "AP via CP24, 30 Dec",
+     "https://www.cp24.com/news/world/2026/12/30/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day/"
     ],
     [
-     "Belga via La Libre, 1 Jan",
-     "https://www.lalibre.be/dernieres-depeches/2027/01/01/united-cup-de-tennis-la-croatie-entame-son-parcours-par-un-succes-face-au-kazakhstan-O2NBSP3LDZBLBIOCANQEVPZSI4/"
+     "ABC News Australia, 1 Jan",
+     "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486"
     ],
     [
-     "ATP Tour, 1 Jan",
-     "https://www.atptour.com/en/news/croatia-kazakhstan-united-cup-2027-friday"
-    ],
-    [
-     "ATP Tour schedule, 1 Jan",
-     "https://www.atptour.com/en/news/united-cup-2027-schedule"
+     "Euronews, 30 Dec",
+     "https://www.euronews.com/2026/12/30/social-media-bans-children-european-countries-restrictions-2027"
     ]
    ],
    "where": {
-    "n": "Perth, Australia",
-    "lat": -32.0,
-    "lon": 115.9
+    "n": "Greece",
+    "lat": 39.1,
+    "lon": 21.8
    }
+  },
+  {
+   "id": "in-delhi-air-2026",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌤️",
+   "date": "2026-12-31",
+   "kind": "news",
+   "x": {
+    "t": "Delhi's air was cleaner in 2026",
+    "b": [
+     "[[delhi-air-delhi|Delhi]] is India's capital city. Its air was cleaner in 2026 than in most recent years.",
+     "Air is measured with a number called the [[delhi-air-aqi|Air Quality Index]]. A lower number means cleaner air. Delhi's [[delhi-air-average|average]] for 2026 was 187.",
+     "That is the lowest since 2018, apart from 2020. The numbers were much higher in November and December. Officials have plans to cut pollution from vehicles, factories and dust."
+    ]
+   },
+   "o": {
+    "t": "Delhi's 2026 air number is its lowest since 2018, apart from 2020",
+    "b": [
+     "[[delhi-air-delhi|Delhi]]'s [[delhi-air-average|average]] [[delhi-air-aqi|Air Quality Index]] (AQI) for 2026 was 187, the [[delhi-air-caqm|Commission for Air Quality Management]] said on 31 December, The Patriot newspaper reported. The public broadcaster News On AIR gave the same figure. The AQI shows how clean the air is: a lower number means cleaner air. It was Delhi's lowest average since 2018, apart from 2020.",
+     "Days are sorted into bands, from 'good' to 'severe'. Delhi had 226 days in the 'good' to 'moderate' bands and two 'severe' days. Late in the year the air was less clean: November averaged 299 and December 270.",
+     "India's environment ministry credited steady work by the Commission and others. Official plans target pollution from vehicles, factories and dust. A research group, the Centre for Research on Energy and Clean Air, found Delhi's air went over India's daily limits on most days, the news agency PTI reported. The Commission expects more improvement."
+    ]
+   },
+   "think": "What could people in a big city do to help keep the air clean?",
+   "quiz": {
+    "q": "What does a lower Air Quality Index number mean?",
+    "a": [
+     "Cleaner air",
+     "Dirtier air",
+     "Colder weather",
+     "More traffic"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "News On AIR, 1 Jan",
+     "https://newsonair.gov.in/bulletins-detail-category/morning-news/"
+    ],
+    [
+     "The Patriot, 31 Dec",
+     "https://thepatriot.in/delhi-ncr/delhi-records-average-aqi-of-187-in-2026-lowest-since-2018-barring-pandemic-year-93900"
+    ],
+    [
+     "PTI via The Week, 29 Dec",
+     "https://www.theweek.in/wire-updates/national/2026/12/29/delhi-records-226-clean-air-days-in-2026-annual-average-aqi-improves-to-187-govt.html"
+    ],
+    [
+     "Press Information Bureau, 24 Dec",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354870&reg=48&lang=2"
+    ],
+    [
+     "PTI via Outlook India, 29 Dec",
+     "https://www.outlookindia.com/national/delhi-breached-who-air-quality-guidelines-on-nearly-99-of-days-analysis"
+    ]
+   ],
+   "where": {
+    "n": "Delhi",
+    "lat": 28.6,
+    "lon": 77.2
+   }
+  },
+  {
+   "id": "g-new-animals-2026",
+   "scope": "global",
+   "cat": "nature",
+   "emoji": "🐾",
+   "date": "2026-12-30",
+   "kind": "news",
+   "x": {
+    "t": "Looking back: new animals science met in 2026",
+    "b": [
+     "Scientists are still finding animals they had not named before. Here are some from 2026.",
+     "One is a wild cat from a forest in South America. It is smaller than a house cat. Another is a small blue octopus from deep in the sea.",
+     "A monkey in the [[na-drc|Democratic Republic of Congo]] has orange around its lips. Four [[na-plantbug|plant bugs]] were named after the singer Taylor Swift."
+    ]
+   },
+   "o": {
+    "t": "Looking back: the new animals scientists described in 2026",
+    "b": [
+     "Scientists are still finding animals new to science. Round-ups of 2026 by the US television station WCVB, the magazine Science News and the radio network NPR list new [[na-species|species]], meaning kinds of living thing, that scientists described during the year.",
+     "One is Leopardus tilcayo, a wild cat from a forest in South America that is smaller than a house cat. WCVB and Science News said it is the first new cat species described in more than 100 years. WCVB and NPR said a new penguin species was the first in over a century.",
+     "Both lists include a small blue octopus from deep water near the [[na-galapagos|Galapagos Islands]], a monkey with orange around its lips in the [[na-drc|Democratic Republic of Congo]], and four [[na-plantbug|plant bugs]] from Australia named after Taylor Swift, a singer. WCVB said scientists do not yet know how many of the cats live in the wild."
+    ]
+   },
+   "think": "If you found an animal that was new to science, what would you name it, and why?",
+   "quiz": {
+    "q": "What colour is around the lips of the new monkey from the Democratic Republic of Congo?",
+    "a": [
+     "Orange",
+     "Green",
+     "Purple",
+     "Silver"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "WCVB, 30 Dec",
+     "https://www.wcvb.com/article/new-species-discovered-2026/74813097"
+    ],
+    [
+     "Science News, 23 Dec",
+     "https://sciencenews.org/article/new-species-discovered-2026-best-2026"
+    ],
+    [
+     "NPR via NPR Illinois, 30 Dec",
+     "https://www.nprillinois.org/2026-12-30/a-tiny-shew-a-spotted-cat-and-2026s-other-animal-discoveries"
+    ]
+   ]
+  },
+  {
+   "id": "in-railways-2027-plans",
+   "scope": "IN",
+   "cat": "tech",
+   "emoji": "🚆",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "A bigger ticket computer for India's trains",
+    "b": [
+     "Lots of people book train tickets at the same time. A big [[rail-prs|computer system]] handles the bookings.",
+     "Now it can handle about 25,000 tickets each minute. The new one should handle 150,000. That is six times more.",
+     "The Railway Minister said this on 1 January. He also wants 24 new [[rail-amrit|Amrit Bharat]] trains this year."
+    ]
+   },
+   "o": {
+    "t": "Railways plans 24 new trains and a much bigger ticket system",
+    "b": [
+     "Railway Minister Ashwini Vaishnaw set out plans for 2027 on 1 January, the public broadcaster News On AIR reported. The government aims to introduce 24 [[rail-amrit|Amrit Bharat]] trains this year. These trains have general and sleeper coaches, and 88 are running now. A general ticket costs 344 rupees for about 1,000 kilometres.",
+     "The [[rail-prs|Passenger Reservation System]], the computer system that books train seats, is also due to be renewed. Its [[rail-capacity|capacity]] is how many bookings it can handle at once. Today that is about 25,000 tickets a minute, The Indian Awaaz and Oneindia reported. The new system should handle 1.5 [[rail-lakh|lakh]], or 150,000, a minute. That is a sixfold rise, meaning six times as many.",
+     "A bigger capacity matters when huge numbers of people try to book in the same minute. The reports gave slightly different dates for the change, between the middle of May and June this year."
+    ]
+   },
+   "think": "When lots of people want the same thing at the same moment, like train tickets, what are fair ways to decide who gets them?",
+   "quiz": {
+    "q": "About how many tickets a minute should the new reservation system handle?",
+    "a": [
+     "25,000",
+     "88,000",
+     "150,000",
+     "344,000"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "News On AIR, 1 Jan",
+     "https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf"
+    ],
+    [
+     "The Indian Awaaz, 1 Jan",
+     "https://theindianawaaz.com/railways-to-introduce-24-amrit-bharat-trains-this-year/"
+    ],
+    [
+     "Oneindia, 1 Jan",
+     "https://www.oneindia.com/india/24-amrit-bharat-trains-ai-ticket-booking-to-first-bullet-train-whats-changing-for-indian-railways-8306185.html"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "g-uk-smokefree-generation",
+   "scope": "global",
+   "cat": "civics",
+   "emoji": "🚭",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "A new UK law about cigarettes and today's children",
+    "b": [
+     "The [[ukt-uk|United Kingdom]] has a new law about cigarettes. It began on 1 January.",
+     "Shops will never be allowed to sell cigarettes to today's children. That stays true even when they grow up.",
+     "Shops must check how old buyers are. The aim is for today's children never to start smoking."
+    ]
+   },
+   "o": {
+    "t": "UK law to raise a 'smoke-free generation' begins",
+    "b": [
+     "A new law began in the [[ukt-uk|United Kingdom]] on 1 January 2027. Shops may not sell [[ukt-tobacco|tobacco]] to anyone born on or after 1 January 2009, the news agency AP and the Australian broadcaster ABC reported. The rule also covers herbal smoking products and cigarette papers.",
+     "The law changes things slowly, one birthday at a time. Before, AP reported, shops could not sell tobacco to anyone under 18. Now the [[ukt-ageofsale|age of sale]], the youngest age at which a shop may sell something, is due to rise each year. So the people the law covers will stay too young to be sold tobacco, even as adults.",
+     "Shops must check customers' ages, and [[ukt-council|local councils]] will enforce the law, both reports said. New Zealand passed a similar law, but a later government cancelled it before it began. The UK's age of sale is due to keep rising each year."
+    ]
+   },
+   "think": "Why might a country choose to change a rule a little each year instead of all at once?",
+   "quiz": {
+    "q": "The UK's new tobacco law covers people born on or after which date?",
+    "a": [
+     "1 January 1999",
+     "1 January 2019",
+     "1 January 2009",
+     "1 January 2027"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "AP via PBS NewsHour, 1 Jan",
+     "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation"
+    ],
+    [
+     "ABC News Australia, 1 Jan",
+     "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486"
+    ]
+   ],
+   "where": {
+    "n": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.0
+   }
+  },
+  {
+   "id": "g-four-hills-new-year-jump",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🎿",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "Swiss ski jumper wins the New Year's jump",
+    "b": [
+     "[[fh-skijump|Ski jumpers]] slide down a tall ramp and fly through the air. On 1 January, Gregor Deschwanden of Switzerland won a big contest in Germany.",
+     "It is part of the [[fh-fourhills|Four Hills Tournament]]. Jumpers visit four hills, and their points are added up.",
+     "This winter, women have their own Four Hills for the first time. The next jumps are due in Austria this weekend."
+    ]
+   },
+   "o": {
+    "t": "Deschwanden wins windy New Year's jump at the Four Hills",
+    "b": [
+     "Gregor Deschwanden of Switzerland won the New Year's [[fh-skijump|ski jumping]] competition in [[fh-garmisch|Garmisch-Partenkirchen]], Germany, on Friday 1 January. He jumped 136 metres, the ski federation FIS and the Swiss news agency Keystone-SDA reported. Strong wind meant the second round was cancelled. Marius Lindvik of Norway was third.",
+     "The event is part of the 75th [[fh-fourhills|Four Hills Tournament]]. Jumpers compete on four hills in Germany and Austria, and their points are added up. Lindvik, who won the first event in Oberstdorf, still leads the [[fh-overall|overall standings]], the table of total points. Deschwanden is now second, Keystone-SDA reported.",
+     "This winter, women have their own Four Hills Tournament for the first time, the news agencies Reuters and dpa reported. Eirin Maria Kvandal of Norway won its first event on 28 December. The women are due to jump in [[fh-innsbruck|Innsbruck]], Austria, on Saturday 2 January, and the men on Sunday."
+    ]
+   },
+   "think": "Women are jumping at the Four Hills Tournament for the first time. Why might it matter to be part of a famous event?",
+   "quiz": {
+    "q": "Why was the New Year's jump decided after only one round?",
+    "a": [
+     "Strong wind stopped the second round",
+     "Heavy snow covered the hill",
+     "The lights went out",
+     "The jumpers asked to stop early"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "FIS, 1 Jan",
+     "https://www.fis-ski.com/ski-jumping/news/2026-27/deschwanden-wins-in-garmisch-after-second-round-cancellation"
+    ],
+    [
+     "Keystone-SDA via blue News, 1 Jan",
+     "https://bluewin.ch/en/sport/deschwanden-becomes-the-third-swiss-athlete-to-win-the-new-year-s-ski-jumping-competition-li.3736777"
+    ],
+    [
+     "skispringen.com, 1 Jan",
+     "https://www.skispringen.com/wind-abbruch-bei-vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-partenkirchen/"
+    ],
+    [
+     "Reuters via The Star, 29 Dec",
+     "https://www.thestar.com.my/sport/others/2026/12/29/ski-jumping-kvandal-beats-prevc-to-win-inaugural-women039s-four-hills-event"
+    ],
+    [
+     "dpa via Qatar Tribune, 29 Dec",
+     "https://www.qatar-tribune.com/article/271855/sports/kvandal-wins-first-ever-womens-four-hills-ski-jumping-event"
+    ]
+   ],
+   "where": {
+    "n": "Garmisch-Partenkirchen, Germany",
+    "lat": 47.5,
+    "lon": 11.1
+   }
+  },
+  {
+   "id": "in-gst-december-2026",
+   "scope": "IN",
+   "cat": "business",
+   "emoji": "🧾",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "India collected more tax in December",
+    "b": [
+     "A [[gst-tax|tax]] is money paid to the government. India has a tax called [[gst-gst|GST]].",
+     "GST is charged on goods and services. Goods are things you buy. Services are jobs done for you.",
+     "In December, India collected more GST than a year before. It rose by 24 [[gst-percent|per cent]]. That means 24 more for every 100."
+    ]
+   },
+   "o": {
+    "t": "India's GST collection rose 24% in December",
+    "b": [
+     "India collected 2,16,363 [[gst-crore|crore]] rupees in Goods and Services Tax ([[gst-gst|GST]]) in December 2026, the news agencies ANI and IANS reported, using government data released on 1 January. A [[gst-tax|tax]] is money paid to a government. GST is one tax charged on goods and services across the whole country, the newspaper Business Standard explains.",
+     "A crore is ten million. A lakh crore is a million million, so the total was a little over two million million rupees. In December 2025 it was 1,74,550 crore rupees. That is a rise of 24 [[gst-percent|per cent]]: for every 100 rupees collected a year earlier, about 124 were collected this time.",
+     "The figures are [[gst-provisional|provisional]], which means they are early numbers. ANI said they may change slightly when the final count is done."
+    ]
+   },
+   "think": "If you were in charge of a country's tax money, what three things would you spend it on first, and why?",
+   "quiz": {
+    "q": "By how much did GST collections rise in December 2026, compared with December 2025?",
+    "a": [
+     "6 per cent",
+     "12 per cent",
+     "24 per cent",
+     "100 per cent"
+    ],
+    "c": 2
+   },
+   "src": [
+    [
+     "ANI via Public TV, 1 Jan",
+     "https://english.publictv.in/gross-gst-collections-rise-24-pc-yoy-to-rs-2-16-lakh-crore-in-dec-cross-rs-19-1-lakh-crore-in-apr-dec/"
+    ],
+    [
+     "IANS via The Morung Express, 1 Jan",
+     "https://www.morungexpress.com/gst-collections-surge-24-pc-to-rs-216-lakh-crore-in-dec"
+    ],
+    [
+     "Business Standard (what is GST), 2 Jan",
+     "https://www.business-standard.com/amp/about/what-is-goods-and-services-tax"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 20.6,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "g-korea-exports-2026",
+   "scope": "global",
+   "cat": "business",
+   "emoji": "🚢",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "South Korea sold more to the world than ever",
+    "b": [
+     "[[kex-southkorea|South Korea]] is a country in Asia. It sells many things to other countries. These are called [[kex-export|exports]].",
+     "In 2026, its exports grew faster than in any year since 1973. A lot of that came from [[kex-chip|computer chips]].",
+     "Chips are tiny parts that help computers work. Many are now being bought for [[kex-ai|AI]], meaning clever computer programs."
+    ]
+   },
+   "o": {
+    "t": "South Korea's exports grow at fastest rate since 1973",
+    "b": [
+     "[[kex-southkorea|South Korea]] sold goods worth 1.19 [[kex-trillion|trillion]] US dollars to other countries in 2026, its trade ministry said on 1 January 2027. Goods sold abroad are called [[kex-export|exports]]. The total was 68.2% higher than in 2025, the fastest growth since 1973, the news agencies Reuters and AFP reported.",
+     "Much of the rise came from [[kex-chip|semiconductors]], also called computer chips: tiny electronic parts that make phones and computers work. Reuters and AFP said buyers around the world want many more chips for [[kex-ai|artificial intelligence]], or AI, which means computer programs that can do tasks that usually need human thinking.",
+     "The year ended with its busiest month. In December, exports reached 141.3 billion dollars, the highest for any month, the Yonhap news agency reported. Chips made up 74.45 billion dollars of that, and sales to the United States and to China both more than doubled."
+    ]
+   },
+   "think": "Look around your home. Which things were made in another country, and how do you think they reached you?",
+   "quiz": {
+    "q": "South Korea's exports grew in 2026 at the fastest rate since which year?",
+    "a": [
+     "1973",
+     "1953",
+     "1993",
+     "2013"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Reuters via Business Recorder, 1 Jan",
+     "https://www.brecorder.com/news/40456318/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom"
+    ],
+    [
+     "Yonhap via Korea JoongAng Daily, 1 Jan",
+     "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874"
+    ],
+    [
+     "AFP via Insider Paper, 1 Jan",
+     "https://insiderpaper.com/ai-chip-boom-drives-south-korea-exports-to-53-year-high/"
+    ]
+   ],
+   "where": {
+    "n": "South Korea",
+    "lat": 36.5,
+    "lon": 127.8
+   }
+  },
+  {
+   "id": "g-vienna-new-year-concert-2027",
+   "scope": "global",
+   "cat": "culture",
+   "emoji": "🎻",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "A New Year concert heard around the world",
+    "b": [
+     "On 1 January, a famous [[vnyc-orchestra|orchestra]] played a New Year concert in [[vnyc-vienna|Vienna]], Austria. Tugan Sokhiev was its [[vnyc-conductor|conductor]] for the first time. A conductor leads the players.",
+     "A girls' choir sang along in two dance tunes called [[vnyc-polka|polkas]]. Some pieces were new to this concert.",
+     "About 50 million people around the world follow the concert. Next year, Andris Nelsons is due to lead it."
+    ]
+   },
+   "o": {
+    "t": "Vienna's New Year's Concert has a first-time conductor",
+    "b": [
+     "The [[vnyc-orchestra|Vienna Philharmonic]], an orchestra from Austria, played its New Year's Concert on 1 January 2027 in the [[vnyc-musikverein|Musikverein]], a concert hall in Vienna. Tugan Sokhiev was its [[vnyc-conductor|conductor]], the person who leads the players, for the first time, the newspaper Der Standard and the broadcaster ORF reported.",
+     "The programme marked the 200th birthday of the composer Josef Strauss, which falls this year. It included pieces never played at this concert before, the news agency APA reported beforehand. One was by Cécile Chaminade, a French woman composer. The Vienna Girls Choir sang in two [[vnyc-polka|polkas]], lively dance tunes.",
+     "The concert is shown in more than 150 countries, and about 50 million people follow it, the orchestra says. It traditionally ends with the Blue Danube waltz and the Radetzky March. On 1 January 2028, Andris Nelsons is due to conduct, ORF reported. It will be his second New Year's Concert."
+    ]
+   },
+   "think": "If you could choose one piece of music for the whole world to hear on New Year's Day, what would it be, and why?",
+   "quiz": {
+    "q": "Who conducted the Vienna New Year's Concert for the first time on 1 January 2027?",
+    "a": [
+     "Tugan Sokhiev",
+     "Andris Nelsons",
+     "Josef Strauss",
+     "Cécile Chaminade"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "ORF.at, 1 Jan",
+     "https://orf.at/stories/3452555/"
+    ],
+    [
+     "Der Standard, 1 Jan",
+     "https://www.derstandard.at/story/3000000356552/zum-neujahrskonzert-viel-schoenklang-gegen-alles-unheil-in-der-welt"
+    ],
+    [
+     "BackstageClassical, 1 Jan",
+     "https://backstageclassical.com/die-etwas-zu-perfekte-welt-von-gestern/"
+    ],
+    [
+     "APA via vienna.at, 29 Dec",
+     "https://www.vienna.at/the-programme-for-the-2027-new-years-concert-in-vienna/11708699"
+    ],
+    [
+     "wien.ORF.at, 29 Dec",
+     "https://wien.orf.at/stories/3385430/"
+    ],
+    [
+     "Tips, 27 Dec",
+     "https://www.tips.at/nachrichten/oesterreich/oesterreich-welt/746684-neujahrskonzert-2027-vier-premieren-und-ein-neuer-dirigent"
+    ],
+    [
+     "Vienna Philharmonic",
+     "https://www.wienerphilharmoniker.at/de/neujahrskonzert/neujahrskonzert2027"
+    ]
+   ],
+   "where": {
+    "n": "Vienna, Austria",
+    "lat": 48.2,
+    "lon": 16.4
+   }
+  },
+  {
+   "id": "g-darts-semi-finals-set",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🎯",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "Four players are left in the big darts contest",
+    "b": [
+     "A big [[darts-championship|darts contest]] is on in London. Only four players are left.",
+     "On Friday, Ross Smith and Ryan Joyce both won. Joyce is 41 years old. It is their first [[darts-semi|semi-final]] here.",
+     "Luke Littler and Luke Humphries won too. The four are due to play again on Saturday. The final is planned for Sunday."
+    ]
+   },
+   "o": {
+    "t": "Darts: Littler to face Humphries in world semi-final",
+    "b": [
+     "The last four players are known at the [[darts-championship|World Darts Championship]] at Alexandra Palace in London. In the quarter-finals on Friday 1 January, Ross Smith beat two-time world champion Gary Anderson 5-2, and Ryan Joyce, 41, beat Alan Soutar 5-1, Sky Sports and BBC Sport reported. Neither winner had reached a [[darts-semi|semi-final]] at this event before.",
+     "Smith ended his match with a 152 [[darts-checkout|checkout]], both reports said. A checkout is the final score that wins a leg, one small game within a set.",
+     "In the evening, Luke Littler beat Rob Cross 5-3 and Luke Humphries beat Andrew Gilding 5-1, The Independent and the darts site Dartsnews reported. Littler has won the last two world titles. Humphries beat him in the 2024 final. The semi-finals, Smith against Joyce and Littler against Humphries, are due on Saturday 2 January. The final is due on Sunday."
+    ]
+   },
+   "think": "Ross Smith finished his match by scoring exactly 152. How fast can you add up three numbers in your head?",
+   "quiz": {
+    "q": "Who did Ross Smith beat in the quarter-finals?",
+    "a": [
+     "Gary Anderson",
+     "Rob Cross",
+     "Andrew Gilding",
+     "Alan Soutar"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "Sky Sports, 1 Jan",
+     "https://www.skysports.com/darts/news/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals"
+    ],
+    [
+     "BBC Sport via Yahoo Sports, 1 Jan",
+     "https://sports.yahoo.com/general/articles/superb-smith-dismantles-anderson-book-161245265.html"
+    ],
+    [
+     "The Independent via Yahoo News UK, 1 Jan",
+     "https://uk.news.yahoo.com/luke-littler-wins-thriller-against-224250633.html"
+    ],
+    [
+     "Dartsnews.com, 1 Jan",
+     "https://dartsnews.com/pdc/live-world-darts-championship-luke-littler-and-luke-humphries-seek-semi-final-showdown-as-cross-and-gilding-eye-huge-upsets"
+    ]
+   ],
+   "where": {
+    "n": "Alexandra Palace, London",
+    "lat": 51.6,
+    "lon": -0.1
+   }
+  },
+  {
+   "id": "g-venus-morning-star-jan",
+   "scope": "global",
+   "cat": "space",
+   "emoji": "🌅",
+   "date": "2026-12-25",
+   "kind": "calendar",
+   "when": "2027-01-03",
+   "x": {
+    "t": "Coming up: Venus shines bright before sunrise",
+    "b": [
+     "Look east before sunrise on Sunday 3 January. You may see a very bright light. It is the [[hw-planet|planet]] [[vn-venus|Venus]].",
+     "A thin [[vn-crescent|crescent Moon]] is due to be near Venus on Sunday and Monday mornings.",
+     "Venus is hard to see when it is close to the bright Sun. On Sunday it is due to look far from the Sun. Look before the Sun comes up."
+    ]
+   },
+   "o": {
+    "t": "Coming up: Venus at its widest gap from the Sun on Sunday",
+    "b": [
+     "Early risers can look for the [[hw-planet|planet]] [[vn-venus|Venus]] on Sunday 3 January by facing east before sunrise. On that day Venus reaches its [[vn-elongation|greatest elongation]], the science site IFLScience and the astronomy site EarthSky reported. That means it is at its widest gap from the Sun in our sky.",
+     "IFLScience explained that things too close to the Sun in the sky get lost in the Sun's bright light. On Sunday Venus is due to be about 47 [[vn-degrees|degrees]] from the Sun, IFLScience said. Degrees are units for measuring angles.",
+     "EarthSky said a thin [[vn-crescent|waning crescent Moon]], a sliver of Moon that gets thinner each day, is due to be near Venus on the mornings of 3 and 4 January. Neither site gave viewing times for India, so simply look east before the Sun comes up. EarthSky said you need a clear eastern sky."
+    ]
+   },
+   "think": "What do you notice in the sky early in the morning that you cannot see later in the day?",
+   "quiz": {
+    "q": "What is due to be near Venus on the mornings of 3 and 4 January?",
+    "a": [
+     "A thin crescent Moon",
+     "A full Moon",
+     "A comet",
+     "A rainbow"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "IFLScience, 24 Dec",
+     "https://www.iflscience.com/venus-kisses-the-moon-and-reaches-its-highest-point-next-week-followed-by-a-meteor-shower-and-another-supermoon-85536"
+    ],
+    [
+     "EarthSky, 25 Dec",
+     "https://earthsky.org/tonight/best-stargazing-of-2027-top-events/"
+    ]
+   ]
   }
  ],
  "glossary": {
-  "car-maruti": [
-   "Maruti Suzuki",
+  "unl-un": [
+   "United Nations",
+   "civics",
+   "A group of 193 countries that meet and work together.",
+   "A group of 193 member countries, often called the UN, with its headquarters in New York."
+  ],
+  "unl-pollard": [
+   "Catherine Pollard",
    "people",
-   "A company that makes cars in India.",
-   "A company that makes cars in India."
+   "A woman from Guyana who is leading the United Nations for two months.",
+   "A diplomat from Guyana who joined the UN in 1989. She began a two-month term as caretaker Secretary-General on 1 January 2027."
   ],
-  "car-supplier": [
-   "Supplier",
+  "unl-caretaker": [
+   "Caretaker",
    "words",
-   "A company that makes things another company needs.",
-   "A company that makes parts or materials for another company, which then uses them to build its own products."
+   "Someone who looks after a job for a short time.",
+   "A person who looks after a job for a short time, until someone is chosen to do it for longer."
   ],
-  "car-supply-chain": [
-   "Supply chain",
-   "words",
-   "All the companies that make the parts of something, one after another.",
-   "All the companies and steps that bring parts and materials together to make a product. If one link has a problem, the whole chain can slow down."
-  ],
-  "zim-zimbabwe": [
-   "Zimbabwe",
-   "places",
-   "A country in southern Africa.",
-   "A country in southern Africa. Its cricket team is touring India for three one-day internationals."
-  ],
-  "zim-eden": [
-   "Eden Gardens",
-   "places",
-   "A big cricket ground in Kolkata, India.",
-   "A famous cricket ground in Kolkata, West Bengal. It hosts the first match of the series on 3 January."
-  ],
-  "zim-odi": [
-   "One-day international (ODI)",
-   "words",
-   "A cricket match between two countries that ends in one day.",
-   "A cricket match between two countries in which each team bats once and the game is finished in a single day."
-  ],
-  "zim-bilateral": [
-   "Bilateral",
-   "words",
-   "Between two sides.",
-   "Between two sides. A bilateral cricket series is played between just two countries."
-  ],
-  "uc-united-cup": [
-   "United Cup",
-   "words",
-   "A tennis event where men and women play on one team for their country.",
-   "A team tennis event in which men and women play for their country together. Each tie has a men's singles, a women's singles and a mixed doubles match."
-  ],
-  "uc-perth": [
-   "Perth",
-   "places",
-   "A big city on the west coast of Australia.",
-   "The capital city of Western Australia, on the west coast of Australia. Some United Cup matches are played there."
-  ],
-  "uc-mixed-doubles": [
-   "Mixed doubles",
-   "words",
-   "A tennis match with one man and one woman on each side.",
-   "A tennis match in which each side is a pair made up of one man and one woman."
-  ],
-  "uc-tie": [
-   "Tie",
-   "words",
-   "A contest between two teams with a few matches.",
-   "In team tennis, a contest between two countries made up of several matches. The country that wins more matches wins the tie."
-  ],
-  "uc-tiebreak": [
-   "Match tiebreak",
-   "words",
-   "A short game played to decide who wins.",
-   "A short game played to settle a match when the two sides are level. In this match it finished 10-3."
-  ],
-  "parade": [
-   "Parade",
-   "words",
-   "A line of people, bands or floats moving along a street to celebrate.",
-   "A public procession, usually held to mark a holiday or an event, with people, bands or decorated vehicles moving along a route."
-  ],
-  "crp-pasadena": [
-   "Pasadena",
-   "places",
-   "A city near Los Angeles, in the USA.",
-   "A city near Los Angeles in California, USA, where the Rose Parade is usually held on New Year's Day."
-  ],
-  "crp-mudslide": [
-   "Mudslide",
-   "science",
-   "When wet mud slides down a hill.",
-   "When heavy rain soaks the ground on a slope and mud and soil slide downhill."
-  ],
-  "crp-evac": [
-   "Evacuation",
+  "unl-sc": [
+   "Security Council",
    "civics",
-   "When people leave a place for a while to stay safe.",
-   "Moving people out of a dangerous area to keep them safe. An evacuation order tells people to leave now."
+   "A group of 15 countries inside the United Nations.",
+   "A group of 15 countries inside the UN. Five of them are permanent members and ten are elected for two-year terms."
   ],
-  "crp-tornado": [
-   "Tornado",
-   "science",
-   "A spinning wind that reaches down from a storm cloud.",
-   "A spinning column of air that reaches from a storm cloud down to the ground. Tornadoes are rated on a scale by their strength."
-  ],
-  "pope-basilica": [
-   "St Peter's Basilica",
-   "places",
-   "A very big, famous church in Vatican City.",
-   "A large church in Vatican City, inside Rome, Italy. The Pope leads important services there."
-  ],
-  "pope-peaceday": [
-   "World Day of Peace",
-   "words",
-   "A day on 1 January when the Catholic Church thinks about peace.",
-   "A day the Catholic Church marks on 1 January. The Pope writes a message about peace for it each year."
-  ],
-  "pope-ai": [
-   "Artificial intelligence (AI)",
-   "tech",
-   "Computer programs that learn from lots of information and help with tasks.",
-   "Computer systems that learn patterns from huge amounts of information and can then answer questions, write text or make choices."
-  ],
-  "pope-homily": [
-   "Homily",
-   "words",
-   "A talk given during a church service.",
-   "A talk given by a priest or the Pope during Mass, explaining a reading or an idea."
-  ],
-  "kyr-kyrgyzstan": [
-   "Kyrgyzstan",
-   "places",
-   "A country in Central Asia.",
-   "A country in Central Asia. Its ban on plastic bags began across the whole country on 1 January 2027."
-  ],
-  "kyr-polyethylene": [
-   "Polyethylene",
-   "science",
-   "A light, bendy plastic used to make thin bags.",
-   "A light, bendy kind of plastic. Thin shopping bags are often made from it."
-  ],
-  "kyr-issykkul": [
-   "Issyk-Kul",
-   "places",
-   "An area of Kyrgyzstan that tried the bag ban first.",
-   "A region of Kyrgyzstan where a pilot ban on plastic bags started in 2023."
-  ],
-  "kyr-pilot": [
-   "Pilot",
-   "words",
-   "A small test to see if an idea works.",
-   "A trial run of an idea in one place or for a short time, so people can learn from it before using it more widely."
-  ],
-  "sweet-receptor": [
-   "Sweet taste receptor",
-   "science",
-   "A tiny sensor that notices sweet things. It works a bit like a lock.",
-   "A sensor that switches on when something sweet attaches to it. Sugar fits into a pocket on it, which then closes like a Venus flytrap."
-  ],
-  "sweet-thaumatin": [
-   "Thaumatin",
-   "science",
-   "A very sweet protein that comes from a fruit in West Africa.",
-   "A sweet protein made by a West African fruit. Molecule for molecule, it is more than 100,000 times sweeter than table sugar."
-  ],
-  "sweet-cryoem": [
-   "Cryo-electron microscopy",
-   "tech",
-   "A way to see the shape of very, very tiny things after freezing them.",
-   "Cryo-EM for short. Scientists freeze molecules and fire beams of electrons at them to work out their 3D shape in great detail."
-  ],
-  "gur-avalanche": [
-   "Avalanche",
-   "science",
-   "Lots of snow sliding fast down a mountain slope.",
-   "A large mass of snow that slides quickly down a mountain slope, often after heavy snowfall."
-  ],
-  "gur-gurez": [
-   "Gurez Valley",
-   "places",
-   "A valley high in the mountains of Jammu and Kashmir, India.",
-   "A remote mountain valley in Bandipora district, in the north of Jammu and Kashmir, India."
-  ],
-  "gur-ndrf": [
-   "National Disaster Response Force (NDRF)",
+  "unl-ga": [
+   "General Assembly",
    "civics",
-   "A team in India trained to help people in disasters.",
-   "India's special force trained to rescue and help people during disasters such as floods, earthquakes and avalanches."
+   "The meeting where all 193 United Nations countries sit.",
+   "The part of the UN where all 193 member countries sit. It appoints the Secretary-General."
   ],
-  "cheetah": [
+  "kuno-cheetah": [
    "Cheetah",
    "science",
    "A big wild cat with a spotted coat.",
-   "A big wild cat with a spotted coat. It was declared extinct in India in 1952 and is now being brought back."
+   "A big wild cat with a spotted coat. India now has 68, and 49 of them were born in India."
   ],
-  "meteor": [
-   "Meteor",
+  "kuno-park": [
+   "Kuno National Park",
+   "places",
+   "A park for wild animals in Madhya Pradesh, India.",
+   "A national park in Madhya Pradesh, India. The Free Press Journal calls it a major centre for Project Cheetah."
+  ],
+  "kuno-reintro": [
+   "Reintroduction",
    "science",
-   "A streak of light in the sky. It is made when a tiny bit of space rock or dust burns up in Earth's air.",
-   "A streak of light made when a small piece of space rock or dust burns up in Earth's air. People call it a shooting star, but it is not a star."
+   "Bringing an animal back to a place where it used to live.",
+   "Bringing a kind of animal back to a place where it once lived. India's plan to do this for cheetahs is called Project Cheetah."
+  ],
+  "kuno-litter": [
+   "Litter",
+   "words",
+   "A group of baby animals born together to one mother.",
+   "A group of baby animals born at the same time to one mother. Veera's new litter has five cubs."
+  ],
+  "la28-icc": [
+   "International Cricket Council",
+   "civics",
+   "The group that looks after cricket around the world.",
+   "Cricket's world body, known as the ICC. It keeps the team rankings and confirmed which teams qualified for the 2028 Olympics."
+  ],
+  "la28-t20": [
+   "T20",
+   "words",
+   "A short kind of cricket match.",
+   "A short form of cricket in which each side bats for up to 20 overs. Olympic cricket in 2028 will be played this way."
+  ],
+  "la28-ranking": [
+   "Ranking",
+   "words",
+   "A list that puts teams in order.",
+   "A list that puts teams in order by their results. The ICC's T20 rankings on 31 December 2026 decided four Olympic places."
+  ],
+  "la28-host": [
+   "Host",
+   "words",
+   "The country where a big event takes place.",
+   "The country or city where an event takes place. The USA is the host of the 2028 Olympics, so its team has a place."
+  ],
+  "la28-qualifier": [
+   "Qualifier",
+   "words",
+   "A contest to win a place in a bigger contest.",
+   "A tournament that teams play to win a place in a bigger event. One in Bangladesh in February 2028 is due to decide the sixth men's team."
+  ],
+  "gsm-greece": [
+   "Greece",
+   "places",
+   "A country in Europe.",
+   "A country in Europe. From 1 January 2027, children under 15 there cannot hold social media accounts."
+  ],
+  "gsm-social": [
+   "Social media",
+   "tech",
+   "Apps where people make a profile and share things with others.",
+   "Apps and websites where users create profiles, interact with other people and share content."
+  ],
+  "gsm-agecheck": [
+   "Age verification",
+   "tech",
+   "Checking how old someone is.",
+   "Checking how old a user is before letting them open or keep an account."
+  ],
+  "gsm-psych": [
+   "Psychiatrist",
+   "words",
+   "A doctor who helps people with their thoughts and feelings.",
+   "A doctor who looks after people's mental health, which means their thoughts and feelings."
+  ],
+  "delhi-air-delhi": [
+   "Delhi",
+   "places",
+   "India's capital city.",
+   "India's capital city. Its average Air Quality Index for 2026 was 187."
+  ],
+  "delhi-air-aqi": [
+   "Air Quality Index",
+   "science",
+   "A number that shows how clean the air is. Lower is cleaner.",
+   "A number, often shortened to AQI, that shows how clean or polluted the air is. A lower number means cleaner air. Days are sorted into bands from 'good' to 'severe'."
+  ],
+  "delhi-air-caqm": [
+   "Commission for Air Quality Management",
+   "civics",
+   "An official group that works for cleaner air in and around Delhi.",
+   "An official Indian body, known as CAQM, that works on air quality in Delhi and the areas around it."
+  ],
+  "delhi-air-average": [
+   "Average",
+   "words",
+   "One number that sums up lots of numbers.",
+   "A single number that stands for a whole set of numbers. To find it, add the numbers up and divide by how many there are."
+  ],
+  "na-species": [
+   "Species",
+   "science",
+   "One kind of living thing, such as a tiger or a house cat.",
+   "One kind of living thing. Scientists give each species its own two-part name, such as Leopardus tilcayo."
+  ],
+  "na-galapagos": [
+   "Galapagos Islands",
+   "places",
+   "A group of islands. The small blue octopus was found deep in the sea near them.",
+   "A group of islands. A small blue octopus new to science was found in deep water near them."
+  ],
+  "na-drc": [
+   "Democratic Republic of Congo",
+   "places",
+   "A country in Africa.",
+   "A country in Africa. A monkey with orange around its lips, new to science, lives in a forest there."
+  ],
+  "na-plantbug": [
+   "Plant bug",
+   "science",
+   "An insect that feeds on plants.",
+   "An insect that feeds on plants. Four new species from Australia were named after the singer Taylor Swift."
+  ],
+  "rail-amrit": [
+   "Amrit Bharat train",
+   "tech",
+   "A kind of Indian train with general and sleeper coaches.",
+   "A kind of Indian Railways train with general and sleeper coaches. News On AIR reported that 88 are running and 24 more are planned this year."
+  ],
+  "rail-prs": [
+   "Passenger Reservation System",
+   "tech",
+   "The computer system that books train seats.",
+   "The computer system that books seats on India's trains. It is due to be renewed this year so it can handle six times as many bookings."
+  ],
+  "rail-capacity": [
+   "Capacity",
+   "words",
+   "How much something can hold or handle.",
+   "The most that something can hold or handle. For a booking system, it is how many bookings it can deal with in a set time."
+  ],
+  "rail-lakh": [
+   "Lakh",
+   "words",
+   "The number one hundred thousand.",
+   "One hundred thousand, written 1,00,000 in India. So 1.5 lakh is 150,000."
+  ],
+  "ukt-uk": [
+   "United Kingdom",
+   "places",
+   "A country in Europe, often called the UK.",
+   "A country in Europe, often called the UK. Its new rule on tobacco sales began on 1 January 2027."
+  ],
+  "ukt-tobacco": [
+   "Tobacco",
+   "words",
+   "The dried leaves inside cigarettes.",
+   "The dried leaves of a plant, used to make cigarettes and other products for smoking."
+  ],
+  "ukt-ageofsale": [
+   "Age of sale",
+   "civics",
+   "How old you must be before a shop can sell you something.",
+   "The youngest age at which a shop is allowed to sell someone a product."
+  ],
+  "ukt-council": [
+   "Local councils",
+   "civics",
+   "Groups that look after a town or area.",
+   "Local authorities: the bodies that run services in a town or area. In the UK they will enforce the new tobacco law."
+  ],
+  "fh-skijump": [
+   "Ski jumping",
+   "words",
+   "A sport where people on skis slide down a ramp and fly through the air.",
+   "A winter sport in which athletes on skis slide down a steep ramp, take off and fly as far as they can before landing."
+  ],
+  "fh-fourhills": [
+   "Four Hills Tournament",
+   "words",
+   "A ski jumping contest on four hills in Germany and Austria.",
+   "A ski jumping contest held on four hills in Germany and Austria. Each jumper's points from the events are added up. This winter's is the 75th."
+  ],
+  "fh-garmisch": [
+   "Garmisch-Partenkirchen",
+   "places",
+   "A town in Germany with a ski jumping hill.",
+   "A town in Germany. It hosts the New Year's ski jumping competition of the Four Hills Tournament."
+  ],
+  "fh-overall": [
+   "Overall standings",
+   "words",
+   "A list showing who has the most points so far.",
+   "A table that adds up each athlete's points from every event so far, to show who is leading the whole tournament."
+  ],
+  "fh-innsbruck": [
+   "Innsbruck",
+   "places",
+   "A city in Austria with a ski jumping hill.",
+   "A city in Austria. It hosts the third event of the Four Hills Tournament."
+  ],
+  "gst-tax": [
+   "Tax",
+   "civics",
+   "Money paid to the government.",
+   "Money that people and businesses must pay to a government."
+  ],
+  "gst-gst": [
+   "GST",
+   "civics",
+   "A tax in India on goods and services.",
+   "Short for Goods and Services Tax. Business Standard describes it as one tax on goods and services across India, with one part charged by the central government and one part by state governments."
+  ],
+  "gst-crore": [
+   "Crore",
+   "words",
+   "The number ten million.",
+   "Ten million, written 1,00,00,000 in India. One lakh crore is a million million."
+  ],
+  "gst-percent": [
+   "Per cent",
+   "words",
+   "Out of every hundred.",
+   "Out of every hundred. A rise of 24 per cent means 24 more for every 100 there were before."
+  ],
+  "gst-provisional": [
+   "Provisional",
+   "words",
+   "For now. It may change later.",
+   "Not final yet. Provisional figures are early numbers that may change a little when the final count is done."
+  ],
+  "kex-southkorea": [
+   "South Korea",
+   "places",
+   "A country in East Asia.",
+   "A country in East Asia. Its trade ministry said its exports were worth 1.19 trillion US dollars in 2026."
+  ],
+  "kex-export": [
+   "Export",
+   "words",
+   "Something a country sells to another country.",
+   "A product that is made in one country and sold to buyers in another country."
+  ],
+  "kex-chip": [
+   "Semiconductor (computer chip)",
+   "tech",
+   "A tiny part that helps a computer or phone work.",
+   "A tiny electronic part, also called a computer chip, that makes devices such as phones and computers work."
+  ],
+  "kex-ai": [
+   "Artificial intelligence (AI)",
+   "tech",
+   "Clever computer programs that can do some thinking jobs.",
+   "Computer programs that can do tasks that usually need human thinking, such as answering questions."
+  ],
+  "kex-trillion": [
+   "Trillion",
+   "words",
+   "A very, very big number: a million millions.",
+   "A million millions, written as 1 followed by 12 zeros."
+  ],
+  "vnyc-orchestra": [
+   "Orchestra",
+   "words",
+   "A big group of people who play music together.",
+   "A large group of musicians who play many different instruments together, led by a conductor."
+  ],
+  "vnyc-conductor": [
+   "Conductor",
+   "words",
+   "The person who leads the players in an orchestra.",
+   "The person who stands in front of an orchestra and leads the players, so that they start, stop and keep time together."
+  ],
+  "vnyc-vienna": [
+   "Vienna",
+   "places",
+   "A city in Austria, a country in Europe.",
+   "A city in Austria, a country in Europe. The Vienna Philharmonic plays its New Year's Concert there."
+  ],
+  "vnyc-musikverein": [
+   "Musikverein",
+   "places",
+   "A concert hall in Vienna.",
+   "A concert hall in Vienna, Austria. The New Year's Concert is played in its Golden Hall."
+  ],
+  "vnyc-polka": [
+   "Polka",
+   "words",
+   "A lively dance tune.",
+   "A lively dance, and the music written for it."
+  ],
+  "darts-championship": [
+   "World Darts Championship",
+   "words",
+   "A big darts contest held in London.",
+   "A darts tournament held at Alexandra Palace in London. This one ends with the final on 3 January 2027."
+  ],
+  "darts-semi": [
+   "Semi-final",
+   "words",
+   "A match between two of the last four players. The winner goes to the final.",
+   "One of the two matches played by the last four players in a contest. The two winners meet in the final."
+  ],
+  "darts-checkout": [
+   "Checkout",
+   "words",
+   "The last score that wins a game of darts.",
+   "In darts, the final score that wins a leg. Ross Smith won his quarter-final with a checkout of 152."
+  ],
+  "vn-venus": [
+   "Venus",
+   "science",
+   "A very bright planet.",
+   "A planet. EarthSky calls it the brightest planet in our sky."
+  ],
+  "vn-elongation": [
+   "Greatest elongation",
+   "science",
+   "When a planet looks farthest from the Sun in our sky.",
+   "The time when a planet such as Venus appears at its widest gap from the Sun in our sky."
+  ],
+  "vn-crescent": [
+   "Crescent Moon",
+   "science",
+   "The Moon when it looks like a thin curved sliver.",
+   "The Moon when we see only a thin curved sliver of it lit up. A waning crescent gets thinner each day."
+  ],
+  "vn-degrees": [
+   "Degrees",
+   "science",
+   "Units for measuring angles.",
+   "Units for measuring angles. Sky watchers use them to say how far apart two things look in the sky."
+  ],
+  "hw-planet": [
+   "planet",
+   "science",
+   "A large world that travels around a star. Earth and Venus are planets that travel around the Sun.",
+   "One of the large bodies that revolve around the Sun, such as Earth or Venus. The Merriam-Webster dictionary also uses the word for a similar body that goes around another star."
   ],
   "calendar": [
    "Calendar",
@@ -756,319 +1210,434 @@
    "civics",
    "A leader of ancient Rome. Two were chosen each year.",
    "One of the two leaders chosen to lead ancient Rome for one year. From 153 BCE, consuls began to take power on 1 January."
-  ],
-  "imd-imd": [
-   "India Meteorological Department",
-   "civics",
-   "The team of scientists who study and forecast India's weather.",
-   "India's national weather agency, known as IMD. It measures temperature and rain and makes weather forecasts."
-  ],
-  "imd-anomaly": [
-   "Anomaly",
-   "science",
-   "How much warmer or cooler something is than usual.",
-   "How far a value is above or below the usual average. Scientists use it to compare one year with others."
-  ],
-  "imd-lpa": [
-   "Long period average",
-   "science",
-   "The usual amount, worked out from many years of records.",
-   "An average worked out from many years of weather records. IMD uses it to decide what is normal for temperature or rain."
-  ],
-  "imd-elnino": [
-   "El Niño",
-   "science",
-   "A natural change when part of the Pacific Ocean gets warmer than usual. It can change weather far away.",
-   "A natural pattern in which the ocean near the equator in the Pacific becomes warmer than usual. It can change weather in many countries, including India."
   ]
  },
  "deep": {
-  "in-maruti-record-2026": {
-   "ctx": "Maruti Suzuki sold 1,76,153 vehicles in December 2026, 19.1% fewer than a year earlier, after a fire at a component supplier's factory disrupted production, PTI and Reuters reported. Neither report named the supplier.",
-   "ask": "Should car companies buy each part from several different makers, even if it costs more, so that one problem cannot slow the whole factory?",
+  "g-un-first-woman-leader": {
+   "ctx": "Before this, Catherine Pollard was the UN's Under-Secretary-General for Management Strategy, Policy and Compliance, and she joined the organisation in 1989, UN News and Al Jazeera reported. The Security Council has 15 members, five of them permanent. In June 2026 Austria, Portugal, Kyrgyzstan, Trinidad and Tobago and Zimbabwe were elected to two-year Council terms beginning on 1 January 2027, according to UN News and the news agency Reuters.",
+   "ask": "Should a small group of countries have the biggest say in choosing the UN's leader, or should all 193 members have an equal say?",
    "jobs": [
-    "Supply chain manager (makes sure every part arrives at the factory on time)",
-    "Automotive engineer (designs cars and the parts inside them)",
-    "Fire safety officer (checks that factories are safe and ready for emergencies)"
+    "Diplomat (speaks for their country in talks with other countries)",
+    "International civil servant (works for a body such as the UN, not for one country)",
+    "Interpreter (turns spoken words into another language during meetings)"
    ]
   },
-  "in-imd-warmest-2026": {
-   "ctx": "IMD's temperature records for India go back to 1901. Before 2026, the warmest year on record was 2024, at 0.65°C above normal. In 2026 India also received only 86% of its long period average rainfall, making it the sixth driest year since 1901.",
-   "ask": "Should weather agencies share forecasts for a whole month or season ahead, even though they can turn out wrong, or focus on short forecasts they can be more sure about?",
+  "in-kuno-five-cubs-new-year": {
+   "ctx": "Five cubs born to the cheetah Veera at Kuno National Park on 1 January 2027 took India's cheetah count to 68, of which 49 were born in India, News On AIR, ANI and the Free Press Journal reported. Veera is seven years old and this is her second litter. The births are part of Project Cheetah, which aims to reintroduce cheetahs to India.",
+   "ask": "How should a reintroduction project be judged: by how many animals are born, by how many grow up, or by whether they can one day live without human help?",
    "jobs": [
-    "Meteorologist (studies the air and forecasts the weather)",
-    "Climate scientist (studies how weather patterns change over many years)",
-    "Data analyst (finds patterns in large sets of numbers)"
+    "Wildlife veterinarian (looks after the health of wild animals)",
+    "Wildlife biologist (studies animals and how they live)",
+    "Forest guard (protects a park and the animals in it)"
    ]
   },
-  "in-gurez-avalanche-helpers": {
-   "ctx": "Gurez is a remote, mountainous valley in Bandipora district in north Kashmir. The avalanche came after days of very heavy snowfall in Jammu and Kashmir, which also blocked roads and disrupted communication networks. The Army, the Indian Air Force and NDRF teams have been sent to help, and bad weather has made helicopter flights difficult.",
-   "ask": "Should families in mountain villages at risk from avalanches be helped to move to safer ground, or is it better to keep the villages where they are and spend money on warnings, stronger houses and rescue teams close by?",
+  "in-cricket-la28-qualified": {
+   "ctx": "The ICC confirmed on 31 December 2026 that India, Great Britain, Australia and South Africa qualify for the six-team men's T20 event at the Los Angeles 2028 Olympics as the top-ranked eligible teams of their regions, with the USA in as hosts. The sixth place is due to be decided at a qualifier in Bangladesh from 5 to 13 February 2028. India's women's team had already qualified through the 2026 ICC Women's T20 World Cup, the ICC and ANI said.",
+   "ask": "Is it fairer to choose Olympic teams by ranking, which rewards steady results over time, or by a qualifying tournament, which gives every team a chance on the day?",
    "jobs": [
-    "Mountain rescue worker (finds and helps people in snow and on mountains)",
-    "Weather forecaster (predicts snow and storms so people can get ready)",
-    "Helicopter pilot (flies people and supplies to places that roads cannot reach)"
+    "Sports statistician (keeps and studies scores, records and rankings)",
+    "Cricket umpire (makes sure a match follows the rules)",
+    "Sports event manager (plans tournaments, venues and timetables)"
    ]
   },
-  "in-zimbabwe-eden-training": {
-   "ctx": "Zimbabwe last made a bilateral tour of India in 2002. The three-match ODI series runs from 3 to 9 January 2027 in Kolkata, Hyderabad and Mumbai, with Sikandar Raza leading Zimbabwe and Shreyas Iyer leading India.",
-   "ask": "Should the biggest cricket countries play more series against smaller cricket countries, even if those matches draw fewer viewers?",
+  "g-greece-under15-social-media": {
+   "ctx": "Greece's parliament passed the under-15 law in October, and it took effect on 1 January 2027, AP and ABC reported. Australia began a rule for under-16s in December 2025, and both AP and Euronews reported that some children there got round the age checks. The same two outlets said the United Kingdom plans an under-16 rule from May 2027 and that Italy approved its own rules in December.",
+   "ask": "Is it better to keep under-15s off social media by law, or to teach children and families how to use it well and let them decide?",
    "jobs": [
-    "Cricket coach (trains players and plans how a team will play)",
-    "Pitch curator (prepares and looks after the playing surface)",
-    "Sports physiotherapist (helps players stay fit and recover from injuries)"
+    "Child and adolescent psychiatrist (a doctor who looks after young people's mental health)",
+    "Software engineer (builds apps, including the tools that check a user's age)",
+    "Digital policy adviser (helps a government write rules for technology)"
    ]
   },
-  "g-sweet-protein-thaumatin": {
-   "ctx": "Sugars and artificial sweeteners switch on the human sweet taste receptor by entering a pocket on it, which closes around them like a Venus flytrap. Thaumatin, a protein made by a West African fruit, is more than 60 times larger than a sugar molecule, so it cannot get in; instead it grips the receptor from the outside and forces the pocket shut. A Columbia University team including Charles Zuker and Anthony Fitzpatrick saw this using cryo-electron microscopy and published the work in Cell on 31 December 2026.",
-   "ask": "Should scientists put their effort into designing new sweeteners so people can still enjoy sweet tastes, or into helping people get used to food that is less sweet?",
+  "in-delhi-air-2026": {
+   "ctx": "The Commission for Air Quality Management said Delhi's average AQI of 187 in 2026 was its lowest since 2018 apart from 2020, with 226 days in the 'good' to 'moderate' bands, 137 'poor' to 'very poor' days and two 'severe' days, The Patriot reported. November and December still averaged 299 and 270. An analysis by the Centre for Research on Energy and Clean Air, reported by PTI, said more rain was a likely reason for cleaner air in October 2026, that it was too early to credit policy for that month's gain, and that pollution controls are needed all year round.",
+   "ask": "When a city's air gets cleaner in one year, how much credit should go to official action and how much to weather such as rain, and how could anyone tell the difference?",
    "jobs": [
-    "Structural biologist (works out the 3D shapes of molecules such as proteins)",
-    "Food scientist (develops and tests new ingredients and foods)",
-    "Neuroscientist (studies how our senses and brain work)"
+    "Air quality scientist (measures and studies what is in the air)",
+    "Environmental engineer (designs ways to cut pollution from vehicles and factories)",
+    "Data analyst (finds patterns in numbers, such as daily air readings)"
    ]
   },
-  "g-california-rain-rose-parade": {
-   "ctx": "A powerful winter storm brought heavy rain, flooding and mudslides to Southern and Central California around the New Year, and officials ordered evacuations and closed highways. A tornado rated at least EF0, the lowest strength rating, touched down in Altadena, near Los Angeles, on 31 December. Organisers moved the Rose Parade in Pasadena from New Year's Day to Saturday 2 January. Organisers said it is the first time in the parade's history that it has been postponed.",
-   "ask": "When bad weather threatens a big outdoor event, is it better to move it to another day, even if some people can no longer come, or to hold it as planned with extra safety steps?",
+  "g-new-animals-2026": {
+   "ctx": "Year-end lists by WCVB and Science News both include Leopardus tilcayo, which they call the first new cat species described in more than 100 years, a small blue octopus from deep water near the Galapagos, the monkey Colobus congoensis from the Democratic Republic of Congo, and Australian plant bugs in a new group called Swiftiephylus. WCVB and NPR also reported the first new penguin species described in more than a century. The animals were reported during 2026; the round-ups came out in late December.",
+   "ask": "Should new species be named after famous people, which can bring attention to little-known animals, or should a name tell us something about the animal itself?",
    "jobs": [
-    "Meteorologist (a scientist who studies and forecasts the weather)",
-    "Emergency manager (plans how a city keeps people safe in storms and floods)",
-    "Event organiser (plans big events such as parades and decides what to do if the weather turns bad)"
+    "Taxonomist (describes and names new species and sorts them into groups)",
+    "Marine biologist (studies the animals and plants that live in the sea)",
+    "Science journalist (explains new discoveries to the public)"
    ]
   },
-  "g-pope-peace-day-ai": {
-   "ctx": "Pope Leo XIV led Mass in St Peter's Basilica on 1 January 2027, the day the Catholic Church marks as the World Day of Peace. His written message for the day is about artificial intelligence and his call for \"disarming technology\", which Vatican News summed up as \"Politics must disarm technology to serve peace\". In his homily he said \"the thirst for peace and freedom is growing\".",
-   "ask": "Should countries agree on one shared set of rules for how AI is built and used, or is it better for each country to set its own rules to suit its own people?",
+  "in-railways-2027-plans": {
+   "ctx": "Railway Minister Ashwini Vaishnaw said on 1 January 2027 that the government aims to introduce 24 Amrit Bharat trains this year, with 88 running now, News On AIR and The Indian Awaaz reported. The Passenger Reservation System is to be revamped so that booking capacity rises sixfold to 1.5 lakh tickets a minute, from about 25,000 now. The reports differ slightly on timing: two say the system will be revamped by 15 May, while Oneindia says the changeover starts on 15 May and is due to finish in June.",
+   "ask": "Should a railway spend first on more trains, so more people can travel, or on better technology, so booking is smoother for those who already travel?",
    "jobs": [
-    "AI researcher (designs and tests computer systems that learn)",
-    "Technology policy adviser (helps governments write rules for new technology)",
-    "Foreign correspondent (reports on world events from other countries)"
+    "Software engineer (writes and tests the programs that run systems like ticket booking)",
+    "Database administrator (keeps huge sets of records, such as bookings, safe and quick to use)",
+    "Railway operations manager (plans when and where trains run)"
    ]
   },
-  "g-kyrgyzstan-plastic-bags": {
-   "ctx": "Kyrgyzstan's ban on the production, sale and free distribution of polyethylene bags took effect nationwide on 1 January 2027, after a pilot ban in the Issyk-Kul region that began in 2023. Kabar and open.kg both said the aim is to reduce plastic bag use and protect the environment.",
-   "ask": "Is banning plastic bags the best way to cut plastic waste, or would it work better to charge money for bags, or to help people reuse and recycle them?",
+  "g-uk-smokefree-generation": {
+   "ctx": "The UK law took effect on 1 January 2027 and bars the sale of tobacco, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009, AP and ABC reported. Shops must check ages and local authorities enforce the rule. Both outlets said New Zealand passed a similar law that a later government repealed before it took effect.",
+   "ask": "Is it fair for a law to treat two adults differently because of the year they were born, if the aim is to stop people from starting to smoke?",
    "jobs": [
-    "Environmental scientist (studies how people affect nature and how to protect it)",
-    "Waste management officer (organises how rubbish is collected and recycled)",
-    "Materials engineer (designs new materials, such as bags that can be used many times)"
+    "Public health officer (plans ways to help a whole community stay healthy)",
+    "Trading standards officer (checks that shops follow the rules on what they sell)",
+    "Legislative drafter (a lawyer who writes the exact words of new laws)"
    ]
   },
-  "g-united-cup-opener": {
-   "ctx": "The United Cup is a mixed team tennis event in which each tie has one men's singles, one women's singles and one mixed doubles match. The 2027 event opened in Perth with Croatia against Kazakhstan, and matches are also played in Sydney. In the rankings, Putintseva was 61st and Vekic 39th, so the lower-ranked player won that singles match, while Prizmic, ranked 88th, beat Shevchenko, ranked 102nd.",
-   "ask": "Should more sports hold events where men and women compete together on one team, or do separate men's and women's events work better?",
+  "g-four-hills-new-year-jump": {
+   "ctx": "The Four Hills Tournament is in its 75th edition. It is made up of four World Cup events in Germany and Austria, and the jumper with the highest total of points wins, Reuters reported. Women were included for the first time this season, with their events on the same four hills, and FIS said the Garmisch-Partenkirchen win was Deschwanden's second career victory.",
+   "ask": "The contest was stopped after one round because of the wind. Is it fairer to name a winner from a single jump, or to wait until every athlete can jump twice, even if fans and broadcasters must come back another day?",
    "jobs": [
-    "Tennis coach (trains players and plans how they can win matches)",
-    "Umpire (makes sure a match follows the rules and keeps the score)",
-    "Sports journalist (reports on games and interviews players)"
+    "Ski jumping coach (trains athletes and plans how they practise)",
+    "Meteorologist (studies and forecasts the weather, including wind)",
+    "Sports journalist (reports on competitions for news outlets)"
+   ]
+  },
+  "in-gst-december-2026": {
+   "ctx": "Gross GST collections were Rs 2,16,363 crore in December 2026, up 24% from Rs 1,74,550 crore in December 2025, according to provisional government data reported by ANI and IANS. After refunds, net collections were Rs 1,74,568 crore, up 19.9%. Business Standard describes GST as a uniform indirect tax on goods and services across India, with one part levied by the central government and another by state governments.",
+   "ask": "Is a tax on what people buy fairer than a tax on what people earn, or is it the other way round?",
+   "jobs": [
+    "Economist (studies how money, prices and jobs change in a country)",
+    "Tax officer (checks that the right amount of tax is paid)",
+    "Chartered accountant (keeps and checks the money records of businesses)"
+   ]
+  },
+  "g-korea-exports-2026": {
+   "ctx": "South Korea's trade ministry said exports rose 68.2% in 2026 to 1.19 trillion US dollars, after rising 3.8% in 2025, Reuters and AFP reported. The country sold 404.8 billion dollars more than it bought from abroad, a gap called a trade surplus, according to Reuters and Yonhap. Exports had passed 1 trillion dollars for the first time on 19 November 2026, AFP reported, and the agencies linked the rise to worldwide demand for chips used in artificial intelligence.",
+   "ask": "In December, chips brought in 74.45 billion of the 141.3 billion dollars South Korea earned from exports. When one product earns so much for a country, is that a strength to build on, or a reason to spread its efforts across more products?",
+   "jobs": [
+    "Chip design engineer (plans the tiny circuits inside computer chips)",
+    "Economist (studies how countries earn, spend and trade)",
+    "Logistics manager (organises how goods travel between countries)"
+   ]
+  },
+  "g-vienna-new-year-concert-2027": {
+   "ctx": "The Vienna Philharmonic plays its New Year's Concert on 1 January in the Golden Hall of the Musikverein in Vienna. The 2027 programme marked the 200th birthday of the composer Josef Strauss and, according to the news agency APA, included pieces new to the concert, one of them by the French composer Cécile Chaminade. The orchestra says the concert is shown in more than 150 countries and followed by about 50 million people.",
+   "ask": "Should a famous traditional concert keep playing the same well-loved pieces every year, or should it make more room for music and composers that its audience has not heard there before?",
+   "jobs": [
+    "Conductor (leads an orchestra in rehearsals and concerts)",
+    "Sound engineer (records and balances the sound for radio and television)",
+    "Orchestra librarian (prepares the printed music for every player)"
+   ]
+  },
+  "g-darts-semi-finals-set": {
+   "ctx": "Luke Littler has won the last two world titles, and The Independent reported that he is aiming for a third in a row. Luke Humphries, a former world champion, beat him in the 2024 final. Ross Smith and Ryan Joyce had not reached the semi-finals of this championship before, Sky Sports and The Independent reported.",
+   "ask": "Is a sport more exciting when the same champions keep winning, or when players who have never got this far reach the last rounds?",
+   "jobs": [
+    "Sports journalist (watches matches and reports what happened)",
+    "Sports statistician (collects and studies numbers such as scores and averages)",
+    "Event manager (organises big events such as tournaments)"
+   ]
+  },
+  "g-venus-morning-star-jan": {
+   "ctx": "Venus reaches its greatest western elongation on 3 January 2027, when it is about 47 degrees from the Sun and at its highest in the eastern sky just before sunrise, according to IFLScience. EarthSky says Venus has been visible every morning for some months, and that a waning crescent Moon is near it on the mornings of 3 and 4 January.",
+   "ask": "Is it better to learn about the sky by going outside and looking with your own eyes, or by using apps and telescopes that show far more detail?",
+   "jobs": [
+    "Astronomer (studies planets, stars and space)",
+    "Planetarium educator (shows and explains the night sky to visitors)",
+    "Science writer (explains sky events and discoveries for the public)"
    ]
   }
  },
  "keys": {
-  "in-maruti-record-2026": {
+  "g-un-first-woman-leader": {
    "type": "number",
-   "v": "19.1%",
-   "l": "Drop in Maruti Suzuki's December sales"
+   "v": "193",
+   "l": "Countries in the United Nations"
   },
-  "in-imd-warmest-2026": {
+  "in-kuno-five-cubs-new-year": {
    "type": "number",
-   "v": "0.67°C",
-   "l": "How much warmer than normal India was in 2026"
+   "v": "68",
+   "l": "Cheetahs in India now"
   },
-  "in-zimbabwe-eden-training": {
+  "in-cricket-la28-qualified": {
    "type": "number",
-   "v": "24",
-   "l": "Years since Zimbabwe's last bilateral tour of India"
+   "v": "6",
+   "l": "Teams in the men's Olympic cricket event"
   },
-  "g-sweet-protein-thaumatin": {
+  "g-greece-under15-social-media": {
    "type": "number",
-   "v": "100,000",
-   "l": "Thaumatin is more than this many times sweeter than sugar, molecule for molecule"
+   "v": "15",
+   "l": "Age needed to hold a social media account in Greece"
   },
-  "g-kyrgyzstan-plastic-bags": {
+  "in-delhi-air-2026": {
    "type": "number",
-   "v": "2023",
-   "l": "Year the pilot ban began in Issyk-Kul"
+   "v": "187",
+   "l": "Delhi's average Air Quality Index in 2026"
   },
-  "g-united-cup-opener": {
+  "g-new-animals-2026": {
    "type": "number",
-   "v": "2-1",
-   "l": "Croatia's winning score against Kazakhstan"
+   "v": "4",
+   "l": "Plant bug species named after Taylor Swift"
+  },
+  "in-railways-2027-plans": {
+   "type": "number",
+   "v": "150,000",
+   "l": "Tickets a minute the new system should handle"
+  },
+  "g-uk-smokefree-generation": {
+   "type": "number",
+   "v": "2009",
+   "l": "People born from this year on cannot be sold tobacco in the UK"
+  },
+  "g-four-hills-new-year-jump": {
+   "type": "number",
+   "v": "136",
+   "l": "Metres Deschwanden jumped to win"
+  },
+  "in-gst-december-2026": {
+   "type": "number",
+   "v": "24%",
+   "l": "Rise in GST collected, December 2026"
+  },
+  "g-korea-exports-2026": {
+   "type": "number",
+   "v": "68.2%",
+   "l": "Growth in South Korea's exports in 2026"
+  },
+  "g-vienna-new-year-concert-2027": {
+   "type": "number",
+   "v": "50 million",
+   "l": "People who follow the concert, the orchestra says"
+  },
+  "g-darts-semi-finals-set": {
+   "type": "number",
+   "v": "152",
+   "l": "Ross Smith's match-winning checkout"
+  },
+  "g-venus-morning-star-jan": {
+   "type": "number",
+   "v": "47",
+   "l": "Degrees, about, between Venus and the Sun on 3 January"
   }
  },
  "xkeys": {
-  "in-maruti-record-2026": {
+  "g-un-first-woman-leader": {
    "type": "check",
-   "q": "What slowed Maruti Suzuki down in December?",
+   "q": "How long will the caretaker leader look after the job?",
    "a": [
-    "A fire at a parts factory",
-    "Too much snow"
+    "Two months",
+    "Ten years"
    ],
    "c": 0,
-   "right": "Right! A fire at a factory that makes its parts slowed things down.",
-   "wrong": "Not quite. A fire at a factory that makes its parts slowed things down."
+   "right": "Right! Catherine Pollard is the caretaker leader for two months.",
+   "wrong": "Not quite. Catherine Pollard is the caretaker leader for two months."
   },
-  "in-imd-warmest-2026": {
+  "in-kuno-five-cubs-new-year": {
    "type": "check",
-   "q": "Was India warmer or cooler than usual in 2026?",
+   "q": "How many cubs did Veera have on New Year's Day?",
    "a": [
-    "Warmer than usual",
-    "Cooler than usual"
+    "Five",
+    "Two"
    ],
    "c": 0,
-   "right": "Right! 2026 was India's warmest year since records began in 1901.",
-   "wrong": "Not quite. 2026 was India's warmest year since records began in 1901."
+   "right": "Right! Veera had five cubs at Kuno National Park.",
+   "wrong": "Not quite. Veera had five cubs at Kuno National Park."
   },
-  "in-gurez-avalanche-helpers": {
+  "in-cricket-la28-qualified": {
    "type": "check",
-   "q": "What is an avalanche?",
+   "q": "How many teams can play in men's cricket at the 2028 Olympics?",
    "a": [
-    "Snow sliding down a mountain slope",
-    "A very big rainstorm"
+    "Six",
+    "Twenty"
    ],
    "c": 0,
-   "right": "Right! An avalanche is lots of snow sliding down a mountain slope.",
-   "wrong": "Not quite. An avalanche is lots of snow sliding down a mountain slope."
+   "right": "Right! Six teams play, and five are now known.",
+   "wrong": "Not quite. Six teams play, and five are now known."
   },
-  "in-zimbabwe-eden-training": {
+  "g-greece-under15-social-media": {
    "type": "check",
-   "q": "How many matches will Zimbabwe and India play?",
+   "q": "Who must check how old people are?",
    "a": [
-    "Three",
-    "Ten"
+    "The children",
+    "The companies that run the apps"
    ],
-   "c": 0,
-   "right": "Right! They will play three one-day matches.",
-   "wrong": "Not quite. They will play three one-day matches."
+   "c": 1,
+   "right": "Right! The companies that run the apps must check ages.",
+   "wrong": "Not quite. The companies that run the apps must check ages."
   },
-  "g-sweet-protein-thaumatin": {
+  "in-delhi-air-2026": {
    "type": "check",
-   "q": "How does thaumatin close the sweet lock?",
+   "q": "What does a lower Air Quality Index number mean?",
    "a": [
-    "It grabs the lock from the outside",
-    "It squeezes inside like sugar"
+    "Cleaner air",
+    "Dirtier air"
    ],
    "c": 0,
-   "right": "Right! Thaumatin is too big to fit inside, so it grabs the outside and closes the lock.",
-   "wrong": "Not quite. Thaumatin is too big to fit inside, so it grabs the outside and closes the lock."
+   "right": "Right! A lower number means cleaner air.",
+   "wrong": "Not quite. A lower number means cleaner air."
   },
-  "g-california-rain-rose-parade": {
+  "g-new-animals-2026": {
    "type": "check",
-   "q": "Why was the Rose Parade moved to 2 January?",
+   "q": "What colour is the small octopus found deep in the sea?",
    "a": [
-    "Because of a big storm",
-    "Because it was too hot"
+    "Blue",
+    "Pink"
    ],
    "c": 0,
-   "right": "Right! It was moved because of a big storm.",
-   "wrong": "Not quite. It was moved because of a big storm."
+   "right": "Right! The small octopus is blue.",
+   "wrong": "Not quite. The small octopus is blue."
   },
-  "g-pope-peace-day-ai": {
+  "in-railways-2027-plans": {
    "type": "check",
-   "q": "What was the Pope's peace message about?",
+   "q": "How many new Amrit Bharat trains does the minister want this year?",
    "a": [
-    "Artificial intelligence (AI)",
-    "Dinosaurs"
+    "24",
+    "1,000"
    ],
    "c": 0,
-   "right": "Right! His peace message was about artificial intelligence, or AI.",
-   "wrong": "Not quite. His peace message was about artificial intelligence, or AI."
+   "right": "Right! The aim is 24 new Amrit Bharat trains this year.",
+   "wrong": "Not quite. The aim is 24 new Amrit Bharat trains this year."
   },
-  "g-kyrgyzstan-plastic-bags": {
+  "g-uk-smokefree-generation": {
    "type": "check",
-   "q": "What can nobody in Kyrgyzstan make, sell or give away now?",
+   "q": "Can shops sell cigarettes to today's children when they grow up?",
    "a": [
-    "Plastic bags",
-    "Apples"
+    "Yes",
+    "No"
    ],
-   "c": 0,
-   "right": "Right! Plastic bags are now banned across Kyrgyzstan.",
-   "wrong": "Not quite. Plastic bags are now banned across Kyrgyzstan."
+   "c": 1,
+   "right": "Right! Shops will never be allowed to sell cigarettes to today's children.",
+   "wrong": "Not quite. Shops will never be allowed to sell cigarettes to today's children."
   },
-  "g-united-cup-opener": {
+  "g-four-hills-new-year-jump": {
    "type": "check",
-   "q": "Who won the first tie of the United Cup?",
+   "q": "Which country is the winner, Gregor Deschwanden, from?",
    "a": [
-    "Croatia",
-    "Kazakhstan"
+    "Switzerland",
+    "Japan"
    ],
    "c": 0,
-   "right": "Right! Croatia won 2-1 after winning the mixed doubles.",
-   "wrong": "Not quite. Croatia won 2-1 after winning the mixed doubles."
+   "right": "Right! Gregor Deschwanden is from Switzerland.",
+   "wrong": "Not quite. Gregor Deschwanden is from Switzerland."
+  },
+  "in-gst-december-2026": {
+   "type": "check",
+   "q": "What is a tax?",
+   "a": [
+    "Money paid to the government",
+    "A kind of train ticket"
+   ],
+   "c": 0,
+   "right": "Right! A tax is money paid to the government.",
+   "wrong": "Not quite. A tax is money paid to the government."
+  },
+  "g-korea-exports-2026": {
+   "type": "check",
+   "q": "What do we call things a country sells to other countries?",
+   "a": [
+    "Exports",
+    "Pockets"
+   ],
+   "c": 0,
+   "right": "Right! Things a country sells to other countries are called exports.",
+   "wrong": "Not quite. Things a country sells to other countries are called exports."
+  },
+  "g-vienna-new-year-concert-2027": {
+   "type": "check",
+   "q": "What does a conductor do?",
+   "a": [
+    "Leads the players",
+    "Sells the tickets"
+   ],
+   "c": 0,
+   "right": "Right! A conductor leads the players in an orchestra.",
+   "wrong": "Not quite. A conductor leads the players in an orchestra."
+  },
+  "g-darts-semi-finals-set": {
+   "type": "check",
+   "q": "How many players are left in the darts contest?",
+   "a": [
+    "Four",
+    "Eight"
+   ],
+   "c": 0,
+   "right": "Right! Four players are left. They are due to play again on Saturday.",
+   "wrong": "Not quite. Four players are left. They are due to play again on Saturday."
+  },
+  "g-venus-morning-star-jan": {
+   "type": "check",
+   "q": "When should you look for Venus on Sunday?",
+   "a": [
+    "Before sunrise",
+    "At lunchtime"
+   ],
+   "c": 0,
+   "right": "Right! Look east before the Sun comes up.",
+   "wrong": "Not quite. Look east before the Sun comes up."
   }
  },
  "today": {
   "days": [
    {
-    "name": "New Year's Day",
-    "what": "1 January is New Year's Day. It marks the start of the year in the Gregorian calendar, which The Old Farmer's Almanac describes as the calendar in use today. The year 2027 begins today, a Friday. The website timeanddate.com says the start of New Year's Day is usually marked by fireworks and music as the clock strikes midnight. The Old Farmer's Almanac says the custom is to wish each other a Happy New Year. Making resolutions for the new year is another common tradition, History.com says. A resolution is a promise you make to yourself."
+    "name": "World Introvert Day",
+    "what": "2 January is World Introvert Day. It is an unofficial day. India's DD News says it is celebrated every year on 2 January to honour introversion, which it describes as a preference for spending time alone. DD News and the newspaper Business Standard both say the day grew from a blog post by the psychologist and author Felicitas Heyne. Both say she picked 2 January because it comes right after the busy holiday season from Christmas to New Year."
+   },
+   {
+    "name": "Mannam Jayanthi",
+    "where": [
+     "IN"
+    ],
+    "what": "Mannam Jayanthi is a regional holiday in the Indian state of Kerala on 2 January each year, the holiday website Office Holidays says. It marks the birth of Mannathu Padmanabhan on 2 January 1878. Office Holidays calls him an important social reformer. A social reformer is a person who works to change how people live together. The holiday calendars of Office Holidays and greytHR both list Mannam Jayanthi on Saturday 2 January 2027. Wikipedia's page for 2 January also gives 1878 as his year of birth."
    }
   ],
   "born": [
    {
-    "name": "Satyendra Nath Bose",
-    "year": 1894,
-    "what": "Satyendra Nath Bose was born on 1 January 1894 in Calcutta, now called Kolkata. The magazine Physics Today describes him as a theoretical physicist who made major contributions to quantum mechanics, the science of the tiniest things in nature. MacTutor, a history of mathematics website at the University of St Andrews, says he sent a paper to the scientist Albert Einstein in 1924. Encyclopedia.com says his work became known as Bose-Einstein statistics. Physics Today and MacTutor both say the scientist Paul Dirac coined the word boson for particles that follow these statistics. So a whole family of particles carries Bose's name. MacTutor says he died in Calcutta on 4 February 1974."
+    "name": "S. R. Srinivasa Varadhan",
+    "year": 1940,
+    "what": "S. R. Srinivasa Varadhan is a mathematician. He was born on 2 January 1940 in Madras, now called Chennai, say the Abel Prize website and MacTutor, a history of mathematics website at the University of St Andrews. In 2007 the Norwegian Academy of Science and Letters gave him the Abel Prize for his work on probability theory. The Abel Prize website calls probability theory the mathematical tool for studying situations governed by chance. In plain words, it is the maths of how likely something is to happen."
    }
   ]
  },
  "learn": {
   "subject": "Science",
-  "cat": "science",
-  "link": "For the first days of January, when Earth comes closest to the Sun in the middle of India's winter",
+  "cat": "space",
+  "link": "For Sunday morning, when Venus shines at its widest gap from the Sun before sunrise",
   "x": {
-   "t": "Why is it winter when Earth is closest to the Sun?",
+   "t": "Why do we only see Venus near sunrise or sunset?",
    "b": [
-    "Here is a surprise. NASA says Earth is closest to the Sun in January. Yet it is winter in the northern half of the world. India is in that half.",
-    "So what makes the seasons? NASA says Earth's tilted axis causes them. The axis is the line Earth spins around. It leans to one side.",
-    "In June, the northern half of Earth leans toward the Sun. Sunlight hits it more directly, so it is summer there. In December and January, the southern half leans toward the Sun instead. Then the northern half has winter."
+    "Look toward the sunrise as dawn begins. You may see a very bright light. People call it the morning star. But it is not a star. BBC Sky at Night Magazine says it is the planet Venus.",
+    "Venus travels around the Sun, just as Earth does. NASA says its path is closer to the Sun than ours. So from Earth, Venus always appears near the Sun in the sky.",
+    "EarthSky says Venus is always east before sunrise or west after sunset. Venus shines because it reflects sunlight. EarthSky says it is covered in clouds that reflect light very well."
    ],
-   "remember": "The seasons come from Earth's tilt, not from how far Earth is from the Sun.",
-   "q": "What causes the seasons?",
+   "remember": "Venus is a planet that travels closer to the Sun than Earth does. So we see it near sunrise or sunset.",
+   "q": "Why does Venus always appear near the Sun in our sky?",
    "a": [
-    "Earth's tilted axis",
-    "Earth's distance from the Sun",
-    "The Moon"
+    "Its path is closer to the Sun than Earth's",
+    "It is a star",
+    "It travels around the Moon"
    ],
    "c": 0
   },
   "o": {
-   "t": "Seasons come from Earth's tilt, not its distance from the Sun",
+   "t": "Why Venus is only ever a morning star or an evening star",
    "b": [
-    "Earth's distance from the Sun changes a little during the year. NASA says Earth is closest to the Sun in January, a point called perihelion, and farthest in July, a point called aphelion. The website EarthSky says that in 2027 the closest point comes on 3 January by UTC, a world time, when Earth will be 147,104,592 km from the Sun.",
-    "So why is it not summer? NASA says many people believe that Earth is closer to the Sun in summer, but that Earth's distance from the Sun is not the cause of the seasons. The US Naval Observatory says the distance at perihelion is only about 3 percent less than at aphelion, an effect too weak to cause the seasons. The real cause, NASA says, is Earth's tilted axis. An axis is the imaginary line that a planet spins around. The Naval Observatory gives the tilt as 23.4 degrees.",
-    "NASA explains that as Earth orbits the Sun, its tilted axis always points in the same direction. In June it is summer in the Northern Hemisphere, the northern half of the world, because the Sun's rays hit that part of Earth more directly. When the South Pole tilts toward the Sun, it is winter in the Northern Hemisphere. A Class 9 geography lesson on IIT Kanpur's SATHEE website says India lies entirely in the Northern Hemisphere. That is why Earth can be nearest the Sun during India's winter."
+    "Venus is the second planet from the Sun, NASA says. Its orbit, the path it follows around the Sun, is closer to the Sun than Earth's. The website EarthSky puts it this way: Venus orbits the Sun inside Earth's orbit. NASA gives Venus's average distance from the Sun as 108 million km. The magazine Scientific American gives about 110 million km, compared with 150 million km for Earth.",
+    "Because its orbit lies inside ours, Venus never appears far from the Sun in our sky. EarthSky says it is always in the east before sunrise or in the west after sunset. The website timeanddate.com explains that elongation is the separation between a planet and the Sun as seen from Earth. When that gap is at its widest, the planet is at greatest elongation. For Venus, the widest gap is about 47 degrees, say EarthSky and BBC Sky at Night Magazine. A degree is a unit for measuring angles, and a quarter of a full turn is 90 degrees.",
+    "That is how Venus got two nicknames. timeanddate.com says it shines as the Morning Star at greatest western elongation and as the Evening Star at greatest eastern elongation. Sky at Night says the morning star is actually the planet Venus. Venus shines by reflecting sunlight. EarthSky says it is covered in highly reflective clouds and reflects about 70 percent of the sunlight that strikes it. Scientific American also says its clouds reflect visible light efficiently. EarthSky says Venus reaches greatest elongation on 3 January 2027, 47 degrees from the Sun, in the sky before sunrise."
    ],
-   "remember": "Earth is closest to the Sun in early January, but its tilted axis, not its distance, causes the seasons. In December and January the Northern Hemisphere, where India lies, has winter.",
-   "q": "In which month is Earth closest to the Sun?",
+   "remember": "Venus orbits closer to the Sun than Earth does, so it never appears far from the Sun in our sky. Its widest gap from the Sun, called greatest elongation, is about 47 degrees.",
+   "q": "About how far from the Sun can Venus appear in our sky at its widest?",
    "a": [
-    "January",
-    "July",
-    "March"
+    "About 47 degrees",
+    "About 90 degrees",
+    "About 180 degrees"
    ],
    "c": 0
   }
  },
  "backThen": {
-  "y": 1983,
-  "t": "The ARPANET switches to TCP/IP, the rules the internet still uses",
-  "o": "On 1 January 1983, a computer network called the ARPANET began using a new set of rules called TCP/IP. The Internet Society, a group that supports the internet, calls the ARPANET a direct predecessor of today's Internet. A predecessor is something that came before. The rules computers follow to send information to each other are called a protocol. The Internet Society says the change required all connected computers to convert to the new protocol. Vint Cerf wrote on Google's blog on 1 January 2013 that in 1981 Jon Postel published a plan to move the 400 hosts of the ARPANET from an older protocol, called NCP, to TCP/IP. A host is a computer connected to a network. The plan set a deadline of 1 January 1983. \"On that day, the operational Internet was born,\" Cerf wrote. He added that TCP/IP now underpins the entire Internet.",
-  "x": "On this day in 1983, a computer network called the ARPANET changed its rules. Its computers began to use new rules called TCP/IP. The rules help computers send information to each other. The ARPANET came before the internet we use now. The internet still uses these rules today.",
-  "why": "The Internet Society says the open TCP/IP protocol is now a foundational technology for the networks around the world that make up the global Internet. Foundational means that other things are built on it."
+  "y": 1959,
+  "t": "Luna 1 sets off for the Moon and ends up circling the Sun",
+  "o": "On 2 January 1959, the Soviet Union launched a spacecraft called Luna 1 toward the Moon. NASA says the Soviet Union announced the launch that day, and that the rocket gave the craft enough push to reach escape velocity, the speed needed to break free of Earth's gravity. EarthSky says Luna 1 flew past the Moon on 4 January after a flight of 34 hours. EarthSky gives the distance as 5,995 km, about 6,000 km, and NASA says about 4,000 miles. EarthSky says it was the first spacecraft from Earth to sweep past the Moon. NASA and EarthSky both say Luna 1 then became the first spacecraft to go into orbit around the Sun. To orbit means to travel around. On the way, EarthSky says, it released a glowing orange trail of sodium gas that let astronomers track it.",
+  "x": "On this day in 1959, a spacecraft called Luna 1 set off for the Moon. The Soviet Union launched it. Two days later it flew past the Moon. It passed about 6,000 km away. Then it began to circle the Sun. No spacecraft had done that before.",
+  "why": "NASA and EarthSky both say Luna 1 was the first spacecraft to go into orbit around the Sun. It was an early step on the long road of sending machines from Earth to other worlds."
  },
  "hiddenWords": [
   {
-   "k": "cheetah",
-   "o": "The Merriam-Webster dictionary says cheetah comes from the Hindi word cītā and the Urdu word chītā, which mean leopard. These come from the Sanskrit word citraka, from citra, which means bright or variegated. Variegated means having patches of different colours. It dates the first known use of the word in English to 1563."
-  },
-  {
-   "k": "meteor",
-   "o": "The Merriam-Webster dictionary says meteor comes, by way of Middle English, Middle French and Medieval Latin, from the Greek word meteōron, from meteōros, which means high in air. It dates the first known use to the 15th century, in the meaning of something that happens in the air, such as lightning or a snowfall."
-  },
-  {
-   "k": "parade",
-   "o": "The Merriam-Webster dictionary says parade was borrowed from French. It goes back to the Middle French word parer, which means to prepare, adorn or dress a person with care. Adorn means to decorate. It dates the first known use of the noun in English to 1649, in the meaning of a group of soldiers lined up in a formal ceremony in front of a senior officer."
+   "k": "hw-planet",
+   "o": "The Merriam-Webster dictionary says planet comes, by way of Middle English, Anglo-French and Late Latin, from a Greek word that literally means wanderer, from planasthai, which means to wander. It says the word was first used for bodies in the sky that appeared to move independently of the fixed stars. It dates the first known use in English to the 14th century."
   }
  ],
  "puzzles": {

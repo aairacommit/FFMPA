@@ -186,51 +186,6 @@
    }
   },
   {
-   "id": "in-north-india-weather",
-   "scope": "IN",
-   "cat": "planet",
-   "emoji": "🌫️",
-   "date": "2026-12-30",
-   "kind": "news",
-   "x": {
-    "t": "Thick fog for north India, snow for the mountains",
-    "b": [
-     "India's weather office says thick [[fog-fog|fog]] is coming to many states. Fog is like a cloud that sits near the ground.",
-     "In fog, it is hard to see far. So cars, buses and trains go more slowly.",
-     "In the [[fog-himalayas|Himalaya mountains]], rain and snow are expected from 2 to 4 January. On foggy mornings, it helps to wear warm and bright clothes."
-    ]
-   },
-   "o": {
-    "t": "Dense fog warning for five states, snow due in the Himalayas",
-    "b": [
-     "The [[fog-imd|India Meteorological Department]] (IMD), the country's national weather service, has warned of dense to very dense [[fog-fog|fog]] this week over Punjab, Haryana, Uttar Pradesh, Bihar and Odisha, News On AIR and The Sentinel reported on 30 December.",
-     "Fog is made of tiny drops of water floating in the air close to the ground, like a low cloud. When drivers cannot see far ahead, they must slow down and leave more space between vehicles. So road and rail journeys can take longer.",
-     "The IMD also expects a fresh [[fog-wd|western disturbance]], a weather system that travels towards India from the west, to bring rain and snow to the Western [[fog-himalayas|Himalayan]] region and nearby plains from 2 to 4 January. Forecasts like this give people time to get ready. On foggy mornings, families often leave home earlier, wear warm layers and choose bright clothes so they are easy to see."
-    ]
-   },
-   "think": "What could you do to stay safe and easy to see on a foggy morning on the way to school?",
-   "quiz": {
-    "q": "Which of these states was named in the dense fog warning?",
-    "a": [
-     "Gujarat",
-     "Goa",
-     "Bihar",
-     "Karnataka"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "News On AIR, 30 Dec",
-     "https://newsonair.gov.in/fresh-western-disturbance-to-bring-rain-and-snowfall-over-himalayan-region-from-january-2-4/"
-    ],
-    [
-     "The Sentinel, 30 Dec",
-     "https://www.sentinelassam.com/north-east-india-news/assam-news/imd-issues-cold-wave-and-dense-fog-alert-across-india-till-january-4-delhi-records-28c"
-    ]
-   ]
-  },
-  {
    "id": "g-sweet-protein-thaumatin",
    "scope": "global",
    "cat": "science",
@@ -540,30 +495,6 @@
    "Between two sides.",
    "Between two sides. A bilateral cricket series is played between just two countries."
   ],
-  "fog-fog": [
-   "Fog",
-   "science",
-   "Tiny drops of water in the air near the ground. It is like a low cloud.",
-   "Tiny drops of water floating in the air close to the ground. Dense fog makes it hard to see far, so travel slows down."
-  ],
-  "fog-imd": [
-   "India Meteorological Department (IMD)",
-   "civics",
-   "India's weather office. It tells people what weather is coming.",
-   "India's national weather service. It watches the weather and issues forecasts and warnings."
-  ],
-  "fog-wd": [
-   "Western disturbance",
-   "science",
-   "Weather that comes to India from the west and brings rain and snow.",
-   "A weather system that travels towards India from the west. In winter it can bring rain and snow to the north and to the mountains."
-  ],
-  "fog-himalayas": [
-   "Himalayas",
-   "places",
-   "Very high mountains along the north of India and nearby countries.",
-   "A range of very high mountains along India's northern edge."
-  ],
   "uc-united-cup": [
    "United Cup",
    "words",
@@ -797,15 +728,6 @@
     "Sports physiotherapist (helps players stay fit and recover from injuries)"
    ]
   },
-  "in-north-india-weather": {
-   "ctx": "The India Meteorological Department warned of dense to very dense fog this week over Punjab, Haryana, Uttar Pradesh, Bihar and Odisha. It also expects a fresh western disturbance to bring rain and snow to the Western Himalayan region and nearby plains from 2 to 4 January 2027.",
-   "ask": "When thick fog is forecast, should schools start later in the morning, even if that makes the school day shorter?",
-   "jobs": [
-    "Meteorologist (studies the air and forecasts the weather)",
-    "Air traffic controller (guides planes safely, including in poor weather)",
-    "Train driver (drives trains and follows signals and speed limits)"
-   ]
-  },
   "g-sweet-protein-thaumatin": {
    "ctx": "Sugars and artificial sweeteners switch on the human sweet taste receptor by entering a pocket on it, which closes around them like a Venus flytrap. Thaumatin, a protein made by a West African fruit, is more than 60 times larger than a sugar molecule, so it cannot get in; instead it grips the receptor from the outside and forces the pocket shut. A Columbia University team including Charles Zuker and Anthony Fitzpatrick saw this using cryo-electron microscopy and published the work in Cell on 31 December 2026.",
    "ask": "Should scientists put their effort into designing new sweeteners so people can still enjoy sweet tastes, or into helping people get used to food that is less sweet?",
@@ -912,17 +834,6 @@
    "c": 0,
    "right": "Right! They will play three one-day matches.",
    "wrong": "Not quite. They will play three one-day matches."
-  },
-  "in-north-india-weather": {
-   "type": "check",
-   "q": "What is fog like?",
-   "a": [
-    "A cloud near the ground",
-    "Smoke from a fire"
-   ],
-   "c": 0,
-   "right": "Right! Fog is like a cloud that sits near the ground.",
-   "wrong": "Not quite. Fog is like a cloud that sits near the ground."
   },
   "g-sweet-protein-thaumatin": {
    "type": "check",

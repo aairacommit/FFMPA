@@ -1,938 +1,713 @@
 {
  "schema": 1,
  "date": "2027-01-01",
- "edition": "am",
+ "edition": "pm",
  "countries": [
   "IN"
  ],
  "stories": [
   {
-   "id": "in-cheetahs-63",
+   "id": "in-maruti-record-2026",
    "scope": "IN",
-   "cat": "nature",
-   "emoji": "🐆",
-   "date": "2026-12-30",
-   "kind": "news",
-   "x": {
-    "t": "India now has 63 cheetahs after a record year for cubs",
-    "b": [
-     "India now has 63 [[cheetah|cheetahs]]. A cheetah is a big wild cat with a spotted coat.",
-     "Cheetahs had disappeared from India long ago. In 2022, India began bringing them back from other countries.",
-     "In 2026, a record 36 cubs were born. Most of India's cheetahs live in [[chee-kuno|Kuno National Park]] in Madhya Pradesh. Many of them were born in India."
-    ]
-   },
-   "o": {
-    "t": "India's cheetah numbers reach 63 after a record 36 cubs",
-    "b": [
-     "India's [[cheetah|cheetah]] population rose to 63 in 2026, the news agency PTI reported on 30 December. A record 36 cubs were born during the year. Not every cub survives: 27 of the 36 did. In all, 44 of India's cheetahs were born in India.",
-     "The cheetah was declared [[chee-extinct|extinct]] in India in 1952, meaning none were left living there. On 17 September 2022, India launched a [[chee-reintroduction|reintroduction]] programme, a plan to bring an animal back to a place where it once lived. Prime Minister Narendra Modi released eight cheetahs from Namibia into [[chee-kuno|Kuno National Park]]. Twelve more arrived from South Africa in February 2023, and nine from Botswana in February 2026.",
-     "The cheetahs now live in three protected places, all in Madhya Pradesh. Kuno National Park has 57, Gandhi Sagar Wildlife Sanctuary has four and Veerangana Durgavati Tiger Reserve has two."
-    ]
-   },
-   "think": "Cheetahs disappeared from India and are now being brought back. If you could help one animal return to a place where it used to live, which would you choose, and what would it need?",
-   "quiz": {
-    "q": "How many cheetah cubs were born in India in 2026?",
-    "a": [
-     "8",
-     "12",
-     "36",
-     "63"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "PTI via Deccan Herald, 30 Dec",
-     "https://www.deccanherald.com/india/cheetahs-find-footing-in-india-as-record-36-cubs-lift-population-to-63-in-2026-highest-in-asia-4272209"
-    ],
-    [
-     "National Herald, 30 Dec",
-     "https://www.nationalheraldindia.com/environment/indias-cheetah-population-rises-to-63-but-33-have-died-since-reintroduction"
-    ]
-   ],
-   "where": {
-    "n": "Kuno National Park",
-    "lat": 25.7,
-    "lon": 77.2
-   }
-  },
-  {
-   "id": "g-world-welcomes-2027",
-   "scope": "global",
-   "cat": "culture",
-   "emoji": "🎇",
+   "cat": "business",
+   "emoji": "🚗",
    "date": "2027-01-01",
    "kind": "news",
    "x": {
-    "t": "Fireworks and a ringing bell as more cities welcome 2027",
+    "t": "A car company has a slow December",
     "b": [
-     "The New Year kept moving around the world. City after city reached midnight.",
-     "In Sydney, Australia, fireworks burst over the Harbour Bridge and the Opera House. Hong Kong held its biggest New Year fireworks show ever.",
-     "In Seoul, South Korea, crowds stood in the cold for a bell ringing ceremony. In Dubai, fireworks lit up the [[wny-burj|Burj Khalifa]], the world's tallest building."
+     "[[car-maruti|Maruti Suzuki]] makes cars in India. In December 2026, it sold fewer cars than a year before.",
+     "A fire at a factory that makes its parts slowed things down.",
+     "A car needs thousands of parts. Many different companies make them. This is called a [[car-supply-chain|supply chain]]. If one part is missing, the car cannot be finished."
     ]
    },
    "o": {
-    "t": "Sydney, Hong Kong, Seoul and Dubai take their turn to welcome 2027",
+    "t": "Maruti Suzuki's December sales fall 19.1% after supplier fire",
     "b": [
-     "After the Pacific islands and New Zealand, more cities welcomed 2027 one by one. In Sydney, Australia, fireworks burst over the Harbour Bridge and the Opera House at midnight, news agencies reported. That was 6:30 pm on Thursday 31 December in India.",
-     "Why does midnight arrive at different moments? The Earth spins once each day, so day and night reach different places at different times. The world is divided into [[wny-timezone|time zones]], areas where clocks are set to the same time.",
-     "Asia came next. Hong Kong held its largest New Year fireworks display ever, a 15-minute show launched from 23 boats and ships in [[wny-harbour|Victoria Harbour]]. In Seoul, South Korea, crowds stood in freezing cold for the bell ringing ceremony at [[wny-bosingak|Bosingak]]. Later, fireworks lit up Dubai's [[wny-burj|Burj Khalifa]], the world's tallest building. As the Earth keeps turning, midnight reaches the remaining time zones."
+     "[[car-maruti|Maruti Suzuki]], a company that makes cars in India, sold 1,76,153 vehicles in December 2026, the news agencies PTI and Reuters reported on 1 January. Outside India, that number is written 176,153. It is 19.1% fewer than in December a year earlier.",
+     "Both reported that a fire at a factory belonging to a [[car-supplier|supplier]], a company that makes parts for Maruti, disrupted its production. A car is built from thousands of parts made by many different companies. This chain of companies is called a [[car-supply-chain|supply chain]]. If one link stops, the whole car factory can slow down.",
+     "Neither report named the parts maker. The story shows how one problem in a supply chain can spread: when one factory stops, others that depend on it can slow down too."
     ]
    },
-   "think": "Some cities welcomed 2027 with fireworks and one with a ringing bell. How does your family or your town mark a new beginning, and why do you think people like to do it together?",
+   "think": "Think of something you use every day, like a school bag or a bicycle. How many different parts does it have, and who might make them?",
    "quiz": {
-    "q": "What kind of ceremony did crowds in Seoul stand in the cold for?",
+    "q": "By how much did Maruti Suzuki's December sales fall?",
     "a": [
-     "A bell ringing ceremony",
-     "A boat race",
-     "A kite flying contest",
-     "A lantern parade"
-    ],
-    "c": 0
-   },
-   "src": [
-    [
-     "Associated Press via PBS News, 31 Dec",
-     "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
-    ],
-    [
-     "AFP via New Vision, 31 Dec",
-     "https://www.newvision.co.ug/category/news/new-years-capital-sydney-ushers-in-2027-with-NV_246574_122026"
-    ],
-    [
-     "NBC News via NBC New York, 31 Dec",
-     "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/"
-    ],
-    [
-     "Euronews, 31 Dec",
-     "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
-    ],
-    [
-     "The Standard, 1 Jan",
-     "https://www.thestandard.com.hk/news/article/352821/Crowds-cheer-as-record-fireworks-light-up-Victoria-Harbour-to-welcome-2027"
-    ],
-    [
-     "The Korea Times, 1 Jan",
-     "https://www.koreatimes.co.kr/southkorea/20270101/thousands-brave-cold-to-ring-in-2027-in-seoul"
-    ],
-    [
-     "Seoul Economic Daily, 1 Jan",
-     "https://en.sedaily.com/society/2027/01/01/seoul-crowds-brave-freezing-night-to-ring-in-2027"
-    ],
-    [
-     "ANI via The Tribune, 1 Jan",
-     "https://www.tribuneindia.com/news/world/burj-khalifa-lights-up-dubai-skyline-with-spectacular-fireworks-to-welcome-2027"
-    ],
-    [
-     "What's On, 1 Jan",
-     "https://whatson.ae/2027/01/burj-khalifa-fireworks-new-years-eve-2027/"
-    ]
-   ]
-  },
-  {
-   "id": "g-quadrantids-2027",
-   "scope": "global",
-   "cat": "space",
-   "emoji": "🌠",
-   "date": "2026-12-30",
-   "kind": "calendar",
-   "when": "2027-01-04",
-   "x": {
-    "t": "Coming up: a night of shooting stars",
-    "b": [
-     "A [[meteor|meteor]] is a streak of light in the night sky. People call it a shooting star. But it is not a star.",
-     "It is a tiny bit of space rock or dust. It burns up in Earth's air.",
-     "A [[quad-shower|meteor shower]] called the Quadrantids comes on Monday 4 January. Look after midnight and before dawn. You only need your eyes. Go out with a grown-up."
-    ]
-   },
-   "o": {
-    "t": "Coming up: the Quadrantid meteor shower",
-    "b": [
-     "A [[quad-shower|meteor shower]] called the Quadrantids is predicted to peak around 3:30 [[quad-utc|UTC]] on Monday 4 January. UTC is a world time that other clock times are counted from. A meteor shower is a time when many meteors can be seen.",
-     "A [[meteor|meteor]] is a streak of light made when a small piece of space rock or dust burns up in Earth's air. People call it a shooting star. The meteors seem to come from a point in the north-northeast sky, called the [[quad-radiant|radiant]].",
-     "The best time is after midnight and before dawn. The Moon will be a thin crescent, so moonlight should not spoil the view. 3:30 UTC is 9:00 am in India, after sunrise, so in India the hours before dawn on Monday are the time to look. You only need your eyes. Go out with a grown-up."
-    ]
-   },
-   "think": "If you saw a shooting star, how would you explain to a friend what it really is?",
-   "quiz": {
-    "q": "What is a meteor?",
-    "a": [
-     "A star that falls out of the sky",
-     "A streak of light made when space rock or dust burns up in Earth's air",
-     "A thin crescent Moon",
-     "A point in the sky called the radiant"
+     "8.6%",
+     "19.1%",
+     "34.5%",
+     "50%"
     ],
     "c": 1
    },
    "src": [
     [
-     "EarthSky, 30 Dec",
-     "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+     "PTI via Deccan Herald, 1 Jan",
+     "https://www.deccanherald.com/business/indias-passenger-vehicle-dispatches-cross-5-million-mark-in-2026-december-sales-decline-4274354"
     ],
     [
-     "Farmers' Almanac, 24 Dec",
-     "https://www.farmersalmanac.com/quadrantid-meteor-shower"
-    ]
-   ]
-  },
-  {
-   "id": "in-isro-14-launches-2027",
-   "scope": "IN",
-   "cat": "space",
-   "emoji": "🚀",
-   "date": "2026-12-30",
-   "kind": "news",
-   "x": {
-    "t": "ISRO plans 14 rocket launches in 2027",
-    "b": [
-     "India's space agency is called [[isro-isro|ISRO]]. It plans 14 [[isro-launch|launches]] in 2027.",
-     "A launch is when a rocket lifts off and flies to space. Rockets can carry [[isro-satellite|satellites]]. A satellite is a machine that circles the Earth.",
-     "Minister Jitendra Singh told the [[isro-loksabha|Lok Sabha]], part of India's Parliament, about the plan. Another group, NSIL, plans two more launches. So 2027 could be a busy year for India's rockets."
-    ]
-   },
-   "o": {
-    "t": "ISRO plans 14 launches in 2027, minister tells Lok Sabha",
-    "b": [
-     "India's space agency, the Indian Space Research Organisation, or [[isro-isro|ISRO]], plans 14 [[isro-launch|launches]] in 2027. Minister Jitendra Singh told the [[isro-loksabha|Lok Sabha]], a house of India's Parliament, about the plan on Wednesday 30 December.",
-     "A launch is the moment a rocket lifts off to carry something into space. Often that is a [[isro-satellite|satellite]], a machine that circles the Earth. The minister said NewSpace India Limited, or NSIL, plans two more launches in 2027.",
-     "He also said ISRO can now give more time to national missions, meaning big projects for the whole country. The minister said India's [[isro-spaceeconomy|space economy]], the money made from space work, is worth about 9 billion US dollars. He said it is expected to reach 45 billion dollars in 10 years. Next, people will watch how many of the planned launches lift off in 2027."
-    ]
-   },
-   "think": "If you could send one satellite into space, what job would you want it to do for people on Earth?",
-   "quiz": {
-    "q": "How many launches does ISRO plan in 2027, as the minister told the Lok Sabha?",
-    "a": [
-     "2",
-     "9",
-     "14",
-     "45"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "News On AIR, 31 Dec",
-     "https://newsonair.gov.in/isro-plans-14-launches-in-2027-with-focus-on-national-missions/"
-    ],
-    [
-     "Metro Vaartha (agency report), 30 Dec",
-     "https://english.metrovaartha.com/news/national/isro-plans-14-launches-in-2027-no-disruptions-in-space-sector-union-minister-jitendra-singh-in-ls"
-    ],
-    [
-     "The Hans India (agency report), 31 Dec",
-     "https://www.thehansindia.com/news/cities/new-delhi/no-privatisation-isro-lines-up-14-launches-for-2027-1157753"
-    ]
-   ]
-  },
-  {
-   "id": "g-greaves-darts-run",
-   "scope": "global",
-   "cat": "sports",
-   "emoji": "🎯",
-   "date": "2026-12-29",
-   "kind": "news",
-   "x": {
-    "t": "Beau Greaves makes darts history before her run ends",
-    "b": [
-     "Beau Greaves is a 22 year old darts player. She has made history at the [[dart-pdc|PDC World Darts Championship]] in London.",
-     "She reached the [[dart-last-16|last 16]]. That means only 16 players were left. No woman had ever gone that far before.",
-     "On Tuesday, former world champion Rob Cross beat her. Her record run is now over."
-    ]
-   },
-   "o": {
-    "t": "Beau Greaves's historic darts run ends in the last 16",
-    "b": [
-     "Beau Greaves, who is 22, became the first woman ever to reach the fourth round of the [[dart-pdc|PDC World Darts Championship]]. The fourth round is also called the [[dart-last-16|last 16]], because only 16 players are left. The championship is held at Alexandra Palace, London.",
-     "Greaves beat Jack Drayton in the round before. On Tuesday 29 December, she faced Rob Cross, a former world champion. Cross won by four [[dart-set|sets]] to two. A set is one part of a darts match. His [[dart-average|average]] was 103.48. In darts, an average is the average number of points scored with each three darts.",
-     "Sky Sports reported that Greaves said afterwards: \"It took me too long to get into it, but that is my own fault.\" Cross now plays Luke Littler in the quarter-finals. Littler beat Cor Dekker 4-1 on the same day."
-    ]
-   },
-   "think": "Beau Greaves lost her match, but she went further than any woman before her. Can you lose and still feel proud of what you did? When has that happened to you?",
-   "quiz": {
-    "q": "Who beat Beau Greaves in the last 16 of the PDC World Darts Championship?",
-    "a": [
-     "Luke Littler",
-     "Jack Drayton",
-     "Rob Cross",
-     "Cor Dekker"
-    ],
-    "c": 2
-   },
-   "src": [
-    [
-     "Sky Sports, 30 Dec",
-     "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
-    ],
-    [
-     "Sport1, 29 Dec (Cross v Greaves)",
-     "https://sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-was-fuer-eine-show-ex-weltmeister-cross-stoppt-greaves"
-    ],
-    [
-     "Sport1, 29 Dec (Littler)",
-     "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-souveraener-sieg-von-luke-littler-hat-folgen"
+     "Reuters via Business Standard, 1 Jan",
+     "https://www.business-standard.com/companies/news/maruti-suzuki-factory-inventory-hits-zero-dealer-stocks-at-one-day-supply-127010100508_1.html"
     ]
    ],
    "where": {
-    "n": "Alexandra Palace, London",
-    "lat": 51.6,
-    "lon": -0.1
+    "n": "India",
+    "lat": 22.0,
+    "lon": 79.0
    }
   },
   {
-   "id": "in-jaiswal-fourth-century",
+   "id": "in-imd-warmest-2026",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌡️",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "2026 was India's warmest year since records began",
+    "b": [
+     "[[imd-imd|India's weather scientists]] say 2026 was India's warmest year on record. Their records go back to 1901.",
+     "Each year, they compare the temperature with what is normal. In 2026, India was 0.67 degrees Celsius [[imd-anomaly|warmer than usual]]. It just beat 2024, the warmest year before it.",
+     "The scientists expect January to be warmer than usual in most places. They think rain from January to March will be normal."
+    ]
+   },
+   "o": {
+    "t": "IMD says 2026 was India's warmest year since records began in 1901",
+    "b": [
+     "The [[imd-imd|India Meteorological Department]] (IMD), India's weather agency, says 2026 was the country's warmest year since records began in 1901. IMD head M Mohapatra shared the findings on 31 December.",
+     "Scientists compare years using an [[imd-anomaly|anomaly]]: how far a value is above or below normal. In 2026, India's temperature was 0.67°C above the [[imd-lpa|long period average]], the normal based on many years of records. That beat 2024's record of 0.65°C. IMD linked the heat to a very strong [[imd-elnino|El Niño]], a natural warming of part of the Pacific Ocean. The year was also dry, with 86% of usual rain.",
+     "For January 2027, IMD expects warmer days and nights than normal across most of India. Places such as Punjab, Haryana and Ladakh may have cooler days than usual. It expects normal rain from January to March, with more in northwest India. It forecasts El Niño will last until May 2027."
+    ]
+   },
+   "think": "Scientists compare each year with a long-term average to spot changes. What is something in your own life you could measure every day to see whether it is changing?",
+   "quiz": {
+    "q": "Which year held India's warmest-year record before 2026?",
+    "a": [
+     "1901",
+     "2024",
+     "2025",
+     "2027"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "India TV News, 1 Jan",
+     "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347"
+    ],
+    [
+     "PTI via DT Next, 1 Jan",
+     "https://www.dtnext.in/news/national/2026-indias-warmest-year-since-1901-imd"
+    ],
+    [
+     "Free Press Journal, 1 Jan",
+     "https://www.freepressjournal.in/lifestyle/a-record-breaking-year-for-heat-imd-declares-2026-indias-warmest-year-since-1901"
+    ],
+    [
+     "WION, 1 Jan",
+     "https://www.wionews.com/india-news/2026-was-india-s-hottest-year-since-1901-imd-flags-strong-el-ni-o-impact-1798790759500"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 22.0,
+    "lon": 79.0
+   }
+  },
+  {
+   "id": "in-gurez-avalanche-helpers",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🚁",
+   "date": "2026-12-31",
+   "kind": "news",
+   "olderOnly": true,
+   "x": {
+    "t": "Helpers reach a snowy mountain village in Kashmir",
+    "b": [
+     "An [[gur-avalanche|avalanche]] is when lots of snow slides down a mountain slope. One hit a village in the [[gur-gurez|Gurez Valley]] in Jammu and Kashmir.",
+     "Soldiers and rescue teams are helping people there. Helicopters flew some people to safety.",
+     "More snow may fall soon. So people nearby have been asked to be very careful."
+    ]
+   },
+   "o": {
+    "t": "Army and rescue teams help Gurez village after avalanche",
+    "b": [
+     "Rescue teams, the Army and the Indian Air Force are helping a remote mountain village in Jammu and Kashmir after an [[gur-avalanche|avalanche]], a huge mass of snow sliding down a mountain slope. It hit GG Sheikh village in the [[gur-gurez|Gurez Valley]], in Bandipora district, after days of very heavy snow. Rescue work was under way on Thursday, 31 December. Sadly, officials said some people lost their lives.",
+     "An Air Force Chinook, a large helicopter, flew some people out. Chief Minister Omar Abdullah asked the central government for more helicopters and more teams from the [[gur-ndrf|National Disaster Response Force (NDRF)]].",
+     "Bad weather has slowed the work and at times kept helicopters on the ground, The Tribune reported. Weather experts expect more snow in Kashmir's high mountains in the coming days, and people nearby have been asked to take great care."
+    ]
+   },
+   "think": "Rescue teams sometimes walk for hours through deep snow to help people. What do you think helps a team of helpers work well together?",
+   "quiz": {
+    "q": "Where did the avalanche in this story hit a village?",
+    "a": [
+     "The Gurez Valley in Jammu and Kashmir",
+     "The coast of Kerala",
+     "The Thar Desert in Rajasthan",
+     "The Sundarbans in West Bengal"
+    ],
+    "c": 0
+   },
+   "src": [
+    [
+     "AP via PBS NewsHour, 31 Dec",
+     "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
+    ],
+    [
+     "The Tribune, 1 Jan",
+     "https://www.tribuneindia.com/news/j-k/bad-weather-hampers-rescue-op-cm-omar-abdullah-seeks-assistance-from-centre"
+    ],
+    [
+     "Outlook, 1 Jan",
+     "https://www.outlookindia.com/national/could-not-have-imagined-such-a-heavy-death-toll-omar-abdullah-after-gurez-avalanche"
+    ],
+    [
+     "The Pioneer, 31 Dec",
+     "https://dailypioneer.com/india/gurez-avalanche-omar-abdullah-over-60-feared-dead"
+    ],
+    [
+     "The Week, 1 Jan",
+     "https://www.theweek.in/news/india/2027/01/01/jammu-and-kashmir-weather-alert-avalanche-warning.html"
+    ],
+    [
+     "Kashmir Horizon, 1 Jan",
+     "https://thekashmirhorizon.com/2027/01/01/imd-issues-advisory-ahead-of-anticipated-rain-snowfall-spell-across-jk-from-january-01-to-08/"
+    ]
+   ],
+   "where": {
+    "n": "Gurez Valley, Jammu and Kashmir",
+    "lat": 34.6,
+    "lon": 74.9
+   }
+  },
+  {
+   "id": "in-zimbabwe-eden-training",
    "scope": "IN",
    "cat": "sports",
    "emoji": "🏏",
-   "date": "2026-12-29",
+   "date": "2027-01-01",
    "kind": "news",
    "x": {
-    "t": "Yashasvi Jaiswal hits his fourth century of the tournament",
+    "t": "Zimbabwe's cricket team practises in Kolkata",
     "b": [
-     "Cricketer Yashasvi Jaiswal has scored another [[jais-century|century]]. A century means 100 runs or more.",
-     "He made 137 runs for Mumbai against Haryana on Tuesday. Nobody got him out.",
-     "It was his fourth century in this [[jais-vijay-hazare|Vijay Hazare Trophy]]. That equals a record for a Mumbai batter."
+     "[[zim-zimbabwe|Zimbabwe]]'s cricket team has come to India. The players have started practising at [[zim-eden|Eden Gardens]] in Kolkata.",
+     "They will play India in three [[zim-odi|one-day matches]]. The first match is on 3 January in Kolkata.",
+     "Zimbabwe last came to India for a series like this in 2002. That was more than 20 years ago!"
     ]
    },
    "o": {
-    "t": "Jaiswal equals a Mumbai record with his fourth century",
+    "t": "Zimbabwe train at Eden Gardens before first India tour since 2002",
     "b": [
-     "On Tuesday 29 December, Yashasvi Jaiswal scored an [[jais-not-out|unbeaten]] 137 off 136 balls for Mumbai against Haryana. Unbeaten, or not out, means the batter was not dismissed. The match was in the [[jais-vijay-hazare|Vijay Hazare Trophy]], a one-day cricket tournament between Indian state teams.",
-     "It was Jaiswal's fourth [[jais-century|century]] of this edition of the tournament. A century is a score of 100 runs or more. With it, he equalled Prithvi Shaw's record for the most centuries by a Mumbai batter in a single edition.",
-     "The game was an Elite Group B fixture, which means a match in the group stage. PTI reported that Mumbai won by six runs and finished top of Group B. After the group stage come the [[jais-knockout|knockouts]], rounds in which a team that loses is out of the tournament."
+     "[[zim-zimbabwe|Zimbabwe]]'s men's cricket team has started training at [[zim-eden|Eden Gardens]] in Kolkata, the news agency PTI and the website India.com reported on 1 January. The team is in India to play three [[zim-odi|one-day internationals]] (ODIs), matches between two countries that are finished in a single day.",
+     "It is Zimbabwe's first [[zim-bilateral|bilateral]] tour of India since 2002, 24 years ago. A bilateral series is one played between just two countries, rather than a tournament with many teams. Sikandar Raza captains Zimbabwe, and Shreyas Iyer captains India.",
+     "The first match is at Eden Gardens on Sunday 3 January. The teams then play in Hyderabad on 6 January and in Mumbai on 9 January. Training at the ground early helps visiting players get used to the pitch before the real games begin."
     ]
    },
-   "think": "Jaiswal scored a century four times in one tournament. What do you think helps a person do something difficult well again and again, not just once?",
+   "think": "If you were visiting another country to play a sport, what would you want to practise first, and why?",
    "quiz": {
-    "q": "How many centuries has Yashasvi Jaiswal scored in this edition of the Vijay Hazare Trophy?",
+    "q": "In which city is the first match of the series?",
     "a": [
-     "Two",
-     "Three",
-     "Four",
-     "Five"
+     "Mumbai",
+     "Hyderabad",
+     "Kolkata",
+     "Nagpur"
     ],
     "c": 2
    },
    "src": [
     [
-     "PTI via The Week, 29 Dec",
-     "https://www.theweek.in/wire-updates/sports/2026/12/29/jaiswal-s-fourth-ton-powers-mumbai-to-top-spot-gujarat-also-qualify-for-knockouts.html"
+     "PTI via Outlook India, 1 Jan",
+     "https://www.outlookindia.com/sports/cricket/zimbabwe-india-tour-training-new-years-eve-eden-gardens-odi-series"
     ],
     [
-     "IANS via ap7am, 29 Dec",
-     "https://www.ap7am.com/en/142454/vht-jaiswal-hits-fourth-century-equals-shaws-mumbai-record-of-most-tons-in-single-editon"
+     "India.com, 1 Jan",
+     "https://www.india.com/sports/cricket/after-24-years-zimbabwe-return-to-india-begin-practice-at-eden-gardens-ahead-of-odi-series-8558737/"
+    ],
+    [
+     "Willow via Yahoo Sports, 31 Dec",
+     "https://sports.yahoo.com/cricket/articles/india-vs-zimbabwe-sikandar-raza-111100296.html"
+    ],
+    [
+     "ICC, 14 Dec",
+     "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/zimbabwe-name-squad-for-odi-series-in-india"
+    ],
+    [
+     "Deccan Herald, 23 Dec",
+     "https://deccanherald.com/sports/cricket/india-vs-zimbabweshreyas-iyer-named-captain-for-three-match-odi-series-4264637"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Eden Gardens, Kolkata",
+    "lat": 22.6,
+    "lon": 88.3
+   }
   },
   {
-   "id": "g-mars-life-salt-crust",
+   "id": "g-sweet-protein-thaumatin",
    "scope": "global",
    "cat": "science",
-   "emoji": "🧂",
-   "date": "2026-12-30",
+   "emoji": "🍬",
+   "date": "2026-12-31",
    "kind": "news",
    "x": {
-    "t": "Could tiny life hide under salt on Mars?",
+    "t": "How a super sweet fruit protein works on your tongue",
     "b": [
-     "Nobody has found life on [[mars-mars|Mars]]. But two scientists have a new idea about where to look.",
-     "They suggest [[mars-microbe|tiny living things]] could hide just under a crust of salt. That is only 1 to 2 millimetres down.",
-     "Such life would sleep nearly all year. It might wake for fewer than 100 hours each Mars year."
+     "Your tongue has tiny [[sweet-receptor|sweet sensors]]. Each one works like a lock.",
+     "Sugar fits inside like a key. Then the lock closes, and you taste sweet.",
+     "Scientists in New York studied [[sweet-thaumatin|thaumatin]]. It comes from a fruit in West Africa. It is too big to fit inside. So it grabs the outside and closes the lock anyway. Scientists say this could help them make new sweet things for food."
     ]
    },
    "o": {
-    "t": "Scientists suggest where life on Mars might hide today",
+    "t": "How a super sweet fruit protein switches on our taste sensor",
     "b": [
-     "Nobody has found life on [[mars-mars|Mars]]. But two scientists, Dirk Schulze-Makuch and Kai Waldemar Finster, have suggested where it might hide if it exists today. Their article in the science journal PNAS Nexus was reported this week.",
-     "They describe an imaginary [[mars-microbe|microbe]], a living thing too small to see. It could sit 1 to 2 millimetres below a [[mars-saltcrust|salt crust]], a layer of salt that lets light through and soaks up water. It might be active for fewer than 100 hours in each Martian year. The rest of the time it would be [[mars-dormant|dormant]], meaning alive but resting.",
-     "Recent Mars missions have found organic compounds, chemicals that contain carbon, but scientists do not know whether living things made them. The authors suggest future searches look at salt deposits that absorb water, lava tubes, which are tunnels left by lava, and deep underground."
+     "Columbia University scientists in New York have found how [[sweet-thaumatin|thaumatin]], a sweet protein made by a West African fruit, switches on the human [[sweet-receptor|sweet taste receptor]], a sensor that works like a lock. Proteins are natural substances that living things make. Comparing their tiniest pieces, called molecules, thaumatin is more than 100,000 times sweeter than table sugar. Their study appeared in the journal Cell on 31 December 2026.",
+     "Sugar fits into a pocket on the receptor like a key, and the pocket closes. Thaumatin is more than 60 times larger than a sugar molecule, far too big to fit. Using [[sweet-cryoem|cryo-electron microscopy]], which shows the 3D shape of frozen molecules, the team found that thaumatin grips the outside and forces the pocket shut.",
+     "Charles Zuker, the study's senior scientist, said thaumatin \"hijacks\", or takes over, the receptor's own switch. He said the findings could help scientists design new protein sweeteners."
     ]
    },
-   "think": "If you could send a robot to look for life on Mars, where would you tell it to look first, and why?",
+   "think": "If scientists could design a brand new sweet ingredient, what would you want it to be like, and why?",
    "quiz": {
-    "q": "How far below a salt crust do the scientists suggest life on Mars could be hiding?",
+    "q": "Why can't thaumatin fit into the pocket of the sweet taste receptor?",
     "a": [
-     "1 to 2 millimetres",
-     "1 to 2 metres",
-     "100 metres",
-     "100 kilometres"
+     "It is far too big",
+     "It is too cold",
+     "It is too salty",
+     "It is far too small"
     ],
     "c": 0
    },
    "src": [
     [
-     "ScienceDaily, 30 Dec",
-     "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+     "Columbia University Zuckerman Institute via EurekAlert, 31 Dec",
+     "https://www.eurekalert.org/news-releases/1157418"
     ],
     [
-     "PNAS Nexus news release via EurekAlert, 29 Dec",
-     "https://www.eurekalert.org/news-releases/1156990"
-    ],
-    [
-     "Leonard David's Inside Outer Space, 29 Dec",
-     "https://www.leonarddavid.com/new-research-bolsters-search-for-life-on-mars/"
+     "Tech Explorist, 1 Jan",
+     "https://www.techexplorist.com/fruit-protein-thaumatin-sweeter-than-sugar/122140/"
     ]
-   ]
+   ],
+   "where": {
+    "n": "New York, USA",
+    "lat": 40.8,
+    "lon": -74.0
+   }
   },
   {
-   "id": "g-ces-2027-preview",
+   "id": "g-california-rain-rose-parade",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🌧️",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "Big storm moves California's Rose Parade to 2 January",
+    "b": [
+     "Helpers in California, in the USA, are keeping people safe during a big storm.",
+     "The storm brought heavy rain and some flooding. Some people were told to leave home for a while to stay safe. Some roads were closed.",
+     "The Rose [[parade|Parade]] in [[crp-pasadena|Pasadena]] is usually held on New Year's Day. Because of the storm, it was moved. It will now take place on Saturday 2 January."
+    ]
+   },
+   "o": {
+    "t": "California storm moves the Rose Parade to Saturday 2 January",
+    "b": [
+     "Officials in California, in the USA, have been working to keep people safe during a powerful winter storm. The storm brought heavy rain, flooding and [[crp-mudslide|mudslides]] to Southern and Central California, The Weather Channel and news agencies reported. Officials ordered [[crp-evac|evacuations]], telling people in some areas to leave their homes, and closed some highways.",
+     "On Thursday 31 December, a [[crp-tornado|tornado]] touched down in Altadena, near Los Angeles. A tornado is a spinning column of air that reaches from a storm cloud to the ground. It was rated at least EF0, the lowest level of tornado strength.",
+     "Because of the storm, organisers moved the famous Rose [[parade|Parade]] in [[crp-pasadena|Pasadena]] from New Year's Day to Saturday 2 January. They confirmed the new date on 31 December. Organisers said it is the first time in the parade's history that it has been postponed."
+    ]
+   },
+   "think": "Organisers moved the parade to keep people safe. Has the weather ever changed your plans? What did you do instead?",
+   "quiz": {
+    "q": "What day was the Rose Parade moved to?",
+    "a": [
+     "Thursday 31 December",
+     "Saturday 2 January",
+     "Sunday 3 January",
+     "Monday 4 January"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "Reuters via GMA News, 1 Jan",
+     "https://www.gmanetwork.com/news/topstories/world/1014264/rose-parade-in-california-moved-to-saturday-due-to-storm-forecast-postponed-for-first-time/story/"
+    ],
+    [
+     "LAist, 30 Dec",
+     "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement"
+    ],
+    [
+     "The Weather Channel, 31 Dec",
+     "https://weather.com/2026/12/31/storms/severe/storm-slams-california-with-flooding-a-tornado-and-feet-of-snow"
+    ],
+    [
+     "Saudi Gazette (agencies), 1 Jan",
+     "https://saudigazette.com.sa/article/667371/world/southern-california-braces-for-potentially-catastrophic-incoming-storm"
+    ]
+   ],
+   "where": {
+    "n": "Pasadena, California, USA",
+    "lat": 34.1,
+    "lon": -118.1
+   }
+  },
+  {
+   "id": "g-pope-peace-day-ai",
    "scope": "global",
    "cat": "tech",
-   "emoji": "📺",
-   "date": "2026-12-31",
-   "kind": "calendar",
+   "emoji": "🕊️",
+   "date": "2027-01-01",
+   "kind": "news",
    "x": {
-    "t": "Coming up: a big show for new gadgets",
+    "t": "The Pope's peace message is about AI",
     "b": [
-     "A big technology show called CES starts on Wednesday 6 January. It is in [[ces-las-vegas|Las Vegas]], in the United States.",
-     "It is a [[ces-trade-show|trade show]]. Companies show their new products there. Buyers and reporters come to look.",
-     "A company called Hisense plans to show a new television. Another company, LG, is expected to show new televisions too. Some of these things may reach shops later."
+     "Pope Leo XIV leads the Catholic Church. On 1 January, he led a church service in [[pope-basilica|St Peter's Basilica]].",
+     "The Catholic Church calls this day the [[pope-peaceday|World Day of Peace]]. His peace message this year was about [[pope-ai|artificial intelligence]], or AI. AI is computer programs that can learn.",
+     "The Pope said people want peace and freedom more and more. He asked that technology be used for peace."
     ]
    },
    "o": {
-    "t": "Coming up: CES 2027, where companies show new gadgets",
+    "t": "Pope Leo XIV's World Day of Peace message focuses on AI",
     "b": [
-     "CES 2027, a yearly technology [[ces-trade-show|trade show]], runs from Wednesday 6 January to Saturday 9 January in [[ces-las-vegas|Las Vegas]], in the state of Nevada in the United States. A trade show is an event where companies show new products to buyers and reporters.",
-     "Hisense plans to show a television of a type called RGB MiniLED. RGB stands for red, green and blue, and this television adds [[ces-cyan|cyan]], a blue-green colour, as a fourth colour. LG is expected to show its new 2027 televisions.",
-     "The website Android Authority reports that LG says it will show a two-legged version of its [[ces-robot|robot]], CLOiD. Shows like this matter because some of the products shown there may later reach shops. The show opens on Wednesday 6 January, when visitors will see what the companies really bring."
+     "Pope Leo XIV, the leader of the Catholic Church, led Mass in [[pope-basilica|St Peter's Basilica]] in Vatican City on 1 January 2027, the Associated Press (AP) and Vatican News reported. Mass is the main Catholic church service. The Catholic Church marks 1 January as the [[pope-peaceday|World Day of Peace]].",
+     "His written message for the day is about [[pope-ai|artificial intelligence]] (AI): computer systems that learn patterns from huge amounts of information and can then answer questions or make choices. AP said the message calls for \"disarming technology\". To disarm means to take weapons away. Vatican News put it as \"Politics must disarm technology to serve peace\".",
+     "In his [[pope-homily|homily]], a talk during Mass, the Pope said \"the thirst for peace and freedom is growing\". He also said that neither power nor fast progress in technology can guarantee salvation, which in Christian belief means being saved by God."
     ]
    },
-   "think": "If you could invent one gadget to show at a big technology show, what would it do and who would it help?",
+   "think": "AI tools can help with homework, games and drawing. What is one job you would happily give to an AI, and one choice you think a person should always make?",
    "quiz": {
-    "q": "In which city is the CES technology show held?",
+    "q": "What was the Pope's written peace message for 2027 about?",
     "a": [
-     "Las Vegas",
-     "Auckland",
-     "Mumbai",
-     "London"
+     "Space travel",
+     "Artificial intelligence",
+     "Football",
+     "Ocean animals"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "AP via AOL, 1 Jan",
+     "https://www.aol.com/articles/pope-years-message-urges-peace-102143000.html"
+    ],
+    [
+     "Vatican News, 1 Jan",
+     "https://vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html"
+    ]
+   ],
+   "where": {
+    "n": "Vatican City",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "g-kyrgyzstan-plastic-bags",
+   "scope": "global",
+   "cat": "planet",
+   "emoji": "🛍️",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "Kyrgyzstan says no to plastic bags",
+    "b": [
+     "[[kyr-kyrgyzstan|Kyrgyzstan]] is a country in Central Asia. From 1 January, nobody there can make, sell or give away plastic bags.",
+     "The bags are made of a plastic called [[kyr-polyethylene|polyethylene]]. The aim is to use fewer plastic bags and protect nature.",
+     "One area, [[kyr-issykkul|Issyk-Kul]], tried the ban first in 2023. Now the whole country is doing it."
+    ]
+   },
+   "o": {
+    "t": "Kyrgyzstan's ban on plastic bags begins across the country",
+    "b": [
+     "A ban on making, selling and giving away plastic bags took effect across [[kyr-kyrgyzstan|Kyrgyzstan]], a country in Central Asia, on 1 January 2027, the national news agency Kabar and the news site open.kg reported. The ban covers bags made of [[kyr-polyethylene|polyethylene]], a light, bendy plastic used for thin shopping bags.",
+     "The country did not start from nothing. A trial version, called a [[kyr-pilot|pilot]], has run in the [[kyr-issykkul|Issyk-Kul]] region since 2023. A pilot tests an idea in one place first, so people can learn from it before it is used everywhere.",
+     "Both reports said the aim is to cut the use of plastic bags and protect the environment. Neither report said what shoppers will use instead, or what happens to people who break the rule."
+    ]
+   },
+   "think": "What could your family use instead of plastic bags when you go shopping?",
+   "quiz": {
+    "q": "Where did Kyrgyzstan first try out its plastic bag ban?",
+    "a": [
+     "The Issyk-Kul region",
+     "The capital city",
+     "One supermarket",
+     "A school playground"
     ],
     "c": 0
    },
    "src": [
     [
-     "Android Authority, 31 Dec",
-     "https://androidauthority.com/ces-2027-what-to-expect-3748244"
+     "Kabar, 1 Jan",
+     "https://en.kabar.kg/news/kyrgyzstans-nationwide-plastic-bag-ban-takes-effect/"
     ],
     [
-     "Business Standard, 25 Dec",
-     "https://www.business-standard.com/technology/tech-news/ces-2027-dates-schedule-product-launches-what-to-expect-126122500349_1.html"
-    ],
-    [
-     "audioXpress, 8 Oct",
-     "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
-    ]
-   ],
-   "when": "2027-01-06"
-  },
-  {
-   "id": "g-alexandria-tombs",
-   "scope": "global",
-   "cat": "history",
-   "emoji": "🏺",
-   "date": "2026-12-29",
-   "kind": "news",
-   "x": {
-    "t": "Old tombs and ancient objects found in Alexandria, Egypt",
-    "b": [
-     "[[alex-archaeologist|Archaeologists]] have found old tombs in [[alex-alexandria|Alexandria]], a city in Egypt. Archaeologists study things left behind by people long ago.",
-     "The team found four water jars made of pottery. They found lamps, cooking pots and small clay figures too. There was also a carved head from a white marble statue.",
-     "Objects like these can show how people lived long ago. The team will keep working there."
-    ]
-   },
-   "o": {
-    "t": "Ancient tombs and pottery jars uncovered in Alexandria",
-    "b": [
-     "On Tuesday 29 December 2026, Egypt's Ministry of Tourism and Antiquities announced a find in [[alex-alexandria|Alexandria]], Egypt. [[alex-archaeologist|Archaeologists]], people who study the past through objects, uncovered tombs in the ancient city's western [[alex-necropolis|necropolis]], meaning an ancient cemetery. The tombs come from the Ptolemaic and Roman periods, two times in Egypt's ancient history.",
-     "The Egyptian team, led by Mohamed El-Sayed Abu Bakr, found four pottery water jars called [[alex-hydria|hydriae]], a carved white marble statue head, lamps and cooking vessels. There was a small figure of the Egyptian god Bes. Some tombs were shaped like couches modelled on ancient Greek furniture.",
-     "Hisham El-Leithy, of the Supreme Council of Antiquities, said the find is notable for the variety of tomb types at one site. Such objects help experts learn about daily life long ago. Work continues to find out the different periods when the cemetery was used."
-    ]
-   },
-   "think": "If people far in the future found the things in your kitchen, what could they learn about how you live?",
-   "quiz": {
-    "q": "How many pottery water jars did the team find?",
-    "a": [
-     "Two",
-     "Four",
-     "Ten",
-     "Forty"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Xinhua via The Star, 30 Dec",
-     "https://www.thestar.com.my/news/world/2026/12/30/egypt-uncovers-greco-roman-tombs-funerary-artifacts-in-alexandria"
-    ],
-    [
-     "GreekReporter, 29 Dec",
-     "https://greekreporter.com/2026/12/29/royal-tomb-alexandria-royal-quarter/"
-    ],
-    [
-     "HeritageDaily, 29 Dec",
-     "https://www.heritagedaily.com/2026/12/ptolemaic-and-roman-tombs-containing-rare-funerary-artefacts-unearthed-in-alexandria/160527"
+     "open.kg, 1 Jan",
+     "https://open.kg/en/news/local-news/152067-v-kyrgyzstane-s-1-janvarja-vvoditsja-zapret-na-proizvodstvo-i-prodazhu-polijetilenovyh-paketov.html"
     ]
    ],
    "where": {
-    "n": "Alexandria, Egypt",
-    "lat": 31.2,
-    "lon": 29.9
+    "n": "Kyrgyzstan",
+    "lat": 41.5,
+    "lon": 74.6
    }
   },
   {
-   "id": "in-southern-railway-timetable",
-   "scope": "IN",
-   "cat": "civics",
-   "emoji": "🚆",
+   "id": "g-united-cup-opener",
+   "scope": "global",
+   "cat": "sports",
+   "emoji": "🎾",
    "date": "2027-01-01",
    "kind": "news",
    "x": {
-    "t": "74 trains get faster on Southern Railway",
+    "t": "Croatia win the first contest of the United Cup tennis event",
     "b": [
-     "Today is 1 January. A new train [[srt-timetable|timetable]] starts on [[srt-sr|Southern Railway]].",
-     "A timetable is a list of when trains leave and arrive. In the new one, 74 trains will run faster.",
-     "Why? Workers made the [[srt-track|tracks]] better. So trips can take less time. If you travel by train, check the time first."
+     "The [[uc-united-cup|United Cup]] is a tennis event for teams. Men and women play on the same team for their country.",
+     "The first contest was in [[uc-perth|Perth]], Australia. Croatia played Kazakhstan. Each country won one singles match. Singles means one player against another.",
+     "Then came a [[uc-mixed-doubles|mixed doubles]] match. One man and one woman played on each side. Croatia won it, so Croatia won 2-1."
     ]
    },
    "o": {
-    "t": "Southern Railway's new timetable speeds up 74 trains",
+    "t": "Croatia beat Kazakhstan 2-1 in the opening tie of the United Cup",
     "b": [
-     "A new [[srt-timetable|timetable]], a list of when trains leave and arrive, starts on [[srt-sr|Southern Railway]] on Friday 1 January 2027. Southern Railway is a zone, which means one part of India's railway network.",
-     "In the new timetable, 74 trains are set to run faster. They are 65 Mail, Express and [[srt-superfast|Superfast]] trains and nine Passenger trains, which are different kinds of train service. Four pairs of trains are also moving up to the Superfast group.",
-     "Why are trains speeding up? Southern Railway said track upgrades and maintenance work, which means repairing and looking after the [[srt-track|tracks]], had helped trains to run faster. Families who travel by train may find that their train leaves or arrives at a new time, so it helps to check before a journey."
+     "Croatia beat Kazakhstan 2-1 on Friday 1 January in [[uc-perth|Perth]], Australia, in the first [[uc-tie|tie]] of the 2027 [[uc-united-cup|United Cup]], the news agencies AAP and Belga reported. A tie is a contest between two countries made up of several matches. In this team event, men and women play together for their country.",
+     "Each tie has a men's singles, a women's singles and a [[uc-mixed-doubles|mixed doubles]] match, where one man and one woman play on each side. Dino Prizmic of Croatia beat Aleksandr Shevchenko 4-6, 6-3, 6-4. Then Yulia Putintseva of Kazakhstan beat Donna Vekic 7-5, 6-3, so the tie was level at 1-1.",
+     "The mixed doubles decided it. Vekic and Mate Pavic beat Shevchenko and Zhibek Kulambayeva 6-4, 2-6, 10-3. The last part was a [[uc-tiebreak|match tiebreak]], a short game played to settle the match. More United Cup ties are being played in Perth and Sydney."
     ]
    },
-   "think": "If your train journey became 30 minutes shorter, what would you do with the extra time?",
+   "think": "In the United Cup, men and women play on the same team. What games or sports do you know where everyone can play together on one team?",
    "quiz": {
-    "q": "How many trains are set to run faster in Southern Railway's new timetable?",
+    "q": "Which match decided the tie between Croatia and Kazakhstan?",
     "a": [
-     "4",
-     "9",
-     "47",
-     "74"
-    ],
-    "c": 3
-   },
-   "src": [
-    [
-     "DT Next, 28 Dec",
-     "https://www.dtnext.in/news/tamilnadu/southern-railway-releases-2027-timetable-speeds-up-74-trains-including-nine-old-trains"
-    ],
-    [
-     "The Daily Jagran, 28 Dec",
-     "https://www.thedailyjagran.com/india/news/southern-railway-update-70-express-superfast-and-passenger-trains-to-get-new-numbers-from-jan-1-check-list-10341616"
-    ],
-    [
-     "Kerala Kaumudi, 29 Dec",
-     "https://www.keralakaumudi.com/en/kerala/general/southern-railway-new-timetable-2027-kerala-trains-1842278"
-    ]
-   ]
-  },
-  {
-   "id": "g-lithuania-eu-presidency",
-   "scope": "global",
-   "cat": "civics",
-   "emoji": "🤝",
-   "date": "2027-01-01",
-   "kind": "news",
-   "x": {
-    "t": "Lithuania takes its turn to lead EU meetings",
-    "b": [
-     "Do you take turns at school? Some countries take turns too.",
-     "The [[lt-eu|European Union]] is a group of countries in Europe. They work together. Every six months, a different country leads some of their meetings.",
-     "Today, 1 January, the turn of [[lt-lithuania|Lithuania]] begins. Its turn is due to last until 30 June. Before Lithuania, it was Ireland's turn."
-    ]
-   },
-   "o": {
-    "t": "Lithuania begins six months chairing EU Council meetings",
-    "b": [
-     "Today, Friday 1 January 2027, [[lt-lithuania|Lithuania]] begins its turn holding the [[lt-presidency|Presidency]] of the [[lt-council|Council of the European Union]]. The [[lt-eu|European Union]], or EU, is a group of European countries that work together. The presidency is not one person. It is the job of chairing meetings and guiding the work.",
-     "The job rotates, which means member countries take turns. Each turn lasts six months. Lithuania takes over from Ireland, and its term is due to run until 30 June. This is Lithuania's second presidency. Its first was in 2013.",
-     "Lithuania's Ministry of Finance and the public broadcaster LRT name its priorities, or main aims. They include competitiveness, which means helping Europe's businesses do well. There will also be talks on the EU's next long-term [[lt-budget|budget]], a plan for how money will be spent."
-    ]
-   },
-   "think": "At home or at school, when is taking turns the fairest way to share a job? Can you think of a time when it does not work so well?",
-   "quiz": {
-    "q": "How long does each country's turn leading the meetings last?",
-    "a": [
-     "Six weeks",
-     "Six months",
-     "One year",
-     "Two years"
-    ],
-    "c": 1
-   },
-   "src": [
-    [
-     "Lithuanian Ministry of Finance, 11 Dec",
-     "https://finmin.lrv.lt/en/news/lithuania-takes-over-the-ecofin-on-1-january-2027-focus-on-ukraine-european-security-defence-and-competitiveness-mw3Q"
-    ],
-    [
-     "LRT, Dec 2026",
-     "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
-    ]
-   ],
-   "where": {
-    "n": "Lithuania",
-    "lat": 54.7,
-    "lon": 25.3
-   }
-  },
-  {
-   "id": "g-markets-2026-year-end",
-   "scope": "global",
-   "cat": "business",
-   "emoji": "📈",
-   "date": "2026-12-31",
-   "kind": "news",
-   "x": {
-    "t": "A big American share index ends 2026 a little higher",
-    "b": [
-     "A [[mkt-share|share]] is a tiny piece of a company that people can buy.",
-     "A [[mkt-index|share index]] is a number that follows many share prices together. A big American share index finished 2026 about 6 percent higher. Six percent means six in every hundred.",
-     "On the last day of 2026, it went down. Share prices go down as well as up."
-    ]
-   },
-   "o": {
-    "t": "US and European share markets end 2026 higher",
-    "b": [
-     "Thursday 31 December was the last trading day of 2026 for [[mkt-stockmarket|stock markets]] in America and Britain. Stock markets are where [[mkt-share|shares]], small parts of companies, are bought and sold. America's S&P 500 closed at 7,265.61. It is a [[mkt-index|share index]], a number that tracks many share prices together.",
-     "The S&P 500 fell 0.9 percent on the day but ended the year 6.1 percent higher. The Dow Jones, another American index, rose 3 percent over the year. Britain's FTSE 100 gained 10.3 percent, its sixth yearly rise in a row. Europe's STOXX 600 rose about 12 percent.",
-     "Reports said that during the year, rising oil prices and higher [[mkt-interest|interest rates]], the cost of borrowing money, worried people who buy shares. Prices can go down as well as up. After the New Year's Day holiday, American trading begins again."
-    ]
-   },
-   "think": "Why do you think the price of something, like a share, can change from one day to the next?",
-   "quiz": {
-    "q": "By about how much did the big American share index, the S&P 500, rise in 2026?",
-    "a": [
-     "About 20 percent",
-     "About 12 percent",
-     "About 6 percent",
-     "It did not change at all"
+     "The men's singles",
+     "The women's singles",
+     "The mixed doubles",
+     "A penalty shootout"
     ],
     "c": 2
    },
    "src": [
     [
-     "Associated Press via ABC News, 31 Dec",
-     "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
+     "AAP via Yahoo Australia, 1 Jan",
+     "https://au.news.yahoo.com/croatia-beat-kazakhstan-kickstart-united-091152219.html"
     ],
     [
-     "Yahoo Finance, 31 Dec",
-     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+     "Belga via La Libre, 1 Jan",
+     "https://www.lalibre.be/dernieres-depeches/2027/01/01/united-cup-de-tennis-la-croatie-entame-son-parcours-par-un-succes-face-au-kazakhstan-O2NBSP3LDZBLBIOCANQEVPZSI4/"
     ],
     [
-     "Reuters via Business Recorder, 31 Dec",
-     "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+     "ATP Tour, 1 Jan",
+     "https://www.atptour.com/en/news/croatia-kazakhstan-united-cup-2027-friday"
     ],
     [
-     "The Irish Times, 31 Dec",
-     "https://www.irishtimes.com/business/markets/2026/12/31/markets-in-europe-leave-2026-behind-with-strong-gains-over-the-year/"
-    ],
-    [
-     "The Brief, 31 Dec",
-     "https://www.thebrief.news/en/standard/article/53859/ftse-100-ends-2026-at-10954-points-up-103-for-the-year"
+     "ATP Tour schedule, 1 Jan",
+     "https://www.atptour.com/en/news/united-cup-2027-schedule"
     ]
-   ]
+   ],
+   "where": {
+    "n": "Perth, Australia",
+    "lat": -32.0,
+    "lon": 115.9
+   }
   }
  ],
  "glossary": {
+  "car-maruti": [
+   "Maruti Suzuki",
+   "people",
+   "A company that makes cars in India.",
+   "A company that makes cars in India."
+  ],
+  "car-supplier": [
+   "Supplier",
+   "words",
+   "A company that makes things another company needs.",
+   "A company that makes parts or materials for another company, which then uses them to build its own products."
+  ],
+  "car-supply-chain": [
+   "Supply chain",
+   "words",
+   "All the companies that make the parts of something, one after another.",
+   "All the companies and steps that bring parts and materials together to make a product. If one link has a problem, the whole chain can slow down."
+  ],
+  "zim-zimbabwe": [
+   "Zimbabwe",
+   "places",
+   "A country in southern Africa.",
+   "A country in southern Africa. Its cricket team is touring India for three one-day internationals."
+  ],
+  "zim-eden": [
+   "Eden Gardens",
+   "places",
+   "A big cricket ground in Kolkata, India.",
+   "A famous cricket ground in Kolkata, West Bengal. It hosts the first match of the series on 3 January."
+  ],
+  "zim-odi": [
+   "One-day international (ODI)",
+   "words",
+   "A cricket match between two countries that ends in one day.",
+   "A cricket match between two countries in which each team bats once and the game is finished in a single day."
+  ],
+  "zim-bilateral": [
+   "Bilateral",
+   "words",
+   "Between two sides.",
+   "Between two sides. A bilateral cricket series is played between just two countries."
+  ],
+  "uc-united-cup": [
+   "United Cup",
+   "words",
+   "A tennis event where men and women play on one team for their country.",
+   "A team tennis event in which men and women play for their country together. Each tie has a men's singles, a women's singles and a mixed doubles match."
+  ],
+  "uc-perth": [
+   "Perth",
+   "places",
+   "A big city on the west coast of Australia.",
+   "The capital city of Western Australia, on the west coast of Australia. Some United Cup matches are played there."
+  ],
+  "uc-mixed-doubles": [
+   "Mixed doubles",
+   "words",
+   "A tennis match with one man and one woman on each side.",
+   "A tennis match in which each side is a pair made up of one man and one woman."
+  ],
+  "uc-tie": [
+   "Tie",
+   "words",
+   "A contest between two teams with a few matches.",
+   "In team tennis, a contest between two countries made up of several matches. The country that wins more matches wins the tie."
+  ],
+  "uc-tiebreak": [
+   "Match tiebreak",
+   "words",
+   "A short game played to decide who wins.",
+   "A short game played to settle a match when the two sides are level. In this match it finished 10-3."
+  ],
+  "parade": [
+   "Parade",
+   "words",
+   "A line of people, bands or floats moving along a street to celebrate.",
+   "A public procession, usually held to mark a holiday or an event, with people, bands or decorated vehicles moving along a route."
+  ],
+  "crp-pasadena": [
+   "Pasadena",
+   "places",
+   "A city near Los Angeles, in the USA.",
+   "A city near Los Angeles in California, USA, where the Rose Parade is usually held on New Year's Day."
+  ],
+  "crp-mudslide": [
+   "Mudslide",
+   "science",
+   "When wet mud slides down a hill.",
+   "When heavy rain soaks the ground on a slope and mud and soil slide downhill."
+  ],
+  "crp-evac": [
+   "Evacuation",
+   "civics",
+   "When people leave a place for a while to stay safe.",
+   "Moving people out of a dangerous area to keep them safe. An evacuation order tells people to leave now."
+  ],
+  "crp-tornado": [
+   "Tornado",
+   "science",
+   "A spinning wind that reaches down from a storm cloud.",
+   "A spinning column of air that reaches from a storm cloud down to the ground. Tornadoes are rated on a scale by their strength."
+  ],
+  "pope-basilica": [
+   "St Peter's Basilica",
+   "places",
+   "A very big, famous church in Vatican City.",
+   "A large church in Vatican City, inside Rome, Italy. The Pope leads important services there."
+  ],
+  "pope-peaceday": [
+   "World Day of Peace",
+   "words",
+   "A day on 1 January when the Catholic Church thinks about peace.",
+   "A day the Catholic Church marks on 1 January. The Pope writes a message about peace for it each year."
+  ],
+  "pope-ai": [
+   "Artificial intelligence (AI)",
+   "tech",
+   "Computer programs that learn from lots of information and help with tasks.",
+   "Computer systems that learn patterns from huge amounts of information and can then answer questions, write text or make choices."
+  ],
+  "pope-homily": [
+   "Homily",
+   "words",
+   "A talk given during a church service.",
+   "A talk given by a priest or the Pope during Mass, explaining a reading or an idea."
+  ],
+  "kyr-kyrgyzstan": [
+   "Kyrgyzstan",
+   "places",
+   "A country in Central Asia.",
+   "A country in Central Asia. Its ban on plastic bags began across the whole country on 1 January 2027."
+  ],
+  "kyr-polyethylene": [
+   "Polyethylene",
+   "science",
+   "A light, bendy plastic used to make thin bags.",
+   "A light, bendy kind of plastic. Thin shopping bags are often made from it."
+  ],
+  "kyr-issykkul": [
+   "Issyk-Kul",
+   "places",
+   "An area of Kyrgyzstan that tried the bag ban first.",
+   "A region of Kyrgyzstan where a pilot ban on plastic bags started in 2023."
+  ],
+  "kyr-pilot": [
+   "Pilot",
+   "words",
+   "A small test to see if an idea works.",
+   "A trial run of an idea in one place or for a short time, so people can learn from it before using it more widely."
+  ],
+  "sweet-receptor": [
+   "Sweet taste receptor",
+   "science",
+   "A tiny sensor that notices sweet things. It works a bit like a lock.",
+   "A sensor that switches on when something sweet attaches to it. Sugar fits into a pocket on it, which then closes like a Venus flytrap."
+  ],
+  "sweet-thaumatin": [
+   "Thaumatin",
+   "science",
+   "A very sweet protein that comes from a fruit in West Africa.",
+   "A sweet protein made by a West African fruit. Molecule for molecule, it is more than 100,000 times sweeter than table sugar."
+  ],
+  "sweet-cryoem": [
+   "Cryo-electron microscopy",
+   "tech",
+   "A way to see the shape of very, very tiny things after freezing them.",
+   "Cryo-EM for short. Scientists freeze molecules and fire beams of electrons at them to work out their 3D shape in great detail."
+  ],
+  "gur-avalanche": [
+   "Avalanche",
+   "science",
+   "Lots of snow sliding fast down a mountain slope.",
+   "A large mass of snow that slides quickly down a mountain slope, often after heavy snowfall."
+  ],
+  "gur-gurez": [
+   "Gurez Valley",
+   "places",
+   "A valley high in the mountains of Jammu and Kashmir, India.",
+   "A remote mountain valley in Bandipora district, in the north of Jammu and Kashmir, India."
+  ],
+  "gur-ndrf": [
+   "National Disaster Response Force (NDRF)",
+   "civics",
+   "A team in India trained to help people in disasters.",
+   "India's special force trained to rescue and help people during disasters such as floods, earthquakes and avalanches."
+  ],
   "cheetah": [
    "Cheetah",
    "science",
    "A big wild cat with a spotted coat.",
    "A big wild cat with a spotted coat. It was declared extinct in India in 1952 and is now being brought back."
   ],
-  "chee-kuno": [
-   "Kuno National Park",
-   "places",
-   "A park for wild animals in Madhya Pradesh, India.",
-   "A national park in Madhya Pradesh, India. Eight cheetahs from Namibia were released there in September 2022."
-  ],
-  "chee-extinct": [
-   "Extinct",
-   "science",
-   "When a kind of animal is no longer living. It can be extinct in just one country.",
-   "No longer living. An animal can be extinct in one country while it still lives in others."
-  ],
-  "chee-reintroduction": [
-   "Reintroduction",
-   "science",
-   "Bringing an animal back to a place where it used to live.",
-   "Bringing a kind of animal back to a place where it once lived but had disappeared."
-  ],
-  "wny-timezone": [
-   "Time zone",
-   "science",
-   "An area where clocks all show the same time.",
-   "An area of the world where clocks are set to the same time. As the Earth turns, midnight reaches each zone at a different moment."
-  ],
-  "wny-burj": [
-   "Burj Khalifa",
-   "places",
-   "A very, very tall tower in the city of Dubai.",
-   "A tower in the city of Dubai. News reports describe it as the world's tallest building."
-  ],
-  "wny-harbour": [
-   "Victoria Harbour",
-   "places",
-   "A harbour in Hong Kong. A harbour is calm water where boats and ships can stay.",
-   "A harbour in Hong Kong. A harbour is a sheltered area of water where boats and ships can stay safely."
-  ],
-  "wny-bosingak": [
-   "Bosingak",
-   "places",
-   "A place in Seoul where a bell is rung at New Year.",
-   "A pavilion in Seoul, South Korea, where a bell ringing ceremony is held at New Year. A pavilion is a building used for special events."
-  ],
   "meteor": [
    "Meteor",
    "science",
    "A streak of light in the sky. It is made when a tiny bit of space rock or dust burns up in Earth's air.",
    "A streak of light made when a small piece of space rock or dust burns up in Earth's air. People call it a shooting star, but it is not a star."
-  ],
-  "quad-shower": [
-   "Meteor shower",
-   "science",
-   "A time when many meteors can be seen.",
-   "A time when many meteors can be seen in the sky."
-  ],
-  "quad-radiant": [
-   "Radiant",
-   "science",
-   "The spot in the sky that the meteors seem to come from.",
-   "The point in the sky that the meteors of a shower seem to come from."
-  ],
-  "quad-utc": [
-   "UTC",
-   "science",
-   "A world clock time. Other clock times are counted from it.",
-   "A world time that other clock times are counted from."
-  ],
-  "isro-isro": [
-   "ISRO",
-   "science",
-   "India's space agency. It sends rockets to space.",
-   "The Indian Space Research Organisation, India's space agency."
-  ],
-  "isro-launch": [
-   "Launch",
-   "science",
-   "When a rocket lifts off and flies up to space.",
-   "The moment a rocket lifts off from the ground to carry something into space."
-  ],
-  "isro-satellite": [
-   "Satellite",
-   "science",
-   "A machine that circles the Earth in space.",
-   "A machine sent into space to circle the Earth or another body in space."
-  ],
-  "isro-loksabha": [
-   "Lok Sabha",
-   "civics",
-   "A part of India's Parliament, where leaders talk about the country.",
-   "A house of India's Parliament, where members ask ministers questions and discuss laws."
-  ],
-  "isro-spaceeconomy": [
-   "Space economy",
-   "words",
-   "The money made from work to do with space.",
-   "All the money made from work to do with space, such as building and launching rockets and satellites."
-  ],
-  "dart-pdc": [
-   "PDC World Darts Championship",
-   "words",
-   "A big darts contest held at Alexandra Palace in London.",
-   "A darts championship held at Alexandra Palace in London. It is played in rounds, and a player who loses a match is out."
-  ],
-  "dart-last-16": [
-   "Last 16",
-   "words",
-   "The round when only 16 players are left.",
-   "The round of a contest in which only 16 players are left. At this championship it is the fourth round."
-  ],
-  "dart-set": [
-   "Set",
-   "words",
-   "One part of a darts match.",
-   "One part of a darts match. Rob Cross won this match by four sets to two."
-  ],
-  "dart-average": [
-   "Average",
-   "words",
-   "In darts, the points a player usually scores with three darts.",
-   "In darts, the average number of points a player scores with each three darts."
-  ],
-  "jais-century": [
-   "Century",
-   "words",
-   "A score of 100 runs or more by one batter.",
-   "In cricket, a score of 100 runs or more by one batter in a single innings."
-  ],
-  "jais-vijay-hazare": [
-   "Vijay Hazare Trophy",
-   "words",
-   "A one-day cricket tournament between Indian state teams.",
-   "A one-day cricket tournament between Indian state teams. It has a group stage, then knockouts."
-  ],
-  "jais-not-out": [
-   "Unbeaten (not out)",
-   "words",
-   "When nobody gets a batter out.",
-   "A batter is unbeaten, or not out, when the innings ends and the batter has not been dismissed."
-  ],
-  "jais-knockout": [
-   "Knockouts",
-   "words",
-   "Matches where the team that loses is out of the tournament.",
-   "Rounds of a tournament in which a team that loses is out and the winner moves on."
-  ],
-  "mars-mars": [
-   "Mars",
-   "science",
-   "A planet that goes around the Sun, like Earth does.",
-   "A planet that travels around the Sun, as Earth does."
-  ],
-  "mars-microbe": [
-   "Microbe",
-   "science",
-   "A living thing so tiny you cannot see it with your eyes.",
-   "A living thing too small to see without a microscope, such as a bacterium."
-  ],
-  "mars-saltcrust": [
-   "Salt crust",
-   "science",
-   "A hard layer of salt on top of the ground.",
-   "A hard layer of salt on the surface of the ground. The scientists describe one that lets light through and absorbs water."
-  ],
-  "mars-dormant": [
-   "Dormant",
-   "words",
-   "Alive but resting, like a seed waiting to grow.",
-   "Alive but not active, as a seed is before it starts to grow."
-  ],
-  "ces-trade-show": [
-   "Trade show",
-   "words",
-   "A big event where companies show their new products.",
-   "An event where companies show new products to buyers and reporters."
-  ],
-  "ces-las-vegas": [
-   "Las Vegas",
-   "places",
-   "A city in the United States. The CES show is held there.",
-   "A city in the state of Nevada in the United States, where CES 2027 is held."
-  ],
-  "ces-cyan": [
-   "Cyan",
-   "words",
-   "A blue-green colour.",
-   "A blue-green colour."
-  ],
-  "ces-robot": [
-   "Robot",
-   "tech",
-   "A machine that can do some jobs by itself.",
-   "A machine that can be programmed to carry out tasks by itself."
-  ],
-  "alex-archaeologist": [
-   "Archaeologist",
-   "people",
-   "A person who studies things left behind by people long ago.",
-   "A person who studies the past through the objects and places that people left behind."
-  ],
-  "alex-alexandria": [
-   "Alexandria",
-   "places",
-   "A city in Egypt.",
-   "A city in Egypt. Tombs from the Ptolemaic and Roman periods were uncovered in the western necropolis of ancient Alexandria."
-  ],
-  "alex-necropolis": [
-   "Necropolis",
-   "words",
-   "An ancient cemetery.",
-   "An ancient cemetery. The tombs in this story were uncovered in the western necropolis of ancient Alexandria."
-  ],
-  "alex-hydria": [
-   "Hydria",
-   "words",
-   "A water jar made of pottery. More than one are called hydriae.",
-   "A pottery water jar. The plural is hydriae. Four well-preserved ones were found in the Alexandria tombs."
-  ],
-  "srt-timetable": [
-   "Timetable",
-   "words",
-   "A list of when trains leave and arrive.",
-   "A list that shows the times when trains, buses or classes start and finish."
-  ],
-  "srt-sr": [
-   "Southern Railway",
-   "civics",
-   "One part of India's big train network.",
-   "A railway zone, which means one part of India's railway network."
-  ],
-  "srt-superfast": [
-   "Superfast",
-   "words",
-   "A name for some of the faster trains.",
-   "A name given to a group of faster train services in India."
-  ],
-  "srt-track": [
-   "Track",
-   "tech",
-   "The metal rails that trains run on.",
-   "The metal rails, and the ground under them, that trains run on."
-  ],
-  "lt-eu": [
-   "European Union (EU)",
-   "civics",
-   "A group of countries in Europe that work together.",
-   "A group of European countries that work together. It is often called the EU for short."
-  ],
-  "lt-lithuania": [
-   "Lithuania",
-   "places",
-   "A country in Europe. It is part of the European Union.",
-   "A country in Europe that is a member of the European Union. Its turn holding the presidency is due to run from 1 January to 30 June 2027."
-  ],
-  "lt-presidency": [
-   "Presidency",
-   "civics",
-   "The job of leading meetings and guiding the work. It is not one person.",
-   "Here, the job of chairing meetings and guiding the work. It is held by a country, not by one person, and it passes to a different member country every six months."
-  ],
-  "lt-council": [
-   "Council of the European Union",
-   "civics",
-   "A part of the European Union. Countries take turns to lead its meetings.",
-   "A part of the European Union. A different member country chairs its meetings every six months."
-  ],
-  "lt-budget": [
-   "Budget",
-   "words",
-   "A plan for how money will be spent.",
-   "A plan for how money will be spent over a set time."
-  ],
-  "mkt-share": [
-   "Share",
-   "words",
-   "A tiny piece of a company that a person can buy.",
-   "One of the equal parts that a company is divided into. People can buy and sell shares."
-  ],
-  "mkt-stockmarket": [
-   "Stock market",
-   "words",
-   "A place where people buy and sell tiny pieces of companies.",
-   "A place, or a computer system, where shares in companies are bought and sold."
-  ],
-  "mkt-index": [
-   "Share index",
-   "words",
-   "A number that tracks many share prices together.",
-   "A number that tracks the prices of a chosen group of shares, to show whether they are rising or falling overall. The S&P 500 and the FTSE 100 are share indexes."
-  ],
-  "mkt-interest": [
-   "Interest rate",
-   "words",
-   "The extra money you pay back when you borrow money.",
-   "The cost of borrowing money, shown as a percentage of the amount borrowed."
   ],
   "calendar": [
    "Calendar",
@@ -981,312 +756,246 @@
    "civics",
    "A leader of ancient Rome. Two were chosen each year.",
    "One of the two leaders chosen to lead ancient Rome for one year. From 153 BCE, consuls began to take power on 1 January."
+  ],
+  "imd-imd": [
+   "India Meteorological Department",
+   "civics",
+   "The team of scientists who study and forecast India's weather.",
+   "India's national weather agency, known as IMD. It measures temperature and rain and makes weather forecasts."
+  ],
+  "imd-anomaly": [
+   "Anomaly",
+   "science",
+   "How much warmer or cooler something is than usual.",
+   "How far a value is above or below the usual average. Scientists use it to compare one year with others."
+  ],
+  "imd-lpa": [
+   "Long period average",
+   "science",
+   "The usual amount, worked out from many years of records.",
+   "An average worked out from many years of weather records. IMD uses it to decide what is normal for temperature or rain."
+  ],
+  "imd-elnino": [
+   "El Niño",
+   "science",
+   "A natural change when part of the Pacific Ocean gets warmer than usual. It can change weather far away.",
+   "A natural pattern in which the ocean near the equator in the Pacific becomes warmer than usual. It can change weather in many countries, including India."
   ]
  },
  "deep": {
-  "in-cheetahs-63": {
-   "ctx": "The cheetah was declared extinct in India in 1952. India launched its reintroduction programme on 17 September 2022 with eight cheetahs from Namibia, followed by twelve from South Africa in February 2023 and nine from Botswana in February 2026. Of the 63 cheetahs in India at the end of 2026, 44 were born in the country.",
-   "ask": "Is bringing an animal back to a country where it had disappeared the best use of conservation effort, or should that effort go first to animals that still live there?",
+  "in-maruti-record-2026": {
+   "ctx": "Maruti Suzuki sold 1,76,153 vehicles in December 2026, 19.1% fewer than a year earlier, after a fire at a component supplier's factory disrupted production, PTI and Reuters reported. Neither report named the supplier.",
+   "ask": "Should car companies buy each part from several different makers, even if it costs more, so that one problem cannot slow the whole factory?",
    "jobs": [
-    "Wildlife biologist (studies animals and how they live)",
-    "Wildlife veterinarian (looks after the health of wild animals)",
-    "Forest ranger (protects parks and the animals that live in them)"
+    "Supply chain manager (makes sure every part arrives at the factory on time)",
+    "Automotive engineer (designs cars and the parts inside them)",
+    "Fire safety officer (checks that factories are safe and ready for emergencies)"
    ]
   },
-  "g-world-welcomes-2027": {
-   "ctx": "News agencies reported that fireworks burst over Sydney's Harbour Bridge and Opera House at the stroke of midnight, which was 1300 GMT. Hong Kong then held what Euronews and The Standard described as its largest New Year fireworks display ever, a 15-minute show launched from 23 vessels in Victoria Harbour. In Seoul, crowds gathered in freezing cold for the bell ringing ceremony at Bosingak, and in Dubai fireworks and a fountain show marked midnight at the Burj Khalifa.",
-   "ask": "Hong Kong's show was its largest ever. Should cities try to make each New Year display bigger than the last, or are older, quieter traditions such as ringing a bell a better way to mark the moment?",
+  "in-imd-warmest-2026": {
+   "ctx": "IMD's temperature records for India go back to 1901. Before 2026, the warmest year on record was 2024, at 0.65°C above normal. In 2026 India also received only 86% of its long period average rainfall, making it the sixth driest year since 1901.",
+   "ask": "Should weather agencies share forecasts for a whole month or season ahead, even though they can turn out wrong, or focus on short forecasts they can be more sure about?",
    "jobs": [
-    "Pyrotechnician (designs and safely sets off fireworks displays)",
-    "Photojournalist (takes photographs that tell news stories)",
-    "Tourism officer (helps bring visitors to a city and plans things for them to do)"
+    "Meteorologist (studies the air and forecasts the weather)",
+    "Climate scientist (studies how weather patterns change over many years)",
+    "Data analyst (finds patterns in large sets of numbers)"
    ]
   },
-  "g-quadrantids-2027": {
-   "ctx": "EarthSky predicts that the Quadrantids will peak at 3:30 UTC on 4 January 2027, and Farmers' Almanac gives 3:25 UTC. The Moon will be a thin crescent then. The two guides give different figures for how many meteors there could be: about 80 an hour in ideal conditions (Farmers' Almanac) and briefly over 100 (EarthSky). EarthSky says the Quadrantids favour the Northern Hemisphere because the radiant is far north in the sky, and that the object that makes them is an asteroid named 2003 EH1.",
-   "ask": "Should towns switch off some street lights on meteor shower nights so that people can see the sky, or do lit streets matter more? What are the strongest reasons on each side?",
+  "in-gurez-avalanche-helpers": {
+   "ctx": "Gurez is a remote, mountainous valley in Bandipora district in north Kashmir. The avalanche came after days of very heavy snowfall in Jammu and Kashmir, which also blocked roads and disrupted communication networks. The Army, the Indian Air Force and NDRF teams have been sent to help, and bad weather has made helicopter flights difficult.",
+   "ask": "Should families in mountain villages at risk from avalanches be helped to move to safer ground, or is it better to keep the villages where they are and spend money on warnings, stronger houses and rescue teams close by?",
    "jobs": [
-    "Astronomer (studies stars, planets and other objects in space)",
-    "Planetarium educator (teaches visitors about the night sky)",
-    "Science journalist (explains science news to the public)"
+    "Mountain rescue worker (finds and helps people in snow and on mountains)",
+    "Weather forecaster (predicts snow and storms so people can get ready)",
+    "Helicopter pilot (flies people and supplies to places that roads cannot reach)"
    ]
   },
-  "in-isro-14-launches-2027": {
-   "ctx": "The minister told the Lok Sabha that ISRO can now focus more on national missions. He said India's space economy is worth about 9 billion US dollars and is expected to reach 45 billion US dollars in 10 years. Reports of his reply also said that non-government groups can now take a bigger part in India's space work.",
-   "ask": "Should most of a country's space launches be run by its government space agency, or should private companies do more of them? What are the strongest reasons on each side?",
+  "in-zimbabwe-eden-training": {
+   "ctx": "Zimbabwe last made a bilateral tour of India in 2002. The three-match ODI series runs from 3 to 9 January 2027 in Kolkata, Hyderabad and Mumbai, with Sikandar Raza leading Zimbabwe and Shreyas Iyer leading India.",
+   "ask": "Should the biggest cricket countries play more series against smaller cricket countries, even if those matches draw fewer viewers?",
    "jobs": [
-    "Aerospace engineer (designs and tests rockets and spacecraft)",
-    "Satellite engineer (builds satellites and keeps them working)",
-    "Mission controller (watches and guides a space flight from the ground)"
+    "Cricket coach (trains players and plans how a team will play)",
+    "Pitch curator (prepares and looks after the playing surface)",
+    "Sports physiotherapist (helps players stay fit and recover from injuries)"
    ]
   },
-  "g-greaves-darts-run": {
-   "ctx": "Greaves, 22, was the first woman ever to reach the fourth round, the last 16, of the PDC World Darts Championship, after beating Jack Drayton in the round before. Rob Cross, a former world champion, beat her 4-2 in sets with an average of 103.48. Cross now plays Luke Littler, who beat Cor Dekker 4-1 on the same day, in the quarter-finals.",
-   "ask": "In sports like darts, is it better for women and men to compete in the same championships, in separate ones, or in both?",
+  "g-sweet-protein-thaumatin": {
+   "ctx": "Sugars and artificial sweeteners switch on the human sweet taste receptor by entering a pocket on it, which closes around them like a Venus flytrap. Thaumatin, a protein made by a West African fruit, is more than 60 times larger than a sugar molecule, so it cannot get in; instead it grips the receptor from the outside and forces the pocket shut. A Columbia University team including Charles Zuker and Anthony Fitzpatrick saw this using cryo-electron microscopy and published the work in Cell on 31 December 2026.",
+   "ask": "Should scientists put their effort into designing new sweeteners so people can still enjoy sweet tastes, or into helping people get used to food that is less sweet?",
    "jobs": [
-    "Sports commentator (describes matches for people watching or listening)",
-    "Sports psychologist (helps athletes stay calm and focused under pressure)",
-    "Darts referee (calls the scores and makes sure a match follows the rules)"
+    "Structural biologist (works out the 3D shapes of molecules such as proteins)",
+    "Food scientist (develops and tests new ingredients and foods)",
+    "Neuroscientist (studies how our senses and brain work)"
    ]
   },
-  "in-jaiswal-fourth-century": {
-   "ctx": "The Vijay Hazare Trophy is a one-day cricket tournament between Indian state teams. Jaiswal's unbeaten 137 off 136 balls against Haryana was his fourth century of the 2026-27 edition, which equalled Prithvi Shaw's record for the most centuries by a Mumbai batter in a single edition. PTI reported that Mumbai won by six runs and finished top of Group B.",
-   "ask": "Should a player be judged more by personal records, such as centuries, or by how often their team wins?",
+  "g-california-rain-rose-parade": {
+   "ctx": "A powerful winter storm brought heavy rain, flooding and mudslides to Southern and Central California around the New Year, and officials ordered evacuations and closed highways. A tornado rated at least EF0, the lowest strength rating, touched down in Altadena, near Los Angeles, on 31 December. Organisers moved the Rose Parade in Pasadena from New Year's Day to Saturday 2 January. Organisers said it is the first time in the parade's history that it has been postponed.",
+   "ask": "When bad weather threatens a big outdoor event, is it better to move it to another day, even if some people can no longer come, or to hold it as planned with extra safety steps?",
    "jobs": [
-    "Cricket coach (helps players improve their skills and prepare for matches)",
-    "Sports statistician (keeps and studies the numbers and records from matches)",
-    "Sports journalist (reports on matches and players)"
+    "Meteorologist (a scientist who studies and forecasts the weather)",
+    "Emergency manager (plans how a city keeps people safe in storms and floods)",
+    "Event organiser (plans big events such as parades and decides what to do if the weather turns bad)"
    ]
   },
-  "g-mars-life-salt-crust": {
-   "ctx": "The article is a Perspective in the journal PNAS Nexus by Dirk Schulze-Makuch of Technische Universität Berlin and Kai Waldemar Finster of Aarhus University. Recent Mars missions have detected organic compounds, but it is not confirmed that living things produced them. The authors name water-absorbing salt deposits, lava tubes and the deeper Martian subsurface as promising places to search.",
-   "ask": "If microbes might be living on Mars today, should people avoid landing there so they do not disturb them, or is exploring the planet more important?",
+  "g-pope-peace-day-ai": {
+   "ctx": "Pope Leo XIV led Mass in St Peter's Basilica on 1 January 2027, the day the Catholic Church marks as the World Day of Peace. His written message for the day is about artificial intelligence and his call for \"disarming technology\", which Vatican News summed up as \"Politics must disarm technology to serve peace\". In his homily he said \"the thirst for peace and freedom is growing\".",
+   "ask": "Should countries agree on one shared set of rules for how AI is built and used, or is it better for each country to set its own rules to suit its own people?",
    "jobs": [
-    "Astrobiologist (studies whether life could exist beyond Earth)",
-    "Microbiologist (studies tiny living things such as bacteria)",
-    "Planetary geologist (studies the rocks and surfaces of planets and moons)"
+    "AI researcher (designs and tests computer systems that learn)",
+    "Technology policy adviser (helps governments write rules for new technology)",
+    "Foreign correspondent (reports on world events from other countries)"
    ]
   },
-  "g-ces-2027-preview": {
-   "ctx": "CES is a yearly technology trade show, and CES 2027 runs from 6 to 9 January 2027 in Las Vegas, Nevada. The trade magazine audioXpress reported that the organiser, the Consumer Technology Association, said CES 2026 had 148,392 participants by independent audit and more than 4,100 exhibitors. audioXpress wrote that the show will bring companies together around AI, mobility and consumer devices.",
-   "ask": "Are big trade shows still the best way for companies to show new inventions, or could online launches do the job just as well with less travel? What are the strongest reasons on each side?",
+  "g-kyrgyzstan-plastic-bags": {
+   "ctx": "Kyrgyzstan's ban on the production, sale and free distribution of polyethylene bags took effect nationwide on 1 January 2027, after a pilot ban in the Issyk-Kul region that began in 2023. Kabar and open.kg both said the aim is to reduce plastic bag use and protect the environment.",
+   "ask": "Is banning plastic bags the best way to cut plastic waste, or would it work better to charge money for bags, or to help people reuse and recycle them?",
    "jobs": [
-    "Product designer (plans how a new device looks and works)",
-    "Robotics engineer (designs and builds robots)",
-    "Technology journalist (reports on new devices and explains them to readers)"
+    "Environmental scientist (studies how people affect nature and how to protect it)",
+    "Waste management officer (organises how rubbish is collected and recycled)",
+    "Materials engineer (designs new materials, such as bags that can be used many times)"
    ]
   },
-  "g-alexandria-tombs": {
-   "ctx": "Egypt's Ministry of Tourism and Antiquities announced the find on 29 December 2026, at a site in the western necropolis of ancient Alexandria that is on land belonging to the Egyptian Tax Authority. The tomb types include stone sarcophagi, or stone coffins, tombs cut into rock, tombs shaped like couches modelled on ancient Greek furniture, and wall niches. Other finds include two plaster heads, a faience figure of the Egyptian god Bes, a figure of a woman in the form of a sphinx, terracotta figurines of Harpocrates, amphorae and a large alabaster vessel.",
-   "ask": "When ancient objects are found on land that a city still uses, should the site be kept as it is for study, or should the objects be moved to a museum so the land can be used again? What are the strongest reasons on each side?",
+  "g-united-cup-opener": {
+   "ctx": "The United Cup is a mixed team tennis event in which each tie has one men's singles, one women's singles and one mixed doubles match. The 2027 event opened in Perth with Croatia against Kazakhstan, and matches are also played in Sydney. In the rankings, Putintseva was 61st and Vekic 39th, so the lower-ranked player won that singles match, while Prizmic, ranked 88th, beat Shevchenko, ranked 102nd.",
+   "ask": "Should more sports hold events where men and women compete together on one team, or do separate men's and women's events work better?",
    "jobs": [
-    "Archaeologist (studies the past by digging up and examining old objects)",
-    "Conservator (cleans, repairs and protects old objects)",
-    "Museum curator (looks after a museum's collection and plans its displays)"
-   ]
-  },
-  "in-southern-railway-timetable": {
-   "ctx": "Southern Railway's revised timetable takes effect on 1 January 2027, and 74 trains are set to run faster: 65 Mail, Express and Superfast services and nine Passenger trains. Southern Railway said track upgrades and maintenance work had helped to raise train speeds. Kerala Kaumudi reported that 14 trains running in Kerala will see changes to their timings from 1 January.",
-   "ask": "When a railway has money to spend, should it first make existing trains faster, or add new trains to places that have few? What are the strongest reasons on each side?",
-   "jobs": [
-    "Train driver (drives trains safely along their routes)",
-    "Timetable planner (works out when each train should leave and arrive)",
-    "Track engineer (builds and repairs railway tracks)"
-   ]
-  },
-  "g-lithuania-eu-presidency": {
-   "ctx": "Lithuania is due to hold the Presidency of the Council of the EU from 1 January to 30 June 2027, taking over from Ireland. It is the country's second presidency: the first was in 2013. Lithuania's Ministry of Finance and LRT both name competitiveness and talks on the next long-term budget among the priorities, and the ministry says that budget covers 2028 to 2034.",
-   "ask": "Is passing the presidency to a different country every six months the fairest way to share the job, or would longer turns help each country get more done? What are the strongest reasons on each side?",
-   "jobs": [
-    "Diplomat (represents a country in talks with other countries)",
-    "Interpreter (turns what people say in meetings into another language)",
-    "Economist (studies how money, jobs and businesses work)"
-   ]
-  },
-  "g-markets-2026-year-end": {
-   "ctx": "The Associated Press reported that the S&P 500 ended 2026 6.1 percent higher, while the Nasdaq, another American index, rose more than 5 percent. Reuters reported that Europe's STOXX 600 had its fourth yearly gain in a row. It also reported that oil prices surged during the year, which pushed up inflation and led central banks to raise interest rates.",
-   "ask": "Should every school teach students how share markets work, or is that better learned at home and later in life? What are the strongest reasons on each side?",
-   "jobs": [
-    "Economist (studies how people, companies and countries earn and spend money)",
-    "Financial journalist (reports news about companies, markets and money)",
-    "Accountant (keeps and checks the money records of people and companies)"
+    "Tennis coach (trains players and plans how they can win matches)",
+    "Umpire (makes sure a match follows the rules and keeps the score)",
+    "Sports journalist (reports on games and interviews players)"
    ]
   }
  },
  "keys": {
-  "in-cheetahs-63": {
+  "in-maruti-record-2026": {
    "type": "number",
-   "v": "63",
-   "l": "Cheetahs in India in 2026"
+   "v": "19.1%",
+   "l": "Drop in Maruti Suzuki's December sales"
   },
-  "g-world-welcomes-2027": {
+  "in-imd-warmest-2026": {
    "type": "number",
-   "v": "15",
-   "l": "Minutes Hong Kong's record fireworks show lasted"
+   "v": "0.67°C",
+   "l": "How much warmer than normal India was in 2026"
   },
-  "g-quadrantids-2027": {
+  "in-zimbabwe-eden-training": {
    "type": "number",
-   "v": "3:30 UTC",
-   "l": "Predicted peak time on Monday 4 January, says EarthSky"
+   "v": "24",
+   "l": "Years since Zimbabwe's last bilateral tour of India"
   },
-  "in-isro-14-launches-2027": {
+  "g-sweet-protein-thaumatin": {
    "type": "number",
-   "v": "14",
-   "l": "Launches ISRO plans in 2027"
+   "v": "100,000",
+   "l": "Thaumatin is more than this many times sweeter than sugar, molecule for molecule"
   },
-  "g-greaves-darts-run": {
+  "g-kyrgyzstan-plastic-bags": {
    "type": "number",
-   "v": "16",
-   "l": "Players left in the round Greaves reached"
+   "v": "2023",
+   "l": "Year the pilot ban began in Issyk-Kul"
   },
-  "in-jaiswal-fourth-century": {
+  "g-united-cup-opener": {
    "type": "number",
-   "v": "4",
-   "l": "Centuries by Jaiswal in this tournament"
-  },
-  "g-mars-life-salt-crust": {
-   "type": "number",
-   "v": "1 to 2 mm",
-   "l": "Depth under a salt crust where the scientists suggest life could hide"
-  },
-  "g-ces-2027-preview": {
-   "type": "number",
-   "v": "4",
-   "l": "Days CES 2027 runs, from 6 to 9 January"
-  },
-  "g-alexandria-tombs": {
-   "type": "number",
-   "v": "4",
-   "l": "Pottery water jars found in the tombs"
-  },
-  "in-southern-railway-timetable": {
-   "type": "number",
-   "v": "74",
-   "l": "Trains set to run faster"
-  },
-  "g-lithuania-eu-presidency": {
-   "type": "number",
-   "v": "6",
-   "l": "Months each country's turn lasts"
-  },
-  "g-markets-2026-year-end": {
-   "type": "number",
-   "v": "6.1%",
-   "l": "Rise in America's S&P 500 share index in 2026"
+   "v": "2-1",
+   "l": "Croatia's winning score against Kazakhstan"
   }
  },
  "xkeys": {
-  "in-cheetahs-63": {
+  "in-maruti-record-2026": {
    "type": "check",
-   "q": "Where do most of India's cheetahs live?",
+   "q": "What slowed Maruti Suzuki down in December?",
    "a": [
-    "Kuno National Park",
-    "In a city zoo"
+    "A fire at a parts factory",
+    "Too much snow"
    ],
    "c": 0,
-   "right": "Right! Most of them live in Kuno National Park in Madhya Pradesh.",
-   "wrong": "Not quite. Most of them live in Kuno National Park in Madhya Pradesh."
+   "right": "Right! A fire at a factory that makes its parts slowed things down.",
+   "wrong": "Not quite. A fire at a factory that makes its parts slowed things down."
   },
-  "g-world-welcomes-2027": {
+  "in-imd-warmest-2026": {
    "type": "check",
-   "q": "Which city held its biggest New Year fireworks show ever?",
+   "q": "Was India warmer or cooler than usual in 2026?",
    "a": [
-    "Hong Kong",
-    "Seoul"
+    "Warmer than usual",
+    "Cooler than usual"
    ],
    "c": 0,
-   "right": "Right! Hong Kong held its biggest New Year fireworks show ever.",
-   "wrong": "Not quite. It was Hong Kong. Seoul held a bell ringing ceremony."
+   "right": "Right! 2026 was India's warmest year since records began in 1901.",
+   "wrong": "Not quite. 2026 was India's warmest year since records began in 1901."
   },
-  "g-quadrantids-2027": {
+  "in-gurez-avalanche-helpers": {
    "type": "check",
-   "q": "Is a shooting star really a star?",
+   "q": "What is an avalanche?",
    "a": [
-    "Yes, it is a star",
-    "No, it is space rock or dust"
-   ],
-   "c": 1,
-   "right": "Right! It is a tiny bit of space rock or dust burning up in Earth's air.",
-   "wrong": "Not quite. It is a tiny bit of space rock or dust, not a star."
-  },
-  "in-isro-14-launches-2027": {
-   "type": "check",
-   "q": "How many launches does ISRO plan in 2027?",
-   "a": [
-    "14",
-    "2"
+    "Snow sliding down a mountain slope",
+    "A very big rainstorm"
    ],
    "c": 0,
-   "right": "Right! ISRO plans 14 launches in 2027.",
-   "wrong": "Not quite. ISRO plans 14. NSIL plans two more."
+   "right": "Right! An avalanche is lots of snow sliding down a mountain slope.",
+   "wrong": "Not quite. An avalanche is lots of snow sliding down a mountain slope."
   },
-  "g-greaves-darts-run": {
+  "in-zimbabwe-eden-training": {
    "type": "check",
-   "q": "Had any woman reached the last 16 before Beau Greaves?",
+   "q": "How many matches will Zimbabwe and India play?",
    "a": [
-    "Yes, many had",
-    "No, she was the first"
-   ],
-   "c": 1,
-   "right": "Right! Beau Greaves was the first woman ever to get that far.",
-   "wrong": "Not quite. Beau Greaves was the first woman ever to get that far."
-  },
-  "in-jaiswal-fourth-century": {
-   "type": "check",
-   "q": "What is a century in cricket?",
-   "a": [
-    "100 runs or more",
-    "Four runs from one ball"
+    "Three",
+    "Ten"
    ],
    "c": 0,
-   "right": "Right! A century means 100 runs or more. Jaiswal made 137.",
-   "wrong": "Not quite. A century means 100 runs or more. Jaiswal made 137."
+   "right": "Right! They will play three one-day matches.",
+   "wrong": "Not quite. They will play three one-day matches."
   },
-  "g-mars-life-salt-crust": {
+  "g-sweet-protein-thaumatin": {
    "type": "check",
-   "q": "Has anyone found life on Mars?",
+   "q": "How does thaumatin close the sweet lock?",
    "a": [
-    "No, it is only an idea so far",
-    "Yes, under the salt"
+    "It grabs the lock from the outside",
+    "It squeezes inside like sugar"
    ],
    "c": 0,
-   "right": "Right! Nobody has found life on Mars. Scientists only suggest where to look.",
-   "wrong": "Not quite. Nobody has found life on Mars. It is an idea about where to look."
+   "right": "Right! Thaumatin is too big to fit inside, so it grabs the outside and closes the lock.",
+   "wrong": "Not quite. Thaumatin is too big to fit inside, so it grabs the outside and closes the lock."
   },
-  "g-ces-2027-preview": {
+  "g-california-rain-rose-parade": {
    "type": "check",
-   "q": "What do companies do at a trade show?",
+   "q": "Why was the Rose Parade moved to 2 January?",
    "a": [
-    "Show their new products",
-    "Hide their new products"
+    "Because of a big storm",
+    "Because it was too hot"
    ],
    "c": 0,
-   "right": "Right! Companies show their new products to buyers and reporters.",
-   "wrong": "Not quite. Companies show their new products there."
+   "right": "Right! It was moved because of a big storm.",
+   "wrong": "Not quite. It was moved because of a big storm."
   },
-  "g-alexandria-tombs": {
+  "g-pope-peace-day-ai": {
    "type": "check",
-   "q": "What were the four water jars made of?",
+   "q": "What was the Pope's peace message about?",
    "a": [
-    "Pottery",
-    "Gold"
+    "Artificial intelligence (AI)",
+    "Dinosaurs"
    ],
    "c": 0,
-   "right": "Right! The team found four water jars made of pottery.",
-   "wrong": "Not quite. The four water jars were made of pottery."
+   "right": "Right! His peace message was about artificial intelligence, or AI.",
+   "wrong": "Not quite. His peace message was about artificial intelligence, or AI."
   },
-  "in-southern-railway-timetable": {
+  "g-kyrgyzstan-plastic-bags": {
    "type": "check",
-   "q": "In the new timetable, will 74 trains run faster or slower?",
+   "q": "What can nobody in Kyrgyzstan make, sell or give away now?",
    "a": [
-    "Faster",
-    "Slower"
+    "Plastic bags",
+    "Apples"
    ],
    "c": 0,
-   "right": "Right! 74 trains will run faster because the tracks are better.",
-   "wrong": "Not quite. 74 trains will run faster. Workers made the tracks better."
+   "right": "Right! Plastic bags are now banned across Kyrgyzstan.",
+   "wrong": "Not quite. Plastic bags are now banned across Kyrgyzstan."
   },
-  "g-lithuania-eu-presidency": {
+  "g-united-cup-opener": {
    "type": "check",
-   "q": "How often does a different country take a turn?",
+   "q": "Who won the first tie of the United Cup?",
    "a": [
-    "Every six months",
-    "Every six years"
+    "Croatia",
+    "Kazakhstan"
    ],
    "c": 0,
-   "right": "Right! Each turn lasts six months. Lithuania's turn begins today.",
-   "wrong": "Not quite. A different country takes a turn every six months."
-  },
-  "g-markets-2026-year-end": {
-   "type": "check",
-   "q": "Do share prices only ever go up?",
-   "a": [
-    "Yes, always up",
-    "No, they go up and down"
-   ],
-   "c": 1,
-   "right": "Right! Share prices go down as well as up.",
-   "wrong": "Not quite. Share prices go down as well as up."
+   "right": "Right! Croatia won 2-1 after winning the mixed doubles.",
+   "wrong": "Not quite. Croatia won 2-1 after winning the mixed doubles."
   }
  },
  "today": {
@@ -1356,6 +1065,10 @@
   {
    "k": "meteor",
    "o": "The Merriam-Webster dictionary says meteor comes, by way of Middle English, Middle French and Medieval Latin, from the Greek word meteōron, from meteōros, which means high in air. It dates the first known use to the 15th century, in the meaning of something that happens in the air, such as lightning or a snowfall."
+  },
+  {
+   "k": "parade",
+   "o": "The Merriam-Webster dictionary says parade was borrowed from French. It goes back to the Middle French word parer, which means to prepare, adorn or dress a person with care. Adorn means to decorate. It dates the first known use of the noun in English to 1649, in the meaning of a group of soldiers lined up in a formal ceremony in front of a senior officer."
   }
  ],
  "puzzles": {

@@ -57,6 +57,64 @@
    }
   },
   {
+   "id": "in-imd-warmest-2026",
+   "scope": "IN",
+   "cat": "planet",
+   "emoji": "🌡️",
+   "date": "2027-01-01",
+   "kind": "news",
+   "x": {
+    "t": "2026 was India's warmest year since records began",
+    "b": [
+     "[[imd-imd|India's weather scientists]] say 2026 was India's warmest year on record. Their records go back to 1901.",
+     "Each year, they compare the temperature with what is normal. In 2026, India was 0.67 degrees Celsius [[imd-anomaly|warmer than usual]]. It just beat 2024, the warmest year before it.",
+     "The scientists expect January to be warmer than usual in most places. They think rain from January to March will be normal."
+    ]
+   },
+   "o": {
+    "t": "IMD says 2026 was India's warmest year since records began in 1901",
+    "b": [
+     "The [[imd-imd|India Meteorological Department]] (IMD), India's weather agency, says 2026 was the country's warmest year since records began in 1901. IMD head M Mohapatra shared the findings on 31 December.",
+     "Scientists compare years using an [[imd-anomaly|anomaly]]: how far a value is above or below normal. In 2026, India's temperature was 0.67°C above the [[imd-lpa|long period average]], the normal based on many years of records. That beat 2024's record of 0.65°C. IMD linked the heat to a very strong [[imd-elnino|El Niño]], a natural warming of part of the Pacific Ocean. The year was also dry, with 86% of usual rain.",
+     "For January 2027, IMD expects warmer days and nights than normal across most of India. Places such as Punjab, Haryana and Ladakh may have cooler days than usual. It expects normal rain from January to March, with more in northwest India. It forecasts El Niño will last until May 2027."
+    ]
+   },
+   "think": "Scientists compare each year with a long-term average to spot changes. What is something in your own life you could measure every day to see whether it is changing?",
+   "quiz": {
+    "q": "Which year held India's warmest-year record before 2026?",
+    "a": [
+     "1901",
+     "2024",
+     "2025",
+     "2027"
+    ],
+    "c": 1
+   },
+   "src": [
+    [
+     "India TV News, 1 Jan",
+     "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347"
+    ],
+    [
+     "PTI via DT Next, 1 Jan",
+     "https://www.dtnext.in/news/national/2026-indias-warmest-year-since-1901-imd"
+    ],
+    [
+     "Free Press Journal, 1 Jan",
+     "https://www.freepressjournal.in/lifestyle/a-record-breaking-year-for-heat-imd-declares-2026-indias-warmest-year-since-1901"
+    ],
+    [
+     "WION, 1 Jan",
+     "https://www.wionews.com/india-news/2026-was-india-s-hottest-year-since-1901-imd-flags-strong-el-ni-o-impact-1798790759500"
+    ]
+   ],
+   "where": {
+    "n": "India",
+    "lat": 22.0,
+    "lon": 79.0
+   }
+  },
+  {
    "id": "in-gurez-avalanche-helpers",
    "scope": "IN",
    "cat": "planet",
@@ -698,6 +756,30 @@
    "civics",
    "A leader of ancient Rome. Two were chosen each year.",
    "One of the two leaders chosen to lead ancient Rome for one year. From 153 BCE, consuls began to take power on 1 January."
+  ],
+  "imd-imd": [
+   "India Meteorological Department",
+   "civics",
+   "The team of scientists who study and forecast India's weather.",
+   "India's national weather agency, known as IMD. It measures temperature and rain and makes weather forecasts."
+  ],
+  "imd-anomaly": [
+   "Anomaly",
+   "science",
+   "How much warmer or cooler something is than usual.",
+   "How far a value is above or below the usual average. Scientists use it to compare one year with others."
+  ],
+  "imd-lpa": [
+   "Long period average",
+   "science",
+   "The usual amount, worked out from many years of records.",
+   "An average worked out from many years of weather records. IMD uses it to decide what is normal for temperature or rain."
+  ],
+  "imd-elnino": [
+   "El Niño",
+   "science",
+   "A natural change when part of the Pacific Ocean gets warmer than usual. It can change weather far away.",
+   "A natural pattern in which the ocean near the equator in the Pacific becomes warmer than usual. It can change weather in many countries, including India."
   ]
  },
  "deep": {
@@ -708,6 +790,15 @@
     "Supply chain manager (makes sure every part arrives at the factory on time)",
     "Automotive engineer (designs cars and the parts inside them)",
     "Fire safety officer (checks that factories are safe and ready for emergencies)"
+   ]
+  },
+  "in-imd-warmest-2026": {
+   "ctx": "IMD's temperature records for India go back to 1901. Before 2026, the warmest year on record was 2024, at 0.65°C above normal. In 2026 India also received only 86% of its long period average rainfall, making it the sixth driest year since 1901.",
+   "ask": "Should weather agencies share forecasts for a whole month or season ahead, even though they can turn out wrong, or focus on short forecasts they can be more sure about?",
+   "jobs": [
+    "Meteorologist (studies the air and forecasts the weather)",
+    "Climate scientist (studies how weather patterns change over many years)",
+    "Data analyst (finds patterns in large sets of numbers)"
    ]
   },
   "in-gurez-avalanche-helpers": {
@@ -780,6 +871,11 @@
    "v": "19.1%",
    "l": "Drop in Maruti Suzuki's December sales"
   },
+  "in-imd-warmest-2026": {
+   "type": "number",
+   "v": "0.67°C",
+   "l": "How much warmer than normal India was in 2026"
+  },
   "in-zimbabwe-eden-training": {
    "type": "number",
    "v": "24",
@@ -812,6 +908,17 @@
    "c": 0,
    "right": "Right! A fire at a factory that makes its parts slowed things down.",
    "wrong": "Not quite. A fire at a factory that makes its parts slowed things down."
+  },
+  "in-imd-warmest-2026": {
+   "type": "check",
+   "q": "Was India warmer or cooler than usual in 2026?",
+   "a": [
+    "Warmer than usual",
+    "Cooler than usual"
+   ],
+   "c": 0,
+   "right": "Right! 2026 was India's warmest year since records began in 1901.",
+   "wrong": "Not quite. 2026 was India's warmest year since records began in 1901."
   },
   "in-gurez-avalanche-helpers": {
    "type": "check",
